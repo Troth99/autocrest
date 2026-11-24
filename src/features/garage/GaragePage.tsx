@@ -1,4 +1,6 @@
 import VehicleSwitcher from "@/features/garage/components/garage-home/VehicleSwitcher";
+import VehicleLoading from "@/features/garage/components/garage-home/VehicleLoading";
+import { Suspense } from "react";
 import GarageHeader from "@/features/garage/components/garrage-header/GarageHeader";
 import GarageOverview from "@/features/garage/components/garage-home/GarageOverview";
 import { GarageSearch } from "@/features/garage/components/garrage-header/GarageHeaderTools";
@@ -10,15 +12,11 @@ import Link from "next/link";
 
 type Props = {
   vehicles: Vehicle[];
-  photos: {
-    urls: Record<string, string>;
-    error: string | null;
-  };
   query?: string;
   selectedVehicleId?: string;
 };
 
-export default function GaragePage({ vehicles, photos, query = "", selectedVehicleId }: Props) {
+export default function GaragePage({ vehicles, query = "", selectedVehicleId }: Props) {
   const { matchingVehicles, orderedVehicles, selectedVehicle } =
     getGarageVehicleSelection(vehicles, query, selectedVehicleId);
 
@@ -31,74 +29,70 @@ export default function GaragePage({ vehicles, photos, query = "", selectedVehic
             selectedVehicle={selectedVehicle}
             query={query}
           />
-      <section className="min-w-0" aria-labelledby="vehicles-heading">
-        <div className="mb-6">
-          <GarageSearch />
-        </div>
-        {query && (
-          <div className="garage-search-summary">
-            <p className="text-muted">
-              {matchingVehicles.length} results for{" "}
-              <span className="font-medium text-text-primary">“{query}”</span>
-            </p>
-            <Link
-              href="/garrage"
-              className="font-semibold text-info hover:text-info-strong"
-            >
-              Clear search
-            </Link>
-          </div>
-        )}
-        <div className="sr-only">
-          <h2 id="vehicles-heading" className="sr-only">
-            Your vehicles
-          </h2>
-          <span className="rounded-full border border-line px-3 py-1 text-xs text-muted">
-            {vehicles.length} {vehicles.length === 1 ? "vehicle" : "vehicles"}
-          </span>
-        </div>
-
-        {photos.error && (
-          <p role="alert" className="mb-4 text-sm text-muted">
-            {photos.error} Refresh to try again.
-          </p>
-        )}
-
-        {vehicles.length === 0 ? (
-          <div className="panel-card px-6 py-14 text-center">
-            <CarFront
-              className="mx-auto size-12 text-info"
-              aria-hidden="true"
-            />
-            <h3 className="mt-5 text-xl font-semibold text-text-primary">
-              Your garage is empty
-            </h3>
-            <p className="mt-2 section-description">
-              Add your first vehicle to keep its details and history together.
-            </p>
-            <div className="mt-6">
-              <AddVehicleButton />
+          <section className="min-w-0" aria-labelledby="vehicles-heading">
+            <div className="mb-6">
+              <GarageSearch />
             </div>
-          </div>
-        ) : matchingVehicles.length === 0 ? (
-          <div className="panel-card px-6 py-14 text-center">
-            <h3 className="text-xl font-semibold text-text-primary">
-              No matching vehicles
-            </h3>
-            <p className="mt-2 section-description">
-              Try a different vehicle name or registration plate.
-            </p>
-            <Link
-              href="/garrage"
-              className="mt-5 inline-flex text-sm font-semibold text-info"
-            >
-              Show all vehicles
-            </Link>
-          </div>
-        ) : selectedVehicle ? (
-          <VehicleSwitcher vehicle={selectedVehicle} photoUrl={photos.urls[selectedVehicle.id]} />
-        ) : null}
-      </section>
+            {query && (
+              <div className="garage-search-summary">
+                <p className="text-muted">
+                  {matchingVehicles.length} results for{" "}
+                  <span className="font-medium text-text-primary">“{query}”</span>
+                </p>
+                <Link
+                  href="/garrage"
+                  className="font-semibold text-info hover:text-info-strong"
+                >
+                  Clear search
+                </Link>
+              </div>
+            )}
+            <div className="sr-only">
+              <h2 id="vehicles-heading" className="sr-only">
+                Your vehicles
+              </h2>
+              <span className="rounded-full border border-line px-3 py-1 text-xs text-muted">
+                {vehicles.length} {vehicles.length === 1 ? "vehicle" : "vehicles"}
+              </span>
+            </div>
+
+            {vehicles.length === 0 ? (
+              <div className="panel-card px-6 py-14 text-center">
+                <CarFront
+                  className="mx-auto size-12 text-info"
+                  aria-hidden="true"
+                />
+                <h3 className="mt-5 text-xl font-semibold text-text-primary">
+                  Your garage is empty
+                </h3>
+                <p className="mt-2 section-description">
+                  Add your first vehicle to keep its details and history together.
+                </p>
+                <div className="mt-6">
+                  <AddVehicleButton />
+                </div>
+              </div>
+            ) : matchingVehicles.length === 0 ? (
+              <div className="panel-card px-6 py-14 text-center">
+                <h3 className="text-xl font-semibold text-text-primary">
+                  No matching vehicles
+                </h3>
+                <p className="mt-2 section-description">
+                  Try a different vehicle name or registration plate.
+                </p>
+                <Link
+                  href="/garrage"
+                  className="mt-5 inline-flex text-sm font-semibold text-info"
+                >
+                  Show all vehicles
+                </Link>
+              </div>
+            ) : selectedVehicle ? (
+              <Suspense key={selectedVehicle.id} fallback={<VehicleLoading />}>
+                <VehicleSwitcher vehicle={selectedVehicle} />
+              </Suspense>
+            ) : null}
+          </section>
         </div>
         <GarageOverview />
       </div>

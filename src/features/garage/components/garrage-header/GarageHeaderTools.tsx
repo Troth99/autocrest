@@ -10,6 +10,7 @@ import {
   ReceiptText,
   Search,
   Wrench,
+  Warehouse,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import {
@@ -61,6 +62,13 @@ export default function GarageHeaderTools() {
   const router = useRouter();
   return (
     <>
+      <Link
+        href="/garrage"
+        className="button-base button-secondary gap-2 border px-3 py-2.5 text-sm"
+      >
+        <Warehouse className="size-4" aria-hidden="true" />
+        My Garage
+      </Link>
       <DropdownMenu modal={false}>
         <DropdownMenuTrigger
           // Prepare the form while the user opens the Add menu.

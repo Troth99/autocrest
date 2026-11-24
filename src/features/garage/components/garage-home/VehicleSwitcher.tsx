@@ -1,15 +1,22 @@
 import VehicleCard from "@/features/garage/components/garage-home/VehicleCard";
+import { getVehiclePhotoUrls } from "@/features/garage/services/vehicle-photo.service";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 
 type Props = {
   vehicle: Vehicle;
-  photoUrl?: string;
 };
 
-export default function VehicleSwitcher({ vehicle, photoUrl }: Props) {
+export default async function VehicleSwitcher({ vehicle }: Props) {
+  const photos = await getVehiclePhotoUrls([vehicle.id]);
+
   return (
     <div className="@container w-full">
-      <VehicleCard vehicle={vehicle} photoUrl={photoUrl} />
+      {photos.error && (
+        <p role="alert" className="mb-4 text-sm text-muted">
+          {photos.error} Refresh to try again.
+        </p>
+      )}
+      <VehicleCard vehicle={vehicle} photoUrl={photos.urls[vehicle.id]} />
     </div>
   );
 }
