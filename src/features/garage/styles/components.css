@@ -94,9 +94,9 @@
     margin-top: 0.25rem;
     overflow-wrap: break-word;
     color: var(--text-primary);
-    font-size: 0.875rem;
+    font-size: 1rem;
     font-weight: 600;
-    line-height: 1.25rem;
+    line-height: 1.5rem;
   }
 
   .vehicle-summary-value {

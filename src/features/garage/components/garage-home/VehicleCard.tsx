@@ -21,15 +21,14 @@ export default function VehicleCard({ vehicle, photoUrl }: Props) {
   const details = [
     vehicle.manufactureYear,
     vehicle.trim,
-    vehicle.transmission?.replaceAll("_", " "),
   ]
     .filter((value) => value != null && value !== "")
     .join(" · ");
 
   return (
-    <article className="garage-vehicle-card flex h-full w-full min-w-0 flex-col overflow-hidden">
+    <article className="garage-vehicle-card grid w-full min-w-0 overflow-hidden @min-[44rem]:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
       <div
-        className={`relative aspect-16/10 overflow-hidden border-b border-line ${photoUrl ? "" : "garage-vehicle-placeholder"}`}
+        className={`relative aspect-16/10 overflow-hidden border-b border-line @min-[44rem]:aspect-auto @min-[44rem]:min-h-104 @min-[44rem]:border-r @min-[44rem]:border-b-0 ${photoUrl ? "bg-background" : "garage-vehicle-placeholder"}`}
       >
         {photoUrl ? (
           <Image
@@ -38,8 +37,8 @@ export default function VehicleCard({ vehicle, photoUrl }: Props) {
             loading="eager"
             fill
             unoptimized
-            sizes="(max-width: 768px) 100vw, 680px"
-            className="object-cover"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
+            className="object-contain"
           />
         ) : (
           <div className="flex h-full flex-col items-center justify-center gap-3 text-info">
@@ -55,19 +54,29 @@ export default function VehicleCard({ vehicle, photoUrl }: Props) {
             <Check className="size-3.5" aria-hidden="true" /> Primary
           </span>
         )}
-        {vehicle.plate && (
-          <span className="vehicle-card-plate">{vehicle.plate}</span>
-        )}
       </div>
-      <div className="flex flex-1 flex-col p-4">
-        <h3 className="wrap-break-word text-lg font-semibold tracking-tight text-text-primary">
-          {name}
-        </h3>
+      <div className="flex min-w-0 flex-col p-6 @min-[44rem]:p-7 @min-[56rem]:p-8">
+        <p className="detail-label mb-3 uppercase tracking-widest">Your vehicle</p>
+        <div className="flex flex-wrap items-start justify-between gap-2">
+          <h3 className="min-w-0 wrap-break-word text-3xl font-semibold tracking-tight text-text-primary">
+            {name}
+          </h3>
+          {vehicle.plate && (
+            <span className="shrink-0 rounded-lg border border-line px-2.5 py-1 text-xs font-semibold text-text-secondary">
+              {vehicle.plate}
+            </span>
+          )}
+        </div>
         {details && (
-          <p className="mt-1.5 text-sm capitalize text-muted">{details}</p>
+          <p className="mt-3 text-sm leading-6 capitalize text-muted">{details}</p>
+        )}
+        {vehicle.transmission && (
+          <p className="mt-1 text-sm capitalize text-muted">
+            {vehicle.transmission.replaceAll("_", " ")}
+          </p>
         )}
 
-        <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-4 border-t border-line pt-4">
+        <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-line pt-6">
           <div className="vehicle-card-stat">
             <Gauge className="vehicle-card-stat-icon" aria-hidden="true" />
             <div className="min-w-0">
@@ -109,10 +118,10 @@ export default function VehicleCard({ vehicle, photoUrl }: Props) {
             </div>
           </div>
         </dl>
-        <div className="mt-auto pt-5">
+        <div className="mt-auto pt-7">
           <Link
             href={`/vehicles/${vehicle.id}`}
-            className="button-base button-primary flex w-full items-center justify-between px-4 py-3 text-sm"
+            className="button-base button-primary flex w-full items-center justify-between px-5 py-3.5 text-sm"
           >
             <span>View details</span>
             <ArrowUpRight className="size-4" aria-hidden="true" />
