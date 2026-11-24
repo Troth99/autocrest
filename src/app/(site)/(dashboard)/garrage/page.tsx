@@ -5,9 +5,9 @@ import { getVehicles } from "@/features/garage/services/vehicles.service";
 export default async function GarageRoute({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string | string[] }>;
+  searchParams: Promise<{ q?: string | string[]; vehicle?: string | string[] }>;
 }) {
-  const { q } = await searchParams;
+  const { q, vehicle } = await searchParams;
   const vehicles = await getVehicles();
 
   const photos = await getVehiclePhotoUrls(
@@ -19,6 +19,7 @@ export default async function GarageRoute({
       vehicles={vehicles}
       photos={photos}
       query={typeof q === "string" ? q.trim().slice(0, 100) : ""}
+      selectedVehicleId={typeof vehicle === "string" ? vehicle : undefined}
     />
   );
 }
