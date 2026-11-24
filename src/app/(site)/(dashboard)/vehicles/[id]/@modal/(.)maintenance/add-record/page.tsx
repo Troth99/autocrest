@@ -17,7 +17,7 @@ export default async function AddServiceModalPage({
 
     return (
         <AddServiceModal>
-            <AddService key={vehicle.id} vehicleId={vehicle.id} />
+            <AddService key={vehicle.id} vehicleId={vehicle.id} inModal />
         </AddServiceModal>
     );
 }

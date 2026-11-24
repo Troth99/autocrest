@@ -22,7 +22,7 @@ export default function AddServiceModal({
             title="Add car service"
             popupProps={{
                 className:
-                    "modal-position w-[calc(100%-2rem)] max-h-[calc(100dvh-2rem)] max-w-4xl overflow-y-auto rounded-2xl border border-line bg-background p-6 text-text-primary",
+                    "modal-position h-dvh w-full max-w-4xl overflow-y-auto bg-background p-4 text-text-primary sm:h-auto sm:max-h-[calc(100dvh-2rem)] sm:w-[calc(100%-2rem)] sm:rounded-2xl sm:border sm:border-line sm:p-6",
             }}
         >
             {children}
