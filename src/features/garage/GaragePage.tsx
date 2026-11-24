@@ -1,5 +1,5 @@
 import VehicleSwitcher from "@/features/garage/components/garage-home/VehicleSwitcher";
-import VehicleLoading from "@/features/garage/components/garage-home/VehicleLoading";
+import VehicleCardReveal from "@/features/garage/components/garage-home/VehicleCardReveal";
 import { Suspense } from "react";
 import GarageHeader from "@/features/garage/components/garrage-header/GarageHeader";
 import GarageOverview from "@/features/garage/components/garage-home/GarageOverview";
@@ -88,9 +88,11 @@ export default function GaragePage({ vehicles, query = "", selectedVehicleId }: 
                 </Link>
               </div>
             ) : selectedVehicle ? (
-              <Suspense key={selectedVehicle.id} fallback={<VehicleLoading />}>
-                <VehicleSwitcher vehicle={selectedVehicle} />
-              </Suspense>
+              <VehicleCardReveal key={selectedVehicle.id}>
+                <Suspense fallback={null}>
+                  <VehicleSwitcher vehicle={selectedVehicle} />
+                </Suspense>
+              </VehicleCardReveal>
             ) : null}
           </section>
         </div>
