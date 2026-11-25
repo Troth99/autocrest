@@ -1,12 +1,12 @@
-﻿"use client";
+"use client";
 
 import { Dialog } from "@base-ui/react/dialog";
 import { X } from "lucide-react";
+import { useRouter } from "next/navigation";
 import type { ComponentProps, ReactNode } from "react";
 
 type Props = {
   isOpen: boolean;
-  onClose?: () => void;
   onOpenChange?: ComponentProps<typeof Dialog.Root>["onOpenChange"];
   trigger?: ReactNode;
   disablePointerDismissal?: boolean;
@@ -18,7 +18,6 @@ type Props = {
 
 export default function Modal({
   isOpen,
-  onClose,
   onOpenChange,
   title,
   children,
@@ -27,16 +26,20 @@ export default function Modal({
   popupProps,
   backdropClassName,
 }: Props) {
+  const router = useRouter();
+
+  function handleOpenChange(open: boolean) {
+    
+    if (!open) {
+      router.back();
+    }
+  }
+
   return (
     <Dialog.Root
       open={isOpen}
       disablePointerDismissal={disablePointerDismissal}
-      onOpenChange={
-        onOpenChange ??
-        ((open) => {
-          if (!open) onClose?.();
-        })
-      }
+      onOpenChange={onOpenChange ?? handleOpenChange}
     >
       {trigger}
       <Dialog.Portal>
