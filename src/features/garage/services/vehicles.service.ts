@@ -124,7 +124,7 @@ async function findOwnedVehicle(
   vehicleId: string,
 ): Promise<Vehicle | null> {
   if (!z.uuid().safeParse(vehicleId).success) {
-    throw new Error("Invalid vehicle ID format.");
+    return null;
   }
 
   const { data, error } = await supabase

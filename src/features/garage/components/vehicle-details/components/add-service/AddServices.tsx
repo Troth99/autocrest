@@ -14,8 +14,10 @@ import AddServiceButton from "./components/AddServiceButton";
 
 type Props = {
   vehicleId: string;
+  inModal?: boolean;
 };
-export default function AddService({ vehicleId }: Props) {
+export default function AddService({ vehicleId, inModal = false }: Props) {
+  const Container = inModal ? "div" : "main";
   const router = useRouter();
   const [errors, setErrors] = useState<AddServiceFormState>({
     error: null,
@@ -52,8 +54,9 @@ export default function AddService({ vehicleId }: Props) {
 
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-4xl px-4 py-8 sm:px-6 sm:py-10">
+    <Container className={inModal ? "w-full min-w-0" : "mx-auto w-full min-w-0 max-w-4xl px-4 py-8 sm:px-6 sm:py-10"}>
       <div className="min-w-0">
+        {!inModal && (
         <header className="mb-6">
           <p className="vehicle-heading-eyebrow">My garage / Service</p>
           <h1 className="text-3xl font-semibold tracking-tight text-text-primary">
@@ -64,6 +67,7 @@ export default function AddService({ vehicleId }: Props) {
             and mileage.
           </p>
         </header>
+        )}
         <form
           className="vehicle-form grid min-w-0 gap-4"
           noValidate
@@ -106,6 +110,6 @@ export default function AddService({ vehicleId }: Props) {
           </footer>
         </form>
       </div>
-    </main>
+    </Container>
   );
 }

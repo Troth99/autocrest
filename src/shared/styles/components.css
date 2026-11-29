@@ -204,8 +204,8 @@
   }
 
   .header-marketing-links {
-    @apply order-last flex w-full items-center justify-center gap-2 border-t border-line pt-3;
-    @apply md:order-0 md:ml-auto md:w-auto md:gap-4 md:border-0 md:pt-0;
+    @apply order-last hidden w-full items-center justify-center gap-2 border-t border-line pt-3;
+    @apply md:flex md:order-0 md:ml-auto md:w-auto md:gap-4 md:border-0 md:pt-0;
   }
 
   .header-nav-link {
