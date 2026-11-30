@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, CarFront, Fuel, Gauge, Plus, Settings2, Star } from "lucide-react";
 import type { Vehicle } from "@/features/garage/types/vehicle";
@@ -12,14 +11,14 @@ import { formatVehicleValue } from "@/features/garage/utils/formatVehicleValue";
 type Props = {
   vehicle: Vehicle;
   photoUrl?: string | null;
-  photoId?: string | null;
+  photoSrcSet?: string;
   vehicleInformation: ReactNode;
 };
 
 export default function VehicleHeading({
   vehicle,
   photoUrl,
-  photoId,
+  photoSrcSet,
   vehicleInformation,
 }: Props) {
   const name = `${vehicle.make} ${vehicle.model}`;
@@ -36,13 +35,16 @@ export default function VehicleHeading({
       <div className="w-full min-w-0 border-b border-line lg:border-r lg:border-b-0">
         <div className="vehicle-heading-photo">
           {photoUrl ? (
-            <Image
+            // Sizes are generated during upload, bypassing runtime image optimisation.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
               src={photoUrl}
               alt={name}
-              fill
-              unoptimized
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
+              srcSet={photoSrcSet}
+              sizes="(min-width: 1280px) 593px, (min-width: 1024px) 46vw, calc(100vw - 32px)"
+              loading="eager"
+              fetchPriority="high"
+              className="absolute inset-0 size-full object-cover"
             />
           ) : (
             <>
@@ -52,7 +54,7 @@ export default function VehicleHeading({
           )}
         </div>
         <div className="border-t border-line p-3">
-          <VehiclePhotoUpload vehicleId={vehicle.id} hasPhoto={Boolean(photoUrl)} photoId={photoId} />
+          <VehiclePhotoUpload vehicleId={vehicle.id} hasPhoto={Boolean(photoUrl)} />
         </div>
       </div>
       <div className="flex min-w-0 flex-col justify-center p-5 sm:p-6">

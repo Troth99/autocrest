@@ -17,7 +17,7 @@ export default async function VehicleSwitcher({ vehicle }: Props) {
           {photos.error} Refresh to try again.
         </p>
       )}
-      <VehicleCard vehicle={vehicle} photoUrl={photoUrl} />
+      <VehicleCard vehicle={vehicle} photoUrl={photoUrl} photoSrcSet={photos.srcSets[vehicle.id]} />
     </div>
   );
 }

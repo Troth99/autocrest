@@ -17,14 +17,14 @@ import VehicleExpenses from "./components/vehicleExpenses/VehicleExpenses";
 type Props = {
   vehicle: Vehicle;
   photoUrl?: string | null;
-  photoId?: string | null;
+  photoSrcSet?: string;
   vehicleServices: VehicleServiceRecord[];
 };
 
 export default function VehicleDetails({
   vehicle,
   photoUrl,
-  photoId,
+  photoSrcSet,
   vehicleServices,
 }: Props) {
   return (
@@ -42,7 +42,7 @@ export default function VehicleDetails({
         <VehicleHeading
           vehicle={vehicle}
           photoUrl={photoUrl}
-          photoId={photoId}
+          photoSrcSet={photoSrcSet}
           vehicleInformation={
             <VehicleInformationDialog>
               <div className="grid items-start gap-5 lg:grid-cols-2">

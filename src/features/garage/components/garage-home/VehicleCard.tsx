@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -14,9 +13,10 @@ import type { Vehicle } from "@/features/garage/types/vehicle";
 type Props = {
   vehicle: Vehicle;
   photoUrl?: string | null;
+  photoSrcSet?: string;
 };
 
-export default function VehicleCard({ vehicle, photoUrl }: Props) {
+export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
   const name = `${vehicle.make} ${vehicle.model}`;
   const details = [
     vehicle.manufactureYear,
@@ -31,14 +31,15 @@ export default function VehicleCard({ vehicle, photoUrl }: Props) {
         className={`relative aspect-16/10 overflow-hidden border-b border-line @min-[44rem]:aspect-auto @min-[44rem]:min-h-104 @min-[44rem]:border-r @min-[44rem]:border-b-0 ${photoUrl ? "bg-background" : "garage-vehicle-placeholder"}`}
       >
         {photoUrl ? (
-          <Image
+          // Use the responsive files prepared during upload instead of a runtime optimiser.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
             src={photoUrl}
             alt={name}
             loading="eager"
-            fill
-            unoptimized
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-            className="object-contain"
+            srcSet={photoSrcSet}
+            sizes="(min-width: 1280px) 600px, (min-width: 1024px) 46vw, calc(100vw - 32px)"
+            className="absolute inset-0 size-full object-contain"
           />
         ) : (
           <div className="flex h-full flex-col items-center justify-center gap-3 text-info">

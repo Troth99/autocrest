@@ -4,7 +4,6 @@ import "./globals.css";
 import SiteFooter from "@/shared/components/Footer/SiteFooter";
 import ThemeProvider from "@/shared/components/ThemeProvider/ThemeProvider";
 import { CurrentUserProvider } from "@/shared/context/CurrentUserContext";
-import "react-phone-number-input/style.css";
 import getCurrentUser from "@/shared/services/current-user.service";
 
 // Google Fonts configuration

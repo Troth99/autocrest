@@ -1,6 +1,7 @@
 
 
 import PhoneInput from "react-phone-number-input";
+import "react-phone-number-input/style.css";
 import PhoneCountrySelect from "./PhoneCountrySelect";
 
 type Props = {
@@ -11,28 +12,28 @@ type Props = {
 };
 
 export default function PhoneEditSelector({ value, onChange, error, disabled }: Props) {
-    return (
-          <div className="form-field">
-            <label htmlFor="phone">Phone number</label>
+  return (
+    <div className="form-field">
+      <label htmlFor="phone">Phone number</label>
 
-            <PhoneInput
-              id="phone"
-              disabled={disabled}
-              name="phone"
-              defaultCountry="BG"
-              international
-              countryCallingCodeEditable={false}
-              countrySelectComponent={PhoneCountrySelect}
-              className="flex min-w-0 items-center gap-2 [&_.PhoneInputInput]:min-w-0"
-              value={value || undefined}
-              onChange={(nextValue) => onChange(nextValue ?? "")}
+      <PhoneInput
+        id="phone"
+        disabled={disabled}
+        name="phone"
+        defaultCountry="BG"
+        international
+        countryCallingCodeEditable={false}
+        countrySelectComponent={PhoneCountrySelect}
+        className="flex min-w-0 items-center gap-2 [&_.PhoneInputInput]:min-w-0"
+        value={value || undefined}
+        onChange={(nextValue) => onChange(nextValue ?? "")}
 
-              inputComponent="input"
-              placeholder="Phone number"
-            />
-            <div role="alert" className="min-h-5 text-sm text-destructive">
-              {error}
-            </div>
-          </div>
-    );
+        inputComponent="input"
+        placeholder="Phone number"
+      />
+      <div role="alert" className="min-h-5 text-sm text-destructive">
+        {error}
+      </div>
+    </div>
+  );
 }

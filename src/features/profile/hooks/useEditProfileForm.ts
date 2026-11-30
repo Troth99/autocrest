@@ -7,6 +7,7 @@ import { normalizePhoneNumber } from "@/features/profile/utils/normalizePhoneNum
 import { isValidPhoneNumber } from "libphonenumber-js";
 import { uploadAvatar } from "@/features/profile/edit-profile/services/upload-avatar.service";
 import { profileNameSchema } from "@/features/profile/validators/profile-name.validator";
+import { prepareImageUpload } from "@/shared/utils/prepareImageUpload";
 
 export default function useEditProfileForm() {
   const router = useRouter();
@@ -56,7 +57,7 @@ export default function useEditProfileForm() {
 
     try {
       const avatarUrl = avatarFile
-        ? await uploadAvatar(user.id, avatarFile)
+        ? await uploadAvatar(user.id, (await prepareImageUpload(avatarFile, 256)).file)
         : (user.avatarUrl ?? "");
 
       const result = await updateProfile(user.id, {
