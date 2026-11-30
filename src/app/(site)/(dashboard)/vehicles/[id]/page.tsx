@@ -33,7 +33,7 @@ export default async function VehiclePage({
       <VehicleDetails
         vehicle={vehicle}
         photoUrl={photos.urls[vehicle.id] ?? null}
-        photoId={photos.selectedPhotos[vehicle.id]?.id ?? null}
+        photoSrcSet={photos.srcSets[vehicle.id]}
         vehicleServices={vehicleServices}
       />
     </main>

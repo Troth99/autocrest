@@ -51,7 +51,7 @@
 }
 
 @utility button-base {
-  @apply inline-flex items-center justify-center rounded-xl border-0 font-semibold outline-offset-3 transition-[transform,box-shadow,background-color,color,border-color] duration-200 hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-3 focus-visible:outline-focus/50 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  @apply inline-flex items-center justify-center rounded-xl border-0 font-semibold outline-offset-3 transition-[box-shadow,background-color,color,border-color] duration-200 focus-visible:outline-3 focus-visible:outline-focus/50 motion-reduce:transition-none;
 }
 
 @utility button-primary {

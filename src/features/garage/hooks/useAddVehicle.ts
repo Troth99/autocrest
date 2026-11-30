@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useActionState, useState } from "react";
 import { addVehicle } from "@/features/garage/services/vehicles.service";
 import { uploadVehiclePhoto } from "@/features/garage/services/vehicle-photo.service";
+import { prepareVehiclePhotoUpload } from "@/shared/utils/prepareImageUpload";
 import type {
   VehicleFormErrors,
   VehicleFormState,
@@ -102,7 +103,8 @@ export default function useAddVehicle({
       }
 
       if (photoFile) {
-        const result = await uploadVehiclePhoto(vehicleId, photoFile);
+        const preparedPhoto = await prepareVehiclePhotoUpload(photoFile);
+        const result = await uploadVehiclePhoto(vehicleId, preparedPhoto);
         if (result.error !== null) throw new Error(result.error);
       }
     } catch (error) {

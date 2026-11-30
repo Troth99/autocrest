@@ -3,21 +3,20 @@
 import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Camera, LoaderCircle, X } from "lucide-react";
+import { prepareVehiclePhotoUpload } from "@/shared/utils/prepareImageUpload";
 import {
   uploadVehiclePhoto,
-  removeVehiclePhoto,
+  removeVehiclePhotos,
 } from "@/features/garage/services/vehicle-photo.service";
 
 type Props = {
   vehicleId: string;
   hasPhoto: boolean;
-  photoId?: string | null;
 };
 
 export default function VehiclePhotoUpload({
   vehicleId,
   hasPhoto,
-  photoId,
 }: Props) {
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -37,7 +36,8 @@ export default function VehiclePhotoUpload({
     setError(null);
 
     try {
-      const result = await uploadVehiclePhoto(vehicleId, file);
+      const preparedPhoto = await prepareVehiclePhotoUpload(file);
+      const result = await uploadVehiclePhoto(vehicleId, preparedPhoto);
       if (result.error !== null) throw new Error(result.error);
       router.refresh();
     } catch (error) {
@@ -48,14 +48,14 @@ export default function VehiclePhotoUpload({
     }
   }
   async function handleRemove() {
-    if (!photoId || uploadInProgress.current) return;
+    if (!hasPhoto || uploadInProgress.current) return;
 
     uploadInProgress.current = true;
     setIsRemoving(true);
     setError(null);
 
     try {
-      const result = await removeVehiclePhoto(vehicleId, photoId);
+      const result = await removeVehiclePhotos(vehicleId);
       if (result.error !== null) throw new Error(result.error);
       router.refresh();
     } catch (error) {
@@ -114,13 +114,13 @@ export default function VehiclePhotoUpload({
                 : "Add photo"}
           </span>
         </button>
-        {hasPhoto && photoId && (
+        {hasPhoto && (
           <button
             type="button"
             onClick={handleRemove}
             disabled={isUploading || isRemoving}
-            aria-label={isRemoving ? "Removing photo" : "Remove photo"}
-            title="Remove photo"
+            aria-label={isRemoving ? "Removing all photos" : "Remove all vehicle photos"}
+            title="Remove all vehicle photos"
             className="vehicle-detail-action enabled:cursor-pointer enabled:hover:border-destructive enabled:hover:bg-destructive/10 enabled:hover:text-destructive focus-visible:outline-2 focus-visible:outline-destructive"
           >
             {isRemoving ? (
