@@ -27,9 +27,15 @@ export default function ProfileHero({
         <Avatar className="size-20 rounded-[1.7rem] ring-4 ring-info-soft after:rounded-[1.7rem] after:border-accent/35">
           {avatarUrl && (
             <AvatarImage
+              // Keep the LCP image in the initial HTML instead of waiting for hydration.
+              keepMounted
               src={avatarUrl}
               alt={`${name}'s profile picture`}
-              className="rounded-[1.7rem]"
+              width={80}
+              height={80}
+              loading="eager"
+              fetchPriority="high"
+              className="absolute inset-0 rounded-[1.7rem] data-loading:invisible data-error:invisible"
             />
           )}
           <AvatarFallback className="rounded-[1.7rem] bg-accent/10 text-2xl font-bold tracking-tighter text-accent-text">
