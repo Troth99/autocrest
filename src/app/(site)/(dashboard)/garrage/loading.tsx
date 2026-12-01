@@ -3,7 +3,7 @@ import { LoaderCircle, Warehouse } from "lucide-react";
 export default function Loading() {
   return (
     <main
-      className="mx-auto flex min-h-[60dvh] w-full max-w-7xl flex-col items-center justify-center px-4 py-16 text-center sm:px-6"
+      className="mx-auto flex min-h-dvh w-full max-w-7xl flex-col items-center justify-center px-4 py-16 text-center sm:px-6"
       role="status"
       aria-busy="true"
     >
