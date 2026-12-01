@@ -219,10 +219,6 @@
     @apply transition-colors hover:bg-panel hover:text-text-primary;
     @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none;
   }
-
-  .header-search {
-    @apply order-last w-full min-w-0 md:order-0 md:ml-auto md:max-w-md md:flex-1;
-  }
 }
 
 @utility native-input {

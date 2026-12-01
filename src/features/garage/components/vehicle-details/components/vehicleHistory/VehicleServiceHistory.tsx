@@ -8,12 +8,24 @@ type Props = {
   vehicleServices: VehicleServiceRecord[];
 };
 
-export default function VehicleServiceHistory({ vehicleId, vehicleServices }: Props) {
+export default function VehicleServiceHistory({
+  vehicleId,
+  vehicleServices,
+}: Props) {
   return (
-    <section aria-labelledby="vehicle-history-heading" className="section-card h-full min-w-0">
+    <section
+      aria-labelledby="vehicle-history-heading"
+      className="section-card h-full min-w-0"
+    >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-        <h2 id="vehicle-history-heading" className="text-lg font-semibold">Service history</h2>
-        <Link href={`/vehicles/${vehicleId}/maintenance/add-record`} className="button-base button-primary gap-2 rounded-md px-3 py-2 text-sm">
+        <h2 id="vehicle-history-heading" className="text-lg font-semibold">
+          Service history
+        </h2>
+        <Link
+          href={`/vehicles/${vehicleId}/maintenance/add-record`}
+          prefetch={true}
+          className="button-base button-primary gap-2 rounded-md px-3 py-2 text-sm"
+        >
           Add service record <ChevronRight className="size-3.5" aria-hidden="true" />
         </Link>
       </div>
