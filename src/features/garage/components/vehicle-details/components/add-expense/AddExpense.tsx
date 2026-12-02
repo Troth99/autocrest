@@ -1,5 +1,4 @@
 import Link from "next/link";
-import ExpenseFields from "./components/ExpenseFields";
 
 type Props = {
   vehicleId: string;
@@ -28,9 +27,7 @@ export default function AddExpense({ vehicleId }: Props) {
           />
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2">
-          <ExpenseFields />
-
+        <div className="grid items-start gap-4 sm:grid-cols-2">
           <div className="form-field">
             <label htmlFor="expense-date">Date</label>
             <input
@@ -57,32 +54,6 @@ export default function AddExpense({ vehicleId }: Props) {
               required
             />
           </div>
-
-          <div className="form-field">
-            <label htmlFor="expense-mileage">Mileage (km, optional)</label>
-            <input
-              data-slot="input"
-              id="expense-mileage"
-              name="mileageKm"
-              type="number"
-              min="0"
-              step="1"
-              placeholder="e.g. 85000"
-              className="native-input"
-            />
-          </div>
-        </div>
-
-        <div className="form-field">
-          <label htmlFor="expense-vendor">Paid to (optional)</label>
-          <input
-            data-slot="input"
-            id="expense-vendor"
-            name="vendor"
-            placeholder="Company or provider"
-            className="native-input"
-            maxLength={120}
-          />
         </div>
 
         <div className="form-field">
