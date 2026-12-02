@@ -66,10 +66,8 @@ export default function VehicleDetails({
         />
         <VehicleQuickActions vehicleId={vehicle.id} />
       </div>
-      <div className="grid gap-5 lg:grid-cols-2">
-        <VehicleDocuments />
-        <VehicleExpenses vehicleId={vehicle.id} />
-      </div>
+      <VehicleExpenses vehicleId={vehicle.id} />
+      <VehicleDocuments />
     </div>
   );
 }
