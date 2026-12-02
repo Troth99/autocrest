@@ -27,6 +27,29 @@ export default function AddExpense({ vehicleId }: Props) {
           />
         </div>
 
+        <div className="form-field">
+          <label htmlFor="expense-category">Category</label>
+          <select
+            id="expense-category"
+            name="category"
+            className="form-select"
+            defaultValue=""
+            required
+          >
+            <option value="" disabled hidden>
+              Select a category
+            </option>
+            <option value="fuel">Fuel</option>
+            <option value="charging">Charging</option>
+            <option value="insurance">Insurance</option>
+            <option value="tax-registration">Tax &amp; registration</option>
+            <option value="parking-tolls">Parking &amp; tolls</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="accessories">Accessories</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
         <div className="grid items-start gap-4 sm:grid-cols-2">
           <div className="form-field">
             <label htmlFor="expense-date">Date</label>
