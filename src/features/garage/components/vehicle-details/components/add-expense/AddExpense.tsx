@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ExpenseFields from "./components/ExpenseFields";
 
 type Props = {
   vehicleId: string;
@@ -28,30 +29,7 @@ export default function AddExpense({ vehicleId }: Props) {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <div className="form-field">
-            <label htmlFor="expense-category">Category</label>
-            <select
-              id="expense-category"
-              name="category"
-              className="form-select"
-              defaultValue=""
-              required
-            >
-              <option value="" disabled>Select a category</option>
-              <option value="fuel">Fuel</option>
-              <option value="charging">EV charging</option>
-              <option value="insurance">Insurance</option>
-              <option value="tax">Vehicle tax</option>
-              <option value="registration">Registration</option>
-              <option value="inspection">Technical inspection</option>
-              <option value="parking">Parking</option>
-              <option value="tolls">Tolls and vignettes</option>
-              <option value="cleaning">Car wash and detailing</option>
-              <option value="accessories">Accessories</option>
-              <option value="roadside-assistance">Roadside assistance</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
+          <ExpenseFields />
 
           <div className="form-field">
             <label htmlFor="expense-date">Date</label>
@@ -121,8 +99,8 @@ export default function AddExpense({ vehicleId }: Props) {
       </fieldset>
 
       <p className="field-description">
-        Record repair and maintenance costs through Add service to keep them
-        linked to the service record.
+        Record repair and maintenance costs through Add service to keep them linked
+        to the service record.
       </p>
 
       <footer className="flex flex-wrap items-center justify-end gap-3 border-t border-line pt-4">
@@ -140,7 +118,10 @@ export default function AddExpense({ vehicleId }: Props) {
         >
           Save expense
         </button>
-        <p id="expense-save-status" className="field-description w-full text-right">
+        <p
+          id="expense-save-status"
+          className="field-description w-full text-right"
+        >
           Saving expenses is coming soon.
         </p>
       </footer>
