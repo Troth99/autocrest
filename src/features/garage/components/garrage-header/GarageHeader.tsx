@@ -12,7 +12,7 @@ export default function GarageHeader({ vehicles, selectedVehicle, query }: Props
   return (
     <header className="mb-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex min-w-0 flex-wrap items-center gap-4">
+        <div className="flex min-w-0 max-w-full flex-col items-start gap-4 md:flex-row md:flex-wrap md:items-center">
           <h1 className="page-title">My Garage</h1>
           {selectedVehicle && (
             <VehicleSelect

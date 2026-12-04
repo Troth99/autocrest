@@ -19,13 +19,13 @@ export default function VehicleActivity({ vehicleServices }: { vehicleServices: 
         <li key={service.id}>
           <Link
             href={`/vehicles/${service.vehicleId}/maintenance/${service.id}`}
-            className="flex items-center gap-3 rounded-lg py-3 outline-offset-4 hover:bg-info-soft focus-visible:outline-2 focus-visible:outline-focus"
+            className="group flex items-center gap-3 rounded-lg py-3 outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus"
           >
             <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-info-soft text-accent">
               <Wrench className="size-4" aria-hidden="true" />
             </span>
             <div className="min-w-0 flex-1">
-              <h3 className="wrap-break-word text-sm font-semibold">
+              <h3 className="wrap-break-word text-sm font-semibold group-hover:text-accent">
                 {service.customServiceType || vehicleServiceLabels[service.serviceType]}
               </h3>
               <p className="mt-1 flex flex-wrap gap-x-2 text-xs leading-5 text-text-secondary">
@@ -34,7 +34,7 @@ export default function VehicleActivity({ vehicleServices }: { vehicleServices: 
                 <span>{service.mileageKm.toLocaleString("en-GB")} km</span>
               </p>
             </div>
-            <ChevronRight className="size-4 shrink-0 text-muted" aria-hidden="true" />
+            <ChevronRight className="size-4 shrink-0 text-muted group-hover:text-accent" aria-hidden="true" />
           </Link>
         </li>
       ))}

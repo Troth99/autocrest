@@ -30,14 +30,15 @@ export default function VehicleServiceHistory({
         </Link>
       </div>
       <VehicleActivity vehicleServices={vehicleServices.slice(0, 2)} />
-      {vehicleServices.length > 2 && (
-        <details className="mt-3 border-t border-line pt-3">
-          <summary className="cursor-pointer rounded text-sm font-medium text-accent outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus">
-            View all services ({vehicleServices.length})
-          </summary>
-          <VehicleActivity vehicleServices={vehicleServices.slice(2)} />
-        </details>
-      )}
+      <div className="mt-3 border-t border-line pt-3">
+        <Link
+          href={`/vehicles/${vehicleId}/maintenance/service-history`}
+          className="button-base w-full gap-2 bg-accent/15 px-4 py-3.5 text-sm text-accent ring-1 ring-accent/40 ring-inset hover:bg-accent/25 hover:ring-accent"
+        >
+          View all service history ({vehicleServices.length})
+          <ChevronRight className="size-4" aria-hidden="true" />
+        </Link>
+      </div>
     </section>
   );
 }
