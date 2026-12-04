@@ -1,4 +1,6 @@
+"use client";
 
+import { useState, type MouseEvent } from "react";
 import { AppUser } from "@/shared/types/currentUser";
 import {
     Sheet,
@@ -14,9 +16,16 @@ import GarageHeaderTools from "@/features/garage/components/garrage-header/Garag
 import UserMenu from "@/shared/components/Header/UserMenu/UserMenu";
 
 export default function HamburgerNavigation({ user }: { user: AppUser | null }) {
+    const [isOpen, setIsOpen] = useState(false);
+
+    function handleNavigationClick(event: MouseEvent<HTMLDivElement>) {
+        if (event.target instanceof Element && event.target.closest("a[href]")) {
+            setIsOpen(false);
+        }
+    }
 
     return (
-        <Sheet>
+        <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger
                 aria-label="Open navigation menu"
                 className="rounded-lg p-2 md:hidden"
@@ -24,7 +33,11 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
                 <Menu aria-hidden="true" className="size-6" />
             </SheetTrigger>
 
-            <SheetContent side="right" className="overflow-y-auto">
+            <SheetContent
+                side="right"
+                className="overflow-y-auto"
+                onClick={handleNavigationClick}
+            >
                 <SheetHeader>
                     <SheetTitle>Navigation</SheetTitle>
                 </SheetHeader>

@@ -7,11 +7,6 @@
 }
 }
 
-@keyframes garage-road-travel {
-  to { background-position: -16px 0;
-}
-}
-
 .garage-vehicle-card {
   position: relative;
   border: 1px solid var(--border-default);
@@ -48,18 +43,12 @@
   animation: garage-car-idle 2.4s ease-in-out infinite;
 }
 
-.garage-road-motion {
-  background-image: repeating-linear-gradient(to right, currentColor 0 8px, transparent 8px 16px);
-  animation: garage-road-travel 1.2s linear infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .garage-vehicle-card {
     transition: none;
   }
 
-  .garage-car-motion,
-  .garage-road-motion {
+  .garage-car-motion {
     animation: none;
   }
 }

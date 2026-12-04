@@ -19,12 +19,12 @@
   transform: translateY(0);
 }
 
-.oauth-button-google, .oauth-button-facebook, .oauth-button-apple, .oauth-button-microsoft {
+.oauth-button-google, .oauth-button-facebook {
   border-color: var(--border-input);
   background-color: var(--surface-panel);
   color: var(--text-primary);
 }
-.oauth-button-google:hover, .oauth-button-facebook:hover, .oauth-button-apple:hover, .oauth-button-microsoft:hover {
+.oauth-button-google:hover, .oauth-button-facebook:hover {
   border-color: var(--border-input-hover);
   background-color: var(--info-soft);
 }

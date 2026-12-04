@@ -13,7 +13,7 @@ export default async function AddServiceModalPage({
         <>
             <Modal
                 isOpen
-                title="Add car service"
+                title="Add expense"
                 popupProps={{
                     className:
                         "modal-position h-dvh w-full max-w-4xl overflow-y-auto bg-background p-4 text-text-primary sm:h-auto sm:max-h-[calc(100dvh-2rem)] sm:w-[calc(100%-2rem)] sm:rounded-2xl sm:border sm:border-line sm:p-6",

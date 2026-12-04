@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ChevronRight, Download, FileUp, LoaderCircle, Pencil, ReceiptText } from "lucide-react";
+import { ChevronRight, Download, FileUp, LoaderCircle, Pencil } from "lucide-react";
 import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 
@@ -32,10 +32,6 @@ export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }
         <button type="button" disabled className="vehicle-quick-action">
           <FileUp className="size-4 shrink-0" aria-hidden="true" />
           Upload document <span className="ml-auto text-xs text-muted">Coming soon</span>
-        </button>
-        <button type="button" disabled className="vehicle-quick-action">
-          <ReceiptText className="size-4 shrink-0" aria-hidden="true" />
-          Add expense <span className="ml-auto text-xs text-muted">Coming soon</span>
         </button>
         <button type="button" onClick={handleDownload} disabled={isExporting} className="vehicle-quick-action" aria-busy={isExporting}>
           {isExporting ? <LoaderCircle className="size-4 shrink-0 animate-spin" aria-hidden="true" /> : <Download className="size-4 shrink-0" aria-hidden="true" />}
