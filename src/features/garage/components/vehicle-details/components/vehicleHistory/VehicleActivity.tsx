@@ -25,7 +25,7 @@ export default function VehicleActivity({ vehicleServices }: { vehicleServices: 
               <Wrench className="size-4" aria-hidden="true" />
             </span>
             <div className="min-w-0 flex-1">
-              <h3 className="wrap-break-word text-sm font-semibold group-hover:text-accent">
+              <h3 className="wrap-break-word text-base font-semibold group-hover:text-accent sm:text-lg">
                 {service.customServiceType || vehicleServiceLabels[service.serviceType]}
               </h3>
               <p className="mt-1 flex flex-wrap gap-x-2 text-xs leading-5 text-text-secondary">

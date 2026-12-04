@@ -7,7 +7,7 @@ import VehicleActivity from "@/features/garage/components/vehicle-details/compon
 export default function ViewAllServicesHistory({ vehicleId, vehicleReports }: { vehicleId: string; vehicleReports: VehicleServiceRecord[] }) {
 
     return (
-        <main className="page-shell min-w-0 space-y-8">
+        <main className="page-shell min-h-[calc(100svh-4rem)] min-w-0 space-y-8 pb-20 sm:pb-24">
             <Link
                 href={`/vehicles/${vehicleId}`}
                 className="button-base button-ghost gap-2 px-3 py-2 text-sm"

@@ -32,7 +32,7 @@ export default function VehicleServiceHistory({
       <VehicleActivity vehicleServices={vehicleServices.slice(0, 2)} />
       <div className="mt-3 border-t border-line pt-3">
         <Link
-          href={`/vehicles/${vehicleId}/maintenance/service-history`}
+          href={`/vehicles/${vehicleId}/maintenance/service-history#top`}
           className="button-base w-full gap-2 bg-accent/15 px-4 py-3.5 text-sm text-accent ring-1 ring-accent/40 ring-inset hover:bg-accent/25 hover:ring-accent"
         >
           View all service history ({vehicleServices.length})
