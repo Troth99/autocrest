@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import SiteFooter from "@/shared/components/Footer/SiteFooter";
@@ -21,6 +21,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "AutoCrest",
   description: "A connected view of your vehicle's lifecycle.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#111113",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

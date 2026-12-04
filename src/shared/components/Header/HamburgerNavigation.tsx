@@ -10,13 +10,18 @@ import {
     SheetTitle,
     SheetClose,
 } from "@/shared/components/ui/sheet";
-import { Menu } from "lucide-react";
+import { Menu, Compass, Route, CircleHelp, Mail, ChevronRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
+import { usePathname } from "next/navigation";
+import styles from "./HamburgerNavigation.module.css";
 import GarageHeaderTools from "@/features/garage/components/garrage-header/GarageHeaderTools";
 import UserMenu from "@/shared/components/Header/UserMenu/UserMenu";
+import InstallAppButton from "@/shared/components/Header/InstallAppButton";
 
 export default function HamburgerNavigation({ user }: { user: AppUser | null }) {
     const [isOpen, setIsOpen] = useState(false);
+    const pathname = usePathname();
 
     function handleNavigationClick(event: MouseEvent<HTMLDivElement>) {
         if (event.target instanceof Element && event.target.closest("a[href]")) {
@@ -35,41 +40,59 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
 
             <SheetContent
                 side="right"
-                className="overflow-y-auto"
+                className={styles.menu}
                 onClick={handleNavigationClick}
             >
-                <SheetHeader>
-                    <SheetTitle>Navigation</SheetTitle>
+                <SheetHeader className="border-b border-line p-6 pr-14">
+                    <div className="flex items-center gap-3">
+                        <Image src="/icon-192.png" alt="" width={40} height={40} className="rounded-xl" />
+                        <div>
+                            <SheetTitle className="text-lg font-semibold tracking-tight">AutoCrest</SheetTitle>
+                            <p className="mt-0.5 text-xs text-muted">Your garage, connected.</p>
+                        </div>
+                    </div>
                 </SheetHeader>
 
-                <nav aria-label="Mobile navigation" className="flex flex-col gap-2 px-4">
-
+                <nav aria-label="Mobile navigation" className="flex flex-col gap-1.5 px-4">
+                    <p className="px-3 pb-2 pt-2 text-[0.6875rem] font-semibold tracking-widest text-subtle uppercase">Explore</p>
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/why-autocrest" className="header-nav-link" />}>
-                        Why AutoCrest
+                        render={<Link href="/why-autocrest" className={styles.link} aria-current={pathname.startsWith("/why-autocrest") ? "page" : undefined} />}
+                    >
+                        <span className={styles.icon}><Compass aria-hidden="true" className="size-4" /></span>
+                        <span className="flex-1">Why AutoCrest</span>
+                        <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
-
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/how-it-works" className="header-nav-link" />}>
-                        How it works
+                        render={<Link href="/how-it-works" className={styles.link} aria-current={pathname.startsWith("/how-it-works") ? "page" : undefined} />}
+                    >
+                        <span className={styles.icon}><Route aria-hidden="true" className="size-4" /></span>
+                        <span className="flex-1">How it works</span>
+                        <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
-
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/help" className="header-nav-link" />}>
-                        Help
+                        render={<Link href="/help" className={styles.link} aria-current={pathname.startsWith("/help") ? "page" : undefined} />}
+                    >
+                        <span className={styles.icon}><CircleHelp aria-hidden="true" className="size-4" /></span>
+                        <span className="flex-1">Help</span>
+                        <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
-
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/contacts" className="header-nav-link" />}>
-                        Contacts
+                        render={<Link href="/contacts" className={styles.link} aria-current={pathname.startsWith("/contacts") ? "page" : undefined} />}
+                    >
+                        <span className={styles.icon}><Mail aria-hidden="true" className="size-4" /></span>
+                        <span className="flex-1">Contacts</span>
+                        <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
                 </nav>
+                <div className="px-4">
+                    <InstallAppButton />
+                </div>
                 {user && (
-                    <div className="mx-4 flex flex-col gap-4 border-t border-line py-4">
+                    <div className="mx-4 mt-auto flex flex-col gap-4 border-t border-line py-5">
                         <div className="grid grid-cols-[1fr_auto] items-center gap-3 [&>a]:col-span-2">
                             <GarageHeaderTools />
                         </div>
@@ -89,10 +112,12 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
                     </div>
                 )}
                 {!user && (
-                    <div className="mx-4 flex flex-col gap-3 border-t border-line py-4">
+                    <div className="mx-4 mt-auto flex flex-col gap-3 border-t border-line py-5">
+                        <p className="text-sm font-semibold text-text-primary">Make room for your garage</p>
+                        <p className="-mt-1 text-xs leading-5 text-muted">Keep your vehicles and their history together.</p>
                         <SheetClose
                             nativeButton={false}
-                            render={<Link href="/login" className="header-nav-link" />}
+                            render={<Link href="/login" className="button-secondary button-base px-4 py-3 text-sm" />}
                         >
                             Sign in
                         </SheetClose>
