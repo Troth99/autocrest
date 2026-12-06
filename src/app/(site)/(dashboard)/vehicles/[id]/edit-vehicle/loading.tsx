@@ -1,3 +1,5 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 function SkeletonField() {
     return (
         <div className="space-y-2">
@@ -23,6 +25,7 @@ function SkeletonSection() {
 
 export default function Loading() {
     return (
+    <NavigationLoading>
         <main role="status" className="page-shell">
             <span className="sr-only">Loading edit form...</span>
             <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
@@ -35,5 +38,6 @@ export default function Loading() {
                 </div>
             </div>
         </main>
-    );
+    </NavigationLoading>
+  );
 }

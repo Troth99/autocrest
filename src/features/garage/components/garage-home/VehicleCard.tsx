@@ -37,6 +37,7 @@ export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
             src={photoUrl}
             alt={name}
             loading="eager"
+            fetchPriority="high"
             srcSet={photoSrcSet}
             sizes="(min-width: 1280px) 600px, (min-width: 1024px) 46vw, calc(100vw - 32px)"
             className="absolute inset-0 size-full object-contain"

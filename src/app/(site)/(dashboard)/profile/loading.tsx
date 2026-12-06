@@ -1,9 +1,12 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 
 
 import { Skeleton } from "@/shared/components/skeletons/skeleton";
 
 export default function Loading() {
     return (
+    <NavigationLoading>
         <main
             role="status"
             aria-busy="true"
@@ -37,5 +40,6 @@ export default function Loading() {
                 </div>
             </div>
         </main>
-    );
+    </NavigationLoading>
+  );
 }

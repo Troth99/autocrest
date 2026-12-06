@@ -1,7 +1,10 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 import { LoaderCircle, Warehouse } from "lucide-react";
 
 export default function Loading() {
   return (
+    <NavigationLoading>
     <main
       className="mx-auto flex min-h-dvh w-full max-w-7xl flex-col items-center justify-center px-4 py-16 text-center sm:px-6"
       role="status"
@@ -19,5 +22,6 @@ export default function Loading() {
         aria-hidden="true"
       />
     </main>
+  </NavigationLoading>
   );
 }

@@ -1,3 +1,5 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 function SkeletonDetails() {
   return (
     <div className="section-card space-y-5">
@@ -16,6 +18,7 @@ function SkeletonDetails() {
 
 export default function Loading() {
   return (
+    <NavigationLoading>
     <main role="status" aria-busy="true" className="page-shell">
       <span className="sr-only">Loading vehicle details...</span>
 
@@ -75,5 +78,6 @@ export default function Loading() {
         </div>
       </div>
     </main>
+  </NavigationLoading>
   );
 }

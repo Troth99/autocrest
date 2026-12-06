@@ -39,7 +39,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
           <CurrentUserProvider initialUser={user} initialProfileError={profileError}>
-            {children}
+            <div className="flex min-h-dvh flex-1 flex-col">{children}</div>
             <SiteFooter />
           </CurrentUserProvider>
         </ThemeProvider>

@@ -1,7 +1,10 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 import { LoaderCircle } from "lucide-react";
 
 export default function Loading() {
   return (
+    <NavigationLoading>
     <main className="page-shell flex h-full min-h-[50svh] items-center justify-center">
       <div
         role="status"
@@ -15,5 +18,6 @@ export default function Loading() {
         <p className="text-sm text-muted">Getting your service history…</p>
       </div>
     </main>
+  </NavigationLoading>
   );
 }

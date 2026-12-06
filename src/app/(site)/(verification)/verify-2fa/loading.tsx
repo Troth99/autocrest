@@ -1,7 +1,10 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
 import { LoaderCircle } from "lucide-react";
 
 export default function Loading() {
   return (
+    <NavigationLoading>
     <main
       className="mx-auto flex min-h-screen w-full max-w-md flex-1 items-center justify-center gap-3 px-6 py-16"
       role="status"
@@ -13,5 +16,6 @@ export default function Loading() {
       />
       <p className="section-description">Checking your sign-in...</p>
     </main>
+  </NavigationLoading>
   );
 }
