@@ -1,0 +1,43 @@
+.track,
+:global(body):has(.track) :global(.site-header)::after {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  height: 3px;
+  pointer-events: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 40% 100%;
+  background-repeat: no-repeat;
+  animation: navigation-progress 1.2s ease-in-out infinite;
+}
+
+/* Follow the header's actual height, including wrapped navigation. */
+:global(body):has(.track) :global(.site-header)::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -3px;
+}
+
+:global(body):has(:global(.site-header)) .track {
+  display: none;
+}
+
+@keyframes navigation-progress {
+  from { background-position: -67% 0; }
+  to { background-position: 167% 0; }
+}
+
+@media (min-width: 48rem) {
+  .track,
+  :global(body):has(.track) :global(.site-header)::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  :global(body):has(.track) :global(.site-header)::after {
+    background-size: 100% 100%;
+    animation: none;
+  }
+}

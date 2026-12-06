@@ -29,7 +29,7 @@ export default function Modal({
   const router = useRouter();
 
   function handleOpenChange(open: boolean) {
-    
+
     if (!open) {
       router.back();
     }

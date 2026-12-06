@@ -1,0 +1,23 @@
+import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+
+import { LoaderCircle } from "lucide-react";
+
+export default function Loading() {
+  return (
+    <NavigationLoading>
+    <main className="page-shell flex h-full min-h-[50svh] items-center justify-center">
+      <div
+        role="status"
+        aria-busy="true"
+        className="flex flex-col items-center justify-center gap-3"
+      >
+        <LoaderCircle
+          className="size-6 text-accent motion-safe:animate-spin"
+          aria-hidden="true"
+        />
+        <p className="text-sm text-muted">Getting your service history…</p>
+      </div>
+    </main>
+  </NavigationLoading>
+  );
+}
