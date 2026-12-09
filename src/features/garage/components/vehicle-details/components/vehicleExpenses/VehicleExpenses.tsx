@@ -22,7 +22,7 @@ export default async function VehicleExpenses({ vehicleId }: { vehicleId: string
         <p className="mt-1 text-3xl font-semibold tracking-tight">{currencyFormatter.format(total)}</p>
       </div>
       <ExpenseTable expenses={expenses.slice(0, 3)} compact />
-      <Link href={`/vehicles/${vehicleId}/expenses`} className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-accent">
+      <Link href={`/vehicles/${vehicleId}/expenses#top`} className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-accent">
         View all expenses <ArrowRight className="size-4" aria-hidden="true" />
       </Link>
     </section>
