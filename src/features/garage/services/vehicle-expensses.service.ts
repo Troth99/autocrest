@@ -1,6 +1,8 @@
 "use server";
 
 import requireUserWithMfa from "@/shared/services/auth-session.service";
+import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import type {
   AddExpenseFormState,
   ExpenseErrors,
@@ -40,13 +42,53 @@ export async function addVehicleExpense(
   return { error: null, fieldErrors: {} };
 }
 
-export async function getVehicleExpensesByVehicleId(vehicleId: string) {
-  return null;
+export async function getAllVehicleExpenses(
+  vehicleId: string,
+): Promise<VehicleExpense[]> {
+  const vehicle = await getVehicleById(vehicleId);
+  if (!vehicle) throw new Error("Vehicle not found.");
+
+  const { supabase } = await requireUserWithMfa();
+  const expenses: VehicleExpense[] = [];
+  const pageSize = 1000;
+
+  // Read every page so the list and total include all saved expenses.
+  for (let offset = 0; ; offset += pageSize) {
+    const { data, error } = await supabase
+      .from("vehicle_expenses")
+      .select("id, title, category, date, amount")
+      .eq("vehicleId", vehicle.id)
+      .order("date", { ascending: false })
+      .order("id", { ascending: false })
+      .range(offset, offset + pageSize - 1)
+      .overrideTypes<VehicleExpense[]>();
+
+    if (error) throw error;
+    expenses.push(...(data ?? []));
+    if (!data || data.length < pageSize) return expenses;
+  }
 }
 
 export async function getVehicleExpensesByVehicleIdAndCategory(
   vehicleId: string,
   category: string,
-) {
-  return null;
+): Promise<VehicleExpense[]> {
+  const vehicle = await getVehicleById(vehicleId);
+
+  if (!vehicle) throw new Error("Vehicle not found.");
+
+  const { supabase } = await requireUserWithMfa();
+
+  const { data, error } = await supabase
+    .from("vehicle_expenses")
+    .select("id, title, category, date, amount")
+    .eq("vehicleId", vehicle.id)
+    .eq("category", category)
+    .order("date", { ascending: false })
+    .order("id", { ascending: false })
+    .overrideTypes<VehicleExpense[]>();
+
+  if (error) throw error;
+
+  return data ?? [];
 }
