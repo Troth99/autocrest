@@ -45,7 +45,7 @@ export default function VehicleCardReveal({ children }: Props) {
       onErrorCapture={handlePhotoReady}
     >
       {!isReady && <LoadingSpinner message="Loading vehicle..." />}
-      <div>{children}</div>
+      <div hidden={!isReady}>{children}</div>
     </div>
   );
 }
