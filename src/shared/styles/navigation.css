@@ -1,0 +1,103 @@
+/* Shared navigation styles load with the main stylesheet. */
+.header-mobile-menu {
+  width: min(90vw, 24rem);
+  gap: 1.25rem;
+  overflow-y: auto;
+  background: var(--background);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.header-mobile-link {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  border: 1px solid transparent;
+  border-radius: 0.875rem;
+  padding: 0.625rem 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    color 150ms;
+}
+
+.header-mobile-icon {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid var(--border-default);
+  border-radius: 0.625rem;
+  background: var(--surface-panel);
+  color: var(--text-muted);
+}
+
+.header-mobile-link:hover,
+.header-mobile-link[aria-current="page"] {
+  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--background));
+  color: var(--text-primary);
+}
+
+.header-mobile-link[aria-current="page"] .header-mobile-icon {
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--accent);
+}
+
+.header-mobile-link:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-mobile-link {
+    transition: none;
+  }
+}
+
+.navigation-progress-track,
+body:has(.navigation-progress-track) .site-header::after {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  height: 3px;
+  pointer-events: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 40% 100%;
+  background-repeat: no-repeat;
+  animation: site-navigation-progress 1.2s ease-in-out infinite;
+}
+
+/* Follow the header's actual height, including wrapped navigation. */
+body:has(.navigation-progress-track) .site-header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -3px;
+}
+
+body:has(.site-header) .navigation-progress-track {
+  display: none;
+}
+
+@keyframes site-navigation-progress {
+  from { background-position: -67% 0; }
+  to { background-position: 167% 0; }
+}
+
+@media (min-width: 48rem) {
+  .navigation-progress-track,
+  body:has(.navigation-progress-track) .site-header::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation-progress-track,
+  body:has(.navigation-progress-track) .site-header::after {
+    background-size: 100% 100%;
+    animation: none;
+  }
+}

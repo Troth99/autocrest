@@ -1,5 +1,6 @@
 "use server";
 
+import { cache } from "react";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
@@ -43,6 +44,17 @@ export async function addVehicleExpense(
 }
 
 export async function getAllVehicleExpenses(
+  vehicleId: string,
+): Promise<VehicleExpense[]> {
+  return await getAllVehicleExpensesForRender(vehicleId);
+}
+
+// The layout summary and parallel-route table both fetch this vehicle's expenses.
+// React cache shares their result within one server render to avoid duplicate queries.
+// Each new request fetches fresh data; results are not shared between users.
+const getAllVehicleExpensesForRender = cache(fetchVehicleExpenses);
+
+async function fetchVehicleExpenses(
   vehicleId: string,
 ): Promise<VehicleExpense[]> {
   const vehicle = await getVehicleById(vehicleId);
