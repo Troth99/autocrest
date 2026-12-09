@@ -19,10 +19,7 @@ type Props = {
 export default function AddService({ vehicleId, inModal = false }: Props) {
   const Container = inModal ? "div" : "main";
   const router = useRouter();
-  const [errors, setErrors] = useState<AddServiceFormState>({
-    error: null,
-    fieldErrors: {},
-  });
+  const [errors, setErrors] = useState<AddServiceFormState>({error: null, fieldErrors: {}, });
 
   async function addServiceHandler(
     formData: FormData,

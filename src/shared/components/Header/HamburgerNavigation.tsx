@@ -14,7 +14,6 @@ import { Menu, Compass, Route, CircleHelp, Mail, ChevronRight } from "lucide-rea
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import styles from "./HamburgerNavigation.module.css";
 import GarageHeaderTools from "@/features/garage/components/garrage-header/GarageHeaderTools";
 import UserMenu from "@/shared/components/Header/UserMenu/UserMenu";
 import InstallAppButton from "@/shared/components/Header/InstallAppButton";
@@ -40,7 +39,7 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
 
             <SheetContent
                 side="right"
-                className={styles.menu}
+                className="header-mobile-menu"
                 onClick={handleNavigationClick}
             >
                 <SheetHeader className="border-b border-line p-6 pr-14">
@@ -57,33 +56,33 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
                     <p className="px-3 pb-2 pt-2 text-[0.6875rem] font-semibold tracking-widest text-subtle uppercase">Explore</p>
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/why-autocrest" className={styles.link} aria-current={pathname.startsWith("/why-autocrest") ? "page" : undefined} />}
+                        render={<Link href="/why-autocrest" className="header-mobile-link" aria-current={pathname.startsWith("/why-autocrest") ? "page" : undefined} />}
                     >
-                        <span className={styles.icon}><Compass aria-hidden="true" className="size-4" /></span>
+                        <span className="header-mobile-icon"><Compass aria-hidden="true" className="size-4" /></span>
                         <span className="flex-1">Why AutoCrest</span>
                         <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/how-it-works" className={styles.link} aria-current={pathname.startsWith("/how-it-works") ? "page" : undefined} />}
+                        render={<Link href="/how-it-works" className="header-mobile-link" aria-current={pathname.startsWith("/how-it-works") ? "page" : undefined} />}
                     >
-                        <span className={styles.icon}><Route aria-hidden="true" className="size-4" /></span>
+                        <span className="header-mobile-icon"><Route aria-hidden="true" className="size-4" /></span>
                         <span className="flex-1">How it works</span>
                         <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/help" className={styles.link} aria-current={pathname.startsWith("/help") ? "page" : undefined} />}
+                        render={<Link href="/help" className="header-mobile-link" aria-current={pathname.startsWith("/help") ? "page" : undefined} />}
                     >
-                        <span className={styles.icon}><CircleHelp aria-hidden="true" className="size-4" /></span>
+                        <span className="header-mobile-icon"><CircleHelp aria-hidden="true" className="size-4" /></span>
                         <span className="flex-1">Help</span>
                         <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>
                     <SheetClose
                         nativeButton={false}
-                        render={<Link href="/contacts" className={styles.link} aria-current={pathname.startsWith("/contacts") ? "page" : undefined} />}
+                        render={<Link href="/contacts" className="header-mobile-link" aria-current={pathname.startsWith("/contacts") ? "page" : undefined} />}
                     >
-                        <span className={styles.icon}><Mail aria-hidden="true" className="size-4" /></span>
+                        <span className="header-mobile-icon"><Mail aria-hidden="true" className="size-4" /></span>
                         <span className="flex-1">Contacts</span>
                         <ChevronRight aria-hidden="true" className="size-4 opacity-40" />
                     </SheetClose>

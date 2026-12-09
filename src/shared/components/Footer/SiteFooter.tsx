@@ -6,7 +6,10 @@ import { usePathname } from "next/navigation";
 export default function SiteFooter() {
   const pathname = usePathname();
 
-  if (pathname === "/reset-password" || pathname === "/forgot-password") {
+  if (
+    pathname === "/reset-password" ||
+    pathname === "/forgot-password"
+  ) {
     return null;
   }
 

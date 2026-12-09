@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useState, type ReactNode } from "react";
-import VehicleLoading from "@/features/garage/components/garage-home/VehicleLoading";
+import LoadingSpinner from "@/shared/components/Loader/Loader";
 
 type Props = {
   children: ReactNode;
@@ -44,8 +44,8 @@ export default function VehicleCardReveal({ children }: Props) {
       onLoadCapture={handlePhotoReady}
       onErrorCapture={handlePhotoReady}
     >
-      {!isReady && <VehicleLoading />}
-      <div>{children}</div>
+      {!isReady && <LoadingSpinner message="Loading vehicle..." />}
+      <div hidden={!isReady}>{children}</div>
     </div>
   );
 }

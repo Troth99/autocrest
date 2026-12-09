@@ -64,7 +64,7 @@ export default function GarageHeaderTools() {
     <>
       <Link
         href="/garrage"
-        className="button-base button-secondary gap-2 border px-3 py-2.5 text-sm"
+        className="button-base button-secondary gap-2 border border-border-input px-3 py-2.5 text-sm dark:border-line"
       >
         <Warehouse className="size-4" aria-hidden="true" />
         My Garage
