@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import { getAllVehicleExpenses } from "@/features/garage/services/vehicle-expensses.service";
 import ExpenseCategoryFilter from "@/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseCategoryFilter";
+import ExpensesScrollReset from "@/features/garage/components/vehicle-details/components/vehicleExpenses/ExpensesScrollReset";
 
 const currencyFormatter = new Intl.NumberFormat("en-IE", {
   style: "currency",
@@ -29,6 +30,7 @@ export default async function ExpensesLayout({
 
   return (
     <main className="page-shell space-y-6">
+      <ExpensesScrollReset />
       <Link href={`/vehicles/${vehicle.id}`} className="inline-flex items-center gap-2 text-sm font-medium text-text-secondary hover:text-accent">
         <ArrowLeft className="size-4" aria-hidden="true" /> Back to vehicle
       </Link>
