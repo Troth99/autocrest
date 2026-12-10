@@ -2,7 +2,7 @@
 
 import { useLayoutEffect } from "react";
 
-export default function ExpensesScrollReset() {
+export default function ScrollReset() {
   useLayoutEffect(() => {
     document.scrollingElement?.scrollTo({
       top: 0,

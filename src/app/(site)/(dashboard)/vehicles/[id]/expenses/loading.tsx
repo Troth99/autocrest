@@ -1,9 +1,9 @@
-import ExpensesScrollReset from "@/features/garage/components/vehicle-details/components/vehicleExpenses/ExpensesScrollReset";
+import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
 export default function ExpensesLoading() {
   return (
     <main className="page-shell" role="status" aria-busy="true">
-      <ExpensesScrollReset />
+      <ScrollReset />
       <span className="sr-only">Loading expenses...</span>
       <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
         <div className="h-4 w-32 rounded bg-info-soft" />

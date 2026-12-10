@@ -49,11 +49,10 @@ export default function AccountNavigation() {
               <span>Documents</span>
               <span className="account-navigation-badge">Coming soon</span>
             </span>
-            <span aria-disabled="true" className="account-navigation-placeholder">
+            <NavLink href="/expenses" onClick={() => setIsOpen(false)}>
               <ReceiptText className="size-5 shrink-0" aria-hidden="true" />
               <span>Expenses</span>
-              <span className="account-navigation-badge">Coming soon</span>
-            </span>
+            </NavLink>
             <span aria-disabled="true" className="account-navigation-placeholder">
               <Bell className="size-5 shrink-0" aria-hidden="true" />
               <span>Reminders</span>

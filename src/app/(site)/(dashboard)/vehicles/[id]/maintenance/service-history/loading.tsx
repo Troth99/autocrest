@@ -1,4 +1,5 @@
 import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
+import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
 import { LoaderCircle } from "lucide-react";
 
@@ -6,6 +7,7 @@ export default function Loading() {
   return (
     <NavigationLoading>
     <main className="page-shell flex h-full min-h-[50svh] items-center justify-center">
+      <ScrollReset />
       <div
         role="status"
         aria-busy="true"

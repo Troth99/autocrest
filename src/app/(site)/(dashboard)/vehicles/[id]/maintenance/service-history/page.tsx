@@ -2,6 +2,7 @@ import ViewAllServicesHistory from "@/features/garage/components/vehicle-details
 
 import notFound from "../../not-found";
 import { getVehicleReports } from "@/features/garage/services/vehicle-record.service";
+import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
 
 export default async function VehicleServiceHistory({ params, }: { params: Promise<{ id: string }> }) {
@@ -13,6 +14,9 @@ export default async function VehicleServiceHistory({ params, }: { params: Promi
     notFound();
   }
     return (
-        <ViewAllServicesHistory vehicleId={id} vehicleReports={vehicleReports} />
+        <>
+            <ScrollReset />
+            <ViewAllServicesHistory vehicleId={id} vehicleReports={vehicleReports} />
+        </>
     )
 }

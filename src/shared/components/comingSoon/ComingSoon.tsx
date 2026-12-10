@@ -17,7 +17,7 @@ export default function ComingSoon({
   return (
     <section className="coming-soon-panel">
       <div
-        className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-accent/70 to-transparent"
+        className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-transparent via-accent/70 to-transparent"
         aria-hidden="true"
       />
       <div className="coming-soon-icon">
