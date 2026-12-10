@@ -1,9 +1,12 @@
 import Link from "next/link";
 import HeaderNavigation from "@/shared/components/Header/HeaderNavigation";
 import HeaderNavLinks from "@/shared/components/Header/headerNavLinks";
+import LanguageSwitcher from "@/shared/components/LanguageSwitcher/LanguageSwitcher";
+import { getPreferredLanguage } from "@/shared/services/language.service";
 
 
-export default function SiteHeader() {
+export default async function SiteHeader() {
+  const language = await getPreferredLanguage();
 
   return (
     <header className="site-header">
@@ -35,7 +38,10 @@ export default function SiteHeader() {
           <HeaderNavLinks href="/contacts">Contacts</HeaderNavLinks>
         </div>
 
-        <HeaderNavigation />
+        <div className="ml-auto flex items-center gap-2 sm:gap-3">
+          <LanguageSwitcher initialLanguage={language} />
+          <HeaderNavigation />
+        </div>
       </nav>
     </header>
   );
