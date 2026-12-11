@@ -3,7 +3,6 @@
 import { useActionState, useState } from "react";
 import { useRouter } from "next/navigation";
 import { loginUser } from "@/features/auth/services/auth.service";
-import { loginWithOAuth } from "@/features/auth/services/oauth.service";
 import {
   validateLoginForm,
   type LoginFormValues,
@@ -27,16 +26,17 @@ export default function useLoginForm() {
       rememberMe: formData.has("rememberMe"),
     };
 
-    const errors = validateLoginForm(values);
-
-    if (Object.keys(errors).length > 0) {
-      return { errors };
-    }
-
     try {
+      const errors = validateLoginForm(values);
+
+      if (Object.keys(errors).length > 0) {
+        return { errors };
+      }
+
       const result = await loginUser(values);
       if (Object.keys(result.errors).length > 0)
         return { errors: result.errors };
+      
     } catch (error) {
       console.error(error);
       return {
@@ -60,6 +60,10 @@ export default function useLoginForm() {
     setPendingProvider(provider);
 
     try {
+      // Load the browser auth client only when an OAuth button is selected.
+      const { loginWithOAuth } = await import(
+        "@/features/auth/services/oauth.service"
+      );
       const result = await loginWithOAuth(provider);
       setOauthError(result.error);
       if (result.error) setPendingProvider(null);

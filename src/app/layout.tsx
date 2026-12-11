@@ -19,6 +19,8 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  // Load the font when a page uses monospace text instead of on every route.
+  preload: false,
 });
 
 export const metadata: Metadata = {
