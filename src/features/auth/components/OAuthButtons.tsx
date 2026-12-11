@@ -1,6 +1,7 @@
 "use client";
 
 import { LoaderCircle } from "lucide-react";
+import { Trans } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { FacebookIcon, GoogleIcon } from "./icons/AuthProviderIcons";
 
@@ -29,12 +30,12 @@ export default function OAuthButtons({
         {pendingProvider === "google" ? (
           <>
             <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" aria-hidden="true" />
-            Connecting…
+            <Trans>Connecting…</Trans>
           </>
         ) : (
           <>
             <GoogleIcon />
-            Continue with Google
+            <Trans>Continue with Google</Trans>
           </>
         )}
       </Button>
@@ -50,12 +51,12 @@ export default function OAuthButtons({
         {pendingProvider === "facebook" ? (
           <>
             <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" aria-hidden="true" />
-            Connecting…
+            <Trans>Connecting…</Trans>
           </>
         ) : (
           <>
             <FacebookIcon />
-            Continue with Facebook
+            <Trans>Continue with Facebook</Trans>
           </>
         )}
       </Button>

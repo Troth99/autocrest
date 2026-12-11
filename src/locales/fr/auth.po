@@ -6,3 +6,114 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 "Language: fr\n"
+
+#: src/features/auth/components/PasswordField.tsx:20
+msgid "At least 8 characters"
+msgstr "Au moins 8 caractères"
+
+#: src/features/auth/components/LoginForm.tsx:38
+msgid "AUTOCREST ACCOUNT"
+msgstr "COMPTE AUTOCREST"
+
+#: src/features/auth/components/OAuthButtons.tsx:33
+#: src/features/auth/components/OAuthButtons.tsx:54
+msgid "Connecting…"
+msgstr "Connexion…"
+
+#: src/features/auth/components/LoginForm.tsx:44
+msgid "Continue managing your vehicles, events, and next decisions."
+msgstr "Continue à gérer tes véhicules, tes événements et tes prochaines décisions."
+
+#: src/features/auth/components/OAuthButtons.tsx:59
+msgid "Continue with Facebook"
+msgstr "Continuer avec Facebook"
+
+#: src/features/auth/components/OAuthButtons.tsx:38
+msgid "Continue with Google"
+msgstr "Continuer avec Google"
+
+#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/services/auth.service.ts:101
+msgid "Could not sign in. Please try again."
+msgstr "Impossible de se connecter. Réessaie."
+
+#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/services/oauth.service.ts:16
+msgid "Could not start sign-in. Please try again."
+msgstr "Impossible de lancer la connexion. Réessaie."
+
+#: src/features/auth/components/PasswordField.tsx:36
+msgid "Create a strong password"
+msgstr "Crée un mot de passe sécurisé"
+
+#: src/features/auth/components/LoginForm.tsx:131
+msgid "Create account"
+msgstr "Créer un compte"
+
+#: src/features/auth/components/LoginForm.tsx:126
+msgid "Don't have an account?"
+msgstr "Tu n'as pas de compte ?"
+
+#: src/features/auth/components/LoginForm.tsx:72
+msgid "Email address"
+msgstr "Adresse e-mail"
+
+#: src/features/auth/components/LoginForm.tsx:90
+msgid "Enter your password"
+msgstr "Saisis ton mot de passe"
+
+#: src/features/auth/components/LoginForm.tsx:96
+msgid "Forgot password?"
+msgstr "Mot de passe oublié ?"
+
+#: src/features/auth/components/PasswordField.tsx:48
+msgid "Hide password"
+msgstr "Masquer le mot de passe"
+
+#: src/features/auth/validators/login.validator.ts:9
+msgid "Invalid email address."
+msgstr "Adresse e-mail invalide."
+
+#: src/features/auth/services/auth.service.ts:100
+msgid "Invalid email or password."
+msgstr "Adresse e-mail ou mot de passe incorrect."
+
+#: src/features/auth/components/LoginForm.tsx:59
+msgid "or continue with email"
+msgstr "ou continuer avec une adresse e-mail"
+
+#: src/features/auth/components/LoginForm.tsx:88
+msgid "Password"
+msgstr "Mot de passe"
+
+#: src/features/auth/validators/login.validator.ts:10
+msgid "Password is required."
+msgstr "Le mot de passe est obligatoire."
+
+#: src/features/auth/components/LoginForm.tsx:112
+msgid "Remember me"
+msgstr "Se souvenir de moi"
+
+#: src/features/auth/components/PasswordField.tsx:48
+msgid "Show password"
+msgstr "Afficher le mot de passe"
+
+#: src/features/auth/components/LoginForm.tsx:121
+msgid "Sign in"
+msgstr "Se connecter"
+
+#: src/features/auth/components/LoginForm.tsx:121
+msgid "Signing in..."
+msgstr "Connexion en cours..."
+
+#: src/features/auth/components/LoginForm.tsx:41
+msgid "Welcome <0>back</0>"
+msgstr "Heureux de te <0>revoir</0>"
+
+#: src/features/auth/components/LoginForm.tsx:77
+msgid "you@example.com"
+msgstr "nom@example.com"
+
+#: src/features/auth/components/LoginForm.tsx:33
+msgid "Your password has been reset. Sign in with your new password."
+msgstr "Ton mot de passe a été réinitialisé. Connecte-toi avec ton nouveau mot de passe."

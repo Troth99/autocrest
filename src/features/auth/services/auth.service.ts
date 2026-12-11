@@ -1,6 +1,8 @@
 "use server";
 
 import { cookies } from "next/headers";
+import { t } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import { createClient } from "@/lib/supabase/server";
 import { cookieOptions } from "@/lib/supabase/auth-cookie-options";
 import {
@@ -8,7 +10,7 @@ import {
   REMEMBER_ME_MAX_AGE,
 } from "@/lib/supabase/session-cookie-options";
 import {
-  loginSchema,
+  createLoginSchema,
   type LoginFormValues,
 } from "@/features/auth/validators/login.validator";
 import {
@@ -81,7 +83,8 @@ export async function registerUser(input: unknown) {
 }
 
 export async function loginUser(input: LoginFormValues) {
-  const result = loginSchema.safeParse(input);
+  const i18n = await initLingui();
+  const result = createLoginSchema(i18n).safeParse(input);
   if (!result.success) {
     return {
       errors: getFieldErrors<keyof LoginFormValues>(result.error),
@@ -94,8 +97,8 @@ export async function loginUser(input: LoginFormValues) {
   if (error) {
     const message =
       error.code === "invalid_credentials"
-        ? "Invalid email or password."
-        : "Could not sign in. Please try again.";
+        ? t(i18n)`Invalid email or password.`
+        : t(i18n)`Could not sign in. Please try again.`;
     return { errors: { email: message, password: message } };
   }
   await saveEmailProvider();

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { PasswordField } from "./PasswordField";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
@@ -11,6 +12,7 @@ export default function LoginForm({
 }: {
   passwordReset?: boolean;
 }) {
+  const { t } = useLingui();
   const {
     formAction,
     errors,
@@ -28,18 +30,18 @@ export default function LoginForm({
           role="status"
           className="mb-6 rounded-xl border border-accent/25 bg-accent/5 p-4 text-sm text-accent-text"
         >
-          Your password has been reset. Sign in with your new password.
+          <Trans>Your password has been reset. Sign in with your new password.</Trans>
         </p>
       )}
       <div className="mb-7">
         <span className="text-xs font-semibold uppercase tracking-[0.15em] text-info">
-          AUTOCREST ACCOUNT
+          <Trans>AUTOCREST ACCOUNT</Trans>
         </span>
         <h1 id="login-title" className="auth-form-title">
-          Welcome <span className="text-accent-text">back</span>
+          <Trans>Welcome <span className="text-accent-text">back</span></Trans>
         </h1>
         <p className="mt-3.5 text-[0.9375rem] leading-[1.55] text-muted">
-          Continue managing your vehicles, events, and next decisions.
+          <Trans>Continue managing your vehicles, events, and next decisions.</Trans>
         </p>
       </div>
 
@@ -54,7 +56,7 @@ export default function LoginForm({
       <div className="my-5 flex items-center gap-3" aria-hidden="true">
         <span className="h-px flex-1 bg-line" />
         <span className="text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-muted">
-          or continue with email
+          <Trans>or continue with email</Trans>
         </span>
         <span className="h-px flex-1 bg-line" />
       </div>
@@ -67,12 +69,12 @@ export default function LoginForm({
       >
         <div className="grid gap-2">
           <label className="field-label" htmlFor="email">
-            Email address
+            <Trans>Email address</Trans>
           </label>
           <input
             id="email"
             type="email"
-            placeholder="you@example.com"
+            placeholder={t`you@example.com`}
             autoComplete="email"
             className="form-input"
             name="email"
@@ -83,15 +85,15 @@ export default function LoginForm({
 
         <PasswordField
           id="login-password"
-          label="Password"
+          label={t`Password`}
           autoComplete="current-password"
-          placeholder="Enter your password"
+          placeholder={t`Enter your password`}
           hint={
             <Link
               className="font-semibold text-info transition-colors hover:text-info-strong"
               href="/forgot-password"
             >
-              Forgot password?
+              <Trans>Forgot password?</Trans>
             </Link>
           }
           name="password"
@@ -107,7 +109,7 @@ export default function LoginForm({
             aria-labelledby="remember-me-label"
             disabled={isSubmitting}
           />
-          <span id="remember-me-label">Remember me</span>
+          <span id="remember-me-label"><Trans>Remember me</Trans></span>
         </div>
 
         <Button
@@ -116,17 +118,17 @@ export default function LoginForm({
           size="lg"
           disabled={isSubmitting}
         >
-          {isEmailPending ? "Signing in..." : "Sign in"}
+          {isEmailPending ? <Trans>Signing in...</Trans> : <Trans>Sign in</Trans>}
         </Button>
       </form>
 
       <p className="mt-5 text-center text-[0.8125rem] text-muted">
-        Don&apos;t have an account?{" "}
+        <Trans>Don&apos;t have an account?</Trans>{" "}
         <Link
           className="font-semibold text-info transition-colors hover:text-info-strong"
           href="/register"
         >
-          Create account
+          <Trans>Create account</Trans>
         </Link>
       </p>
     </section>
