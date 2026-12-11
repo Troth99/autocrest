@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LogOut, Settings, User as UserIcon } from "lucide-react";
@@ -32,6 +33,7 @@ export default function UserMenu({
   email,
   avatarUrl,
 }: UserMenuProps) {
+  const { t } = useLingui();
   const [isLoggingOut, setIsLoggingOut] = useState(false);
   const router = useRouter();
 
@@ -53,7 +55,7 @@ export default function UserMenu({
         // Start loading the profile before the user selects it from the menu.
         onPointerEnter={() => router.prefetch("/profile")}
         onFocus={() => router.prefetch("/profile")}
-        aria-label="Open account menu"
+        aria-label={t`Open account menu`}
         className="cursor-pointer rounded-full outline-none ring-1 ring-line transition-shadow hover:ring-border-input focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
       >
         <Avatar>
@@ -82,14 +84,14 @@ export default function UserMenu({
           render={<Link href="/profile" prefetch />}
         >
           <UserIcon />
-          Profile
+          <Trans>Profile</Trans>
         </DropdownMenuItem>
         <DropdownMenuItem
           className="cursor-pointer transition-[background-color,color,transform] duration-200 hover:translate-x-0.5 hover:bg-info-soft motion-reduce:transition-none motion-reduce:hover:translate-x-0"
           disabled
         >
           <Settings />
-          Settings
+          <Trans>Settings</Trans>
         </DropdownMenuItem>
         <ThemeSelector />
         <DropdownMenuSeparator />
@@ -100,7 +102,7 @@ export default function UserMenu({
           onClick={logOutHandler}
         >
           <LogOut />
-          {isLoggingOut ? "Logging out..." : "Log out"}
+          {isLoggingOut ? <Trans>Logging out...</Trans> : <Trans>Log out</Trans>}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

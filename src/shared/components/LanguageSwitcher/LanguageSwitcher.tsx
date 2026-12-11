@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { Check, ChevronDown, Globe } from "lucide-react";
 import {
   DropdownMenu,
@@ -14,19 +15,21 @@ import { languages, type LanguageCode } from "@/shared/lib/i18n/languages";
 import { savePreferredLanguage } from "@/shared/services/language.service";
 
 export default function LanguageSwitcher({ initialLanguage }: { initialLanguage: LanguageCode }) {
+  const { t } = useLingui();
   const selectedLanguage = initialLanguage;
   const [isSaving, startTransition] = useTransition();
-  const [error, setError] = useState<string | null>(null);
+  const [hasError, setHasError] = useState(false);
   const currentLanguage = languages.find(({ code }) => code === selectedLanguage)!;
+  const languageLabel = currentLanguage.label;
 
   function handleLanguageChange(language: LanguageCode) {
-    setError(null);
+    setHasError(false);
     
     startTransition(async () => {
       try {
         await savePreferredLanguage(language);
       } catch {
-        setError("Could not save your language. Please try again.");
+        setHasError(true);
       }
     });
   }
@@ -37,7 +40,7 @@ export default function LanguageSwitcher({ initialLanguage }: { initialLanguage:
       <DropdownMenuTrigger
         disabled={isSaving}
         aria-busy={isSaving}
-        aria-label={`Choose language. Selected: ${currentLanguage.label}`}
+        aria-label={t`Choose language. Selected: ${languageLabel}`}
         className="header-nav-link flex shrink-0 cursor-pointer items-center gap-2"
       >
         <Globe className="size-4" aria-hidden="true" />
@@ -65,7 +68,7 @@ export default function LanguageSwitcher({ initialLanguage }: { initialLanguage:
         ))}
       </DropdownMenuContent>
     </DropdownMenu>
-    {error && <span role="alert" className="text-sm text-destructive">{error}</span>}
+    {hasError && <span role="alert" className="text-sm text-destructive"><Trans>Could not save your language. Please try again.</Trans></span>}
     </>
   );
 }

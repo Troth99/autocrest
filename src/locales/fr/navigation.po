@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 17:39+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: fr\n"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:103
+#: src/shared/components/Header/HamburgerNavigation.tsx:109
+#: src/shared/components/Header/HeaderNavigation.tsx:22
+msgid "Account"
+msgstr "Compte"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:83
+msgid "Add"
+msgstr "Ajouter"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:95
+msgid "Add vehicle"
+msgstr "Ajouter un véhicule"
+
+#: src/shared/components/LanguageSwitcher/LanguageSwitcher.tsx:43
+msgid "Choose language. Selected: {languageLabel}"
+msgstr "Choisir la langue. Langue sélectionnée : {languageLabel}"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:44
+msgid "Close navigation menu"
+msgstr "Fermer le menu de navigation"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:111
+msgid "Coming soon"
+msgstr "Bientôt disponible"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:89
+#: src/shared/components/Header/SiteHeader.tsx:50
+msgid "Contacts"
+msgstr "Contact"
+
+#: src/shared/components/LanguageSwitcher/LanguageSwitcher.tsx:71
+msgid "Could not save your language. Please try again."
+msgstr "Impossible d'enregistrer la langue. Réessaie."
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:43
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:86
+msgid "Dark"
+msgstr "Sombre"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:101
+msgid "Expense"
+msgstr "Dépense"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:59
+msgid "Explore"
+msgstr "Explorer"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:100
+msgid "Fuel entry"
+msgstr "Plein de carburant"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:81
+#: src/shared/components/Header/SiteHeader.tsx:47
+msgid "Help"
+msgstr "Aide"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:73
+#: src/shared/components/Header/SiteHeader.tsx:44
+msgid "How it works"
+msgstr "Comment ça marche"
+
+#: src/shared/components/Header/InstallAppButton.tsx:111
+msgid "Install AutoCrest"
+msgstr "Installer AutoCrest"
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Installation could not open. Use your browser menu to install AutoCrest."
+msgstr "Impossible d'ouvrir l'installation. Utilise le menu du navigateur pour installer AutoCrest."
+
+#: src/shared/components/Header/InstallAppButton.tsx:111
+msgid "Installing…"
+msgstr "Installation…"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:119
+msgid "Keep your vehicles and their history together."
+msgstr "Garde tes véhicules et leur historique au même endroit."
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:41
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:75
+msgid "Light"
+msgstr "Clair"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:105
+msgid "Log out"
+msgstr "Se déconnecter"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:105
+msgid "Logging out..."
+msgstr "Déconnexion..."
+
+#: src/shared/components/Header/SiteHeader.tsx:19
+msgid "Main navigation"
+msgstr "Navigation principale"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:134
+msgid "Maintenance, insurance, and inspection reminders are coming soon."
+msgstr "Les rappels d'entretien, d'assurance et de contrôle technique seront bientôt disponibles."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Make room for your garage"
+msgstr "Fais une place à ton garage"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:58
+msgid "Mobile navigation"
+msgstr "Navigation mobile"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:73
+msgid "My Garage"
+msgstr "Mon garage"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:58
+msgid "Open account menu"
+msgstr "Ouvrir le menu du compte"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:36
+msgid "Open navigation menu"
+msgstr "Ouvrir le menu de navigation"
+
+#: src/shared/components/Header/InstallAppButton.tsx:34
+msgid "Open this site in Safari, tap Share, then Add to Home Screen."
+msgstr "Ouvre ce site dans Safari, touche Partager, puis Sur l'écran d'accueil."
+
+#: src/shared/components/Header/InstallAppButton.tsx:36
+msgid "Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon."
+msgstr "Ouvre le menu du navigateur et choisis Installer l'application ou Ajouter à l'écran d'accueil. Si AutoCrest est déjà installé, ouvre-le depuis son icône."
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:87
+msgid "Profile"
+msgstr "Profil"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:118
+msgid "Reminders"
+msgstr "Rappels"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:53
+msgid "Search garage"
+msgstr "Rechercher dans le garage"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:36
+msgid "Search your garage by vehicle name or plate"
+msgstr "Recherche dans ton garage par nom de véhicule ou plaque d'immatriculation"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:48
+msgid "Search your garage…"
+msgstr "Rechercher dans ton garage…"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:102
+msgid "Service record"
+msgstr "Intervention d'entretien"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:94
+msgid "Settings"
+msgstr "Paramètres"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:124
+#: src/shared/components/Header/HeaderNavigation.tsx:30
+msgid "Sign in"
+msgstr "Se connecter"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:136
+#: src/shared/components/Header/HeaderNavigation.tsx:36
+msgid "Start your garage"
+msgstr "Crée ton garage"
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:44
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:45
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:64
+msgid "System"
+msgstr "Système"
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:52
+msgid "Theme"
+msgstr "Thème"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:130
+msgid "Vehicle reminders"
+msgstr "Rappels des véhicules"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:65
+#: src/shared/components/Header/SiteHeader.tsx:41
+msgid "Why AutoCrest"
+msgstr "Pourquoi AutoCrest"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, connected."
+msgstr "Ton garage, connecté."
+
+#: src/shared/components/Header/InstallAppButton.tsx:114
+msgid "Your garage, one tap away"
+msgstr "Ton garage, à portée de main"

@@ -1,17 +1,22 @@
 import Link from "next/link";
+import { Trans } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
 import HeaderNavigation from "@/shared/components/Header/HeaderNavigation";
 import HeaderNavLinks from "@/shared/components/Header/headerNavLinks";
 import LanguageSwitcher from "@/shared/components/LanguageSwitcher/LanguageSwitcher";
 import { getPreferredLanguage } from "@/shared/services/language.service";
+import { initLingui } from "@/shared/lib/i18n/server";
 
 
 export default async function SiteHeader() {
   const language = await getPreferredLanguage();
+  // Initialize translations before rendering this server component.
+  const i18n = await initLingui();
 
   return (
     <header className="site-header">
       <nav
-        aria-label="Main navigation"
+        aria-label={i18n._(msg`Main navigation`)}
         className="header-nav"
       >
         <Link href="/" className="flex shrink-0 items-center gap-2 rounded-lg outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus">
@@ -32,10 +37,18 @@ export default async function SiteHeader() {
         </Link>
 
         <div className="header-marketing-links">
-          <HeaderNavLinks href="/why-autocrest">Why AutoCrest</HeaderNavLinks>
-          <HeaderNavLinks href="/how-it-works">How it works</HeaderNavLinks>
-          <HeaderNavLinks href="/help">Help</HeaderNavLinks>
-          <HeaderNavLinks href="/contacts">Contacts</HeaderNavLinks>
+          <HeaderNavLinks href="/why-autocrest">
+            <Trans>Why AutoCrest</Trans>
+          </HeaderNavLinks>
+          <HeaderNavLinks href="/how-it-works">
+            <Trans>How it works</Trans>
+          </HeaderNavLinks>
+          <HeaderNavLinks href="/help">
+            <Trans>Help</Trans>
+          </HeaderNavLinks>
+          <HeaderNavLinks href="/contacts">
+            <Trans>Contacts</Trans>
+          </HeaderNavLinks>
         </div>
 
         <div className="ml-auto flex items-center gap-2 sm:gap-3">

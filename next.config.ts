@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
+import { linguiMacroSwcPlugin } from "@lingui/swc-plugin/options";
 
 const nextConfig: NextConfig = {
   experimental: {
+    swcPlugins: [linguiMacroSwcPlugin()],
     agentUpgrade: "security",
     // Include CSS in production HTML to avoid blocking stylesheet requests.
     inlineCss: true,

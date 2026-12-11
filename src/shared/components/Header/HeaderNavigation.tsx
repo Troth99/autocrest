@@ -1,12 +1,14 @@
 "use client";
 
 import Link from "next/link";
+import { Trans, useLingui } from "@lingui/react/macro";
 import GarageHeaderTools from "@/features/garage/components/garrage-header/GarageHeaderTools";
 import UserMenu from "@/shared/components/Header/UserMenu/UserMenu";
 import { useCurrentUser } from "@/shared/context/CurrentUserContext";
 import HamburgerNavigation from "./HamburgerNavigation";
 
 export default function HeaderNavigation() {
+  const { t } = useLingui();
   const { user } = useCurrentUser();
 
   return (
@@ -17,7 +19,7 @@ export default function HeaderNavigation() {
           <>
             <GarageHeaderTools />
             <UserMenu
-              username={user.username || "Account"}
+              username={user.username || t`Account`}
               email={user.email ?? ""}
               avatarUrl={user.avatarUrl || null}
             />
@@ -25,13 +27,13 @@ export default function HeaderNavigation() {
         ) : (
           <>
             <Link href="/login" className="header-sign-in">
-              Sign in
+              <Trans>Sign in</Trans>
             </Link>
             <Link
               href="/register"
               className="button-primary button-base px-4 py-2.5 text-sm shadow-none"
             >
-              Start your garage
+              <Trans>Start your garage</Trans>
             </Link>
           </>
         )}

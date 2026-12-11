@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { ArrowDownToLine } from "lucide-react";
 import Image from "next/image";
 
@@ -23,10 +24,19 @@ function isStandalone() {
 }
 
 export default function InstallAppButton() {
+  const { t } = useLingui();
   const [installPrompt, setInstallPrompt] = useState<InstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
   const [isInstalling, setIsInstalling] = useState(false);
-  const [instructions, setInstructions] = useState("");
+  // Store the instruction type so visible instructions follow language changes.
+  const [instructionType, setInstructionType] = useState<"apple" | "browser" | "error" | null>(null);
+  const instructions = instructionType === "apple"
+    ? t`Open this site in Safari, tap Share, then Add to Home Screen.`
+    : instructionType === "browser"
+      ? t`Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon.`
+      : instructionType === "error"
+        ? t`Installation could not open. Use your browser menu to install AutoCrest.`
+        : "";
   // Hide the button during server rendering; check the real mode in the browser.
   const standalone = useSyncExternalStore(subscribeToDisplayMode, isStandalone, () => true);
 
@@ -35,7 +45,7 @@ export default function InstallAppButton() {
       // Save the prompt so it can be opened by our button instead of automatically.
       event.preventDefault();
       setInstallPrompt(event as InstallPromptEvent);
-      setInstructions("");
+      setInstructionType(null);
     }
 
     function handleInstalled() {
@@ -57,20 +67,18 @@ export default function InstallAppButton() {
       // Browsers without an available native prompt need manual instructions.
       const isAppleDevice = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
         (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-      setInstructions(isAppleDevice
-        ? "Open this site in Safari, tap Share, then Add to Home Screen."
-        : "Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon.");
+      setInstructionType(isAppleDevice ? "apple" : "browser");
       return;
     }
 
     setIsInstalling(true);
-    setInstructions("");
+    setInstructionType(null);
     try {
       // Open the native prompt from the user's click and wait for their choice.
       const { outcome } = await installPrompt.prompt();
       if (outcome === "accepted") setIsInstalled(true);
     } catch {
-      setInstructions("Installation could not open. Use your browser menu to install AutoCrest.");
+      setInstructionType("error");
     } finally {
       // Each saved install event can only be used once.
       setInstallPrompt(null);
@@ -100,10 +108,10 @@ export default function InstallAppButton() {
         />
         <span className="min-w-0 flex-1">
           <span className="block text-sm font-semibold">
-            {isInstalling ? "Installing…" : "Install AutoCrest"}
+            {isInstalling ? <Trans>Installing…</Trans> : <Trans>Install AutoCrest</Trans>}
           </span>
           <span className="mt-0.5 block text-xs text-blue-100">
-            Your garage, one tap away
+            <Trans>Your garage, one tap away</Trans>
           </span>
         </span>
         <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-white/15 group-hover:bg-white/25">
