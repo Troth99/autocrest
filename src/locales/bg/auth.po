@@ -7,13 +7,31 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: bg\n"
 
+#: src/features/auth/services/auth.service.ts:82
+msgid "Account registration is currently unavailable."
+msgstr "Регистрацията в момента не е достъпна."
+
+#: src/features/auth/components/RegisterForm.tsx:104
+msgid "Already have an account?"
+msgstr "Вече имате профил?"
+
+#: src/features/auth/services/auth.service.ts:75
+#: src/features/auth/services/auth.service.ts:90
+msgid "An account with this email already exists."
+msgstr "Вече съществува профил с този имейл адрес."
+
 #: src/features/auth/components/PasswordField.tsx:20
 msgid "At least 8 characters"
 msgstr "Поне 8 знака"
 
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "ПРОФИЛ В AUTOCREST"
+
+#: src/features/auth/components/RegisterForm.tsx:75
+msgid "Confirm Password"
+msgstr "Потвърдете паролата"
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -32,8 +50,13 @@ msgstr "Продължи с Facebook"
 msgid "Continue with Google"
 msgstr "Продължи с Google"
 
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/services/auth.service.ts:86
+msgid "Could not create your account. Please try again."
+msgstr "Профилът не можа да бъде създаден. Опитайте отново."
+
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:101
+#: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Влизането не бе успешно. Опитайте отново."
 
@@ -47,14 +70,24 @@ msgid "Create a strong password"
 msgstr "Създайте силна парола"
 
 #: src/features/auth/components/LoginForm.tsx:131
+#: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Създай профил"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>workspace</0>"
+msgstr "Създайте своя <0>профил</0>"
+
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Creating account..."
+msgstr "Създаване на профил..."
 
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Нямате профил?"
 
 #: src/features/auth/components/LoginForm.tsx:72
+#: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Имейл адрес"
 
@@ -70,25 +103,48 @@ msgstr "Забравена парола?"
 msgid "Hide password"
 msgstr "Скрий паролата"
 
+#: src/features/auth/components/RegisterForm.tsx:90
+msgid "I agree to the Terms and Privacy Policy."
+msgstr "Съгласен съм с Условията за ползване и Политиката за поверителност."
+
+#: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
+#: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Невалиден имейл адрес."
 
-#: src/features/auth/services/auth.service.ts:100
+#: src/features/auth/services/auth.service.ts:119
 msgid "Invalid email or password."
 msgstr "Невалиден имейл или парола."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep every vehicle, event, and next decision in one clear place."
+msgstr "Съхранявайте всяко превозно средство, събитие и предстоящо решение на едно подредено място."
 
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "или продължете с имейл"
 
 #: src/features/auth/components/LoginForm.tsx:88
+#: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Парола"
 
 #: src/features/auth/validators/login.validator.ts:10
 msgid "Password is required."
 msgstr "Паролата е задължителна."
+
+#: src/features/auth/validators/register.validator.ts:11
+msgid "Password must have at least 8 characters."
+msgstr "Паролата трябва да съдържа поне 8 знака."
+
+#: src/features/auth/validators/register.validator.ts:15
+msgid "Passwords do not match."
+msgstr "Паролите не съвпадат."
+
+#: src/features/auth/services/auth.service.ts:77
+msgid "Please choose a stronger password."
+msgstr "Изберете по-силна парола."
 
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
@@ -99,6 +155,7 @@ msgid "Show password"
 msgstr "Покажи паролата"
 
 #: src/features/auth/components/LoginForm.tsx:121
+#: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Вход"
 
@@ -106,14 +163,43 @@ msgstr "Вход"
 msgid "Signing in..."
 msgstr "Влизане..."
 
+#: src/features/auth/services/auth.service.ts:58
+msgid "This username is already taken. Please choose another one."
+msgstr "Това потребителско име вече е заето. Изберете друго."
+
+#: src/features/auth/services/auth.service.ts:80
+msgid "Too many sign-up attempts. Please try again later."
+msgstr "Твърде много опити за регистрация. Опитайте отново по-късно."
+
+#: src/features/auth/services/auth.service.ts:51
+msgid "Unable to check username availability. Please try again."
+msgstr "Наличността на потребителското име не можа да бъде проверена. Опитайте отново."
+
+#: src/features/auth/components/RegisterForm.tsx:34
+msgid "Username"
+msgstr "Потребителско име"
+
+#: src/features/auth/validators/register.validator.ts:9
+msgid "Username must have at least 3 characters."
+msgstr "Потребителското име трябва да съдържа поне 3 знака."
+
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"
 msgstr "Добре дошли <0>отново</0>"
 
 #: src/features/auth/components/LoginForm.tsx:77
+#: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "ime@example.com"
+
+#: src/features/auth/services/auth.service.ts:96
+msgid "Your account was created, but you could not be signed in. Please try signing in."
+msgstr "Профилът ви е създаден, но автоматичното влизане не бе успешно. Опитайте да влезете."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."
 msgstr "Паролата ви е нулирана. Влезте с новата си парола."
+
+#: src/features/auth/components/RegisterForm.tsx:39
+msgid "yourname"
+msgstr "vashetoime"

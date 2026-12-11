@@ -7,13 +7,31 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: nb\n"
 
+#: src/features/auth/services/auth.service.ts:82
+msgid "Account registration is currently unavailable."
+msgstr "Kontoregistrering er ikke tilgjengelig akkurat nå."
+
+#: src/features/auth/components/RegisterForm.tsx:104
+msgid "Already have an account?"
+msgstr "Har du allerede en konto?"
+
+#: src/features/auth/services/auth.service.ts:75
+#: src/features/auth/services/auth.service.ts:90
+msgid "An account with this email already exists."
+msgstr "Det finnes allerede en konto med denne e-postadressen."
+
 #: src/features/auth/components/PasswordField.tsx:20
 msgid "At least 8 characters"
 msgstr "Minst 8 tegn"
 
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
+
+#: src/features/auth/components/RegisterForm.tsx:75
+msgid "Confirm Password"
+msgstr "Bekreft passord"
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -32,8 +50,13 @@ msgstr "Fortsett med Facebook"
 msgid "Continue with Google"
 msgstr "Fortsett med Google"
 
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/services/auth.service.ts:86
+msgid "Could not create your account. Please try again."
+msgstr "Kunne ikke opprette kontoen din. Prøv igjen."
+
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:101
+#: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Kunne ikke logge inn. Prøv igjen."
 
@@ -47,14 +70,24 @@ msgid "Create a strong password"
 msgstr "Lag et sterkt passord"
 
 #: src/features/auth/components/LoginForm.tsx:131
+#: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Opprett konto"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>workspace</0>"
+msgstr "Opprett <0>arbeidsområdet ditt</0>"
+
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Creating account..."
+msgstr "Oppretter konto..."
 
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Har du ikke en konto?"
 
 #: src/features/auth/components/LoginForm.tsx:72
+#: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "E-postadresse"
 
@@ -70,25 +103,48 @@ msgstr "Glemt passordet?"
 msgid "Hide password"
 msgstr "Skjul passord"
 
+#: src/features/auth/components/RegisterForm.tsx:90
+msgid "I agree to the Terms and Privacy Policy."
+msgstr "Jeg godtar vilkårene og personvernerklæringen."
+
+#: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
+#: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Ugyldig e-postadresse."
 
-#: src/features/auth/services/auth.service.ts:100
+#: src/features/auth/services/auth.service.ts:119
 msgid "Invalid email or password."
 msgstr "Feil e-postadresse eller passord."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep every vehicle, event, and next decision in one clear place."
+msgstr "Samle alle kjøretøy, hendelser og kommende beslutninger på ett oversiktlig sted."
 
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "eller fortsett med e-post"
 
 #: src/features/auth/components/LoginForm.tsx:88
+#: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Passord"
 
 #: src/features/auth/validators/login.validator.ts:10
 msgid "Password is required."
 msgstr "Passord er påkrevd."
+
+#: src/features/auth/validators/register.validator.ts:11
+msgid "Password must have at least 8 characters."
+msgstr "Passordet må inneholde minst 8 tegn."
+
+#: src/features/auth/validators/register.validator.ts:15
+msgid "Passwords do not match."
+msgstr "Passordene samsvarer ikke."
+
+#: src/features/auth/services/auth.service.ts:77
+msgid "Please choose a stronger password."
+msgstr "Velg et sterkere passord."
 
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
@@ -99,6 +155,7 @@ msgid "Show password"
 msgstr "Vis passord"
 
 #: src/features/auth/components/LoginForm.tsx:121
+#: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Logg inn"
 
@@ -106,14 +163,43 @@ msgstr "Logg inn"
 msgid "Signing in..."
 msgstr "Logger inn..."
 
+#: src/features/auth/services/auth.service.ts:58
+msgid "This username is already taken. Please choose another one."
+msgstr "Dette brukernavnet er allerede i bruk. Velg et annet."
+
+#: src/features/auth/services/auth.service.ts:80
+msgid "Too many sign-up attempts. Please try again later."
+msgstr "For mange registreringsforsøk. Prøv igjen senere."
+
+#: src/features/auth/services/auth.service.ts:51
+msgid "Unable to check username availability. Please try again."
+msgstr "Kunne ikke sjekke om brukernavnet er ledig. Prøv igjen."
+
+#: src/features/auth/components/RegisterForm.tsx:34
+msgid "Username"
+msgstr "Brukernavn"
+
+#: src/features/auth/validators/register.validator.ts:9
+msgid "Username must have at least 3 characters."
+msgstr "Brukernavnet må inneholde minst 3 tegn."
+
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"
 msgstr "Velkommen <0>tilbake</0>"
 
 #: src/features/auth/components/LoginForm.tsx:77
+#: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "navn@example.com"
+
+#: src/features/auth/services/auth.service.ts:96
+msgid "Your account was created, but you could not be signed in. Please try signing in."
+msgstr "Kontoen din er opprettet, men du ble ikke logget inn. Prøv å logge inn."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."
 msgstr "Passordet ditt er tilbakestilt. Logg inn med det nye passordet ditt."
+
+#: src/features/auth/components/RegisterForm.tsx:39
+msgid "yourname"
+msgstr "dittnavn"

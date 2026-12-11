@@ -7,13 +7,31 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: ro\n"
 
+#: src/features/auth/services/auth.service.ts:82
+msgid "Account registration is currently unavailable."
+msgstr "Înregistrarea conturilor nu este disponibilă momentan."
+
+#: src/features/auth/components/RegisterForm.tsx:104
+msgid "Already have an account?"
+msgstr "Ai deja un cont?"
+
+#: src/features/auth/services/auth.service.ts:75
+#: src/features/auth/services/auth.service.ts:90
+msgid "An account with this email already exists."
+msgstr "Există deja un cont cu această adresă de e-mail."
+
 #: src/features/auth/components/PasswordField.tsx:20
 msgid "At least 8 characters"
 msgstr "Cel puțin 8 caractere"
 
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "CONT AUTOCREST"
+
+#: src/features/auth/components/RegisterForm.tsx:75
+msgid "Confirm Password"
+msgstr "Confirmă parola"
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -32,8 +50,13 @@ msgstr "Continuă cu Facebook"
 msgid "Continue with Google"
 msgstr "Continuă cu Google"
 
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/services/auth.service.ts:86
+msgid "Could not create your account. Please try again."
+msgstr "Contul nu a putut fi creat. Încearcă din nou."
+
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:101
+#: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Autentificarea nu a reușit. Încearcă din nou."
 
@@ -47,14 +70,24 @@ msgid "Create a strong password"
 msgstr "Creează o parolă puternică"
 
 #: src/features/auth/components/LoginForm.tsx:131
+#: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Creează un cont"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>workspace</0>"
+msgstr "Creează-ți <0>spațiul de lucru</0>"
+
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Creating account..."
+msgstr "Se creează contul..."
 
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Nu ai un cont?"
 
 #: src/features/auth/components/LoginForm.tsx:72
+#: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Adresă de e-mail"
 
@@ -70,25 +103,48 @@ msgstr "Ai uitat parola?"
 msgid "Hide password"
 msgstr "Ascunde parola"
 
+#: src/features/auth/components/RegisterForm.tsx:90
+msgid "I agree to the Terms and Privacy Policy."
+msgstr "Sunt de acord cu Termenii și Politica de confidențialitate."
+
+#: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
+#: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Adresă de e-mail nevalidă."
 
-#: src/features/auth/services/auth.service.ts:100
+#: src/features/auth/services/auth.service.ts:119
 msgid "Invalid email or password."
 msgstr "E-mail sau parolă incorectă."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep every vehicle, event, and next decision in one clear place."
+msgstr "Păstrează fiecare vehicul, eveniment și decizie viitoare într-un singur loc bine organizat."
 
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "sau continuă cu e-mail"
 
 #: src/features/auth/components/LoginForm.tsx:88
+#: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Parolă"
 
 #: src/features/auth/validators/login.validator.ts:10
 msgid "Password is required."
 msgstr "Parola este obligatorie."
+
+#: src/features/auth/validators/register.validator.ts:11
+msgid "Password must have at least 8 characters."
+msgstr "Parola trebuie să aibă cel puțin 8 caractere."
+
+#: src/features/auth/validators/register.validator.ts:15
+msgid "Passwords do not match."
+msgstr "Parolele nu coincid."
+
+#: src/features/auth/services/auth.service.ts:77
+msgid "Please choose a stronger password."
+msgstr "Alege o parolă mai puternică."
 
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
@@ -99,6 +155,7 @@ msgid "Show password"
 msgstr "Arată parola"
 
 #: src/features/auth/components/LoginForm.tsx:121
+#: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Autentificare"
 
@@ -106,14 +163,43 @@ msgstr "Autentificare"
 msgid "Signing in..."
 msgstr "Se autentifică..."
 
+#: src/features/auth/services/auth.service.ts:58
+msgid "This username is already taken. Please choose another one."
+msgstr "Acest nume de utilizator este deja folosit. Alege altul."
+
+#: src/features/auth/services/auth.service.ts:80
+msgid "Too many sign-up attempts. Please try again later."
+msgstr "Prea multe încercări de înregistrare. Încearcă din nou mai târziu."
+
+#: src/features/auth/services/auth.service.ts:51
+msgid "Unable to check username availability. Please try again."
+msgstr "Disponibilitatea numelui de utilizator nu a putut fi verificată. Încearcă din nou."
+
+#: src/features/auth/components/RegisterForm.tsx:34
+msgid "Username"
+msgstr "Nume de utilizator"
+
+#: src/features/auth/validators/register.validator.ts:9
+msgid "Username must have at least 3 characters."
+msgstr "Numele de utilizator trebuie să aibă cel puțin 3 caractere."
+
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"
 msgstr "Bine ai <0>revenit</0>"
 
 #: src/features/auth/components/LoginForm.tsx:77
+#: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "nume@example.com"
+
+#: src/features/auth/services/auth.service.ts:96
+msgid "Your account was created, but you could not be signed in. Please try signing in."
+msgstr "Contul a fost creat, dar autentificarea nu a reușit. Încearcă să te autentifici."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."
 msgstr "Parola a fost resetată. Autentifică-te cu noua parolă."
+
+#: src/features/auth/components/RegisterForm.tsx:39
+msgid "yourname"
+msgstr "numeletau"

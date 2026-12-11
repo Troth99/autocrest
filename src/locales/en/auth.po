@@ -7,13 +7,31 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: en\n"
 
+#: src/features/auth/services/auth.service.ts:82
+msgid "Account registration is currently unavailable."
+msgstr "Account registration is currently unavailable."
+
+#: src/features/auth/components/RegisterForm.tsx:104
+msgid "Already have an account?"
+msgstr "Already have an account?"
+
+#: src/features/auth/services/auth.service.ts:75
+#: src/features/auth/services/auth.service.ts:90
+msgid "An account with this email already exists."
+msgstr "An account with this email already exists."
+
 #: src/features/auth/components/PasswordField.tsx:20
 msgid "At least 8 characters"
 msgstr "At least 8 characters"
 
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST ACCOUNT"
+
+#: src/features/auth/components/RegisterForm.tsx:75
+msgid "Confirm Password"
+msgstr "Confirm Password"
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -32,8 +50,13 @@ msgstr "Continue with Facebook"
 msgid "Continue with Google"
 msgstr "Continue with Google"
 
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/services/auth.service.ts:86
+msgid "Could not create your account. Please try again."
+msgstr "Could not create your account. Please try again."
+
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:101
+#: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Could not sign in. Please try again."
 
@@ -47,14 +70,24 @@ msgid "Create a strong password"
 msgstr "Create a strong password"
 
 #: src/features/auth/components/LoginForm.tsx:131
+#: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Create account"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>workspace</0>"
+msgstr "Create your <0>workspace</0>"
+
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Creating account..."
+msgstr "Creating account..."
 
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Don't have an account?"
 
 #: src/features/auth/components/LoginForm.tsx:72
+#: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Email address"
 
@@ -70,25 +103,48 @@ msgstr "Forgot password?"
 msgid "Hide password"
 msgstr "Hide password"
 
+#: src/features/auth/components/RegisterForm.tsx:90
+msgid "I agree to the Terms and Privacy Policy."
+msgstr "I agree to the Terms and Privacy Policy."
+
+#: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
+#: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Invalid email address."
 
-#: src/features/auth/services/auth.service.ts:100
+#: src/features/auth/services/auth.service.ts:119
 msgid "Invalid email or password."
 msgstr "Invalid email or password."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep every vehicle, event, and next decision in one clear place."
+msgstr "Keep every vehicle, event, and next decision in one clear place."
 
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "or continue with email"
 
 #: src/features/auth/components/LoginForm.tsx:88
+#: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Password"
 
 #: src/features/auth/validators/login.validator.ts:10
 msgid "Password is required."
 msgstr "Password is required."
+
+#: src/features/auth/validators/register.validator.ts:11
+msgid "Password must have at least 8 characters."
+msgstr "Password must have at least 8 characters."
+
+#: src/features/auth/validators/register.validator.ts:15
+msgid "Passwords do not match."
+msgstr "Passwords do not match."
+
+#: src/features/auth/services/auth.service.ts:77
+msgid "Please choose a stronger password."
+msgstr "Please choose a stronger password."
 
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
@@ -99,6 +155,7 @@ msgid "Show password"
 msgstr "Show password"
 
 #: src/features/auth/components/LoginForm.tsx:121
+#: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Sign in"
 
@@ -106,14 +163,43 @@ msgstr "Sign in"
 msgid "Signing in..."
 msgstr "Signing in..."
 
+#: src/features/auth/services/auth.service.ts:58
+msgid "This username is already taken. Please choose another one."
+msgstr "This username is already taken. Please choose another one."
+
+#: src/features/auth/services/auth.service.ts:80
+msgid "Too many sign-up attempts. Please try again later."
+msgstr "Too many sign-up attempts. Please try again later."
+
+#: src/features/auth/services/auth.service.ts:51
+msgid "Unable to check username availability. Please try again."
+msgstr "Unable to check username availability. Please try again."
+
+#: src/features/auth/components/RegisterForm.tsx:34
+msgid "Username"
+msgstr "Username"
+
+#: src/features/auth/validators/register.validator.ts:9
+msgid "Username must have at least 3 characters."
+msgstr "Username must have at least 3 characters."
+
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"
 msgstr "Welcome <0>back</0>"
 
 #: src/features/auth/components/LoginForm.tsx:77
+#: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "you@example.com"
+
+#: src/features/auth/services/auth.service.ts:96
+msgid "Your account was created, but you could not be signed in. Please try signing in."
+msgstr "Your account was created, but you could not be signed in. Please try signing in."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."
 msgstr "Your password has been reset. Sign in with your new password."
+
+#: src/features/auth/components/RegisterForm.tsx:39
+msgid "yourname"
+msgstr "yourname"

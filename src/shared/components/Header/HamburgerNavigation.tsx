@@ -50,7 +50,7 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
                         <Image src="/icon-192.png" alt="" width={40} height={40} className="rounded-xl" />
                         <div>
                             <SheetTitle className="text-lg font-semibold tracking-tight">AutoCrest</SheetTitle>
-                            <p className="mt-0.5 text-xs text-muted"><Trans>Your garage, connected.</Trans></p>
+                            <p className="mt-0.5 text-xs text-muted"><Trans>Your garage, all in one place.</Trans></p>
                         </div>
                     </div>
                 </SheetHeader>
@@ -115,7 +115,7 @@ export default function HamburgerNavigation({ user }: { user: AppUser | null }) 
                 )}
                 {!user && (
                     <div className="mx-4 mt-auto flex flex-col gap-3 border-t border-line py-5">
-                        <p className="text-sm font-semibold text-text-primary"><Trans>Make room for your garage</Trans></p>
+                        <p className="text-sm font-semibold text-text-primary"><Trans>Create your garage</Trans></p>
                         <p className="-mt-1 text-xs leading-5 text-muted"><Trans>Keep your vehicles and their history together.</Trans></p>
                         <SheetClose
                             nativeButton={false}

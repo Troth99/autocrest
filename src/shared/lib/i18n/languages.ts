@@ -1,9 +1,9 @@
 export const languages = [
   { code: "en", label: "English" },
   { code: "bg", label: "Български" },
+  { code: "de", label: "Deutsch" },
   { code: "ro", label: "Română" },
   { code: "tr", label: "Türkçe" },
-  { code: "de", label: "Deutsch" },
   { code: "it", label: "Italiano" },
   { code: "es", label: "Español" },
   { code: "fr", label: "Français" },

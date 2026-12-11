@@ -35,7 +35,7 @@ export default function InstallAppButton() {
     : instructionType === "browser"
       ? t`Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon.`
       : instructionType === "error"
-        ? t`Installation could not open. Use your browser menu to install AutoCrest.`
+        ? t`Could not start installation. Use your browser menu to install AutoCrest.`
         : "";
   // Hide the button during server rendering; check the real mode in the browser.
   const standalone = useSyncExternalStore(subscribeToDisplayMode, isStandalone, () => true);

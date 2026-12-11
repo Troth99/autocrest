@@ -1,23 +1,25 @@
 "use client";
 
 import Link from "next/link";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { PasswordField } from "./PasswordField";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import useRegisterForm from "@/features/auth/hooks/useRegisterForm";
 
 export default function RegisterForm() {
+  const { t } = useLingui();
   const { formAction, errors, isSubmitting } = useRegisterForm();
 
   return (
     <section className="auth-form-card" aria-labelledby="register-title">
       <div className="mb-7">
-        <span className="eyebrow">AUTOCREST ACCOUNT</span>
+        <span className="eyebrow"><Trans>AUTOCREST ACCOUNT</Trans></span>
         <h1 id="register-title" className="auth-form-title">
-          Create your <span className="text-accent-text">workspace</span>
+          <Trans>Create your <span className="text-accent-text">account</span></Trans>
         </h1>
         <p className="mt-3.5 text-[0.9375rem] leading-[1.55] text-muted">
-          Keep every vehicle, event, and next decision in one clear place.
+          <Trans>Keep your vehicles, service history, and maintenance plans in one place.</Trans>
         </p>
       </div>
 
@@ -29,12 +31,12 @@ export default function RegisterForm() {
       >
         <div className="grid gap-2">
           <label className="field-label" htmlFor="username">
-            Username
+            <Trans>Username</Trans>
           </label>
           <input
             id="username"
             type="text"
-            placeholder="yourname"
+            placeholder={t`yourname`}
             autoComplete="username"
             minLength={3}
             className="form-input"
@@ -46,12 +48,12 @@ export default function RegisterForm() {
 
         <div className="grid gap-2">
           <label className="field-label" htmlFor="email">
-            Email address
+            <Trans>Email address</Trans>
           </label>
           <input
             id="email"
             type="email"
-            placeholder="you@example.com"
+            placeholder={t`you@example.com`}
             autoComplete="email"
             className="form-input"
             name="email"
@@ -62,7 +64,7 @@ export default function RegisterForm() {
 
         <PasswordField
           id="password"
-          label="Password"
+          label={t`Password`}
           autoComplete="new-password"
           error={errors.password}
           name="password"
@@ -70,7 +72,7 @@ export default function RegisterForm() {
         />
         <PasswordField
           id="confirm-password"
-          label="Confirm Password"
+          label={t`Confirm Password`}
           autoComplete="new-password"
           error={errors.confirmPassword}
           name="confirmPassword"
@@ -85,7 +87,7 @@ export default function RegisterForm() {
             type="checkbox"
             required
           />
-          <span>I agree to the Terms and Privacy Policy.</span>
+          <span><Trans>I agree to the Terms and Privacy Policy.</Trans></span>
         </label>
 
         <Button
@@ -94,17 +96,17 @@ export default function RegisterForm() {
           size="lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? "Creating account..." : "Create account"}
+          {isSubmitting ? <Trans>Creating account...</Trans> : <Trans>Create account</Trans>}
         </Button>
       </form>
 
       <p className="mt-5 text-center text-[0.8125rem] text-muted">
-        Already have an account?{" "}
+        <Trans>Already have an account?</Trans>{" "}
         <Link
           href="/login"
           className="font-semibold text-info hover:text-info-strong"
         >
-          Sign in{" "}
+          <Trans>Sign in</Trans>{" "}
         </Link>
       </p>
     </section>

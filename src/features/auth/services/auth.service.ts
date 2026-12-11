@@ -14,7 +14,7 @@ import {
   type LoginFormValues,
 } from "@/features/auth/validators/login.validator";
 import {
-  registerSchema,
+  createRegisterSchema,
   type RegisterFormValues,
 } from "@/features/auth/validators/register.validator";
 import { getFieldErrors } from "@/shared/validators/getFieldErrors";
@@ -34,7 +34,8 @@ async function saveEmailProvider() {
 }
 
 export async function registerUser(input: unknown) {
-  const result = registerSchema.safeParse(input);
+  const i18n = await initLingui();
+  const result = createRegisterSchema(i18n).safeParse(input);
   if (!result.success) {
     return { errors: getFieldErrors<keyof RegisterFormValues>(result.error) };
   }
@@ -47,14 +48,14 @@ export async function registerUser(input: unknown) {
   if (availabilityError || typeof taken !== "boolean") {
     return {
       errors: {
-        username: "Unable to check username availability. Please try again.",
+        username: t(i18n)`Unable to check username availability. Please try again.`,
       },
     };
   }
   if (taken) {
     return {
       errors: {
-        username: "This username is already taken. Please choose another one.",
+        username: t(i18n)`This username is already taken. Please choose another one.`,
       },
     };
   }
@@ -66,15 +67,33 @@ export async function registerUser(input: unknown) {
     password,
     options: { data: { username } },
   });
-  if (error) return { errors: { email: error.message } };
+  if (error) {
+    // Translate known provider errors and keep unexpected responses user-friendly.
+    switch (error.code) {
+      case "user_already_exists":
+      case "email_exists":
+        return { errors: { email: t(i18n)`An account with this email already exists.` } };
+      case "weak_password":
+        return { errors: { password: t(i18n)`Please choose a stronger password.` } };
+      case "over_email_send_rate_limit":
+      case "over_request_rate_limit":
+        return { errors: { email: t(i18n)`Too many sign-up attempts. Please try again later.` } };
+      case "signup_disabled":
+        return { errors: { email: t(i18n)`Account registration is currently unavailable.` } };
+      case "email_address_invalid":
+        return { errors: { email: t(i18n)`Invalid email address.` } };
+      default:
+        return { errors: { email: t(i18n)`Could not create your account. Please try again.` } };
+    }
+  }
   if (data.user && data.user.identities?.length === 0) {
-    return { errors: { email: "An account with this email already exists." } };
+    return { errors: { email: t(i18n)`An account with this email already exists.` } };
   }
   if (!data.session) {
     return {
       errors: {
         email:
-          "Your account was created, but you could not be signed in. Please try signing in.",
+          t(i18n)`Your account was created, but you could not be signed in. Please try signing in.`,
       },
     };
   }

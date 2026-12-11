@@ -41,7 +41,7 @@ export default function LoginForm({
           <Trans>Welcome <span className="text-accent-text">back</span></Trans>
         </h1>
         <p className="mt-3.5 text-[0.9375rem] leading-[1.55] text-muted">
-          <Trans>Continue managing your vehicles, events, and next decisions.</Trans>
+          <Trans>Keep track of your vehicles, service history, and upcoming maintenance.</Trans>
         </p>
       </div>
 

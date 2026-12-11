@@ -16,9 +16,12 @@ import { savePreferredLanguage } from "@/shared/services/language.service";
 
 export default function LanguageSwitcher({ initialLanguage }: { initialLanguage: LanguageCode }) {
   const { t } = useLingui();
+
   const selectedLanguage = initialLanguage;
+
   const [isSaving, startTransition] = useTransition();
   const [hasError, setHasError] = useState(false);
+  
   const currentLanguage = languages.find(({ code }) => code === selectedLanguage)!;
   const languageLabel = currentLanguage.label;
 
