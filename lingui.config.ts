@@ -9,6 +9,14 @@ export default defineConfig({
   locales: languages.map((lang) => lang.code),
   catalogs: [
     {
+      path: "<rootDir>/src/locales/{locale}/home",
+      include: [
+        "<rootDir>/src/features/marketing/components/*Section.tsx",
+        "<rootDir>/src/shared/components/VehicleTypes",
+        "<rootDir>/src/shared/components/Footer",
+      ],
+    },
+    {
       path: "<rootDir>/src/locales/{locale}/navigation",
       include: [
         "<rootDir>/src/shared/components/Header",

@@ -24,7 +24,6 @@ msgstr "Un compte avec cette adresse e-mail existe déjà."
 msgid "At least 8 characters"
 msgstr "Au moins 8 caractères"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "COMPTE AUTOCREST"
@@ -69,10 +68,13 @@ msgstr "Impossible de lancer la connexion. Réessaie."
 msgid "Create a strong password"
 msgstr "Crée un mot de passe sécurisé"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Créer un compte"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "Créez votre <0>compte</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Création du compte..."
 msgid "Don't have an account?"
 msgstr "Tu n'as pas de compte ?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Adresse e-mail"
@@ -121,11 +122,14 @@ msgstr "Adresse e-mail ou mot de passe incorrect."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Garde chaque véhicule, événement et prochaine décision dans un espace clair et organisé."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Rassemblez vos véhicules, leur historique d’entretien et vos plans de maintenance au même endroit."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "ou continuer avec une adresse e-mail"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Mot de passe"
@@ -154,7 +158,6 @@ msgstr "Se souvenir de moi"
 msgid "Show password"
 msgstr "Afficher le mot de passe"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Se connecter"
@@ -187,7 +190,6 @@ msgstr "Le nom d'utilisateur doit contenir au moins 3 caractères."
 msgid "Welcome <0>back</0>"
 msgstr "Heureux de te <0>revoir</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "nom@example.com"

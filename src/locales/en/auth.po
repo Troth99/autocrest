@@ -24,7 +24,6 @@ msgstr "An account with this email already exists."
 msgid "At least 8 characters"
 msgstr "At least 8 characters"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST ACCOUNT"
@@ -69,10 +68,13 @@ msgstr "Could not start sign-in. Please try again."
 msgid "Create a strong password"
 msgstr "Create a strong password"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Create account"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "Create your <0>account</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Creating account..."
 msgid "Don't have an account?"
 msgstr "Don't have an account?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Email address"
@@ -121,11 +122,14 @@ msgstr "Invalid email or password."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Keep every vehicle, event, and next decision in one clear place."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Keep your vehicles, service history, and maintenance plans in one place."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "or continue with email"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Password"
@@ -154,7 +158,6 @@ msgstr "Remember me"
 msgid "Show password"
 msgstr "Show password"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Sign in"
@@ -187,7 +190,6 @@ msgstr "Username must have at least 3 characters."
 msgid "Welcome <0>back</0>"
 msgstr "Welcome <0>back</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "you@example.com"

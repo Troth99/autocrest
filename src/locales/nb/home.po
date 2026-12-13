@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-13 11:54+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: nb\n"
+
+#: src/features/marketing/components/ModulesSection.tsx:36
+msgid "A clear, chronological record of every service, repair and update."
+msgstr "En oversiktlig, kronologisk historikk over all service, alle reparasjoner og oppdateringer."
+
+#: src/features/marketing/components/ModulesSection.tsx:27
+msgid "A clearer picture of every vehicle."
+msgstr "En tydeligere oversikt over hvert kjøretøy."
+
+#: src/shared/components/Footer/SiteFooter.tsx:53
+msgid "About AutoCrest"
+msgstr "Om AutoCrest"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:11
+msgid "Add services, repairs and costs as they happen."
+msgstr "Legg til service, reparasjoner og kostnader etter hvert."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:6
+msgid "Add your vehicle"
+msgstr "Legg til kjøretøyet ditt"
+
+#: src/features/marketing/components/ModulesSection.tsx:9
+msgid "Annual inspection"
+msgstr "Årlig kontroll"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:8
+msgid "ATV"
+msgstr "ATV"
+
+#: src/features/marketing/components/ModulesSection.tsx:8
+msgid "Brake service"
+msgstr "Bremseservice"
+
+#: src/features/marketing/components/OwnershipSection.tsx:36
+msgid "Built around your ownership."
+msgstr "Laget for deg og kjøretøyene dine."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:11
+msgid "Camper"
+msgstr "Bobil"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:6
+msgid "Car"
+msgstr "Bil"
+
+#: src/features/marketing/components/OwnershipSection.tsx:9
+msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
+msgstr "Biler, motorsykler, ATV-er, varebiler, lastebiler, bobiler, tilhengere og mer – i én garasje."
+
+#: src/shared/components/Footer/SiteFooter.tsx:63
+msgid "Cookie Information"
+msgstr "Informasjon om informasjonskapsler"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:7
+msgid "Create a home for each vehicle with the key details."
+msgstr "Opprett en plass for hvert kjøretøy med de viktigste opplysningene."
+
+#: src/features/marketing/components/OwnershipSection.tsx:18
+msgid "Downloadable reports"
+msgstr "Nedlastbare rapporter"
+
+#: src/features/marketing/components/ModulesSection.tsx:91
+msgid "Due in 4,800 km"
+msgstr "Om 4 800 km"
+
+#: src/features/marketing/components/HeroSection.tsx:37
+msgid "Every journey.<0/><1>One garage.</1>"
+msgstr "Hver reise.<0/><1>Én garasje.</1>"
+
+#: src/features/marketing/components/OwnershipSection.tsx:19
+msgid "Export service history, costs, and key details in a clear PDF."
+msgstr "Eksporter servicehistorikk, kostnader og viktige opplysninger til en oversiktlig PDF."
+
+#: src/shared/components/Footer/SiteFooter.tsx:44
+msgid "Features"
+msgstr "Funksjoner"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:24
+msgid "From scattered records to a story."
+msgstr "Fra spredte notater til en samlet historie."
+
+#: src/shared/components/Footer/SiteFooter.tsx:54
+msgid "Help Center"
+msgstr "Hjelpesenter"
+
+#: src/shared/components/Footer/SiteFooter.tsx:45
+msgid "How it works"
+msgstr "Slik fungerer det"
+
+#: src/features/marketing/components/OwnershipSection.tsx:14
+msgid "Keep photos of your vehicle, work, and important details in one place."
+msgstr "Samle bilder av kjøretøyet, utført arbeid og viktige detaljer på ett sted."
+
+#: src/features/marketing/components/ModulesSection.tsx:64
+msgid "Keep the key information for each vehicle in one place."
+msgstr "Samle de viktigste opplysningene om hvert kjøretøy på ett sted."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:15
+msgid "Keep track of upcoming service and stay in control."
+msgstr "Hold oversikt over kommende service og behold kontrollen."
+
+#: src/features/marketing/components/HeroSection.tsx:40
+msgid "Keep your vehicle details, service history and next steps together."
+msgstr "Samle kjøretøyopplysninger, servicehistorikk og neste steg på ett sted."
+
+#: src/features/marketing/components/StartGarageSection.tsx:27
+msgid "Keep your vehicles, their history and next steps together in one simple garage."
+msgstr "Samle kjøretøyene dine, historikken deres og neste steg i én enkel garasje."
+
+#: src/shared/components/Footer/SiteFooter.tsx:59
+msgid "Legal"
+msgstr "Juridisk informasjon"
+
+#: src/shared/components/Footer/SiteFooter.tsx:58
+msgid "Legal footer links"
+msgstr "Juridiske lenker i bunnteksten"
+
+#: src/features/marketing/components/ModulesSection.tsx:13
+msgid "Make"
+msgstr "Merke"
+
+#: src/features/marketing/components/ModulesSection.tsx:14
+msgid "Model"
+msgstr "Modell"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:7
+msgid "Motorcycle"
+msgstr "Motorsykkel"
+
+#: src/features/marketing/components/OwnershipSection.tsx:8
+msgid "Multiple vehicle types"
+msgstr "Flere kjøretøytyper"
+
+#: src/features/marketing/components/ModulesSection.tsx:82
+msgid "Next service"
+msgstr "Neste service"
+
+#: src/features/marketing/components/ModulesSection.tsx:92
+msgid "Next service: Oil & filter change"
+msgstr "Neste service: olje- og filterbytte"
+
+#: src/features/marketing/components/ModulesSection.tsx:7
+msgid "Oil & filter change"
+msgstr "Olje- og filterbytte"
+
+#: src/shared/components/Footer/SiteFooter.tsx:37
+msgid "One place for your vehicles, their history and whatever comes next."
+msgstr "Ett sted for kjøretøyene dine, historikken deres og alt som kommer videre."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
+msgid "Other"
+msgstr "Annet"
+
+#: src/shared/components/Footer/SiteFooter.tsx:62
+msgid "Privacy Policy"
+msgstr "Personvernerklæring"
+
+#: src/features/marketing/components/OwnershipSection.tsx:13
+msgid "Private photos"
+msgstr "Private bilder"
+
+#: src/shared/components/Footer/SiteFooter.tsx:42
+msgid "Product"
+msgstr "Produkt"
+
+#: src/shared/components/Footer/SiteFooter.tsx:41
+msgid "Product footer links"
+msgstr "Produktlenker i bunnteksten"
+
+#: src/features/marketing/components/StartGarageSection.tsx:24
+msgid "Ready for the<0/>road ahead?"
+msgstr "Klar for<0/>veien videre?"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:10
+msgid "Record the work"
+msgstr "Registrer arbeidet"
+
+#: src/shared/components/Footer/SiteFooter.tsx:51
+msgid "Resources"
+msgstr "Ressurser"
+
+#: src/shared/components/Footer/SiteFooter.tsx:50
+msgid "Resources footer links"
+msgstr "Ressurslenker i bunnteksten"
+
+#: src/shared/components/Footer/SiteFooter.tsx:46
+msgid "Roadmap"
+msgstr "Utviklingsplan"
+
+#: src/features/marketing/components/HeroSection.tsx:47
+msgid "See how it works"
+msgstr "Se hvordan det fungerer"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:14
+msgid "See what comes next"
+msgstr "Se hva som kommer videre"
+
+#: src/features/marketing/components/ModulesSection.tsx:84
+msgid "See what's due next and plan ahead with confidence."
+msgstr "Se hva som står for tur, og planlegg med trygghet."
+
+#: src/features/marketing/components/ModulesSection.tsx:34
+msgid "Service history timeline"
+msgstr "Tidslinje for servicehistorikk"
+
+#: src/features/marketing/components/HeroSection.tsx:44
+#: src/features/marketing/components/StartGarageSection.tsx:33
+msgid "Start your garage"
+msgstr "Opprett garasjen din"
+
+#: src/shared/components/Footer/SiteFooter.tsx:61
+msgid "Terms of Service"
+msgstr "Bruksvilkår"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:12
+msgid "Trailer"
+msgstr "Tilhenger"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:10
+msgid "Truck"
+msgstr "Lastebil"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:9
+msgid "Van"
+msgstr "Varebil"
+
+#: src/features/marketing/components/ModulesSection.tsx:62
+msgid "Vehicle details"
+msgstr "Kjøretøyopplysninger"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:19
+msgid "Vehicle types"
+msgstr "Kjøretøytyper"
+
+#: src/features/marketing/components/ModulesSection.tsx:15
+msgid "Year"
+msgstr "År"
+
+#: src/features/marketing/components/HeroSection.tsx:31
+msgid "YOUR PERSONAL VEHICLE SPACE"
+msgstr "DITT PERSONLIGE STED FOR KJØRETØY"
+
+#: src/shared/components/Footer/SiteFooter.tsx:69
+msgid "Your vehicles. Your records. One garage."
+msgstr "Dine kjøretøy. Dine opplysninger. Én garasje."

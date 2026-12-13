@@ -1,10 +1,13 @@
 "use client";
 
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 export default function SiteFooter() {
   const pathname = usePathname();
+  const { t } = useLingui();
 
   if (
     pathname === "/reset-password" ||
@@ -31,39 +34,39 @@ export default function SiteFooter() {
               <span className="text-xl font-bold tracking-tight text-text-primary">AutoCrest</span>
             </Link>
             <p className="mt-3 max-w-sm text-sm leading-6 text-muted">
-              One place for your vehicles, their history and whatever comes next.
+              <Trans>One place for your vehicles, their history and whatever comes next.</Trans>
             </p>
           </div>
 
-          <nav aria-label="Product footer links">
-            <h2 className="text-sm font-semibold text-text-primary">Product</h2>
+          <nav aria-label={t`Product footer links`}>
+            <h2 className="text-sm font-semibold text-text-primary"><Trans>Product</Trans></h2>
             <ul className="mt-3 space-y-1">
-              <li><Link href="/#modules" className="footer-link">Features</Link></li>
-              <li><Link href="/#how-it-works" className="footer-link">How it works</Link></li>
-              <li><span className="inline-block py-1 text-sm text-muted">Roadmap</span></li>
+              <li><Link href="/#modules" className="footer-link"><Trans>Features</Trans></Link></li>
+              <li><Link href="/#how-it-works" className="footer-link"><Trans>How it works</Trans></Link></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>Roadmap</Trans></span></li>
             </ul>
           </nav>
 
-          <nav aria-label="Resources footer links">
-            <h2 className="text-sm font-semibold text-text-primary">Resources</h2>
+          <nav aria-label={t`Resources footer links`}>
+            <h2 className="text-sm font-semibold text-text-primary"><Trans>Resources</Trans></h2>
             <ul className="mt-3 space-y-1">
-              <li><span className="inline-block py-1 text-sm text-muted">About AutoCrest</span></li>
-              <li><span className="inline-block py-1 text-sm text-muted">Help Center</span></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>About AutoCrest</Trans></span></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>Help Center</Trans></span></li>
             </ul>
           </nav>
 
-          <nav aria-label="Legal footer links">
-            <h2 className="text-sm font-semibold text-text-primary">Legal</h2>
+          <nav aria-label={t`Legal footer links`}>
+            <h2 className="text-sm font-semibold text-text-primary"><Trans>Legal</Trans></h2>
             <ul className="mt-3 space-y-1">
-              <li><span className="inline-block py-1 text-sm text-muted">Terms of Service</span></li>
-              <li><span className="inline-block py-1 text-sm text-muted">Privacy Policy</span></li>
-              <li><span className="inline-block py-1 text-sm text-muted">Cookie Information</span></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>Terms of Service</Trans></span></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>Privacy Policy</Trans></span></li>
+              <li><span className="inline-block py-1 text-sm text-muted"><Trans>Cookie Information</Trans></span></li>
             </ul>
           </nav>
         </div>
         <div className="site-footer-bottom">
           <span>&copy; 2026 AutoCrest.</span>
-          <span>Your vehicles. Your records. One garage.</span>
+          <span><Trans>Your vehicles. Your records. One garage.</Trans></span>
         </div>
       </div>
     </footer>

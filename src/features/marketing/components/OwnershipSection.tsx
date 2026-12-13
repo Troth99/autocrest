@@ -1,27 +1,28 @@
+import { msg } from "@lingui/core/macro";
+import { Trans } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import { CarFront, FileText, Images } from "lucide-react";
 
 const benefits = [
   {
-    title: "Multiple vehicle types",
-    description:
-      "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage.",
+    title: msg`Multiple vehicle types`,
+    description: msg`Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage.`,
     icon: CarFront,
   },
   {
-    title: "Private photos",
-    description:
-      "Keep photos of your vehicle, work, and important details in one place.",
+    title: msg`Private photos`,
+    description: msg`Keep photos of your vehicle, work, and important details in one place.`,
     icon: Images,
   },
   {
-    title: "Downloadable reports",
-    description:
-      "Export service history, costs, and key details in a clear PDF.",
+    title: msg`Downloadable reports`,
+    description: msg`Export service history, costs, and key details in a clear PDF.`,
     icon: FileText,
   },
 ];
 
-export default function OwnershipSection() {
+export default async function OwnershipSection() {
+  const i18n = await initLingui();
   return (
     <section
       id="timeline"
@@ -32,18 +33,18 @@ export default function OwnershipSection() {
         id="ownership-title"
         className="marketing-section-title"
       >
-        Built around your ownership.
+        <Trans>Built around your ownership.</Trans>
       </h2>
       <div className="mt-4 grid gap-4 md:grid-cols-3">
         {benefits.map(({ title, description, icon: Icon }) => (
-          <article key={title} className="section-card h-full">
+          <article key={i18n._(title)} className="section-card h-full">
             <Icon
               className="size-7 text-accent-text"
               strokeWidth={1.5}
               aria-hidden="true"
             />
-            <h3 className="mt-3 text-lg font-semibold text-text-primary">{title}</h3>
-            <p className="marketing-copy mt-1">{description}</p>
+            <h3 className="mt-3 text-lg font-semibold text-text-primary">{i18n._(title)}</h3>
+            <p className="marketing-copy mt-1">{i18n._(description)}</p>
           </article>
         ))}
       </div>

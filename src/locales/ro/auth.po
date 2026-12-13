@@ -24,7 +24,6 @@ msgstr "Există deja un cont cu această adresă de e-mail."
 msgid "At least 8 characters"
 msgstr "Cel puțin 8 caractere"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "CONT AUTOCREST"
@@ -69,10 +68,13 @@ msgstr "Autentificarea nu a putut fi inițiată. Încearcă din nou."
 msgid "Create a strong password"
 msgstr "Creează o parolă puternică"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Creează un cont"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "Creează-ți <0>contul</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Se creează contul..."
 msgid "Don't have an account?"
 msgstr "Nu ai un cont?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Adresă de e-mail"
@@ -121,11 +122,14 @@ msgstr "E-mail sau parolă incorectă."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Păstrează fiecare vehicul, eveniment și decizie viitoare într-un singur loc bine organizat."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Păstrează vehiculele, istoricul de service și planurile de întreținere într-un singur loc."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "sau continuă cu e-mail"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Parolă"
@@ -154,7 +158,6 @@ msgstr "Ține-mă minte"
 msgid "Show password"
 msgstr "Arată parola"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Autentificare"
@@ -187,7 +190,6 @@ msgstr "Numele de utilizator trebuie să aibă cel puțin 3 caractere."
 msgid "Welcome <0>back</0>"
 msgstr "Bine ai <0>revenit</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "nume@example.com"

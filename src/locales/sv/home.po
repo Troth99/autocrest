@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-13 11:54+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: sv\n"
+
+#: src/features/marketing/components/ModulesSection.tsx:36
+msgid "A clear, chronological record of every service, repair and update."
+msgstr "En tydlig, kronologisk översikt över all service, alla reparationer och uppdateringar."
+
+#: src/features/marketing/components/ModulesSection.tsx:27
+msgid "A clearer picture of every vehicle."
+msgstr "En tydligare bild av varje fordon."
+
+#: src/shared/components/Footer/SiteFooter.tsx:53
+msgid "About AutoCrest"
+msgstr "Om AutoCrest"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:11
+msgid "Add services, repairs and costs as they happen."
+msgstr "Lägg till service, reparationer och kostnader när de uppstår."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:6
+msgid "Add your vehicle"
+msgstr "Lägg till ditt fordon"
+
+#: src/features/marketing/components/ModulesSection.tsx:9
+msgid "Annual inspection"
+msgstr "Årlig besiktning"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:8
+msgid "ATV"
+msgstr "Fyrhjuling"
+
+#: src/features/marketing/components/ModulesSection.tsx:8
+msgid "Brake service"
+msgstr "Bromsservice"
+
+#: src/features/marketing/components/OwnershipSection.tsx:36
+msgid "Built around your ownership."
+msgstr "Skapat för dig och dina fordon."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:11
+msgid "Camper"
+msgstr "Husbil"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:6
+msgid "Car"
+msgstr "Bil"
+
+#: src/features/marketing/components/OwnershipSection.tsx:9
+msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
+msgstr "Bilar, motorcyklar, fyrhjulingar, skåpbilar, lastbilar, husbilar, släp och mer – i ett garage."
+
+#: src/shared/components/Footer/SiteFooter.tsx:63
+msgid "Cookie Information"
+msgstr "Information om cookies"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:7
+msgid "Create a home for each vehicle with the key details."
+msgstr "Skapa en plats för varje fordon med de viktigaste uppgifterna."
+
+#: src/features/marketing/components/OwnershipSection.tsx:18
+msgid "Downloadable reports"
+msgstr "Nedladdningsbara rapporter"
+
+#: src/features/marketing/components/ModulesSection.tsx:91
+msgid "Due in 4,800 km"
+msgstr "Om 4 800 km"
+
+#: src/features/marketing/components/HeroSection.tsx:37
+msgid "Every journey.<0/><1>One garage.</1>"
+msgstr "Varje resa.<0/><1>Ett garage.</1>"
+
+#: src/features/marketing/components/OwnershipSection.tsx:19
+msgid "Export service history, costs, and key details in a clear PDF."
+msgstr "Exportera servicehistorik, kostnader och viktiga uppgifter till en tydlig PDF."
+
+#: src/shared/components/Footer/SiteFooter.tsx:44
+msgid "Features"
+msgstr "Funktioner"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:24
+msgid "From scattered records to a story."
+msgstr "Från spridda anteckningar till en helhet."
+
+#: src/shared/components/Footer/SiteFooter.tsx:54
+msgid "Help Center"
+msgstr "Hjälpcenter"
+
+#: src/shared/components/Footer/SiteFooter.tsx:45
+msgid "How it works"
+msgstr "Så fungerar det"
+
+#: src/features/marketing/components/OwnershipSection.tsx:14
+msgid "Keep photos of your vehicle, work, and important details in one place."
+msgstr "Samla foton på ditt fordon, utförda arbeten och viktiga detaljer på ett ställe."
+
+#: src/features/marketing/components/ModulesSection.tsx:64
+msgid "Keep the key information for each vehicle in one place."
+msgstr "Samla den viktigaste informationen om varje fordon på ett ställe."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:15
+msgid "Keep track of upcoming service and stay in control."
+msgstr "Håll koll på kommande service och behåll kontrollen."
+
+#: src/features/marketing/components/HeroSection.tsx:40
+msgid "Keep your vehicle details, service history and next steps together."
+msgstr "Samla fordonsuppgifter, servicehistorik och nästa steg på ett ställe."
+
+#: src/features/marketing/components/StartGarageSection.tsx:27
+msgid "Keep your vehicles, their history and next steps together in one simple garage."
+msgstr "Samla dina fordon, deras historik och nästa steg i ett enkelt garage."
+
+#: src/shared/components/Footer/SiteFooter.tsx:59
+msgid "Legal"
+msgstr "Juridisk information"
+
+#: src/shared/components/Footer/SiteFooter.tsx:58
+msgid "Legal footer links"
+msgstr "Juridiska länkar i sidfoten"
+
+#: src/features/marketing/components/ModulesSection.tsx:13
+msgid "Make"
+msgstr "Märke"
+
+#: src/features/marketing/components/ModulesSection.tsx:14
+msgid "Model"
+msgstr "Modell"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:7
+msgid "Motorcycle"
+msgstr "Motorcykel"
+
+#: src/features/marketing/components/OwnershipSection.tsx:8
+msgid "Multiple vehicle types"
+msgstr "Flera fordonstyper"
+
+#: src/features/marketing/components/ModulesSection.tsx:82
+msgid "Next service"
+msgstr "Nästa service"
+
+#: src/features/marketing/components/ModulesSection.tsx:92
+msgid "Next service: Oil & filter change"
+msgstr "Nästa service: olje- och filterbyte"
+
+#: src/features/marketing/components/ModulesSection.tsx:7
+msgid "Oil & filter change"
+msgstr "Olje- och filterbyte"
+
+#: src/shared/components/Footer/SiteFooter.tsx:37
+msgid "One place for your vehicles, their history and whatever comes next."
+msgstr "En plats för dina fordon, deras historik och allt som kommer härnäst."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
+msgid "Other"
+msgstr "Övrigt"
+
+#: src/shared/components/Footer/SiteFooter.tsx:62
+msgid "Privacy Policy"
+msgstr "Integritetspolicy"
+
+#: src/features/marketing/components/OwnershipSection.tsx:13
+msgid "Private photos"
+msgstr "Privata foton"
+
+#: src/shared/components/Footer/SiteFooter.tsx:42
+msgid "Product"
+msgstr "Produkt"
+
+#: src/shared/components/Footer/SiteFooter.tsx:41
+msgid "Product footer links"
+msgstr "Produktlänkar i sidfoten"
+
+#: src/features/marketing/components/StartGarageSection.tsx:24
+msgid "Ready for the<0/>road ahead?"
+msgstr "Redo för<0/>vägen framåt?"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:10
+msgid "Record the work"
+msgstr "Dokumentera arbetet"
+
+#: src/shared/components/Footer/SiteFooter.tsx:51
+msgid "Resources"
+msgstr "Resurser"
+
+#: src/shared/components/Footer/SiteFooter.tsx:50
+msgid "Resources footer links"
+msgstr "Resurslänkar i sidfoten"
+
+#: src/shared/components/Footer/SiteFooter.tsx:46
+msgid "Roadmap"
+msgstr "Utvecklingsplan"
+
+#: src/features/marketing/components/HeroSection.tsx:47
+msgid "See how it works"
+msgstr "Se hur det fungerar"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:14
+msgid "See what comes next"
+msgstr "Se vad som kommer härnäst"
+
+#: src/features/marketing/components/ModulesSection.tsx:84
+msgid "See what's due next and plan ahead with confidence."
+msgstr "Se vad som står på tur och planera med trygghet."
+
+#: src/features/marketing/components/ModulesSection.tsx:34
+msgid "Service history timeline"
+msgstr "Tidslinje för servicehistorik"
+
+#: src/features/marketing/components/HeroSection.tsx:44
+#: src/features/marketing/components/StartGarageSection.tsx:33
+msgid "Start your garage"
+msgstr "Skapa ditt garage"
+
+#: src/shared/components/Footer/SiteFooter.tsx:61
+msgid "Terms of Service"
+msgstr "Användarvillkor"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:12
+msgid "Trailer"
+msgstr "Släp"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:10
+msgid "Truck"
+msgstr "Lastbil"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:9
+msgid "Van"
+msgstr "Skåpbil"
+
+#: src/features/marketing/components/ModulesSection.tsx:62
+msgid "Vehicle details"
+msgstr "Fordonsuppgifter"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:19
+msgid "Vehicle types"
+msgstr "Fordonstyper"
+
+#: src/features/marketing/components/ModulesSection.tsx:15
+msgid "Year"
+msgstr "År"
+
+#: src/features/marketing/components/HeroSection.tsx:31
+msgid "YOUR PERSONAL VEHICLE SPACE"
+msgstr "DIN PERSONLIGA PLATS FÖR FORDON"
+
+#: src/shared/components/Footer/SiteFooter.tsx:69
+msgid "Your vehicles. Your records. One garage."
+msgstr "Dina fordon. Dina uppgifter. Ett garage."

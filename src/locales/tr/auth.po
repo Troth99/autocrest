@@ -24,7 +24,6 @@ msgstr "Bu e-posta adresiyle bir hesap zaten mevcut."
 msgid "At least 8 characters"
 msgstr "En az 8 karakter"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST HESABI"
@@ -69,10 +68,13 @@ msgstr "Giriş işlemi başlatılamadı. Lütfen tekrar deneyin."
 msgid "Create a strong password"
 msgstr "Güçlü bir parola oluşturun"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Hesap oluştur"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "<0>Hesabınızı</0> oluşturun"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Hesap oluşturuluyor..."
 msgid "Don't have an account?"
 msgstr "Hesabınız yok mu?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "E-posta adresi"
@@ -121,11 +122,14 @@ msgstr "Geçersiz e-posta veya parola."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Tüm araçlarınızı, etkinliklerinizi ve sıradaki kararlarınızı tek bir düzenli yerde tutun."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Araçlarınızı, servis geçmişini ve bakım planlarını tek yerde tutun."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "veya e-posta ile devam edin"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Parola"
@@ -154,7 +158,6 @@ msgstr "Beni hatırla"
 msgid "Show password"
 msgstr "Parolayı göster"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Giriş yap"
@@ -187,7 +190,6 @@ msgstr "Kullanıcı adı en az 3 karakter olmalıdır."
 msgid "Welcome <0>back</0>"
 msgstr "Tekrar <0>hoş geldiniz</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "ad@example.com"

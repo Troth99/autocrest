@@ -24,7 +24,6 @@ msgstr "Det finns redan ett konto med den här e-postadressen."
 msgid "At least 8 characters"
 msgstr "Minst 8 tecken"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
@@ -69,10 +68,13 @@ msgstr "Det gick inte att starta inloggningen. Försök igen."
 msgid "Create a strong password"
 msgstr "Skapa ett starkt lösenord"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Skapa konto"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "Skapa ditt <0>konto</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Skapar konto..."
 msgid "Don't have an account?"
 msgstr "Har du inget konto?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "E-postadress"
@@ -121,11 +122,14 @@ msgstr "Felaktig e-postadress eller lösenord."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Samla alla fordon, händelser och kommande beslut på ett tydligt och organiserat ställe."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Samla dina fordon, servicehistorik och underhållsplaner på ett ställe."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "eller fortsätt med e-post"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Lösenord"
@@ -154,7 +158,6 @@ msgstr "Kom ihåg mig"
 msgid "Show password"
 msgstr "Visa lösenord"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Logga in"
@@ -187,7 +190,6 @@ msgstr "Användarnamnet måste innehålla minst 3 tecken."
 msgid "Welcome <0>back</0>"
 msgstr "Välkommen <0>tillbaka</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "namn@example.com"

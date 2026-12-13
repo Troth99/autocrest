@@ -1,7 +1,10 @@
+import { Trans } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import Link from "next/link";
 import VehicleTypes from "@/shared/components/VehicleTypes/VehicleTypes";
 
-export default function HeroSection() {
+export default async function HeroSection() {
+  await initLingui();
   return (
     <section className="marketing-hero" aria-labelledby="hero-title">
       {(["left", "right"] as const).map((side) => (
@@ -25,25 +28,23 @@ export default function HeroSection() {
       <div className="relative mx-auto w-full max-w-[112rem]">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-semibold tracking-[0.18em] text-accent-text">
-            YOUR PERSONAL VEHICLE SPACE
+            <Trans>YOUR PERSONAL VEHICLE SPACE</Trans>
           </p>
           <h1
             id="hero-title"
             className="marketing-hero-title mt-3"
           >
-            Every journey.
-            <br />
-            <span className="text-accent-text">One garage.</span>
+            <Trans>Every journey.<br /><span className="text-accent-text">One garage.</span></Trans>
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base leading-6 text-text-secondary">
-            Keep your vehicle details, service history and next steps together.
+            <Trans>Keep your vehicle details, service history and next steps together.</Trans>
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <Link href="/garrage" className="button-primary button-base px-6 py-3 text-sm shadow-none">
-              Start your garage
+              <Trans>Start your garage</Trans>
             </Link>
             <a href="#how-it-works" className="button-secondary button-base px-6 py-3 text-sm">
-              See how it works
+              <Trans>See how it works</Trans>
             </a>
           </div>
         </div>

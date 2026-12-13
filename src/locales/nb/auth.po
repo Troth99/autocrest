@@ -24,7 +24,6 @@ msgstr "Det finnes allerede en konto med denne e-postadressen."
 msgid "At least 8 characters"
 msgstr "Minst 8 tegn"
 
-#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
@@ -69,10 +68,13 @@ msgstr "Kunne ikke starte innloggingen. Prøv igjen."
 msgid "Create a strong password"
 msgstr "Lag et sterkt passord"
 
-#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Opprett konto"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "Opprett <0>kontoen din</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
 msgid "Create your <0>workspace</0>"
@@ -86,7 +88,6 @@ msgstr "Oppretter konto..."
 msgid "Don't have an account?"
 msgstr "Har du ikke en konto?"
 
-#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "E-postadresse"
@@ -121,11 +122,14 @@ msgstr "Feil e-postadresse eller passord."
 msgid "Keep every vehicle, event, and next decision in one clear place."
 msgstr "Samle alle kjøretøy, hendelser og kommende beslutninger på ett oversiktlig sted."
 
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Samle kjøretøyene dine, servicehistorikk og vedlikeholdsplaner på ett sted."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "eller fortsett med e-post"
 
-#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Passord"
@@ -154,7 +158,6 @@ msgstr "Husk meg"
 msgid "Show password"
 msgstr "Vis passord"
 
-#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Logg inn"
@@ -187,7 +190,6 @@ msgstr "Brukernavnet må inneholde minst 3 tegn."
 msgid "Welcome <0>back</0>"
 msgstr "Velkommen <0>tilbake</0>"
 
-#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "navn@example.com"
