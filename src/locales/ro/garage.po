@@ -654,7 +654,7 @@ msgstr "Scanează certificatul de înmatriculare"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:199
 msgid "Scanning fills the form. Your vehicle is saved when you select Add vehicle."
-msgstr "Scanarea completează formularul. Vehiculul este salvat când selectezi „Adaugă vehiculul”."
+msgstr "Scanează și completează formularul. Vehiculul este salvat când selectezi „Adaugă vehiculul”."
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:80
 msgid "Scanning took too long. Please try again."

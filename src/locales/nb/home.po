@@ -15,6 +15,15 @@ msgstr "En oversiktlig, kronologisk historikk over all service, alle reparasjone
 msgid "A clearer picture of every vehicle."
 msgstr "En tydeligere oversikt over hvert kjøretøy."
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:73
+msgid "A personal garage"
+msgstr "Din personlige garasje"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:43
+msgid "A service date on a receipt. A mileage reading in a photo. Important details you meant to write down. Over time, keeping track of a vehicle can become harder than it needs to be."
+msgstr "En servicedato på en kvittering. En kilometerstand på et bilde. Viktige detaljer du hadde tenkt å skrive ned. Over tid kan det bli vanskeligere enn nødvendig å holde oversikt over et kjøretøy."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:12
 #: src/shared/components/Footer/SiteFooter.tsx:53
 msgid "About AutoCrest"
 msgstr "Om AutoCrest"
@@ -34,6 +43,14 @@ msgstr "Årlig kontroll"
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:8
 msgid "ATV"
 msgstr "ATV"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:48
+msgid "AutoCrest brings those details together, so you can look back at completed work and see the next recommended service without piecing everything together from memory."
+msgstr "AutoCrest samler disse opplysningene, slik at du kan se tilbake på utført arbeid og finne neste anbefalte service uten å måtte huske alt selv."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:27
+msgid "AutoCrest is a personal vehicle management platform. We help owners keep vehicle information, mileage, photos and service records organised in one digital garage."
+msgstr "AutoCrest er en plattform for å administrere dine egne kjøretøy. Vi hjelper eiere med å holde kjøretøyopplysninger, kilometerstand, bilder og servicehistorikk samlet i én digital garasje."
 
 #: src/features/marketing/components/ModulesSection.tsx:8
 msgid "Brake service"
@@ -151,6 +168,10 @@ msgstr "Neste service: olje- og filterbytte"
 msgid "Oil & filter change"
 msgstr "Olje- og filterbytte"
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:18
+msgid "One place for your vehicles, the work they need and the history you want to keep."
+msgstr "Ett sted for kjøretøyene dine, arbeidet de trenger og historikken du vil ta vare på."
+
 #: src/shared/components/Footer/SiteFooter.tsx:37
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Ett sted for kjøretøyene dine, historikken deres og alt som kommer videre."
@@ -195,7 +216,12 @@ msgstr "Ressurslenker i bunnteksten"
 msgid "Roadmap"
 msgstr "Utviklingsplan"
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:61
+msgid "Save the details that help later: what was done, when it happened, the mileage and the cost."
+msgstr "Lagre detaljene som er nyttige senere: hva som ble gjort, når, kilometerstanden og kostnaden."
+
 #: src/features/marketing/components/HeroSection.tsx:47
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:95
 msgid "See how it works"
 msgstr "Se hvordan det fungerer"
 
@@ -210,6 +236,14 @@ msgstr "Se hva som står for tur, og planlegg med trygghet."
 #: src/features/marketing/components/ModulesSection.tsx:34
 msgid "Service history timeline"
 msgstr "Tidslinje for servicehistorikk"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:66
+msgid "Simple everyday use"
+msgstr "Enkel i hverdagen"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:68
+msgid "Start with the essentials and add more over time. Your garage should fit into ownership, without becoming another chore."
+msgstr "Start med det viktigste, og legg til mer etter hvert. Garasjen skal gjøre kjøretøyholdet enklere, uten å bli enda en oppgave."
 
 #: src/features/marketing/components/HeroSection.tsx:44
 #: src/features/marketing/components/StartGarageSection.tsx:33
@@ -228,6 +262,10 @@ msgstr "Tilhenger"
 msgid "Truck"
 msgstr "Lastebil"
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:59
+msgid "Useful records"
+msgstr "Nyttige oppføringer"
+
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:9
 msgid "Van"
 msgstr "Varebil"
@@ -236,9 +274,41 @@ msgstr "Varebil"
 msgid "Vehicle details"
 msgstr "Kjøretøyopplysninger"
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:15
+msgid "Vehicle ownership, better organised."
+msgstr "Bedre oversikt over kjøretøyene dine."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:75
+msgid "Vehicle records belong to your account. Photos are stored privately, and optional two-factor authentication adds an extra sign-in check."
+msgstr "Kjøretøyoppføringene er knyttet til kontoen din. Bilder lagres privat, og valgfri tofaktorautentisering gir en ekstra kontroll ved innlogging."
+
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:19
 msgid "Vehicle types"
 msgstr "Kjøretøytyper"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:86
+msgid "We are building on vehicle details and service history, with plans for dedicated expense tracking, document storage and more reminders. The goal stays the same: make everyday ownership easier to manage."
+msgstr "Vi bygger videre på kjøretøyopplysninger og servicehistorikk, med planer om egen utgiftsoversikt, dokumentlagring og flere påminnelser. Målet er det samme: å gjøre det enklere å eie og følge opp kjøretøy i hverdagen."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:56
+msgid "What matters to us"
+msgstr "Det som er viktig for oss"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:84
+msgid "Where we are heading"
+msgstr "Veien videre"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:32
+msgid "Whether you are checking your last service or updating a vehicle after a workshop visit, the information should be easy to find and simple to maintain."
+msgstr "Enten du sjekker siste service eller oppdaterer kjøretøyet etter et verkstedbesøk, skal opplysningene være enkle å finne og holde oppdatert."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:24
+msgid "Who we are"
+msgstr "Hvem vi er"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:40
+msgid "Why we built it"
+msgstr "Hvorfor vi laget AutoCrest"
 
 #: src/features/marketing/components/ModulesSection.tsx:15
 msgid "Year"
@@ -248,6 +318,7 @@ msgstr "År"
 msgid "YOUR PERSONAL VEHICLE SPACE"
 msgstr "DITT PERSONLIGE STED FOR KJØRETØY"
 
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:93
 #: src/shared/components/Footer/SiteFooter.tsx:69
 msgid "Your vehicles. Your records. One garage."
 msgstr "Dine kjøretøy. Dine opplysninger. Én garasje."

@@ -7,9 +7,21 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: it\n"
 
+#: src/features/auth/components/PasswordResetSent.tsx:50
+msgid "{secondsLeft, plural, one {Try again in # second} other {Try again in # seconds}}"
+msgstr "{secondsLeft, plural, one {Riprova tra # secondo} other {Riprova tra # secondi}}"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:111
+msgid "ACCOUNT RECOVERY"
+msgstr "RECUPERO DELL'ACCOUNT"
+
 #: src/features/auth/services/auth.service.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "La registrazione degli account non è al momento disponibile."
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:9
+msgid "ACCOUNT SECURITY"
+msgstr "SICUREZZA DELL'ACCOUNT"
 
 #: src/features/auth/components/RegisterForm.tsx:104
 msgid "Already have an account?"
@@ -24,13 +36,39 @@ msgstr "Esiste già un account con questo indirizzo e-mail."
 msgid "At least 8 characters"
 msgstr "Almeno 8 caratteri"
 
+#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "ACCOUNT AUTOCREST"
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:83
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:152
+msgid "Back to profile"
+msgstr "Torna al profilo"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Back to sign in"
+msgstr "Torna all'accesso"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:11
+msgid "Change password"
+msgstr "Cambia password"
+
+#: src/features/auth/components/PasswordResetSent.tsx:35
+msgid "Check your email"
+msgstr "Controlla la tua email"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:131
+msgid "Confirm new password"
+msgstr "Conferma la nuova password"
+
 #: src/features/auth/components/RegisterForm.tsx:75
 msgid "Confirm Password"
 msgstr "Conferma password"
+
+#: src/features/auth/validators/change-password.validator.ts:11
+msgid "Confirm your new password."
+msgstr "Conferma la tua nuova password."
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -38,8 +76,8 @@ msgid "Connecting…"
 msgstr "Connessione…"
 
 #: src/features/auth/components/LoginForm.tsx:44
-msgid "Continue managing your vehicles, events, and next decisions."
-msgstr "Continua a gestire i tuoi veicoli, gli eventi e le prossime decisioni."
+#~ msgid "Continue managing your vehicles, events, and next decisions."
+#~ msgstr "Continua a gestire i tuoi veicoli, gli eventi e le prossime decisioni."
 
 #: src/features/auth/components/OAuthButtons.tsx:59
 msgid "Continue with Facebook"
@@ -48,6 +86,10 @@ msgstr "Continua con Facebook"
 #: src/features/auth/components/OAuthButtons.tsx:38
 msgid "Continue with Google"
 msgstr "Continua con Google"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
+msgid "Could not change your password. Please try again."
+msgstr "Impossibile cambiare la password. Riprova."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
@@ -59,15 +101,24 @@ msgstr "Impossibile creare l'account. Riprova."
 msgid "Could not sign in. Please try again."
 msgstr "Accesso non riuscito. Riprova."
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:40
+msgid "Could not sign out. Please try again."
+msgstr "Impossibile uscire dall'account. Riprova."
+
 #: src/features/auth/hooks/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Impossibile avviare l'accesso. Riprova."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:51
+msgid "Could not verify your session. Please try again."
+msgstr "Impossibile verificare la sessione. Riprova."
+
 #: src/features/auth/components/PasswordField.tsx:36
 msgid "Create a strong password"
 msgstr "Crea una password sicura"
 
+#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Crea account"
@@ -77,20 +128,46 @@ msgid "Create your <0>account</0>"
 msgstr "Crea il tuo <0>account</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
-msgid "Create your <0>workspace</0>"
-msgstr "Crea il tuo <0>spazio di lavoro</0>"
+#~ msgid "Create your <0>workspace</0>"
+#~ msgstr "Crea il tuo <0>spazio di lavoro</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Creating account..."
 msgstr "Creazione dell'account..."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:112
+msgid "Current password"
+msgstr "Password attuale"
+
+#: src/features/auth/validators/change-password.validator.ts:9
+msgid "Current password is required."
+msgstr "La password attuale è obbligatoria."
+
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Non hai un account?"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:145
+#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Indirizzo e-mail"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:123
+msgid "Enter a new password"
+msgstr "Inserisci una nuova password"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:164
+msgid "Enter a valid email address."
+msgstr "Inserisci un indirizzo email valido."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
+msgid "Enter your current password"
+msgstr "Inserisci la tua password attuale"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:118
+msgid "Enter your email and we will send you a password reset link."
+msgstr "Inserisci la tua email e ti invieremo un link per reimpostare la password."
 
 #: src/features/auth/components/LoginForm.tsx:90
 msgid "Enter your password"
@@ -100,13 +177,25 @@ msgstr "Inserisci la password"
 msgid "Forgot password?"
 msgstr "Hai dimenticato la password?"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:115
+msgid "Forgot your password?"
+msgstr "Hai dimenticato la password?"
+
 #: src/features/auth/components/PasswordField.tsx:48
 msgid "Hide password"
 msgstr "Nascondi password"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:191
+msgid "Home"
+msgstr "Home"
+
 #: src/features/auth/components/RegisterForm.tsx:90
 msgid "I agree to the Terms and Privacy Policy."
 msgstr "Accetto i Termini e l'Informativa sulla privacy."
+
+#: src/features/auth/components/PasswordResetSent.tsx:39
+msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
+msgstr "Se esiste un account associato a <0>{email}</0>, riceverai un link per reimpostare la password. Controlla la posta in arrivo e la cartella spam."
 
 #: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
@@ -119,17 +208,30 @@ msgid "Invalid email or password."
 msgstr "E-mail o password non valida."
 
 #: src/features/auth/components/RegisterForm.tsx:22
-msgid "Keep every vehicle, event, and next decision in one clear place."
-msgstr "Tieni ogni veicolo, evento e prossima decisione in un unico spazio ben organizzato."
+#~ msgid "Keep every vehicle, event, and next decision in one clear place."
+#~ msgstr "Tieni ogni veicolo, evento e prossima decisione in un unico spazio ben organizzato."
+
+#: src/features/auth/components/LoginForm.tsx:44
+msgid "Keep track of your vehicles, service history, and upcoming maintenance."
+msgstr ""
 
 #: src/features/auth/components/RegisterForm.tsx:22
 msgid "Keep your vehicles, service history, and maintenance plans in one place."
 msgstr "Riunisci i tuoi veicoli, lo storico degli interventi e i piani di manutenzione in un unico posto."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:122
+msgid "New password"
+msgstr "Nuova password"
+
+#: src/features/auth/validators/change-password.validator.ts:14
+msgid "New password must be different from your current password."
+msgstr "La nuova password deve essere diversa da quella attuale."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "oppure continua con e-mail"
 
+#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Password"
@@ -138,10 +240,12 @@ msgstr "Password"
 msgid "Password is required."
 msgstr "La password è obbligatoria."
 
+#: src/features/auth/validators/change-password.validator.ts:10
 #: src/features/auth/validators/register.validator.ts:11
 msgid "Password must have at least 8 characters."
 msgstr "La password deve contenere almeno 8 caratteri."
 
+#: src/features/auth/validators/change-password.validator.ts:18
 #: src/features/auth/validators/register.validator.ts:15
 msgid "Passwords do not match."
 msgstr "Le password non coincidono."
@@ -150,14 +254,39 @@ msgstr "Le password non coincidono."
 msgid "Please choose a stronger password."
 msgstr "Scegli una password più sicura."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:54
+msgid "Please complete two-factor authentication first."
+msgstr "Completa prima l'autenticazione a due fattori."
+
+#: src/features/auth/services/change-password.service.ts:24
+msgid "Please sign in again before changing your password."
+msgstr "Accedi di nuovo prima di cambiare la password."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:48
+msgid "Please sign in again."
+msgstr "Accedi di nuovo."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
+msgid "Re-enter your new password"
+msgstr "Inserisci di nuovo la nuova password"
+
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
 msgstr "Ricordami"
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Send reset link"
+msgstr "Invia link"
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Sending link..."
+msgstr "Invio del link..."
 
 #: src/features/auth/components/PasswordField.tsx:48
 msgid "Show password"
 msgstr "Mostra password"
 
+#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Accedi"
@@ -166,17 +295,49 @@ msgstr "Accedi"
 msgid "Signing in..."
 msgstr "Accesso in corso..."
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Signing out..."
+msgstr "Uscita dall'account..."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:103
+msgid "Something went wrong. Please try again."
+msgstr "Si è verificato un errore. Riprova."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:124
+msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
+msgstr "Questo link di reimpostazione non è valido o è scaduto. Richiedi un nuovo link e aprilo nel browser da cui lo hai richiesto."
+
 #: src/features/auth/services/auth.service.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Questo nome utente è già in uso. Scegline un altro."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:102
+msgid "Too many requests. Please wait a moment before trying again."
+msgstr "Troppe richieste. Attendi un momento prima di riprovare."
 
 #: src/features/auth/services/auth.service.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "Troppi tentativi di registrazione. Riprova più tardi."
 
+#: src/features/auth/components/PasswordResetSent.tsx:51
+msgid "Try again"
+msgstr "Riprova"
+
 #: src/features/auth/services/auth.service.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Impossibile verificare la disponibilità del nome utente. Riprova."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Update password"
+msgstr "Cambia password"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:14
+msgid "Update your password to keep your AutoCrest account secure."
+msgstr "Aggiorna la password per proteggere il tuo account AutoCrest."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Updating password..."
+msgstr "Modifica della password..."
 
 #: src/features/auth/components/RegisterForm.tsx:34
 msgid "Username"
@@ -190,6 +351,7 @@ msgstr "Il nome utente deve contenere almeno 3 caratteri."
 msgid "Welcome <0>back</0>"
 msgstr "<0>Bentornato</0>"
 
+#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "nome@example.com"
@@ -197,6 +359,10 @@ msgstr "nome@example.com"
 #: src/features/auth/services/auth.service.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "L'account è stato creato, ma l'accesso non è riuscito. Prova ad accedere."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:76
+msgid "Your password has been changed successfully."
+msgstr "La password è stata cambiata correttamente."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."

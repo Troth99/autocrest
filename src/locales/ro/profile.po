@@ -246,7 +246,7 @@ msgstr "Date de profil invalide."
 
 #: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:114
 msgid "JPG, PNG or WebP. Max 2 MB."
-msgstr "JPG, PNG sau WebP. Maximum 2 MB."
+msgstr "JPG, PNG sau WebP. Maxim 2 MB."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
 msgid "Keep 2FA enabled"

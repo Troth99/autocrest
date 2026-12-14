@@ -7,9 +7,21 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: bg\n"
 
+#: src/features/auth/components/PasswordResetSent.tsx:50
+msgid "{secondsLeft, plural, one {Try again in # second} other {Try again in # seconds}}"
+msgstr "{secondsLeft, plural, one {Опитайте отново след # секунда} other {Опитайте отново след # секунди}}"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:111
+msgid "ACCOUNT RECOVERY"
+msgstr "ВЪЗСТАНОВЯВАНЕ НА АКАУНТА"
+
 #: src/features/auth/services/auth.service.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "Регистрацията в момента не е достъпна."
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:9
+msgid "ACCOUNT SECURITY"
+msgstr "СИГУРНОСТ НА АКАУНТА"
 
 #: src/features/auth/components/RegisterForm.tsx:104
 msgid "Already have an account?"
@@ -24,13 +36,39 @@ msgstr "Вече съществува профил с този имейл адр
 msgid "At least 8 characters"
 msgstr "Поне 8 знака"
 
+#: src/features/auth/components/LoginForm.tsx:38
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "ПРОФИЛ В AUTOCREST"
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:83
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:152
+msgid "Back to profile"
+msgstr "Обратно към профила"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Back to sign in"
+msgstr "Обратно към входа"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:11
+msgid "Change password"
+msgstr "Промяна на паролата"
+
+#: src/features/auth/components/PasswordResetSent.tsx:35
+msgid "Check your email"
+msgstr "Проверете имейла си"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:131
+msgid "Confirm new password"
+msgstr "Потвърдете новата парола"
+
 #: src/features/auth/components/RegisterForm.tsx:75
 msgid "Confirm Password"
 msgstr "Потвърдете паролата"
+
+#: src/features/auth/validators/change-password.validator.ts:11
+msgid "Confirm your new password."
+msgstr "Потвърдете новата си парола."
 
 #: src/features/auth/components/OAuthButtons.tsx:33
 #: src/features/auth/components/OAuthButtons.tsx:54
@@ -38,8 +76,8 @@ msgid "Connecting…"
 msgstr "Свързване…"
 
 #: src/features/auth/components/LoginForm.tsx:44
-msgid "Continue managing your vehicles, events, and next decisions."
-msgstr "Продължете да управлявате превозните си средства, събитията и предстоящите решения."
+#~ msgid "Continue managing your vehicles, events, and next decisions."
+#~ msgstr "Продължете да управлявате превозните си средства, събитията и предстоящите решения."
 
 #: src/features/auth/components/OAuthButtons.tsx:59
 msgid "Continue with Facebook"
@@ -48,6 +86,10 @@ msgstr "Продължи с Facebook"
 #: src/features/auth/components/OAuthButtons.tsx:38
 msgid "Continue with Google"
 msgstr "Продължи с Google"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
+msgid "Could not change your password. Please try again."
+msgstr "Паролата ви не може да бъде променена. Моля, опитайте отново."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
@@ -59,15 +101,24 @@ msgstr "Профилът не можа да бъде създаден. Опит�
 msgid "Could not sign in. Please try again."
 msgstr "Влизането не бе успешно. Опитайте отново."
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:40
+msgid "Could not sign out. Please try again."
+msgstr "Излизането от акаунта е неуспешно. Моля, опитайте отново."
+
 #: src/features/auth/hooks/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Влизането не можа да започне. Опитайте отново."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:51
+msgid "Could not verify your session. Please try again."
+msgstr "Сесията ви не може да бъде проверена. Моля, опитайте отново."
+
 #: src/features/auth/components/PasswordField.tsx:36
 msgid "Create a strong password"
 msgstr "Създайте силна парола"
 
+#: src/features/auth/components/LoginForm.tsx:131
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Create account"
 msgstr "Създай профил"
@@ -77,20 +128,46 @@ msgid "Create your <0>account</0>"
 msgstr "Създайте своя <0>профил</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:19
-msgid "Create your <0>workspace</0>"
-msgstr "Създайте своя <0>профил</0>"
+#~ msgid "Create your <0>workspace</0>"
+#~ msgstr "Създайте своя <0>профил</0>"
 
 #: src/features/auth/components/RegisterForm.tsx:99
 msgid "Creating account..."
 msgstr "Създаване на профил..."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:112
+msgid "Current password"
+msgstr "Текуща парола"
+
+#: src/features/auth/validators/change-password.validator.ts:9
+msgid "Current password is required."
+msgstr "Текущата парола е задължителна."
+
 #: src/features/auth/components/LoginForm.tsx:126
 msgid "Don't have an account?"
 msgstr "Нямате профил?"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:145
+#: src/features/auth/components/LoginForm.tsx:72
 #: src/features/auth/components/RegisterForm.tsx:51
 msgid "Email address"
 msgstr "Имейл адрес"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:123
+msgid "Enter a new password"
+msgstr "Въведете нова парола"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:164
+msgid "Enter a valid email address."
+msgstr "Въведете валиден имейл адрес."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
+msgid "Enter your current password"
+msgstr "Въведете текущата си парола"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:118
+msgid "Enter your email and we will send you a password reset link."
+msgstr "Въведете имейла си и ще ви изпратим връзка за възстановяване на паролата."
 
 #: src/features/auth/components/LoginForm.tsx:90
 msgid "Enter your password"
@@ -100,13 +177,25 @@ msgstr "Въведете паролата си"
 msgid "Forgot password?"
 msgstr "Забравена парола?"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:115
+msgid "Forgot your password?"
+msgstr "Забравили сте паролата си?"
+
 #: src/features/auth/components/PasswordField.tsx:48
 msgid "Hide password"
 msgstr "Скрий паролата"
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:191
+msgid "Home"
+msgstr "Начало"
+
 #: src/features/auth/components/RegisterForm.tsx:90
 msgid "I agree to the Terms and Privacy Policy."
 msgstr "Съгласен съм с Условията за ползване и Политиката за поверителност."
+
+#: src/features/auth/components/PasswordResetSent.tsx:39
+msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
+msgstr "Ако съществува акаунт с имейл <0>{email}</0>, ще получите връзка за възстановяване на паролата. Проверете входящата си поща и папката за спам."
 
 #: src/features/auth/services/auth.service.ts:84
 #: src/features/auth/validators/login.validator.ts:9
@@ -119,17 +208,30 @@ msgid "Invalid email or password."
 msgstr "Невалиден имейл или парола."
 
 #: src/features/auth/components/RegisterForm.tsx:22
-msgid "Keep every vehicle, event, and next decision in one clear place."
-msgstr "Съхранявайте всяко превозно средство, събитие и предстоящо решение на едно подредено място."
+#~ msgid "Keep every vehicle, event, and next decision in one clear place."
+#~ msgstr "Съхранявайте всяко превозно средство, събитие и предстоящо решение на едно подредено място."
+
+#: src/features/auth/components/LoginForm.tsx:44
+msgid "Keep track of your vehicles, service history, and upcoming maintenance."
+msgstr ""
 
 #: src/features/auth/components/RegisterForm.tsx:22
 msgid "Keep your vehicles, service history, and maintenance plans in one place."
 msgstr "Съберете превозните си средства, историята на обслужванията и плановете за поддръжка на едно място."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:122
+msgid "New password"
+msgstr "Нова парола"
+
+#: src/features/auth/validators/change-password.validator.ts:14
+msgid "New password must be different from your current password."
+msgstr "Новата парола трябва да се различава от текущата."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "или продължете с имейл"
 
+#: src/features/auth/components/LoginForm.tsx:88
 #: src/features/auth/components/RegisterForm.tsx:67
 msgid "Password"
 msgstr "Парола"
@@ -138,10 +240,12 @@ msgstr "Парола"
 msgid "Password is required."
 msgstr "Паролата е задължителна."
 
+#: src/features/auth/validators/change-password.validator.ts:10
 #: src/features/auth/validators/register.validator.ts:11
 msgid "Password must have at least 8 characters."
 msgstr "Паролата трябва да съдържа поне 8 знака."
 
+#: src/features/auth/validators/change-password.validator.ts:18
 #: src/features/auth/validators/register.validator.ts:15
 msgid "Passwords do not match."
 msgstr "Паролите не съвпадат."
@@ -150,14 +254,39 @@ msgstr "Паролите не съвпадат."
 msgid "Please choose a stronger password."
 msgstr "Изберете по-силна парола."
 
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:54
+msgid "Please complete two-factor authentication first."
+msgstr "Моля, първо завършете двуфакторното удостоверяване."
+
+#: src/features/auth/services/change-password.service.ts:24
+msgid "Please sign in again before changing your password."
+msgstr "Моля, влезте отново, преди да промените паролата си."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:48
+msgid "Please sign in again."
+msgstr "Моля, влезте отново."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
+msgid "Re-enter your new password"
+msgstr "Въведете отново новата си парола"
+
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
 msgstr "Запомни ме"
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Send reset link"
+msgstr "Изпращане на връзка"
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Sending link..."
+msgstr "Изпращане на връзката..."
 
 #: src/features/auth/components/PasswordField.tsx:48
 msgid "Show password"
 msgstr "Покажи паролата"
 
+#: src/features/auth/components/LoginForm.tsx:121
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Вход"
@@ -166,17 +295,49 @@ msgstr "Вход"
 msgid "Signing in..."
 msgstr "Влизане..."
 
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Signing out..."
+msgstr "Излизане от акаунта..."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:103
+msgid "Something went wrong. Please try again."
+msgstr "Нещо се обърка. Моля, опитайте отново."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:124
+msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
+msgstr "Тази връзка за възстановяване е невалидна или е изтекла. Заявете нова връзка и я отворете в браузъра, от който сте я заявили."
+
 #: src/features/auth/services/auth.service.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Това потребителско име вече е заето. Изберете друго."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:102
+msgid "Too many requests. Please wait a moment before trying again."
+msgstr "Твърде много заявки. Моля, изчакайте малко, преди да опитате отново."
 
 #: src/features/auth/services/auth.service.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "Твърде много опити за регистрация. Опитайте отново по-късно."
 
+#: src/features/auth/components/PasswordResetSent.tsx:51
+msgid "Try again"
+msgstr "Опитайте отново"
+
 #: src/features/auth/services/auth.service.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Наличността на потребителското име не можа да бъде проверена. Опитайте отново."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Update password"
+msgstr "Промяна на паролата"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:14
+msgid "Update your password to keep your AutoCrest account secure."
+msgstr "Променете паролата си, за да защитите акаунта си в AutoCrest."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Updating password..."
+msgstr "Промяна на паролата..."
 
 #: src/features/auth/components/RegisterForm.tsx:34
 msgid "Username"
@@ -190,6 +351,7 @@ msgstr "Потребителското име трябва да съдържа �
 msgid "Welcome <0>back</0>"
 msgstr "Добре дошли <0>отново</0>"
 
+#: src/features/auth/components/LoginForm.tsx:77
 #: src/features/auth/components/RegisterForm.tsx:56
 msgid "you@example.com"
 msgstr "ime@example.com"
@@ -197,6 +359,10 @@ msgstr "ime@example.com"
 #: src/features/auth/services/auth.service.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "Профилът ви е създаден, но автоматичното влизане не бе успешно. Опитайте да влезете."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:76
+msgid "Your password has been changed successfully."
+msgstr "Паролата ви е променена успешно."
 
 #: src/features/auth/components/LoginForm.tsx:33
 msgid "Your password has been reset. Sign in with your new password."

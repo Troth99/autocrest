@@ -1,4 +1,5 @@
 "use client";
+import { Trans, Plural } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 import { MailCheck } from "lucide-react";
@@ -31,12 +32,12 @@ export default function PasswordResetSent({ titleId, email, retryAt, onRetry }: 
     <div className="mt-6 grid gap-5">
       <MailCheck className="size-10 text-info" aria-hidden="true" />
       <h1 id={titleId} className="text-3xl font-semibold tracking-tight text-text-primary">
-        Check your email
+        <Trans>Check your email</Trans>
       </h1>
       <div role="status" className="section-description text-sm leading-6">
         <p>
-          If an account exists for <span className="wrap-break-word font-medium">{email}</span>,
-          you will receive a password reset link. Please check your inbox and spam folder.
+          <Trans>If an account exists for <span className="wrap-break-word font-medium">{email}</span>,
+          you will receive a password reset link. Please check your inbox and spam folder.</Trans>
         </p>
       </div>
       <Button
@@ -45,7 +46,9 @@ export default function PasswordResetSent({ titleId, email, retryAt, onRetry }: 
         onClick={onRetry}
         className="button-base button-primary h-12 cursor-pointer"
       >
-        {secondsLeft > 0 ? `Try again in ${secondsLeft}s` : "Try again"}
+        {secondsLeft > 0
+          ? <Plural value={secondsLeft} one="Try again in # second" other="Try again in # seconds" />
+          : <Trans>Try again</Trans>}
       </Button>
     </div>
   );
