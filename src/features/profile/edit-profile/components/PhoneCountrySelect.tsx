@@ -1,5 +1,7 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
+
 import { Select } from "@base-ui/react/select";
 import { Check, ChevronDown, Globe } from "lucide-react";
 import type { FocusEventHandler } from "react";
@@ -35,6 +37,7 @@ export default function PhoneCountrySelect({
   onFocus,
   onBlur,
 }: Props) {
+  const { t } = useLingui();
   return (
     <Select.Root
       value={value ?? ""}
@@ -44,7 +47,7 @@ export default function PhoneCountrySelect({
       disabled={disabled || readOnly}
     >
       <Select.Trigger
-        aria-label="Phone country"
+        aria-label={t`Phone country`}
         title={options.find((option) => option.value === value)?.label}
         onFocus={onFocus}
         onBlur={onBlur}

@@ -7,6 +7,11 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: bg\n"
 
+#. placeholder {0}: bio.length
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:81
+msgid "{0} / 255 characters"
+msgstr "{0} / 255 знака"
+
 #. placeholder {0}: steps.length
 #: src/features/profile/components/ProfileCompletion.tsx:54
 msgid "{completedCount} of {0} steps completed"
@@ -24,7 +29,8 @@ msgstr "2FA вече е изключено"
 msgid "A few details to make AutoCrest yours."
 msgstr "Добавете няколко детайла за по-лично изживяване в AutoCrest."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:52
+#: src/features/profile/components/PersonalInformationCard.tsx:51
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:64
 msgid "About"
 msgstr "За мен"
 
@@ -69,6 +75,10 @@ msgstr "Приложението за удостоверяване е према
 msgid "Authenticator to remove"
 msgstr "Приложение за удостоверяване за премахване"
 
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:37
+msgid "AutoCrest member"
+msgstr "Потребител на AutoCrest"
+
 #: src/features/profile/components/ProfileCompletion.tsx:15
 msgid "Bio"
 msgstr "За мен"
@@ -78,6 +88,7 @@ msgid "Can’t scan? Enter the setup key manually"
 msgstr "Не можете да сканирате? Въведете ключа за настройка ръчно"
 
 #: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:29
 msgid "Cancel"
 msgstr "Отказ"
 
@@ -85,15 +96,37 @@ msgstr "Отказ"
 msgid "Change password"
 msgstr "Промяна на паролата"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Change photo"
+msgstr "Промяна на снимката"
+
 #: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
 msgid "Checking status…"
 msgstr "Проверка на състоянието…"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:10
+msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
+msgstr "Изберете изображение във формат JPEG, PNG или WebP с размер под 2 MB."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
+#: src/features/profile/utils/getEditProfileMessage.ts:14
+msgid "Choose a JPG, PNG or WebP image under 2 MB."
+msgstr "Изберете изображение във формат JPG, PNG или WebP с размер под 2 MB."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Choose photo"
+msgstr "Избор на снимка"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:122
+msgid "Choose profile photo"
+msgstr "Избор на профилна снимка"
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
 msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
 msgstr "Изберете приложението за удостоверяване, което искате да премахнете, и въведете текущия му код. Другите приложения ще останат активни."
 
 #: src/features/profile/components/ProfileCompletion.tsx:14
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:57
 msgid "City"
 msgstr "Град"
 
@@ -125,9 +158,17 @@ msgstr "Свържете приложението си за удостоверя
 msgid "Could not load two-factor authentication. Refresh to retry."
 msgstr "Двуфакторното удостоверяване не може да се зареди. Опреснете страницата, за да опитате отново."
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:68
+msgid "Could not read the photo. Please try again."
+msgstr "Снимката не може да бъде прочетена. Моля, опитайте отново."
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
 msgid "Could not remove your authenticator. Try again."
 msgstr "Приложението за удостоверяване не може да бъде премахнато. Опитайте отново."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:20
+msgid "Could not verify your session. Please try again."
+msgstr "Сесията ви не може да бъде проверена. Моля, опитайте отново."
 
 #: src/features/profile/components/DangerZone.tsx:16
 msgid "Danger zone"
@@ -150,7 +191,7 @@ msgstr "Да се изключи ли двуфакторното удостов�
 msgid "Done"
 msgstr "Готово"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:38
+#: src/features/profile/components/PersonalInformationCard.tsx:37
 msgid "Email"
 msgstr "Имейл"
 
@@ -174,16 +215,48 @@ msgstr "Въведете шестцифрения код"
 msgid "Enter the six-digit code from your authenticator app."
 msgstr "Въведете шестцифрения код от приложението си за удостоверяване."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/utils/getEditProfileMessage.ts:13
+msgid "Enter your first name, or clear your last name."
+msgstr "Въведете собственото си име или изтрийте фамилията."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:12
+msgid "Enter your last name, or clear your first name."
+msgstr "Въведете фамилията си или изтрийте собственото име."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:15
+msgid "First name"
+msgstr "Собствено име"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:33
 #: src/features/profile/components/ProfileCompletion.tsx:10
 msgid "Full name"
 msgstr "Име и фамилия"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:89
+msgid "Give your profile a personal touch."
+msgstr "Придайте индивидуалност на профила си."
+
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:28
+msgid "International"
+msgstr "Международен формат"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:6
+msgid "Invalid profile details."
+msgstr "Невалидни данни за профила."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:114
+msgid "JPG, PNG or WebP. Max 2 MB."
+msgstr "JPG, PNG или WebP. Максимален размер: 2 MB."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
 msgid "Keep 2FA enabled"
 msgstr "Запазване на защитата"
 
-#: src/features/profile/components/AccountSecurityCard.tsx:32
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:42
+msgid "Last name"
+msgstr "Фамилия"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:31
 msgid "Last sign-in"
 msgstr "Последно влизане"
 
@@ -191,14 +264,20 @@ msgstr "Последно влизане"
 msgid "Loading your authenticator..."
 msgstr "Зареждане на приложението за удостоверяване..."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:46
+#: src/features/profile/components/PersonalInformationCard.tsx:45
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:52
 msgid "Location"
 msgstr "Местоположение"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:55
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Looking good!"
+msgstr "Изглежда чудесно!"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:54
 msgid "No bio added yet."
 msgstr "Все още няма добавено описание."
 
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:43
 #: src/features/profile/ProfilePage.tsx:47
 #: src/features/profile/ProfilePage.tsx:56
 msgid "No email available"
@@ -208,8 +287,12 @@ msgstr "Няма наличен имейл"
 msgid "No enabled authenticator was found. Refresh your profile."
 msgstr "Не е намерено активно приложение за удостоверяване. Опреснете профила си."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:35
-#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:48
+msgid "No phone added"
+msgstr "Няма добавен телефонен номер"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/PersonalInformationCard.tsx:46
 #: src/features/profile/components/PhoneNumber.tsx:26
 msgid "Not added"
 msgstr "Не е добавено"
@@ -224,13 +307,34 @@ msgid "Open your authenticator app and add a new account."
 msgstr "Отворете приложението си за удостоверяване и добавете нов акаунт."
 
 #: src/features/profile/components/ProfileHero.tsx:61
+#: src/features/profile/edit-profile/EditProfilePage.tsx:42
 msgid "Personal information"
 msgstr "Лична информация"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/edit-profile/components/PhoneCountrySelect.tsx:50
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:26
+msgid "Phone country"
+msgstr "Държава за телефонния номер"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:40
 #: src/features/profile/components/ProfileCompletion.tsx:13
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:27
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:32
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:48
 msgid "Phone number"
 msgstr "Телефонен номер"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:21
+msgid "Please complete two-factor authentication first."
+msgstr "Моля, първо завършете двуфакторното удостоверяване."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:11
+msgid "Please enter a valid phone number."
+msgstr "Моля, въведете валиден телефонен номер."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:19
+msgid "Please sign in again."
+msgstr "Моля, влезте отново."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
 msgid "Please wait..."
@@ -261,10 +365,16 @@ msgid "Profile details"
 msgstr "Данни за профила"
 
 #: src/features/profile/components/ProfileCompletion.tsx:12
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:86
 msgid "Profile photo"
 msgstr "Профилна снимка"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:97
+msgid "Profile photo preview"
+msgstr "Преглед на профилната снимка"
+
 #: src/features/profile/components/ProfileHero.tsx:36
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:28
 msgid "Profile picture of {name}"
 msgstr "Профилна снимка на {name}"
 
@@ -272,9 +382,21 @@ msgstr "Профилна снимка на {name}"
 msgid "Profile sections"
 msgstr "Раздели на профила"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:152
+msgid "Ready to save"
+msgstr "Готово за запазване"
+
 #: src/features/profile/components/AccountSecurityCard.tsx:21
-msgid "Review how you sign in and keep your account secure."
-msgstr "Прегледайте начина си на влизане и защитете акаунта си."
+#~ msgid "Review how you sign in and keep your account secure."
+#~ msgstr "Прегледайте начина си на влизане и защитете акаунта си."
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Save changes"
+msgstr "Запазване на промените"
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Saving..."
+msgstr "Запазване..."
 
 #: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
 msgid "Scan the QR code"
@@ -300,7 +422,7 @@ msgstr "Настройка на двуфакторно удостоверява�
 msgid "Setup complete"
 msgstr "Настройката е завършена"
 
-#: src/features/profile/components/AccountSecurityCard.tsx:26
+#: src/features/profile/components/AccountSecurityCard.tsx:25
 msgid "Sign-in method"
 msgstr "Начин на влизане"
 
@@ -312,17 +434,29 @@ msgstr "Нещо се обърка. Моля, опитайте отново."
 msgid "Status unavailable"
 msgstr "Състоянието не е налично"
 
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:70
+msgid "Tell people a little about yourself."
+msgstr "Разкажете накратко за себе си."
+
 #: src/features/profile/utils/getMfaErrorMessage.ts:18
 msgid "The code is incorrect or has expired. Enter a new code."
 msgstr "Кодът е неправилен или е изтекъл. Въведете нов код."
 
 #: src/features/profile/components/PersonalInformationCard.tsx:29
-msgid "The information people see on your AutoCrest account."
-msgstr "Информацията, която другите виждат в акаунта ви в AutoCrest."
+#~ msgid "The information people see on your AutoCrest account."
+#~ msgstr "Информацията, която другите виждат в акаунта ви в AutoCrest."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:18
+msgid "The prepared image is too large. Please choose another photo."
+msgstr "Подготвеното изображение е твърде голямо. Моля, изберете друга снимка."
 
 #: src/features/profile/utils/getMfaErrorMessage.ts:12
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Това приложение за удостоверяване вече не е активно. Затворете този прозорец и опитайте отново."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:15
+msgid "This image could not be opened. Please choose another photo."
+msgstr "Това изображение не може да бъде отворено. Моля, изберете друга снимка."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
 msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
@@ -353,12 +487,37 @@ msgstr "Двуфакторното удостоверяване е включе�
 msgid "Two-factor authentication is already enabled. Refresh this page."
 msgstr "Двуфакторното удостоверяване вече е включено. Опреснете тази страница."
 
+#: src/features/profile/utils/getEditProfileMessage.ts:8
+msgid "Unable to save your profile."
+msgstr "Профилът ви не може да бъде запазен."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:146
+msgid "Undo"
+msgstr "Отмяна"
+
 #: src/features/profile/components/ProfileHero.tsx:88
 msgid "Update profile"
 msgstr "Редактиране на профила"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/edit-profile/EditProfilePage.tsx:45
+msgid "Update the details on your AutoCrest account."
+msgstr "Редактирайте данните в акаунта си в AutoCrest."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:23
+msgid "Update the information shown on your AutoCrest account."
+msgstr "Редактирайте информацията, която се показва в акаунта ви в AutoCrest."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:21
+msgid "Update your profile"
+msgstr "Редактирайте профила си"
+
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:39
+msgid "username"
+msgstr "потребителско име"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:36
 #: src/features/profile/components/ProfileCompletion.tsx:11
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:34
 msgid "Username"
 msgstr "Потребителско име"
 
@@ -378,6 +537,14 @@ msgstr "Потвърждаване и премахване"
 msgid "With AutoCrest since"
 msgstr "В AutoCrest от"
 
+#: src/features/profile/utils/getEditProfileMessage.ts:5
+msgid "You can only update your own profile."
+msgstr "Можете да редактирате само собствения си профил."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:9
+msgid "You can only upload your own avatar."
+msgstr "Можете да качвате профилна снимка само за собствения си акаунт."
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
 msgid "Your account will no longer ask for an authenticator code at login."
 msgstr "При влизане в акаунта ви вече няма да се изисква код от приложението за удостоверяване."
@@ -386,13 +553,37 @@ msgstr "При влизане в акаунта ви вече няма да се
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Приложението ви за удостоверяване е свързано с акаунта ви в AutoCrest."
 
+#: src/features/profile/utils/getEditProfileMessage.ts:17
+msgid "Your browser could not create a WebP image."
+msgstr "Браузърът ви не може да създаде изображение във формат WebP."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:16
+msgid "Your browser could not prepare the image."
+msgstr "Браузърът ви не може да подготви изображението."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:23
+msgid "Your first name"
+msgstr "Вашето собствено име"
+
 #: src/features/profile/ProfilePage.tsx:39
 msgid "Your identity and account security in one place."
 msgstr "Личните ви данни и сигурността на акаунта на едно място."
 
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:50
+msgid "Your last name"
+msgstr "Вашата фамилия"
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
 msgid "Your other authenticator is still enabled."
 msgstr "Другото ви приложение за удостоверяване остава активно."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Your photo, your profile"
+msgstr "Вашата снимка, вашият профил"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:7
+msgid "Your profile could not be updated. Refresh the page and try again."
+msgstr "Профилът ви не може да бъде обновен. Опреснете страницата и опитайте отново."
 
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."

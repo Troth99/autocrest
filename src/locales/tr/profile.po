@@ -7,6 +7,11 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: tr\n"
 
+#. placeholder {0}: bio.length
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:81
+msgid "{0} / 255 characters"
+msgstr "{0} / 255 karakter"
+
 #. placeholder {0}: steps.length
 #: src/features/profile/components/ProfileCompletion.tsx:54
 msgid "{completedCount} of {0} steps completed"
@@ -24,7 +29,8 @@ msgstr "2FA artık devre dışı"
 msgid "A few details to make AutoCrest yours."
 msgstr "AutoCrest'i kişiselleştirmek için birkaç bilgi ekleyin."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:52
+#: src/features/profile/components/PersonalInformationCard.tsx:51
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:64
 msgid "About"
 msgstr "Hakkımda"
 
@@ -69,6 +75,10 @@ msgstr "Kimlik doğrulama uygulaması kaldırıldı. Oturumunuzu yenilemek için
 msgid "Authenticator to remove"
 msgstr "Kaldırılacak kimlik doğrulama uygulaması"
 
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:37
+msgid "AutoCrest member"
+msgstr "AutoCrest üyesi"
+
 #: src/features/profile/components/ProfileCompletion.tsx:15
 msgid "Bio"
 msgstr "Biyografi"
@@ -78,6 +88,7 @@ msgid "Can’t scan? Enter the setup key manually"
 msgstr "Tarayamıyor musunuz? Kurulum anahtarını elle girin"
 
 #: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:29
 msgid "Cancel"
 msgstr "İptal"
 
@@ -85,15 +96,37 @@ msgstr "İptal"
 msgid "Change password"
 msgstr "Şifreyi değiştir"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Change photo"
+msgstr "Fotoğrafı değiştir"
+
 #: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
 msgid "Checking status…"
 msgstr "Durum kontrol ediliyor…"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:10
+msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
+msgstr "2 MB'tan küçük bir JPEG, PNG veya WebP görseli seçin."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
+#: src/features/profile/utils/getEditProfileMessage.ts:14
+msgid "Choose a JPG, PNG or WebP image under 2 MB."
+msgstr "2 MB'tan küçük bir JPG, PNG veya WebP görseli seçin."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Choose photo"
+msgstr "Fotoğraf seç"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:122
+msgid "Choose profile photo"
+msgstr "Profil fotoğrafı seç"
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
 msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
 msgstr "Kaldırmak istediğiniz kimlik doğrulama uygulamasını seçip güncel kodunu girin. Diğer uygulamalar etkin kalacak."
 
 #: src/features/profile/components/ProfileCompletion.tsx:14
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:57
 msgid "City"
 msgstr "Şehir"
 
@@ -125,9 +158,17 @@ msgstr "Kimlik doğrulama uygulamanızı iki basit adımda bağlayın."
 msgid "Could not load two-factor authentication. Refresh to retry."
 msgstr "İki faktörlü kimlik doğrulama yüklenemedi. Tekrar denemek için sayfayı yenileyin."
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:68
+msgid "Could not read the photo. Please try again."
+msgstr "Fotoğraf okunamadı. Lütfen tekrar deneyin."
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
 msgid "Could not remove your authenticator. Try again."
 msgstr "Kimlik doğrulama uygulamanız kaldırılamadı. Tekrar deneyin."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:20
+msgid "Could not verify your session. Please try again."
+msgstr "Oturumunuz doğrulanamadı. Lütfen tekrar deneyin."
 
 #: src/features/profile/components/DangerZone.tsx:16
 msgid "Danger zone"
@@ -150,7 +191,7 @@ msgstr "İki faktörlü kimlik doğrulama devre dışı bırakılsın mı?"
 msgid "Done"
 msgstr "Bitti"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:38
+#: src/features/profile/components/PersonalInformationCard.tsx:37
 msgid "Email"
 msgstr "E-posta"
 
@@ -174,16 +215,48 @@ msgstr "Altı haneli kodu girin"
 msgid "Enter the six-digit code from your authenticator app."
 msgstr "Kimlik doğrulama uygulamanızdaki altı haneli kodu girin."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/utils/getEditProfileMessage.ts:13
+msgid "Enter your first name, or clear your last name."
+msgstr "Adınızı girin veya soyadınızı silin."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:12
+msgid "Enter your last name, or clear your first name."
+msgstr "Soyadınızı girin veya adınızı silin."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:15
+msgid "First name"
+msgstr "Ad"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:33
 #: src/features/profile/components/ProfileCompletion.tsx:10
 msgid "Full name"
 msgstr "Ad ve soyad"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:89
+msgid "Give your profile a personal touch."
+msgstr "Profilinize kişisel bir dokunuş katın."
+
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:28
+msgid "International"
+msgstr "Uluslararası"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:6
+msgid "Invalid profile details."
+msgstr "Profil bilgileri geçersiz."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:114
+msgid "JPG, PNG or WebP. Max 2 MB."
+msgstr "JPG, PNG veya WebP. En fazla 2 MB."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
 msgid "Keep 2FA enabled"
 msgstr "2FA etkin kalsın"
 
-#: src/features/profile/components/AccountSecurityCard.tsx:32
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:42
+msgid "Last name"
+msgstr "Soyad"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:31
 msgid "Last sign-in"
 msgstr "Son giriş"
 
@@ -191,14 +264,20 @@ msgstr "Son giriş"
 msgid "Loading your authenticator..."
 msgstr "Kimlik doğrulama uygulamanız yükleniyor..."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:46
+#: src/features/profile/components/PersonalInformationCard.tsx:45
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:52
 msgid "Location"
 msgstr "Konum"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:55
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Looking good!"
+msgstr "Harika görünüyor!"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:54
 msgid "No bio added yet."
 msgstr "Henüz biyografi eklenmedi."
 
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:43
 #: src/features/profile/ProfilePage.tsx:47
 #: src/features/profile/ProfilePage.tsx:56
 msgid "No email available"
@@ -208,8 +287,12 @@ msgstr "E-posta adresi mevcut değil"
 msgid "No enabled authenticator was found. Refresh your profile."
 msgstr "Etkin bir kimlik doğrulama uygulaması bulunamadı. Profilinizi yenileyin."
 
-#: src/features/profile/components/PersonalInformationCard.tsx:35
-#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:48
+msgid "No phone added"
+msgstr "Telefon numarası eklenmedi"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/PersonalInformationCard.tsx:46
 #: src/features/profile/components/PhoneNumber.tsx:26
 msgid "Not added"
 msgstr "Eklenmedi"
@@ -224,13 +307,34 @@ msgid "Open your authenticator app and add a new account."
 msgstr "Kimlik doğrulama uygulamanızı açıp yeni bir hesap ekleyin."
 
 #: src/features/profile/components/ProfileHero.tsx:61
+#: src/features/profile/edit-profile/EditProfilePage.tsx:42
 msgid "Personal information"
 msgstr "Kişisel bilgiler"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/edit-profile/components/PhoneCountrySelect.tsx:50
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:26
+msgid "Phone country"
+msgstr "Telefon numarasının ülkesi"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:40
 #: src/features/profile/components/ProfileCompletion.tsx:13
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:27
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:32
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:48
 msgid "Phone number"
 msgstr "Telefon numarası"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:21
+msgid "Please complete two-factor authentication first."
+msgstr "Lütfen önce iki faktörlü kimlik doğrulamayı tamamlayın."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:11
+msgid "Please enter a valid phone number."
+msgstr "Lütfen geçerli bir telefon numarası girin."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:19
+msgid "Please sign in again."
+msgstr "Lütfen tekrar giriş yapın."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
 msgid "Please wait..."
@@ -261,10 +365,16 @@ msgid "Profile details"
 msgstr "Profil bilgileri"
 
 #: src/features/profile/components/ProfileCompletion.tsx:12
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:86
 msgid "Profile photo"
 msgstr "Profil fotoğrafı"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:97
+msgid "Profile photo preview"
+msgstr "Profil fotoğrafı önizlemesi"
+
 #: src/features/profile/components/ProfileHero.tsx:36
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:28
 msgid "Profile picture of {name}"
 msgstr "{name} adlı kişinin profil fotoğrafı"
 
@@ -272,9 +382,21 @@ msgstr "{name} adlı kişinin profil fotoğrafı"
 msgid "Profile sections"
 msgstr "Profil bölümleri"
 
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:152
+msgid "Ready to save"
+msgstr "Kaydetmeye hazır"
+
 #: src/features/profile/components/AccountSecurityCard.tsx:21
-msgid "Review how you sign in and keep your account secure."
-msgstr "Giriş yönteminizi gözden geçirip hesabınızı güvende tutun."
+#~ msgid "Review how you sign in and keep your account secure."
+#~ msgstr "Giriş yönteminizi gözden geçirip hesabınızı güvende tutun."
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Saving..."
+msgstr "Kaydediliyor..."
 
 #: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
 msgid "Scan the QR code"
@@ -300,7 +422,7 @@ msgstr "İki faktörlü kimlik doğrulamayı kur"
 msgid "Setup complete"
 msgstr "Kurulum tamamlandı"
 
-#: src/features/profile/components/AccountSecurityCard.tsx:26
+#: src/features/profile/components/AccountSecurityCard.tsx:25
 msgid "Sign-in method"
 msgstr "Giriş yöntemi"
 
@@ -312,17 +434,29 @@ msgstr "Bir sorun oluştu. Lütfen tekrar deneyin."
 msgid "Status unavailable"
 msgstr "Durum bilgisi mevcut değil"
 
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:70
+msgid "Tell people a little about yourself."
+msgstr "Kendinizden biraz bahsedin."
+
 #: src/features/profile/utils/getMfaErrorMessage.ts:18
 msgid "The code is incorrect or has expired. Enter a new code."
 msgstr "Kod yanlış veya süresi dolmuş. Yeni bir kod girin."
 
 #: src/features/profile/components/PersonalInformationCard.tsx:29
-msgid "The information people see on your AutoCrest account."
-msgstr "Başkalarının AutoCrest hesabınızda gördüğü bilgiler."
+#~ msgid "The information people see on your AutoCrest account."
+#~ msgstr "Başkalarının AutoCrest hesabınızda gördüğü bilgiler."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:18
+msgid "The prepared image is too large. Please choose another photo."
+msgstr "Hazırlanan görsel çok büyük. Lütfen başka bir fotoğraf seçin."
 
 #: src/features/profile/utils/getMfaErrorMessage.ts:12
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Bu kimlik doğrulama uygulaması artık etkin değil. Bu pencereyi kapatıp tekrar deneyin."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:15
+msgid "This image could not be opened. Please choose another photo."
+msgstr "Bu görsel açılamadı. Lütfen başka bir fotoğraf seçin."
 
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
 msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
@@ -353,12 +487,37 @@ msgstr "İki faktörlü kimlik doğrulama etkinleştirildi"
 msgid "Two-factor authentication is already enabled. Refresh this page."
 msgstr "İki faktörlü kimlik doğrulama zaten etkin. Bu sayfayı yenileyin."
 
+#: src/features/profile/utils/getEditProfileMessage.ts:8
+msgid "Unable to save your profile."
+msgstr "Profiliniz kaydedilemedi."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:146
+msgid "Undo"
+msgstr "Geri al"
+
 #: src/features/profile/components/ProfileHero.tsx:88
 msgid "Update profile"
 msgstr "Profili düzenle"
 
-#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/edit-profile/EditProfilePage.tsx:45
+msgid "Update the details on your AutoCrest account."
+msgstr "AutoCrest hesabınızdaki bilgileri güncelleyin."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:23
+msgid "Update the information shown on your AutoCrest account."
+msgstr "AutoCrest hesabınızda gösterilen bilgileri güncelleyin."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:21
+msgid "Update your profile"
+msgstr "Profilinizi güncelleyin"
+
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:39
+msgid "username"
+msgstr "kullanıcı adı"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:36
 #: src/features/profile/components/ProfileCompletion.tsx:11
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:34
 msgid "Username"
 msgstr "Kullanıcı adı"
 
@@ -378,6 +537,14 @@ msgstr "Doğrula ve kaldır"
 msgid "With AutoCrest since"
 msgstr "AutoCrest'e katılma tarihi"
 
+#: src/features/profile/utils/getEditProfileMessage.ts:5
+msgid "You can only update your own profile."
+msgstr "Yalnızca kendi profilinizi güncelleyebilirsiniz."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:9
+msgid "You can only upload your own avatar."
+msgstr "Yalnızca kendi hesabınız için profil fotoğrafı yükleyebilirsiniz."
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
 msgid "Your account will no longer ask for an authenticator code at login."
 msgstr "Hesabınıza giriş yaparken artık kimlik doğrulama uygulamasından kod istenmeyecek."
@@ -386,13 +553,37 @@ msgstr "Hesabınıza giriş yaparken artık kimlik doğrulama uygulamasından ko
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Kimlik doğrulama uygulamanız AutoCrest hesabınıza bağlandı."
 
+#: src/features/profile/utils/getEditProfileMessage.ts:17
+msgid "Your browser could not create a WebP image."
+msgstr "Tarayıcınız WebP görseli oluşturamadı."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:16
+msgid "Your browser could not prepare the image."
+msgstr "Tarayıcınız görseli hazırlayamadı."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:23
+msgid "Your first name"
+msgstr "Adınız"
+
 #: src/features/profile/ProfilePage.tsx:39
 msgid "Your identity and account security in one place."
 msgstr "Kişisel bilgileriniz ve hesap güvenliğiniz tek bir yerde."
 
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:50
+msgid "Your last name"
+msgstr "Soyadınız"
+
 #: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
 msgid "Your other authenticator is still enabled."
 msgstr "Diğer kimlik doğrulama uygulamanız etkin kalmaya devam ediyor."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Your photo, your profile"
+msgstr "Fotoğrafınız, profiliniz"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:7
+msgid "Your profile could not be updated. Refresh the page and try again."
+msgstr "Profiliniz güncellenemedi. Sayfayı yenileyip tekrar deneyin."
 
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."

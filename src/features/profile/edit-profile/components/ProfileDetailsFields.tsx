@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import ProfileNameFields from "@/features/profile/edit-profile/components/ProfileNameFields";
 import { useState } from "react";
 import PhoneEditSelector from "@/features/profile/edit-profile/components/PhoneEditSelector";
@@ -19,6 +21,7 @@ export default function ProfileDetailsFields({
   phoneError,
   onPhoneChange,
 }: ProfileDetailsFieldsProps) {
+  const { t } = useLingui();
   const [bio, setBio] = useState(user.bio ?? "");
   return (
     <section className="grid items-start gap-5 sm:grid-cols-2">
@@ -28,12 +31,12 @@ export default function ProfileDetailsFields({
         isSaving={isSaving}
       />{" "}
       <label className="form-field" htmlFor="username">
-        Username
+        <Trans>Username</Trans>
         <input
           data-slot="input"
           className="native-input"
           id="username"
-          placeholder="username"
+          placeholder={t`username`}
           name="username"
           defaultValue={user.username ?? ""}
           disabled={isSaving}
@@ -46,25 +49,25 @@ export default function ProfileDetailsFields({
         disabled={isSaving}
       />
       <label className="form-field" htmlFor="location">
-        Location
+        <Trans>Location</Trans>
         <input
           data-slot="input"
           className="native-input"
           id="location"
-          placeholder="City"
+          placeholder={t`City`}
           name="city"
           defaultValue={user.city ?? ""}
           disabled={isSaving}
         />
       </label>
       <label className="form-field sm:col-span-2">
-        About
+        <Trans>About</Trans>
         <textarea
           id="bio"
           rows={4}
           maxLength={255}
           aria-describedby="bio-character-count"
-          placeholder="Tell people a little about yourself."
+          placeholder={t`Tell people a little about yourself.`}
           className="profile-description-input"
           name="bio"
           value={bio}
@@ -75,7 +78,7 @@ export default function ProfileDetailsFields({
           id="bio-character-count"
           className="text-right text-xs font-normal text-muted"
         >
-          {bio.length} / 255 characters
+          <Trans>{bio.length} / 255 characters</Trans>
         </span>
       </label>
     </section>

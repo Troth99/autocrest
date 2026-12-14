@@ -1,5 +1,7 @@
 "use client";
 
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { useRef, type ChangeEvent } from "react";
 import {
   Avatar,
@@ -8,6 +10,7 @@ import {
 } from "@/shared/components/ui/avatar";
 import { Button } from "@/shared/components/ui/button";
 import { Camera } from "lucide-react";
+import { getEditProfileMessage } from "@/features/profile/utils/getEditProfileMessage";
 
 type Props = {
   avatarPreview: string | null;
@@ -32,6 +35,7 @@ export default function ProfileAvatarSelector({
   setAvatarPreview,
   setAvatarError,
 }: Props) {
+  const { t, i18n } = useLingui();
   const avatarInputRef = useRef<HTMLInputElement>(null);
   const readerRef = useRef<FileReader | null>(null);
 
@@ -45,7 +49,7 @@ export default function ProfileAvatarSelector({
       !["image/jpeg", "image/png", "image/webp"].includes(file.type) ||
       file.size > 2 * 1024 * 1024
     ) {
-      setAvatarError("Choose a JPG, PNG or WebP image under 2 MB.");
+      setAvatarError(t`Choose a JPG, PNG or WebP image under 2 MB.`);
       return;
     }
 
@@ -61,7 +65,7 @@ export default function ProfileAvatarSelector({
       setAvatarPreview(fileReader.result);
     };
     fileReader.onerror = () => {
-      setAvatarError("Could not read the photo. Please try again.");
+      setAvatarError(t`Could not read the photo. Please try again.`);
     };
     fileReader.readAsDataURL(file);
   }
@@ -79,10 +83,10 @@ export default function ProfileAvatarSelector({
         id="photo-heading"
         className="text-sm font-semibold text-text-primary"
       >
-        Profile photo
+        <Trans>Profile photo</Trans>
       </h3>
       <p className="mt-1 text-sm text-muted">
-        Give your profile a personal touch.
+        <Trans>Give your profile a personal touch.</Trans>
       </p>
       <div className="profile-avatar-upload">
         <div className="relative shrink-0">
@@ -90,7 +94,7 @@ export default function ProfileAvatarSelector({
             {(avatarPreview || avatarUrl) && (
               <AvatarImage
                 src={avatarPreview || avatarUrl}
-                alt="Profile photo preview"
+                alt={t`Profile photo preview`}
               />
             )}
             <AvatarFallback className="bg-info-soft text-2xl font-medium text-info">
@@ -104,10 +108,10 @@ export default function ProfileAvatarSelector({
         <div className="min-w-0 w-full flex-1 space-y-3">
           <div>
             <p className="text-sm font-medium text-text-primary">
-              {avatarFile ? "Looking good!" : "Your photo, your profile"}
+              {avatarFile ? t`Looking good!` : t`Your photo, your profile`}
             </p>
             <p id="avatar-help" className="mt-1 field-description">
-              JPG, PNG or WebP. Max 2 MB.
+              <Trans>JPG, PNG or WebP. Max 2 MB.</Trans>
             </p>
           </div>
           <input
@@ -115,7 +119,7 @@ export default function ProfileAvatarSelector({
             className="hidden"
             type="file"
             accept="image/jpeg,image/png,image/webp"
-            aria-label="Choose profile photo"
+            aria-label={t`Choose profile photo`}
             aria-describedby="avatar-help"
             disabled={isSaving}
             onChange={avatarChangeHandler}
@@ -129,7 +133,7 @@ export default function ProfileAvatarSelector({
               onClick={() => avatarInputRef.current?.click()}
             >
               <Camera aria-hidden="true" />
-              {avatarFile || avatarUrl ? "Change photo" : "Choose photo"}
+              {avatarFile || avatarUrl ? t`Change photo` : t`Choose photo`}
             </Button>
             {avatarFile && (
               <Button
@@ -139,18 +143,18 @@ export default function ProfileAvatarSelector({
                 className="h-10 cursor-pointer rounded-xl px-3 text-muted"
                 onClick={handleUndoAvatar}
               >
-                Undo
+                <Trans>Undo</Trans>
               </Button>
             )}
           </div>
           {avatarFile && (
             <p role="status" className="truncate text-xs text-muted">
-              {avatarFile.name} · Ready to save
+              {avatarFile.name}{" · "}<Trans>Ready to save</Trans>
             </p>
           )}
           {avatarError && (
             <p role="alert" className="text-xs text-destructive">
-              {avatarError}
+              {getEditProfileMessage(avatarError, i18n)}
             </p>
           )}
         </div>
