@@ -1,12 +1,16 @@
+import { useLingui } from "@lingui/react/macro";
+
 import { parsePhoneNumberFromString as parsePhoneNumber } from "libphonenumber-js";
 import flags from "react-phone-number-input/flags";
-import countryNames from "react-phone-number-input/locale/en.json";
 
 export default function PhoneNumber({ value }: { value: string | null }) {
+  const { t, i18n } = useLingui();
   const phoneNumber = value ? parsePhoneNumber(value, "BG") : undefined;
   const country = phoneNumber?.country;
   const Flag = country ? flags[country] : undefined;
-  const countryName = country ? countryNames[country] : "";
+  const countryName = country
+    ? new Intl.DisplayNames([i18n.locale], { type: "region" }).of(country) ?? country
+    : "";
 
   return (
     <span className="inline-flex items-center gap-2">
@@ -19,7 +23,7 @@ export default function PhoneNumber({ value }: { value: string | null }) {
         </span>
       ) : null}
       <span>
-        {phoneNumber?.formatInternational() ?? (value || "Not added")}
+        {phoneNumber?.formatInternational() ?? (value || t`Not added`)}
       </span>
     </span>
   );

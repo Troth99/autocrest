@@ -1,5 +1,8 @@
 "use client";
 
+import { Trans, useLingui } from "@lingui/react/macro";
+import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";
+
 import { useId, useRef, useState, type SubmitEvent } from "react";
 import { Dialog } from "@base-ui/react/dialog";
 import Modal from "@/shared/components/Modal/Modal";
@@ -17,6 +20,7 @@ export default function DisableTwoFactor({
 }: {
   onRemoved: (stillEnabled: boolean) => void;
 }) {
+  const { t, i18n } = useLingui();
   const inputId = useId();
   const triggerRef = useRef<HTMLButtonElement>(null);
   const pending = useRef(false);
@@ -41,9 +45,8 @@ export default function DisableTwoFactor({
       await action();
     } catch (cause) {
       setError(
-        cause instanceof Error
-          ? cause.message
-          : "Could not remove your authenticator. Try again.",
+        getMfaErrorMessage(cause, i18n) ??
+          t`Could not remove your authenticator. Try again.`,
       );
     } finally {
       pending.current = false;
@@ -60,12 +63,12 @@ export default function DisableTwoFactor({
       );
       if (!verified.length)
         throw new Error(
-          "No enabled authenticator was found. Refresh your profile.",
+          t`No enabled authenticator was found. Refresh your profile.`,
         );
       setFactors(
         verified.map((factor) => ({
           id: factor.id,
-          name: factor.friendly_name || "Authenticator app",
+          name: factor.friendly_name || t`Authenticator app`,
         })),
       );
       setFactorId(verified[0].id);
@@ -84,7 +87,7 @@ export default function DisableTwoFactor({
     event.preventDefault();
     await run(async () => {
       if (!factors.some((factor) => factor.id === factorId))
-        throw new Error("Select an authenticator to remove.");
+        throw new Error(t`Select an authenticator to remove.`);
       const removal = await disableMfaFactor(factorId, code);
       setCode("");
       setResult(removal);
@@ -125,13 +128,13 @@ export default function DisableTwoFactor({
           }}
         >
           <ShieldAlert className="size-4" aria-hidden="true" />
-          Disable 2FA
+          <Trans>Disable 2FA</Trans>
         </Button>
       }
     >
       <Dialog.Close
         disabled={busy}
-        aria-label="Close disable two-factor authentication"
+        aria-label={t`Close disable two-factor authentication`}
         className="absolute top-4 right-4 flex size-8 items-center justify-center rounded-full text-muted hover:bg-input hover:text-text-primary focus-visible:outline-2 focus-visible:outline-info disabled:opacity-50"
       >
         <X className="size-4" />
@@ -142,18 +145,18 @@ export default function DisableTwoFactor({
       <Dialog.Title className="pr-5 text-xl font-semibold tracking-tight">
         {result
           ? result.stillEnabled
-            ? "Authenticator removed"
-            : "Two-factor authentication disabled"
-          : "Disable two-factor authentication?"}
+            ? t`Authenticator removed`
+            : t`Two-factor authentication disabled`
+          : t`Disable two-factor authentication?`}
       </Dialog.Title>
       <Dialog.Description className="mt-2 section-description">
         {result
           ? result.stillEnabled
-            ? "Your other authenticator is still enabled."
-            : "Your account will no longer ask for an authenticator code at login."
+            ? t`Your other authenticator is still enabled.`
+            : t`Your account will no longer ask for an authenticator code at login.`
           : factors.length > 1
-            ? "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
-            : "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."}
+            ? t`Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled.`
+            : t`This removes your authenticator and its extra protection. Enter its current six-digit code to confirm.`}
       </Dialog.Description>
       {result ? (
         <div className="mt-6">
@@ -163,12 +166,12 @@ export default function DisableTwoFactor({
           >
             <Check className="size-5 text-accent-text" />
             {result.stillEnabled
-              ? "Selected authenticator removed"
-              : "2FA is now disabled"}
+              ? t`Selected authenticator removed`
+              : t`2FA is now disabled`}
           </p>
           {result.warning && (
             <p role="alert" className="mt-3 text-sm text-muted">
-              {result.warning}
+              <Trans>Authenticator removed. Sign out and back in to refresh your session.</Trans>
             </p>
           )}
           <Button
@@ -177,7 +180,7 @@ export default function DisableTwoFactor({
             className="mt-6 w-full rounded-xl cursor-pointer"
             onClick={close}
           >
-            Done
+            <Trans>Done</Trans>
           </Button>
         </div>
       ) : factors.length > 0 ? (
@@ -185,7 +188,7 @@ export default function DisableTwoFactor({
           {factors.length > 1 && (
             <div className="grid gap-2">
               <label htmlFor={`${inputId}-factor`} className="field-label">
-                Authenticator to remove
+                <Trans>Authenticator to remove</Trans>
               </label>
               <select
                 id={`${inputId}-factor`}
@@ -208,7 +211,7 @@ export default function DisableTwoFactor({
           )}
           <div className="grid gap-2 rounded-2xl border border-line bg-input/45 p-5">
             <label htmlFor={inputId} className="text-sm font-semibold">
-              Authenticator code
+              <Trans>Authenticator code</Trans>
             </label>
             <input
               data-slot="input"
@@ -243,7 +246,7 @@ export default function DisableTwoFactor({
               className="rounded-xl px-5 cursor-pointer"
               onClick={close}
             >
-              Keep 2FA enabled
+              <Trans>Keep 2FA enabled</Trans>
             </Button>
             <Button
               type="submit"
@@ -253,10 +256,10 @@ export default function DisableTwoFactor({
               className="rounded-xl px-5 cursor-pointer"
             >
               {busy
-                ? "Please wait..."
+                ? t`Please wait...`
                 : factors.length > 1
-                  ? "Verify and remove"
-                  : "Verify and disable"}
+                  ? t`Verify and remove`
+                  : t`Verify and disable`}
             </Button>
           </div>
         </form>
@@ -268,7 +271,7 @@ export default function DisableTwoFactor({
               className="flex items-center gap-2 text-sm text-muted"
             >
               <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" />
-              Loading your authenticator...
+              <Trans>Loading your authenticator...</Trans>
             </p>
           )}
           {error && (
@@ -278,7 +281,7 @@ export default function DisableTwoFactor({
           )}
           {!busy && (
             <Button type="button" onClick={loadFactors}>
-              Try again
+              <Trans>Try again</Trans>
             </Button>
           )}
         </div>

@@ -7,6 +7,7 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: de\n"
 
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:69
 #: src/shared/components/Header/HamburgerNavigation.tsx:103
 #: src/shared/components/Header/HamburgerNavigation.tsx:109
 #: src/shared/components/Header/HeaderNavigation.tsx:22
@@ -30,6 +31,10 @@ msgid "Close navigation menu"
 msgstr "Navigationsmenü schließen"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:111
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:40
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:54
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:63
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:78
 msgid "Coming soon"
 msgstr "Demnächst"
 
@@ -115,6 +120,8 @@ msgid "Mobile navigation"
 msgstr "Mobile Navigation"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:73
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:49
 msgid "My Garage"
 msgstr "Meine Garage"
 
@@ -139,6 +146,7 @@ msgid "Profile"
 msgstr "Profil"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:118
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:62
 msgid "Reminders"
 msgstr "Erinnerungen"
 
@@ -158,6 +166,7 @@ msgstr "Deine Garage durchsuchen…"
 msgid "Service record"
 msgstr "Wartungseintrag"
 
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:77
 #: src/shared/components/Header/UserMenu/UserMenu.tsx:94
 msgid "Settings"
 msgstr "Einstellungen"
@@ -198,3 +207,33 @@ msgstr "Deine Garage, vernetzt."
 #: src/shared/components/Header/InstallAppButton.tsx:114
 msgid "Your garage, one tap away"
 msgstr "Deine Garage, nur einen Fingertipp entfernt"
+
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:20
+msgid "Account navigation"
+msgstr "Kontonavigation"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:39
+msgid "Dashboard"
+msgstr "Übersicht"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:53
+msgid "Documents"
+msgstr "Dokumente"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:58
+msgid "Expenses"
+msgstr "Ausgaben"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
+msgid "Garage"
+msgstr ""
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:73
+msgid "Profile & security"
+msgstr "Profil und Sicherheit"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:22
+msgid "YOUR WORKSPACE"
+msgstr "DEIN ARBEITSBEREICH"

@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { CalendarDays, KeyRound, PencilLine } from "lucide-react";
 import Link from "next/link";
 import { getInitials } from "@/features/profile/utils/getInitials";
@@ -19,6 +21,7 @@ export default function ProfileHero({
   memberSince: string;
   avatarUrl: string | null;
 }) {
+  const { t } = useLingui();
   const initials = getInitials(name, email);
 
   return (
@@ -30,7 +33,7 @@ export default function ProfileHero({
               // Keep the LCP image in the initial HTML instead of waiting for hydration.
               keepMounted
               src={avatarUrl}
-              alt={`${name}'s profile picture`}
+              alt={t`Profile picture of ${name}`}
               width={80}
               height={80}
               loading="eager"
@@ -50,23 +53,23 @@ export default function ProfileHero({
           </div>
         </div>
         <p className="break-all text-xs text-muted">{email}</p>
-        <nav aria-label="Profile sections" className="grid gap-2 text-sm">
+        <nav aria-label={t`Profile sections`} className="grid gap-2 text-sm">
           <a
             href="#personal-information"
             className="rounded-lg bg-info-soft px-3 py-2 text-info"
           >
-            Personal information
+            <Trans>Personal information</Trans>
           </a>
           <a
             href="#account-security"
             className="rounded-lg px-3 py-2 text-muted hover:text-info"
           >
-            Account security
+            <Trans>Account security</Trans>
           </a>
         </nav>
         <div className="border-line border-t pt-4">
           <p className="text-xs font-semibold uppercase tracking-[0.13em] text-subtle">
-            With AutoCrest since
+            <Trans>With AutoCrest since</Trans>
           </p>
           <p className="mt-2 flex items-center gap-2 text-sm font-semibold text-text-primary">
             <CalendarDays className="size-4 text-info" />
@@ -82,7 +85,7 @@ export default function ProfileHero({
             })}
           >
             <PencilLine />
-            Update profile
+            <Trans>Update profile</Trans>
           </Link>
           <Link
             href="/change-password"
@@ -92,7 +95,7 @@ export default function ProfileHero({
             })}
           >
             <KeyRound />
-            Change password
+            <Trans>Change password</Trans>
           </Link>
         </div>
       </div>

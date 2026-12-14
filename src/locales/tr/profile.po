@@ -6,3 +6,394 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 "Language: tr\n"
+
+#. placeholder {0}: steps.length
+#: src/features/profile/components/ProfileCompletion.tsx:54
+msgid "{completedCount} of {0} steps completed"
+msgstr "{0} adımdan {completedCount} tanesi tamamlandı"
+
+#: src/features/profile/ProfilePage.tsx:30
+msgid "{providerName} account"
+msgstr "{providerName} hesabı"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:170
+msgid "2FA is now disabled"
+msgstr "2FA artık devre dışı"
+
+#: src/features/profile/components/ProfileCompletion.tsx:33
+msgid "A few details to make AutoCrest yours."
+msgstr "AutoCrest'i kişiselleştirmek için birkaç bilgi ekleyin."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:52
+msgid "About"
+msgstr "Hakkımda"
+
+#: src/features/profile/ProfilePage.tsx:36
+msgid "ACCOUNT"
+msgstr "HESAP"
+
+#: src/features/profile/components/DangerZone.tsx:19
+msgid "Account deletion will be available here in a future update."
+msgstr "Hesap silme özelliği gelecekteki bir güncellemeyle burada kullanıma sunulacak."
+
+#: src/features/profile/components/AccountSecurityCard.tsx:20
+#: src/features/profile/components/ProfileHero.tsx:67
+msgid "Account security"
+msgstr "Hesap güvenliği"
+
+#: src/features/profile/components/ProfileCompletion.tsx:84
+msgid "Add"
+msgstr "Ekle"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:54
+msgid "Add protection with an authenticator app."
+msgstr "Bir kimlik doğrulama uygulamasıyla hesabınızı koruyun."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:71
+msgid "Authenticator app"
+msgstr "Kimlik doğrulama uygulaması"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:214
+msgid "Authenticator code"
+msgstr "Kimlik doğrulama uygulamasındaki kod"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:148
+msgid "Authenticator removed"
+msgstr "Kimlik doğrulama uygulaması kaldırıldı"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:174
+msgid "Authenticator removed. Sign out and back in to refresh your session."
+msgstr "Kimlik doğrulama uygulaması kaldırıldı. Oturumunuzu yenilemek için çıkış yapıp tekrar giriş yapın."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:191
+msgid "Authenticator to remove"
+msgstr "Kaldırılacak kimlik doğrulama uygulaması"
+
+#: src/features/profile/components/ProfileCompletion.tsx:15
+msgid "Bio"
+msgstr "Biyografi"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:117
+msgid "Can’t scan? Enter the setup key manually"
+msgstr "Tarayamıyor musunuz? Kurulum anahtarını elle girin"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+msgid "Cancel"
+msgstr "İptal"
+
+#: src/features/profile/components/ProfileHero.tsx:98
+msgid "Change password"
+msgstr "Şifreyi değiştir"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
+msgid "Checking status…"
+msgstr "Durum kontrol ediliyor…"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
+msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
+msgstr "Kaldırmak istediğiniz kimlik doğrulama uygulamasını seçip güncel kodunu girin. Diğer uygulamalar etkin kalacak."
+
+#: src/features/profile/components/ProfileCompletion.tsx:14
+msgid "City"
+msgstr "Şehir"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:137
+msgid "Close disable two-factor authentication"
+msgstr "İki faktörlü kimlik doğrulamayı devre dışı bırakma penceresini kapat"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:61
+msgid "Close two-factor setup"
+msgstr "İki faktörlü kimlik doğrulama kurulumunu kapat"
+
+#: src/features/profile/components/ProfileCompletion.tsx:81
+msgid "Complete profile field: {label}"
+msgstr "Profil alanını doldurun: {label}"
+
+#: src/features/profile/components/ProfileCompletion.tsx:30
+msgid "Complete your profile"
+msgstr "Profilinizi tamamlayın"
+
+#: src/features/profile/components/ProfileCompletion.tsx:77
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:77
+msgid "Connect your authenticator app in two simple steps."
+msgstr "Kimlik doğrulama uygulamanızı iki basit adımda bağlayın."
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:46
+msgid "Could not load two-factor authentication. Refresh to retry."
+msgstr "İki faktörlü kimlik doğrulama yüklenemedi. Tekrar denemek için sayfayı yenileyin."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
+msgid "Could not remove your authenticator. Try again."
+msgstr "Kimlik doğrulama uygulamanız kaldırılamadı. Tekrar deneyin."
+
+#: src/features/profile/components/DangerZone.tsx:16
+msgid "Danger zone"
+msgstr "Tehlikeli bölge"
+
+#: src/features/profile/components/DangerZone.tsx:30
+msgid "Delete account"
+msgstr "Hesabı sil"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:131
+msgid "Disable 2FA"
+msgstr "2FA'yı devre dışı bırak"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:150
+msgid "Disable two-factor authentication?"
+msgstr "İki faktörlü kimlik doğrulama devre dışı bırakılsın mı?"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:183
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:91
+msgid "Done"
+msgstr "Bitti"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:38
+msgid "Email"
+msgstr "E-posta"
+
+#: src/features/profile/ProfilePage.tsx:29
+msgid "Email and password"
+msgstr "E-posta ve şifre"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Enable 2FA"
+msgstr "2FA'yı etkinleştir"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:51
+msgid "Enabled · Authenticator app"
+msgstr "Etkin · Kimlik doğrulama uygulaması"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:132
+msgid "Enter the six-digit code"
+msgstr "Altı haneli kodu girin"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:6
+msgid "Enter the six-digit code from your authenticator app."
+msgstr "Kimlik doğrulama uygulamanızdaki altı haneli kodu girin."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/ProfileCompletion.tsx:10
+msgid "Full name"
+msgstr "Ad ve soyad"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
+msgid "Keep 2FA enabled"
+msgstr "2FA etkin kalsın"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:32
+msgid "Last sign-in"
+msgstr "Son giriş"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:274
+msgid "Loading your authenticator..."
+msgstr "Kimlik doğrulama uygulamanız yükleniyor..."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:46
+msgid "Location"
+msgstr "Konum"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:55
+msgid "No bio added yet."
+msgstr "Henüz biyografi eklenmedi."
+
+#: src/features/profile/ProfilePage.tsx:47
+#: src/features/profile/ProfilePage.tsx:56
+msgid "No email available"
+msgstr "E-posta adresi mevcut değil"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:66
+msgid "No enabled authenticator was found. Refresh your profile."
+msgstr "Etkin bir kimlik doğrulama uygulaması bulunamadı. Profilinizi yenileyin."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:35
+#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/components/PhoneNumber.tsx:26
+msgid "Not added"
+msgstr "Eklenmedi"
+
+#: src/features/profile/ProfilePage.tsx:30
+#: src/features/profile/ProfilePage.tsx:68
+msgid "Not available"
+msgstr "Mevcut değil"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:104
+msgid "Open your authenticator app and add a new account."
+msgstr "Kimlik doğrulama uygulamanızı açıp yeni bir hesap ekleyin."
+
+#: src/features/profile/components/ProfileHero.tsx:61
+msgid "Personal information"
+msgstr "Kişisel bilgiler"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/components/ProfileCompletion.tsx:13
+msgid "Phone number"
+msgstr "Telefon numarası"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
+msgid "Please wait..."
+msgstr "Lütfen bekleyin..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Please wait…"
+msgstr "Lütfen bekleyin…"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:185
+msgid "Preparing your setup..."
+msgstr "Kurulum hazırlanıyor..."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Preparing…"
+msgstr "Hazırlanıyor…"
+
+#: src/features/profile/ProfilePage.tsx:37
+msgid "Profile"
+msgstr "Profil"
+
+#: src/features/profile/components/ProfileCompletion.tsx:42
+msgid "Profile completion"
+msgstr "Profil tamamlama"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:28
+msgid "Profile details"
+msgstr "Profil bilgileri"
+
+#: src/features/profile/components/ProfileCompletion.tsx:12
+msgid "Profile photo"
+msgstr "Profil fotoğrafı"
+
+#: src/features/profile/components/ProfileHero.tsx:36
+msgid "Profile picture of {name}"
+msgstr "{name} adlı kişinin profil fotoğrafı"
+
+#: src/features/profile/components/ProfileHero.tsx:56
+msgid "Profile sections"
+msgstr "Profil bölümleri"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:21
+msgid "Review how you sign in and keep your account secure."
+msgstr "Giriş yönteminizi gözden geçirip hesabınızı güvende tutun."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
+msgid "Scan the QR code"
+msgstr "QR kodunu tarayın"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:110
+msgid "Scan to set up AutoCrest two-factor authentication"
+msgstr "AutoCrest iki faktörlü kimlik doğrulamayı kurmak için tarayın"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:90
+msgid "Select an authenticator to remove."
+msgstr "Kaldırılacak kimlik doğrulama uygulamasını seçin."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:169
+msgid "Selected authenticator removed"
+msgstr "Seçilen kimlik doğrulama uygulaması kaldırıldı"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:72
+msgid "Set up two-factor authentication"
+msgstr "İki faktörlü kimlik doğrulamayı kur"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:83
+msgid "Setup complete"
+msgstr "Kurulum tamamlandı"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:26
+msgid "Sign-in method"
+msgstr "Giriş yöntemi"
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:68
+msgid "Something went wrong. Please try again."
+msgstr "Bir sorun oluştu. Lütfen tekrar deneyin."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:53
+msgid "Status unavailable"
+msgstr "Durum bilgisi mevcut değil"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:18
+msgid "The code is incorrect or has expired. Enter a new code."
+msgstr "Kod yanlış veya süresi dolmuş. Yeni bir kod girin."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:29
+msgid "The information people see on your AutoCrest account."
+msgstr "Başkalarının AutoCrest hesabınızda gördüğü bilgiler."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:12
+msgid "This authenticator is no longer enabled. Close this window and try again."
+msgstr "Bu kimlik doğrulama uygulaması artık etkin değil. Bu pencereyi kapatıp tekrar deneyin."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
+msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
+msgstr "Bu işlem kimlik doğrulama uygulamanızı ve sağladığı ek korumayı kaldırır. Onaylamak için güncel altı haneli kodu girin."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:10
+msgid "This setup cannot be cancelled. Refresh this page to check its status."
+msgstr "Bu kurulum iptal edilemiyor. Durumunu kontrol etmek için sayfayı yenileyin."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:284
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:199
+msgid "Try again"
+msgstr "Tekrar dene"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:45
+msgid "Two-factor authentication"
+msgstr "İki faktörlü kimlik doğrulama"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:149
+msgid "Two-factor authentication disabled"
+msgstr "İki faktörlü kimlik doğrulama devre dışı bırakıldı"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:71
+msgid "Two-factor authentication enabled"
+msgstr "İki faktörlü kimlik doğrulama etkinleştirildi"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:8
+msgid "Two-factor authentication is already enabled. Refresh this page."
+msgstr "İki faktörlü kimlik doğrulama zaten etkin. Bu sayfayı yenileyin."
+
+#: src/features/profile/components/ProfileHero.tsx:88
+msgid "Update profile"
+msgstr "Profili düzenle"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/components/ProfileCompletion.tsx:11
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:262
+msgid "Verify and disable"
+msgstr "Doğrula ve devre dışı bırak"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Verify and enable"
+msgstr "Doğrula ve etkinleştir"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:261
+msgid "Verify and remove"
+msgstr "Doğrula ve kaldır"
+
+#: src/features/profile/components/ProfileHero.tsx:72
+msgid "With AutoCrest since"
+msgstr "AutoCrest'e katılma tarihi"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
+msgid "Your account will no longer ask for an authenticator code at login."
+msgstr "Hesabınıza giriş yaparken artık kimlik doğrulama uygulamasından kod istenmeyecek."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:76
+msgid "Your authenticator app is connected to your AutoCrest account."
+msgstr "Kimlik doğrulama uygulamanız AutoCrest hesabınıza bağlandı."
+
+#: src/features/profile/ProfilePage.tsx:39
+msgid "Your identity and account security in one place."
+msgstr "Kişisel bilgileriniz ve hesap güvenliğiniz tek bir yerde."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
+msgid "Your other authenticator is still enabled."
+msgstr "Diğer kimlik doğrulama uygulamanız etkin kalmaya devam ediyor."
+
+#: src/features/profile/components/ProfileCompletion.tsx:92
+msgid "Your profile is complete."
+msgstr "Profiliniz tamamlandı."

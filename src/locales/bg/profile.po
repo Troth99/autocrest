@@ -6,3 +6,394 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 "Language: bg\n"
+
+#. placeholder {0}: steps.length
+#: src/features/profile/components/ProfileCompletion.tsx:54
+msgid "{completedCount} of {0} steps completed"
+msgstr "Завършени стъпки: {completedCount} от {0}"
+
+#: src/features/profile/ProfilePage.tsx:30
+msgid "{providerName} account"
+msgstr "Акаунт в {providerName}"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:170
+msgid "2FA is now disabled"
+msgstr "2FA вече е изключено"
+
+#: src/features/profile/components/ProfileCompletion.tsx:33
+msgid "A few details to make AutoCrest yours."
+msgstr "Добавете няколко детайла за по-лично изживяване в AutoCrest."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:52
+msgid "About"
+msgstr "За мен"
+
+#: src/features/profile/ProfilePage.tsx:36
+msgid "ACCOUNT"
+msgstr "АКАУНТ"
+
+#: src/features/profile/components/DangerZone.tsx:19
+msgid "Account deletion will be available here in a future update."
+msgstr "Изтриването на акаунт ще бъде достъпно тук в бъдеща актуализация."
+
+#: src/features/profile/components/AccountSecurityCard.tsx:20
+#: src/features/profile/components/ProfileHero.tsx:67
+msgid "Account security"
+msgstr "Сигурност на акаунта"
+
+#: src/features/profile/components/ProfileCompletion.tsx:84
+msgid "Add"
+msgstr "Добавете"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:54
+msgid "Add protection with an authenticator app."
+msgstr "Защитете акаунта си с приложение за удостоверяване."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:71
+msgid "Authenticator app"
+msgstr "Приложение за удостоверяване"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:214
+msgid "Authenticator code"
+msgstr "Код от приложението за удостоверяване"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:148
+msgid "Authenticator removed"
+msgstr "Приложението за удостоверяване е премахнато"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:174
+msgid "Authenticator removed. Sign out and back in to refresh your session."
+msgstr "Приложението за удостоверяване е премахнато. Излезте и влезте отново, за да обновите сесията си."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:191
+msgid "Authenticator to remove"
+msgstr "Приложение за удостоверяване за премахване"
+
+#: src/features/profile/components/ProfileCompletion.tsx:15
+msgid "Bio"
+msgstr "За мен"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:117
+msgid "Can’t scan? Enter the setup key manually"
+msgstr "Не можете да сканирате? Въведете ключа за настройка ръчно"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+msgid "Cancel"
+msgstr "Отказ"
+
+#: src/features/profile/components/ProfileHero.tsx:98
+msgid "Change password"
+msgstr "Промяна на паролата"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
+msgid "Checking status…"
+msgstr "Проверка на състоянието…"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
+msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
+msgstr "Изберете приложението за удостоверяване, което искате да премахнете, и въведете текущия му код. Другите приложения ще останат активни."
+
+#: src/features/profile/components/ProfileCompletion.tsx:14
+msgid "City"
+msgstr "Град"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:137
+msgid "Close disable two-factor authentication"
+msgstr "Затваряне на прозореца за изключване на двуфакторното удостоверяване"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:61
+msgid "Close two-factor setup"
+msgstr "Затваряне на настройката за двуфакторно удостоверяване"
+
+#: src/features/profile/components/ProfileCompletion.tsx:81
+msgid "Complete profile field: {label}"
+msgstr "Попълнете поле от профила: {label}"
+
+#: src/features/profile/components/ProfileCompletion.tsx:30
+msgid "Complete your profile"
+msgstr "Попълнете профила си"
+
+#: src/features/profile/components/ProfileCompletion.tsx:77
+msgid "Completed"
+msgstr "Завършено"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:77
+msgid "Connect your authenticator app in two simple steps."
+msgstr "Свържете приложението си за удостоверяване в две лесни стъпки."
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:46
+msgid "Could not load two-factor authentication. Refresh to retry."
+msgstr "Двуфакторното удостоверяване не може да се зареди. Опреснете страницата, за да опитате отново."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
+msgid "Could not remove your authenticator. Try again."
+msgstr "Приложението за удостоверяване не може да бъде премахнато. Опитайте отново."
+
+#: src/features/profile/components/DangerZone.tsx:16
+msgid "Danger zone"
+msgstr "Опасна зона"
+
+#: src/features/profile/components/DangerZone.tsx:30
+msgid "Delete account"
+msgstr "Изтриване на акаунта"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:131
+msgid "Disable 2FA"
+msgstr "Изключване на 2FA"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:150
+msgid "Disable two-factor authentication?"
+msgstr "Да се изключи ли двуфакторното удостоверяване?"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:183
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:91
+msgid "Done"
+msgstr "Готово"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:38
+msgid "Email"
+msgstr "Имейл"
+
+#: src/features/profile/ProfilePage.tsx:29
+msgid "Email and password"
+msgstr "Имейл и парола"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Enable 2FA"
+msgstr "Включване на 2FA"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:51
+msgid "Enabled · Authenticator app"
+msgstr "Включено · Приложение за удостоверяване"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:132
+msgid "Enter the six-digit code"
+msgstr "Въведете шестцифрения код"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:6
+msgid "Enter the six-digit code from your authenticator app."
+msgstr "Въведете шестцифрения код от приложението си за удостоверяване."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/ProfileCompletion.tsx:10
+msgid "Full name"
+msgstr "Име и фамилия"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
+msgid "Keep 2FA enabled"
+msgstr "Запазване на защитата"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:32
+msgid "Last sign-in"
+msgstr "Последно влизане"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:274
+msgid "Loading your authenticator..."
+msgstr "Зареждане на приложението за удостоверяване..."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:46
+msgid "Location"
+msgstr "Местоположение"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:55
+msgid "No bio added yet."
+msgstr "Все още няма добавено описание."
+
+#: src/features/profile/ProfilePage.tsx:47
+#: src/features/profile/ProfilePage.tsx:56
+msgid "No email available"
+msgstr "Няма наличен имейл"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:66
+msgid "No enabled authenticator was found. Refresh your profile."
+msgstr "Не е намерено активно приложение за удостоверяване. Опреснете профила си."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:35
+#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/components/PhoneNumber.tsx:26
+msgid "Not added"
+msgstr "Не е добавено"
+
+#: src/features/profile/ProfilePage.tsx:30
+#: src/features/profile/ProfilePage.tsx:68
+msgid "Not available"
+msgstr "Няма данни"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:104
+msgid "Open your authenticator app and add a new account."
+msgstr "Отворете приложението си за удостоверяване и добавете нов акаунт."
+
+#: src/features/profile/components/ProfileHero.tsx:61
+msgid "Personal information"
+msgstr "Лична информация"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/components/ProfileCompletion.tsx:13
+msgid "Phone number"
+msgstr "Телефонен номер"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
+msgid "Please wait..."
+msgstr "Моля, изчакайте..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Please wait…"
+msgstr "Моля, изчакайте…"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:185
+msgid "Preparing your setup..."
+msgstr "Подготовка на настройката..."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Preparing…"
+msgstr "Подготовка…"
+
+#: src/features/profile/ProfilePage.tsx:37
+msgid "Profile"
+msgstr "Профил"
+
+#: src/features/profile/components/ProfileCompletion.tsx:42
+msgid "Profile completion"
+msgstr "Попълване на профила"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:28
+msgid "Profile details"
+msgstr "Данни за профила"
+
+#: src/features/profile/components/ProfileCompletion.tsx:12
+msgid "Profile photo"
+msgstr "Профилна снимка"
+
+#: src/features/profile/components/ProfileHero.tsx:36
+msgid "Profile picture of {name}"
+msgstr "Профилна снимка на {name}"
+
+#: src/features/profile/components/ProfileHero.tsx:56
+msgid "Profile sections"
+msgstr "Раздели на профила"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:21
+msgid "Review how you sign in and keep your account secure."
+msgstr "Прегледайте начина си на влизане и защитете акаунта си."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
+msgid "Scan the QR code"
+msgstr "Сканирайте QR кода"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:110
+msgid "Scan to set up AutoCrest two-factor authentication"
+msgstr "Сканирайте, за да настроите двуфакторното удостоверяване в AutoCrest"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:90
+msgid "Select an authenticator to remove."
+msgstr "Изберете приложение за удостоверяване за премахване."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:169
+msgid "Selected authenticator removed"
+msgstr "Избраното приложение за удостоверяване е премахнато"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:72
+msgid "Set up two-factor authentication"
+msgstr "Настройка на двуфакторно удостоверяване"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:83
+msgid "Setup complete"
+msgstr "Настройката е завършена"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:26
+msgid "Sign-in method"
+msgstr "Начин на влизане"
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:68
+msgid "Something went wrong. Please try again."
+msgstr "Нещо се обърка. Моля, опитайте отново."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:53
+msgid "Status unavailable"
+msgstr "Състоянието не е налично"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:18
+msgid "The code is incorrect or has expired. Enter a new code."
+msgstr "Кодът е неправилен или е изтекъл. Въведете нов код."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:29
+msgid "The information people see on your AutoCrest account."
+msgstr "Информацията, която другите виждат в акаунта ви в AutoCrest."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:12
+msgid "This authenticator is no longer enabled. Close this window and try again."
+msgstr "Това приложение за удостоверяване вече не е активно. Затворете този прозорец и опитайте отново."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
+msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
+msgstr "Това ще премахне приложението за удостоверяване и допълнителната му защита. Въведете текущия шестцифрен код, за да потвърдите."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:10
+msgid "This setup cannot be cancelled. Refresh this page to check its status."
+msgstr "Тази настройка не може да бъде отменена. Опреснете страницата, за да проверите състоянието ѝ."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:284
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:199
+msgid "Try again"
+msgstr "Опитайте отново"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:45
+msgid "Two-factor authentication"
+msgstr "Двуфакторно удостоверяване"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:149
+msgid "Two-factor authentication disabled"
+msgstr "Двуфакторното удостоверяване е изключено"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:71
+msgid "Two-factor authentication enabled"
+msgstr "Двуфакторното удостоверяване е включено"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:8
+msgid "Two-factor authentication is already enabled. Refresh this page."
+msgstr "Двуфакторното удостоверяване вече е включено. Опреснете тази страница."
+
+#: src/features/profile/components/ProfileHero.tsx:88
+msgid "Update profile"
+msgstr "Редактиране на профила"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/components/ProfileCompletion.tsx:11
+msgid "Username"
+msgstr "Потребителско име"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:262
+msgid "Verify and disable"
+msgstr "Потвърждаване и изключване"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Verify and enable"
+msgstr "Потвърждаване и включване"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:261
+msgid "Verify and remove"
+msgstr "Потвърждаване и премахване"
+
+#: src/features/profile/components/ProfileHero.tsx:72
+msgid "With AutoCrest since"
+msgstr "В AutoCrest от"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
+msgid "Your account will no longer ask for an authenticator code at login."
+msgstr "При влизане в акаунта ви вече няма да се изисква код от приложението за удостоверяване."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:76
+msgid "Your authenticator app is connected to your AutoCrest account."
+msgstr "Приложението ви за удостоверяване е свързано с акаунта ви в AutoCrest."
+
+#: src/features/profile/ProfilePage.tsx:39
+msgid "Your identity and account security in one place."
+msgstr "Личните ви данни и сигурността на акаунта на едно място."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
+msgid "Your other authenticator is still enabled."
+msgstr "Другото ви приложение за удостоверяване остава активно."
+
+#: src/features/profile/components/ProfileCompletion.tsx:92
+msgid "Your profile is complete."
+msgstr "Профилът ви е попълнен."

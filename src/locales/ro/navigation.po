@@ -7,6 +7,7 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: ro\n"
 
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:69
 #: src/shared/components/Header/HamburgerNavigation.tsx:103
 #: src/shared/components/Header/HamburgerNavigation.tsx:109
 #: src/shared/components/Header/HeaderNavigation.tsx:22
@@ -30,6 +31,10 @@ msgid "Close navigation menu"
 msgstr "Închide meniul de navigare"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:111
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:40
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:54
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:63
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:78
 msgid "Coming soon"
 msgstr "În curând"
 
@@ -115,6 +120,8 @@ msgid "Mobile navigation"
 msgstr "Navigare mobilă"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:73
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:49
 msgid "My Garage"
 msgstr "Garajul meu"
 
@@ -139,6 +146,7 @@ msgid "Profile"
 msgstr "Profil"
 
 #: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:118
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:62
 msgid "Reminders"
 msgstr "Mementouri"
 
@@ -158,6 +166,7 @@ msgstr "Caută în garaj…"
 msgid "Service record"
 msgstr "Înregistrare service"
 
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:77
 #: src/shared/components/Header/UserMenu/UserMenu.tsx:94
 msgid "Settings"
 msgstr "Setări"
@@ -198,3 +207,33 @@ msgstr "Garajul tău, conectat."
 #: src/shared/components/Header/InstallAppButton.tsx:114
 msgid "Your garage, one tap away"
 msgstr "Garajul tău, la o atingere distanță"
+
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:20
+msgid "Account navigation"
+msgstr "Navigarea contului"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:39
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:53
+msgid "Documents"
+msgstr "Documente"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:58
+msgid "Expenses"
+msgstr "Cheltuieli"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
+msgid "Garage"
+msgstr ""
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:73
+msgid "Profile & security"
+msgstr "Profil și securitate"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:22
+msgid "YOUR WORKSPACE"
+msgstr "SPAȚIUL TĂU DE LUCRU"

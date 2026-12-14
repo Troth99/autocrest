@@ -6,3 +6,394 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 "Language: ro\n"
+
+#. placeholder {0}: steps.length
+#: src/features/profile/components/ProfileCompletion.tsx:54
+msgid "{completedCount} of {0} steps completed"
+msgstr "{completedCount} din {0} pași finalizați"
+
+#: src/features/profile/ProfilePage.tsx:30
+msgid "{providerName} account"
+msgstr "Cont {providerName}"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:170
+msgid "2FA is now disabled"
+msgstr "2FA este acum dezactivată"
+
+#: src/features/profile/components/ProfileCompletion.tsx:33
+msgid "A few details to make AutoCrest yours."
+msgstr "Adaugă câteva detalii pentru a personaliza AutoCrest."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:52
+msgid "About"
+msgstr "Despre mine"
+
+#: src/features/profile/ProfilePage.tsx:36
+msgid "ACCOUNT"
+msgstr "CONT"
+
+#: src/features/profile/components/DangerZone.tsx:19
+msgid "Account deletion will be available here in a future update."
+msgstr "Ștergerea contului va fi disponibilă aici într-o actualizare viitoare."
+
+#: src/features/profile/components/AccountSecurityCard.tsx:20
+#: src/features/profile/components/ProfileHero.tsx:67
+msgid "Account security"
+msgstr "Securitatea contului"
+
+#: src/features/profile/components/ProfileCompletion.tsx:84
+msgid "Add"
+msgstr "Adaugă"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:54
+msgid "Add protection with an authenticator app."
+msgstr "Protejează-ți contul cu o aplicație de autentificare."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:71
+msgid "Authenticator app"
+msgstr "Aplicație de autentificare"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:214
+msgid "Authenticator code"
+msgstr "Cod din aplicația de autentificare"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:148
+msgid "Authenticator removed"
+msgstr "Aplicația de autentificare a fost eliminată"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:174
+msgid "Authenticator removed. Sign out and back in to refresh your session."
+msgstr "Aplicația de autentificare a fost eliminată. Deconectează-te și conectează-te din nou pentru a reîmprospăta sesiunea."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:191
+msgid "Authenticator to remove"
+msgstr "Aplicația de autentificare de eliminat"
+
+#: src/features/profile/components/ProfileCompletion.tsx:15
+msgid "Bio"
+msgstr "Biografie"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:117
+msgid "Can’t scan? Enter the setup key manually"
+msgstr "Nu poți scana? Introdu manual cheia de configurare"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/features/profile/components/ProfileHero.tsx:98
+msgid "Change password"
+msgstr "Schimbă parola"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
+msgid "Checking status…"
+msgstr "Se verifică starea…"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
+msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
+msgstr "Alege aplicația de autentificare de eliminat și introdu codul ei curent. Celelalte vor rămâne active."
+
+#: src/features/profile/components/ProfileCompletion.tsx:14
+msgid "City"
+msgstr "Oraș"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:137
+msgid "Close disable two-factor authentication"
+msgstr "Închide fereastra de dezactivare a autentificării cu doi factori"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:61
+msgid "Close two-factor setup"
+msgstr "Închide configurarea autentificării cu doi factori"
+
+#: src/features/profile/components/ProfileCompletion.tsx:81
+msgid "Complete profile field: {label}"
+msgstr "Completează câmpul profilului: {label}"
+
+#: src/features/profile/components/ProfileCompletion.tsx:30
+msgid "Complete your profile"
+msgstr "Completează-ți profilul"
+
+#: src/features/profile/components/ProfileCompletion.tsx:77
+msgid "Completed"
+msgstr "Finalizat"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:77
+msgid "Connect your authenticator app in two simple steps."
+msgstr "Conectează aplicația de autentificare în doi pași simpli."
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:46
+msgid "Could not load two-factor authentication. Refresh to retry."
+msgstr "Autentificarea cu doi factori nu a putut fi încărcată. Reîncarcă pagina pentru a încerca din nou."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
+msgid "Could not remove your authenticator. Try again."
+msgstr "Aplicația de autentificare nu a putut fi eliminată. Încearcă din nou."
+
+#: src/features/profile/components/DangerZone.tsx:16
+msgid "Danger zone"
+msgstr "Zonă de pericol"
+
+#: src/features/profile/components/DangerZone.tsx:30
+msgid "Delete account"
+msgstr "Șterge contul"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:131
+msgid "Disable 2FA"
+msgstr "Dezactivează 2FA"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:150
+msgid "Disable two-factor authentication?"
+msgstr "Dezactivezi autentificarea cu doi factori?"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:183
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:91
+msgid "Done"
+msgstr "Gata"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:38
+msgid "Email"
+msgstr "E-mail"
+
+#: src/features/profile/ProfilePage.tsx:29
+msgid "Email and password"
+msgstr "E-mail și parolă"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Enable 2FA"
+msgstr "Activează 2FA"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:51
+msgid "Enabled · Authenticator app"
+msgstr "Activată · Aplicație de autentificare"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:132
+msgid "Enter the six-digit code"
+msgstr "Introdu codul din șase cifre"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:6
+msgid "Enter the six-digit code from your authenticator app."
+msgstr "Introdu codul din șase cifre din aplicația de autentificare."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/ProfileCompletion.tsx:10
+msgid "Full name"
+msgstr "Nume complet"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
+msgid "Keep 2FA enabled"
+msgstr "Păstrează 2FA activată"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:32
+msgid "Last sign-in"
+msgstr "Ultima conectare"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:274
+msgid "Loading your authenticator..."
+msgstr "Se încarcă aplicația de autentificare..."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:46
+msgid "Location"
+msgstr "Locație"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:55
+msgid "No bio added yet."
+msgstr "Nu ai adăugat încă o biografie."
+
+#: src/features/profile/ProfilePage.tsx:47
+#: src/features/profile/ProfilePage.tsx:56
+msgid "No email available"
+msgstr "Nicio adresă de e-mail disponibilă"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:66
+msgid "No enabled authenticator was found. Refresh your profile."
+msgstr "Nu a fost găsită nicio aplicație de autentificare activă. Reîncarcă profilul."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:35
+#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/components/PhoneNumber.tsx:26
+msgid "Not added"
+msgstr "Neadăugat"
+
+#: src/features/profile/ProfilePage.tsx:30
+#: src/features/profile/ProfilePage.tsx:68
+msgid "Not available"
+msgstr "Indisponibil"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:104
+msgid "Open your authenticator app and add a new account."
+msgstr "Deschide aplicația de autentificare și adaugă un cont nou."
+
+#: src/features/profile/components/ProfileHero.tsx:61
+msgid "Personal information"
+msgstr "Informații personale"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/components/ProfileCompletion.tsx:13
+msgid "Phone number"
+msgstr "Număr de telefon"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
+msgid "Please wait..."
+msgstr "Te rugăm să aștepți..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Please wait…"
+msgstr "Te rugăm să aștepți…"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:185
+msgid "Preparing your setup..."
+msgstr "Se pregătește configurarea..."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Preparing…"
+msgstr "Se pregătește…"
+
+#: src/features/profile/ProfilePage.tsx:37
+msgid "Profile"
+msgstr "Profil"
+
+#: src/features/profile/components/ProfileCompletion.tsx:42
+msgid "Profile completion"
+msgstr "Completarea profilului"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:28
+msgid "Profile details"
+msgstr "Detaliile profilului"
+
+#: src/features/profile/components/ProfileCompletion.tsx:12
+msgid "Profile photo"
+msgstr "Fotografie de profil"
+
+#: src/features/profile/components/ProfileHero.tsx:36
+msgid "Profile picture of {name}"
+msgstr "Fotografie de profil: {name}"
+
+#: src/features/profile/components/ProfileHero.tsx:56
+msgid "Profile sections"
+msgstr "Secțiunile profilului"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:21
+msgid "Review how you sign in and keep your account secure."
+msgstr "Verifică modul de conectare și protejează-ți contul."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
+msgid "Scan the QR code"
+msgstr "Scanează codul QR"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:110
+msgid "Scan to set up AutoCrest two-factor authentication"
+msgstr "Scanează pentru a configura autentificarea cu doi factori pentru AutoCrest"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:90
+msgid "Select an authenticator to remove."
+msgstr "Selectează o aplicație de autentificare de eliminat."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:169
+msgid "Selected authenticator removed"
+msgstr "Aplicația de autentificare selectată a fost eliminată"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:72
+msgid "Set up two-factor authentication"
+msgstr "Configurează autentificarea cu doi factori"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:83
+msgid "Setup complete"
+msgstr "Configurare finalizată"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:26
+msgid "Sign-in method"
+msgstr "Metodă de conectare"
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:68
+msgid "Something went wrong. Please try again."
+msgstr "Ceva nu a funcționat. Încearcă din nou."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:53
+msgid "Status unavailable"
+msgstr "Stare indisponibilă"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:18
+msgid "The code is incorrect or has expired. Enter a new code."
+msgstr "Codul este incorect sau a expirat. Introdu un cod nou."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:29
+msgid "The information people see on your AutoCrest account."
+msgstr "Informațiile pe care ceilalți le văd în contul tău AutoCrest."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:12
+msgid "This authenticator is no longer enabled. Close this window and try again."
+msgstr "Această aplicație de autentificare nu mai este activă. Închide această fereastră și încearcă din nou."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
+msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
+msgstr "Această acțiune elimină aplicația de autentificare și protecția suplimentară oferită. Introdu codul curent din șase cifre pentru a confirma."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:10
+msgid "This setup cannot be cancelled. Refresh this page to check its status."
+msgstr "Această configurare nu poate fi anulată. Reîncarcă pagina pentru a verifica starea."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:284
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:199
+msgid "Try again"
+msgstr "Încearcă din nou"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:45
+msgid "Two-factor authentication"
+msgstr "Autentificare cu doi factori"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:149
+msgid "Two-factor authentication disabled"
+msgstr "Autentificarea cu doi factori este dezactivată"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:71
+msgid "Two-factor authentication enabled"
+msgstr "Autentificarea cu doi factori este activată"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:8
+msgid "Two-factor authentication is already enabled. Refresh this page."
+msgstr "Autentificarea cu doi factori este deja activată. Reîncarcă această pagină."
+
+#: src/features/profile/components/ProfileHero.tsx:88
+msgid "Update profile"
+msgstr "Editează profilul"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/components/ProfileCompletion.tsx:11
+msgid "Username"
+msgstr "Nume de utilizator"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:262
+msgid "Verify and disable"
+msgstr "Verifică și dezactivează"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Verify and enable"
+msgstr "Verifică și activează"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:261
+msgid "Verify and remove"
+msgstr "Verifică și elimină"
+
+#: src/features/profile/components/ProfileHero.tsx:72
+msgid "With AutoCrest since"
+msgstr "Pe AutoCrest din"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
+msgid "Your account will no longer ask for an authenticator code at login."
+msgstr "Contul tău nu va mai solicita un cod din aplicația de autentificare la conectare."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:76
+msgid "Your authenticator app is connected to your AutoCrest account."
+msgstr "Aplicația de autentificare este conectată la contul tău AutoCrest."
+
+#: src/features/profile/ProfilePage.tsx:39
+msgid "Your identity and account security in one place."
+msgstr "Datele tale personale și securitatea contului într-un singur loc."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
+msgid "Your other authenticator is still enabled."
+msgstr "Cealaltă aplicație de autentificare rămâne activă."
+
+#: src/features/profile/components/ProfileCompletion.tsx:92
+msgid "Your profile is complete."
+msgstr "Profilul tău este complet."

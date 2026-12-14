@@ -1,15 +1,18 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { ProfileCompletionProps } from "@/features/profile/types/ProfileCompletion.types";
 import Link from "next/link";
 import { ArrowRight, Check, Circle } from "lucide-react";
 
 export default function ProfileCompletion({ user }: ProfileCompletionProps) {
+  const { t } = useLingui();
   const fields = [
-    { label: "Full name", value: user.fullName },
-    { label: "Username", value: user.username },
-    { label: "Profile photo", value: user.avatarUrl },
-    { label: "Phone number", value: user.phone },
-    { label: "City", value: user.city },
-    { label: "Bio", value: user.bio },
+    { label: t`Full name`, value: user.fullName },
+    { label: t`Username`, value: user.username },
+    { label: t`Profile photo`, value: user.avatarUrl },
+    { label: t`Phone number`, value: user.phone },
+    { label: t`City`, value: user.city },
+    { label: t`Bio`, value: user.bio },
   ];
   const steps = fields.map(({ label, value }) => ({
     label,
@@ -24,10 +27,10 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
       <div className="flex items-start justify-between gap-3">
         <div>
           <h2 id="setup-heading" className="section-title">
-            Complete your profile
+            <Trans>Complete your profile</Trans>
           </h2>
           <p className="mt-1 field-description">
-            A few details to make AutoCrest yours.
+            <Trans>A few details to make AutoCrest yours.</Trans>
           </p>
         </div>
         <span className="rounded-lg bg-accent/10 px-2.5 py-1.5 text-sm font-semibold text-accent-text">
@@ -36,7 +39,7 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
       </div>
       <div
         role="progressbar"
-        aria-label="Profile completion"
+        aria-label={t`Profile completion`}
         aria-valuenow={percentage}
         aria-valuemin={0}
         aria-valuemax={100}
@@ -48,7 +51,7 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
         />
       </div>
       <p className="mt-2 text-xs text-muted">
-        {completedCount} of {steps.length} steps completed
+        <Trans>{completedCount} of {steps.length} steps completed</Trans>
       </p>
       <ul className="mt-5 divide-y divide-line">
         {steps.map(({ label, complete, href }) => (
@@ -71,14 +74,14 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
               {label}
             </span>
             {complete ? (
-              <span className="sr-only">Completed</span>
+              <span className="sr-only"><Trans>Completed</Trans></span>
             ) : (
               <Link
                 href={href}
-                aria-label={`Add ${label.toLowerCase()}`}
+                aria-label={t`Complete profile field: ${label}`}
                 className="profile-completion-link"
               >
-                Add <ArrowRight className="size-3" aria-hidden="true" />
+                <Trans>Add</Trans> <ArrowRight className="size-3" aria-hidden="true" />
               </Link>
             )}
           </li>
@@ -86,7 +89,7 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
       </ul>
       {percentage === 100 && (
         <p className="mt-4 rounded-xl bg-accent/10 p-3 text-sm text-accent-text">
-          Your profile is complete.
+          <Trans>Your profile is complete.</Trans>
         </p>
       )}
     </section>

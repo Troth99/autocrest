@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { ReactNode, RefObject } from "react";
 import { LockKeyhole } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
@@ -26,6 +28,7 @@ export default function TwoFactorStatusCard({
   onRemoved,
   children,
 }: Props) {
+  const { t } = useLingui();
   return (
     <div
       className="rounded-2xl border border-line bg-input/45 p-4"
@@ -39,16 +42,16 @@ export default function TwoFactorStatusCard({
         </span>
         <div>
           <p className="text-sm font-semibold text-text-primary">
-            Two-factor authentication
+            <Trans>Two-factor authentication</Trans>
           </p>
           <p className="mt-1 field-description" role="status">
             {status === "loading"
-              ? "Checking status…"
+              ? t`Checking status…`
               : status === "enabled"
-                ? "Enabled · Authenticator app"
+                ? t`Enabled · Authenticator app`
                 : status === "error"
-                  ? "Status unavailable"
-                  : "Add protection with an authenticator app."}
+                  ? t`Status unavailable`
+                  : t`Add protection with an authenticator app.`}
           </p>
         </div>
       </div>
@@ -60,7 +63,7 @@ export default function TwoFactorStatusCard({
           disabled={busy}
           onClick={onEnable}
         >
-          {busy ? "Preparing…" : "Enable 2FA"}
+          {busy ? t`Preparing…` : t`Enable 2FA`}
         </Button>
       )}
       {status === "enabled" && <DisableTwoFactor onRemoved={onRemoved} />}

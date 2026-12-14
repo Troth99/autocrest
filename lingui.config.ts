@@ -21,6 +21,7 @@ export default defineConfig({
       include: [
         "<rootDir>/src/shared/components/Header",
         "<rootDir>/src/shared/components/LanguageSwitcher",
+        "<rootDir>/src/shared/components/AccountNavigation",
         "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",
       ],
     },

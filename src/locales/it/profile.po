@@ -6,3 +6,394 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 "Language: it\n"
+
+#. placeholder {0}: steps.length
+#: src/features/profile/components/ProfileCompletion.tsx:54
+msgid "{completedCount} of {0} steps completed"
+msgstr "{completedCount} passaggi su {0} completati"
+
+#: src/features/profile/ProfilePage.tsx:30
+msgid "{providerName} account"
+msgstr "Account {providerName}"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:170
+msgid "2FA is now disabled"
+msgstr "2FA è ora disattivata"
+
+#: src/features/profile/components/ProfileCompletion.tsx:33
+msgid "A few details to make AutoCrest yours."
+msgstr "Aggiungi qualche dettaglio per personalizzare AutoCrest."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:52
+msgid "About"
+msgstr "Informazioni su di me"
+
+#: src/features/profile/ProfilePage.tsx:36
+msgid "ACCOUNT"
+msgstr "ACCOUNT"
+
+#: src/features/profile/components/DangerZone.tsx:19
+msgid "Account deletion will be available here in a future update."
+msgstr "L'eliminazione dell'account sarà disponibile qui con un futuro aggiornamento."
+
+#: src/features/profile/components/AccountSecurityCard.tsx:20
+#: src/features/profile/components/ProfileHero.tsx:67
+msgid "Account security"
+msgstr "Sicurezza dell'account"
+
+#: src/features/profile/components/ProfileCompletion.tsx:84
+msgid "Add"
+msgstr "Aggiungi"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:54
+msgid "Add protection with an authenticator app."
+msgstr "Proteggi il tuo account con un'app di autenticazione."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:71
+msgid "Authenticator app"
+msgstr "App di autenticazione"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:214
+msgid "Authenticator code"
+msgstr "Codice dell'app di autenticazione"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:148
+msgid "Authenticator removed"
+msgstr "App di autenticazione rimossa"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:174
+msgid "Authenticator removed. Sign out and back in to refresh your session."
+msgstr "App di autenticazione rimossa. Esci e accedi di nuovo per aggiornare la sessione."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:191
+msgid "Authenticator to remove"
+msgstr "App di autenticazione da rimuovere"
+
+#: src/features/profile/components/ProfileCompletion.tsx:15
+msgid "Bio"
+msgstr "Biografia"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:117
+msgid "Can’t scan? Enter the setup key manually"
+msgstr "Non riesci a scansionare? Inserisci manualmente la chiave di configurazione"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+msgid "Cancel"
+msgstr "Annulla"
+
+#: src/features/profile/components/ProfileHero.tsx:98
+msgid "Change password"
+msgstr "Cambia password"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
+msgid "Checking status…"
+msgstr "Verifica dello stato…"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
+msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
+msgstr "Scegli l'app di autenticazione da rimuovere e inserisci il suo codice attuale. Le altre resteranno attive."
+
+#: src/features/profile/components/ProfileCompletion.tsx:14
+msgid "City"
+msgstr "Città"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:137
+msgid "Close disable two-factor authentication"
+msgstr "Chiudi la finestra di disattivazione dell'autenticazione a due fattori"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:61
+msgid "Close two-factor setup"
+msgstr "Chiudi la configurazione dell'autenticazione a due fattori"
+
+#: src/features/profile/components/ProfileCompletion.tsx:81
+msgid "Complete profile field: {label}"
+msgstr "Completa il campo del profilo: {label}"
+
+#: src/features/profile/components/ProfileCompletion.tsx:30
+msgid "Complete your profile"
+msgstr "Completa il tuo profilo"
+
+#: src/features/profile/components/ProfileCompletion.tsx:77
+msgid "Completed"
+msgstr "Completato"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:77
+msgid "Connect your authenticator app in two simple steps."
+msgstr "Collega la tua app di autenticazione in due semplici passaggi."
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:46
+msgid "Could not load two-factor authentication. Refresh to retry."
+msgstr "Impossibile caricare l'autenticazione a due fattori. Aggiorna la pagina per riprovare."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
+msgid "Could not remove your authenticator. Try again."
+msgstr "Impossibile rimuovere la tua app di autenticazione. Riprova."
+
+#: src/features/profile/components/DangerZone.tsx:16
+msgid "Danger zone"
+msgstr "Zona di pericolo"
+
+#: src/features/profile/components/DangerZone.tsx:30
+msgid "Delete account"
+msgstr "Elimina account"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:131
+msgid "Disable 2FA"
+msgstr "Disattiva 2FA"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:150
+msgid "Disable two-factor authentication?"
+msgstr "Disattivare l'autenticazione a due fattori?"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:183
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:91
+msgid "Done"
+msgstr "Fatto"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:38
+msgid "Email"
+msgstr "Email"
+
+#: src/features/profile/ProfilePage.tsx:29
+msgid "Email and password"
+msgstr "Email e password"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Enable 2FA"
+msgstr "Attiva 2FA"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:51
+msgid "Enabled · Authenticator app"
+msgstr "Attiva · App di autenticazione"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:132
+msgid "Enter the six-digit code"
+msgstr "Inserisci il codice a sei cifre"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:6
+msgid "Enter the six-digit code from your authenticator app."
+msgstr "Inserisci il codice a sei cifre della tua app di autenticazione."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/ProfileCompletion.tsx:10
+msgid "Full name"
+msgstr "Nome completo"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
+msgid "Keep 2FA enabled"
+msgstr "Mantieni 2FA attiva"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:32
+msgid "Last sign-in"
+msgstr "Ultimo accesso"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:274
+msgid "Loading your authenticator..."
+msgstr "Caricamento della tua app di autenticazione..."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:46
+msgid "Location"
+msgstr "Località"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:55
+msgid "No bio added yet."
+msgstr "Non hai ancora aggiunto una biografia."
+
+#: src/features/profile/ProfilePage.tsx:47
+#: src/features/profile/ProfilePage.tsx:56
+msgid "No email available"
+msgstr "Nessuna email disponibile"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:66
+msgid "No enabled authenticator was found. Refresh your profile."
+msgstr "Nessuna app di autenticazione attiva trovata. Aggiorna il tuo profilo."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:35
+#: src/features/profile/components/PersonalInformationCard.tsx:47
+#: src/features/profile/components/PhoneNumber.tsx:26
+msgid "Not added"
+msgstr "Non aggiunto"
+
+#: src/features/profile/ProfilePage.tsx:30
+#: src/features/profile/ProfilePage.tsx:68
+msgid "Not available"
+msgstr "Non disponibile"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:104
+msgid "Open your authenticator app and add a new account."
+msgstr "Apri la tua app di autenticazione e aggiungi un nuovo account."
+
+#: src/features/profile/components/ProfileHero.tsx:61
+msgid "Personal information"
+msgstr "Informazioni personali"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:41
+#: src/features/profile/components/ProfileCompletion.tsx:13
+msgid "Phone number"
+msgstr "Numero di telefono"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
+msgid "Please wait..."
+msgstr "Attendi..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Please wait…"
+msgstr "Attendi…"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:185
+msgid "Preparing your setup..."
+msgstr "Preparazione della configurazione..."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Preparing…"
+msgstr "Preparazione…"
+
+#: src/features/profile/ProfilePage.tsx:37
+msgid "Profile"
+msgstr "Profilo"
+
+#: src/features/profile/components/ProfileCompletion.tsx:42
+msgid "Profile completion"
+msgstr "Completamento del profilo"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:28
+msgid "Profile details"
+msgstr "Dettagli del profilo"
+
+#: src/features/profile/components/ProfileCompletion.tsx:12
+msgid "Profile photo"
+msgstr "Foto del profilo"
+
+#: src/features/profile/components/ProfileHero.tsx:36
+msgid "Profile picture of {name}"
+msgstr "Foto del profilo di {name}"
+
+#: src/features/profile/components/ProfileHero.tsx:56
+msgid "Profile sections"
+msgstr "Sezioni del profilo"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:21
+msgid "Review how you sign in and keep your account secure."
+msgstr "Controlla come accedi e proteggi il tuo account."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
+msgid "Scan the QR code"
+msgstr "Scansiona il codice QR"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:110
+msgid "Scan to set up AutoCrest two-factor authentication"
+msgstr "Scansiona per configurare l'autenticazione a due fattori di AutoCrest"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:90
+msgid "Select an authenticator to remove."
+msgstr "Seleziona un'app di autenticazione da rimuovere."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:169
+msgid "Selected authenticator removed"
+msgstr "App di autenticazione selezionata rimossa"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:72
+msgid "Set up two-factor authentication"
+msgstr "Configura l'autenticazione a due fattori"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:83
+msgid "Setup complete"
+msgstr "Configurazione completata"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:26
+msgid "Sign-in method"
+msgstr "Metodo di accesso"
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:68
+msgid "Something went wrong. Please try again."
+msgstr "Si è verificato un errore. Riprova."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:53
+msgid "Status unavailable"
+msgstr "Stato non disponibile"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:18
+msgid "The code is incorrect or has expired. Enter a new code."
+msgstr "Il codice è errato o scaduto. Inserisci un nuovo codice."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:29
+msgid "The information people see on your AutoCrest account."
+msgstr "Le informazioni che gli altri vedono sul tuo account AutoCrest."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:12
+msgid "This authenticator is no longer enabled. Close this window and try again."
+msgstr "Questa app di autenticazione non è più attiva. Chiudi questa finestra e riprova."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
+msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
+msgstr "Questa operazione rimuove la tua app di autenticazione e la sua protezione aggiuntiva. Inserisci il codice attuale a sei cifre per confermare."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:10
+msgid "This setup cannot be cancelled. Refresh this page to check its status."
+msgstr "Non è possibile annullare questa configurazione. Aggiorna la pagina per verificarne lo stato."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:284
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:199
+msgid "Try again"
+msgstr "Riprova"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:45
+msgid "Two-factor authentication"
+msgstr "Autenticazione a due fattori"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:149
+msgid "Two-factor authentication disabled"
+msgstr "Autenticazione a due fattori disattivata"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:71
+msgid "Two-factor authentication enabled"
+msgstr "Autenticazione a due fattori attiva"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:8
+msgid "Two-factor authentication is already enabled. Refresh this page."
+msgstr "L'autenticazione a due fattori è già attiva. Aggiorna questa pagina."
+
+#: src/features/profile/components/ProfileHero.tsx:88
+msgid "Update profile"
+msgstr "Modifica profilo"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:37
+#: src/features/profile/components/ProfileCompletion.tsx:11
+msgid "Username"
+msgstr "Nome utente"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:262
+msgid "Verify and disable"
+msgstr "Verifica e disattiva"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Verify and enable"
+msgstr "Verifica e attiva"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:261
+msgid "Verify and remove"
+msgstr "Verifica e rimuovi"
+
+#: src/features/profile/components/ProfileHero.tsx:72
+msgid "With AutoCrest since"
+msgstr "Su AutoCrest dal"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
+msgid "Your account will no longer ask for an authenticator code at login."
+msgstr "Il tuo account non richiederà più un codice dell'app di autenticazione all'accesso."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:76
+msgid "Your authenticator app is connected to your AutoCrest account."
+msgstr "La tua app di autenticazione è collegata al tuo account AutoCrest."
+
+#: src/features/profile/ProfilePage.tsx:39
+msgid "Your identity and account security in one place."
+msgstr "I tuoi dati personali e la sicurezza dell'account in un unico posto."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
+msgid "Your other authenticator is still enabled."
+msgstr "L'altra app di autenticazione rimane attiva."
+
+#: src/features/profile/components/ProfileCompletion.tsx:92
+msgid "Your profile is complete."
+msgstr "Il tuo profilo è completo."

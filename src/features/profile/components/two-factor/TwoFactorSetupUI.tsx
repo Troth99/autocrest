@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { SubmitEvent, RefObject } from "react";
 import { Check, LoaderCircle, ShieldCheck, X } from "lucide-react";
 import { Dialog } from "@base-ui/react/dialog";
@@ -36,6 +38,7 @@ export default function TwoFactorSetupDialog({
   onCodeChange,
   onRetry,
 }: Props) {
+  const { t } = useLingui();
   return (
     <Modal
       isOpen={open}
@@ -55,7 +58,7 @@ export default function TwoFactorSetupDialog({
     >
       <Dialog.Close
         disabled={busy}
-        aria-label="Close two-factor setup"
+        aria-label={t`Close two-factor setup`}
         className="button-base button-ghost absolute top-4 right-4 size-8 cursor-pointer disabled:cursor-default disabled:opacity-50"
       >
         <X className="size-4" />
@@ -65,19 +68,19 @@ export default function TwoFactorSetupDialog({
       </span>
       <Dialog.Title className="pr-5 text-xl font-semibold tracking-tight">
         {complete
-          ? "Two-factor authentication enabled"
-          : "Set up two-factor authentication"}
+          ? t`Two-factor authentication enabled`
+          : t`Set up two-factor authentication`}
       </Dialog.Title>
       <Dialog.Description className="mt-2 section-description">
         {complete
-          ? "Your authenticator app is connected to your AutoCrest account."
-          : "Connect your authenticator app in two simple steps."}
+          ? t`Your authenticator app is connected to your AutoCrest account.`
+          : t`Connect your authenticator app in two simple steps.`}
       </Dialog.Description>
       {complete ? (
         <div className="mt-6">
           <div role="status" className="two-factor-notice">
             <Check className="size-5" />
-            Setup complete
+            <Trans>Setup complete</Trans>
           </div>
           <Button
             type="button"
@@ -85,7 +88,7 @@ export default function TwoFactorSetupDialog({
             className="button-base button-primary mt-6 w-full cursor-pointer rounded-xl"
             onClick={onClose}
           >
-            Done
+            <Trans>Done</Trans>
           </Button>
         </div>
       ) : setup ? (
@@ -95,23 +98,23 @@ export default function TwoFactorSetupDialog({
               <span className="flex size-6 items-center justify-center rounded-full bg-info-soft text-xs text-info">
                 1
               </span>
-              Scan the QR code
+              <Trans>Scan the QR code</Trans>
             </p>
             <p className="mt-2 field-description">
-              Open your authenticator app and add a new account.
+              <Trans>Open your authenticator app and add a new account.</Trans>
             </p>
             {/* Supabase supplies a local SVG data URL; keep this secret out of image optimization. */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={setup.qrCode}
-              alt="Scan to set up AutoCrest two-factor authentication"
+              alt={t`Scan to set up AutoCrest two-factor authentication`}
               width={200}
               height={200}
               className="mx-auto mt-4 size-52 max-w-full rounded-2xl bg-white p-3"
             />
             <details className="mt-4 text-xs text-muted">
               <summary className="cursor-pointer">
-                Can’t scan? Enter the setup key manually
+                <Trans>Can’t scan? Enter the setup key manually</Trans>
               </summary>
               <code className="mt-2 block break-all rounded-lg border border-line p-2 select-all">
                 {setup.secret}
@@ -126,7 +129,7 @@ export default function TwoFactorSetupDialog({
               <span className="flex size-6 items-center justify-center rounded-full bg-info-soft text-xs text-info">
                 2
               </span>
-              Enter the six-digit code
+              <Trans>Enter the six-digit code</Trans>
             </label>
             <input
               id={inputId}
@@ -159,7 +162,7 @@ export default function TwoFactorSetupDialog({
               className="button-base button-secondary cursor-pointer rounded-xl px-5"
               onClick={onClose}
             >
-              Cancel
+              <Trans>Cancel</Trans>
             </Button>
             <Button
               type="submit"
@@ -167,7 +170,7 @@ export default function TwoFactorSetupDialog({
               className="button-base button-primary cursor-pointer rounded-xl px-5"
               disabled={busy}
             >
-              {busy ? "Please wait…" : "Verify and enable"}
+              {busy ? t`Please wait…` : t`Verify and enable`}
             </Button>
           </div>
         </form>
@@ -179,7 +182,7 @@ export default function TwoFactorSetupDialog({
               className="flex items-center gap-2 text-sm text-muted"
             >
               <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" />
-              Preparing your setup...
+              <Trans>Preparing your setup...</Trans>
             </p>
           )}
           {error && (
@@ -193,7 +196,7 @@ export default function TwoFactorSetupDialog({
               className="button-base button-primary cursor-pointer"
               onClick={onRetry}
             >
-              Try again
+              <Trans>Try again</Trans>
             </Button>
           )}
         </div>
