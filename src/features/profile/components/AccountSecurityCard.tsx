@@ -18,7 +18,6 @@ export default function AccountSecurityCard({
       <SectionHeading
         icon={<ShieldCheck />}
         title={t`Account security`}
-        subtitle={t`Review how you sign in and keep your account secure.`}
       />
       <div className="mt-6 grid gap-4 md:grid-cols-3 [&>div]:min-h-48 [&>div]:p-5">
         <StatusRow

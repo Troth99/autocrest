@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
@@ -13,19 +15,20 @@ export default function VehicleMileageFields({
   errors,
   defaultValues,
 }: Props) {
+  const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Mileage</legend>
-      <h2 className="section-title">Mileage</h2>
+      <legend className="sr-only"><Trans>Mileage</Trans></legend>
+      <h2 className="section-title"><Trans>Mileage</Trans></h2>
       <p className="mt-1 text-sm text-muted">
-        Your current odometer reading, in kilometres.
+        <Trans>Your current odometer reading, in kilometres.</Trans>
       </p>
       <div className="vehicle-fields-grid">
         <label
           htmlFor="mileageKm"
           className="form-field"
         >
-          <span>Current mileage (km) *</span>
+          <span><Trans>Current mileage (km) *</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -34,7 +37,7 @@ export default function VehicleMileageFields({
             onInput={() => onClearFieldError?.("mileageKm")}
             defaultValue={defaultValues?.mileageKm ?? ""}
             type="number"
-            placeholder="e.g. 85000"
+            placeholder={t`e.g. 85000`}
             min={0}
             aria-invalid={Boolean(errors.mileageKm)}
             aria-describedby={errors.mileageKm ? "mileageKm-error" : undefined}
@@ -49,7 +52,7 @@ export default function VehicleMileageFields({
           htmlFor="mileageRecordedAt"
           className="form-field"
         >
-          <span>Mileage recorded on</span>
+          <span><Trans>Mileage recorded on</Trans></span>
           <input
             data-slot="input"
             className="native-input"

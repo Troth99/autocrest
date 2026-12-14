@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { ChangeEvent } from "react";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type {
@@ -16,6 +18,7 @@ export default function VehicleTechnicalFields({
   defaultValues,
   errors,
 }: Props) {
+  const { t } = useLingui();
   function handleFuelTypeChange(event: ChangeEvent<HTMLSelectElement>) {
     onFieldChange?.("fuelType", event.target.value);
     onClearFieldError?.("fuelType");
@@ -43,10 +46,10 @@ export default function VehicleTechnicalFields({
 
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Technical specifications</legend>
-      <h2 className="section-title">Technical specifications</h2>
+      <legend className="sr-only"><Trans>Technical specifications</Trans></legend>
+      <h2 className="section-title"><Trans>Technical specifications</Trans></h2>
       <p className="mt-1 text-sm text-muted">
-        Engine, drivetrain and appearance. Leave unknown details blank.
+        <Trans>Engine, drivetrain and appearance. Leave unknown details blank.</Trans>
       </p>
 
       <div className="vehicle-fields-grid">
@@ -54,7 +57,7 @@ export default function VehicleTechnicalFields({
           htmlFor="fuelType"
           className="form-field"
         >
-          <span>Fuel type *</span>
+          <span><Trans>Fuel type *</Trans></span>
           <select
             aria-invalid={Boolean(errors.fuelType)}
             aria-describedby={errors.fuelType ? "fuelType-error" : undefined}
@@ -68,31 +71,31 @@ export default function VehicleTechnicalFields({
           >
             <option
               value=""
-            >Choose a fuel type</option>
+            ><Trans>Choose a fuel type</Trans></option>
             <option
               value="petrol"
-            >Petrol</option>
+            ><Trans>Petrol</Trans></option>
             <option
               value="diesel"
-            >Diesel</option>
+            ><Trans>Diesel</Trans></option>
             <option
               value="electric"
-            >Electric</option>
+            ><Trans>Electric</Trans></option>
             <option
               value="hybrid"
-            >Hybrid</option>
+            ><Trans>Hybrid</Trans></option>
             <option
               value="plug_in_hybrid"
-            >Plug-in hybrid</option>
+            ><Trans>Plug-in hybrid</Trans></option>
             <option
               value="lpg"
-            >LPG</option>
+            ><Trans>LPG</Trans></option>
             <option
               value="cng"
-            >CNG</option>
+            ><Trans>CNG</Trans></option>
             <option
               value="other"
-            >Other</option>
+            ><Trans>Other</Trans></option>
           </select>
           <VehicleFieldError
             field="fuelType"
@@ -104,7 +107,7 @@ export default function VehicleTechnicalFields({
           htmlFor="transmission"
           className="form-field"
         >
-          <span>Transmission *</span>
+          <span><Trans>Transmission *</Trans></span>
           <select
             aria-invalid={Boolean(errors.transmission)}
             aria-describedby={errors.transmission ? "transmission-error" : undefined}
@@ -117,16 +120,16 @@ export default function VehicleTechnicalFields({
           >
             <option
               value=""
-            >Choose a transmission</option>
+            ><Trans>Choose a transmission</Trans></option>
             <option
               value="manual"
-            >Manual</option>
+            ><Trans>Manual</Trans></option>
             <option
               value="automatic"
-            >Automatic</option>
+            ><Trans>Automatic</Trans></option>
             <option
               value="semi_automatic"
-            >Semi-automatic</option>
+            ><Trans>Semi-automatic</Trans></option>
           </select>
           <VehicleFieldError
             field="transmission"
@@ -138,7 +141,7 @@ export default function VehicleTechnicalFields({
           htmlFor="drivetrain"
           className="form-field"
         >
-          <span>Drivetrain</span>
+          <span><Trans>Drivetrain</Trans></span>
           <select
             aria-invalid={Boolean(errors.drivetrain)}
             aria-describedby={errors.drivetrain ? "drivetrain-error" : undefined}
@@ -150,19 +153,19 @@ export default function VehicleTechnicalFields({
           >
             <option
               value=""
-            >Not specified</option>
+            ><Trans>Not specified</Trans></option>
             <option
               value="fwd"
-            >FWD</option>
+            ><Trans>FWD</Trans></option>
             <option
               value="rwd"
-            >RWD</option>
+            ><Trans>RWD</Trans></option>
             <option
               value="awd"
-            >AWD</option>
+            ><Trans>AWD</Trans></option>
             <option
               value="4wd"
-            >4WD</option>
+            ><Trans>4WD</Trans></option>
           </select>
           <VehicleFieldError
             field="drivetrain"
@@ -174,7 +177,7 @@ export default function VehicleTechnicalFields({
           htmlFor="engineCc"
           className="form-field"
         >
-          <span>Engine capacity (cc)</span>
+          <span><Trans>Engine capacity (cc)</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -185,7 +188,7 @@ export default function VehicleTechnicalFields({
             defaultValue={values ? undefined : defaultValues?.engineCc ?? ""}
             onChange={handleEngineCcChange}
             type="number"
-            placeholder="e.g. 1798"
+            placeholder={t`e.g. 1798`}
             min={1}
             aria-invalid={Boolean(errors.engineCc)}
             aria-describedby={errors.engineCc ? "engineCc-error" : undefined}
@@ -200,7 +203,7 @@ export default function VehicleTechnicalFields({
           htmlFor="powerHp"
           className="form-field"
         >
-          <span>Power (hp)</span>
+          <span><Trans>Power (hp)</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -211,7 +214,7 @@ export default function VehicleTechnicalFields({
             defaultValue={values ? undefined : defaultValues?.powerHp ?? ""}
             onChange={handlePowerHpChange}
             type="number"
-            placeholder="e.g. 122"
+            placeholder={t`e.g. 122`}
             min={1}
             step={1}
             aria-invalid={Boolean(errors.powerHp)}
@@ -227,7 +230,7 @@ export default function VehicleTechnicalFields({
           htmlFor="euroStandard"
           className="form-field"
         >
-          <span>Emissions standard</span>
+          <span><Trans>Emissions standard</Trans></span>
           <select
             aria-invalid={Boolean(errors.euroStandard)}
             aria-describedby={errors.euroStandard ? "euroStandard-error" : undefined}
@@ -241,25 +244,25 @@ export default function VehicleTechnicalFields({
           >
             <option
               value=""
-            >Not specified</option>
+            ><Trans>Not specified</Trans></option>
             <option
               value="euro_1"
-            >Euro 1</option>
+            ><Trans>Euro 1</Trans></option>
             <option
               value="euro_2"
-            >Euro 2</option>
+            ><Trans>Euro 2</Trans></option>
             <option
               value="euro_3"
-            >Euro 3</option>
+            ><Trans>Euro 3</Trans></option>
             <option
               value="euro_4"
-            >Euro 4</option>
+            ><Trans>Euro 4</Trans></option>
             <option
               value="euro_5"
-            >Euro 5</option>
+            ><Trans>Euro 5</Trans></option>
             <option
               value="euro_6"
-            >Euro 6</option>
+            ><Trans>Euro 6</Trans></option>
           </select>
           <VehicleFieldError
             field="euroStandard"
@@ -271,7 +274,7 @@ export default function VehicleTechnicalFields({
           htmlFor="colour"
           className="form-field"
         >
-          <span>Colour</span>
+          <span><Trans>Colour</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -294,7 +297,7 @@ export default function VehicleTechnicalFields({
           htmlFor="seats"
           className="form-field"
         >
-          <span>Seats</span>
+          <span><Trans>Seats</Trans></span>
           <input
             data-slot="input"
             className="native-input"

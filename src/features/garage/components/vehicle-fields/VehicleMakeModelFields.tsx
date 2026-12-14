@@ -1,9 +1,12 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { ChangeEvent } from "react";
 import VehicleCatalogSelect from "@/features/garage/components/add-vehicle/components/VehicleCatalogSelect";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
 import type { VehicleDocumentFieldProps } from "@/features/garage/types/vehicle-document-form";
 import type { VehicleMake, VehicleModel } from "@/features/garage/types/vehicle-catalog";
+import { getVehicleFormMessage } from "@/features/garage/utils/getVehicleFormMessage";
 
 export type VehicleMakeModelProps = VehicleDocumentFieldProps & {
   errors: VehicleFormErrors;
@@ -31,6 +34,7 @@ export default function VehicleMakeModelFields({
   isLoadingModels,
   modelsError,
 }: VehicleMakeModelProps) {
+  const { t, i18n } = useLingui();
 
   function handleCustomMakeChange(event: ChangeEvent<HTMLInputElement>) {
     onFieldChange?.("customMake", event.target.value);
@@ -46,14 +50,14 @@ export default function VehicleMakeModelFields({
         <VehicleCatalogSelect
           id="make"
           name="makeId"
-          label="Make"
+          label={t`Make`}
           options={makes}
           value={selectedMake}
           onChange={(value) => {
             onMakeChange(value);
             onClearFieldError?.("make");
           }}
-          placeholder="Choose a make"
+          placeholder={t`Choose a make`}
           errorId={errors.make && selectedMake !== "other" ? "make-error" : undefined}
         />
         {selectedMake === "other" ? (
@@ -61,7 +65,7 @@ export default function VehicleMakeModelFields({
             htmlFor="custom-make"
             className="form-field"
           >
-            Make name *
+            <Trans>Make name *</Trans>
             <input
               data-slot="input"
               className="native-input"
@@ -70,7 +74,7 @@ export default function VehicleMakeModelFields({
               onInput={() => onClearFieldError?.("make")}
               value={values?.customMake}
               onChange={handleCustomMakeChange}
-              placeholder="Enter your vehicle make"
+              placeholder={t`Enter your vehicle make`}
               aria-required="true"
               aria-invalid={Boolean(errors.make)}
               aria-describedby={errors.make ? "custom-make-error" : undefined}
@@ -91,7 +95,7 @@ export default function VehicleMakeModelFields({
             htmlFor="custom-model"
             className="form-field"
           >
-            Model *
+            <Trans>Model *</Trans>
             <input
               data-slot="input"
               className="native-input"
@@ -100,7 +104,7 @@ export default function VehicleMakeModelFields({
               onInput={() => onClearFieldError?.("model")}
               value={values?.customModel}
               onChange={handleCustomModelChange}
-              placeholder="Enter your vehicle model"
+              placeholder={t`Enter your vehicle model`}
               aria-required="true"
               aria-invalid={Boolean(errors.model)}
               aria-describedby={errors.model ? "custom-model-error" : undefined}
@@ -116,7 +120,7 @@ export default function VehicleMakeModelFields({
               key={selectedMake}
               id="model"
               name="modelId"
-              label="Model"
+              label={t`Model`}
               options={models}
               value={selectedModel}
               onChange={(value) => {
@@ -124,7 +128,7 @@ export default function VehicleMakeModelFields({
                 onClearFieldError?.("model");
               }}
               disabled={!selectedMake || isLoadingModels}
-              placeholder={!selectedMake ? "Choose a make first" : isLoadingModels ? "Loading models..." : "Choose a model"}
+              placeholder={!selectedMake ? t`Choose a make first` : isLoadingModels ? t`Loading models...` : t`Choose a model`}
               errorId={modelsError ? "model-catalog-error" : errors.model && selectedModel !== "other" ? "model-error" : undefined}
             />
             {selectedModel === "other" ? (
@@ -132,7 +136,7 @@ export default function VehicleMakeModelFields({
                 htmlFor="custom-model"
                 className="form-field"
               >
-                Model name *
+                <Trans>Model name *</Trans>
                 <input
                   data-slot="input"
                   className="native-input"
@@ -141,7 +145,7 @@ export default function VehicleMakeModelFields({
                   onInput={() => onClearFieldError?.("model")}
                   value={values?.customModel}
                   onChange={handleCustomModelChange}
-                  placeholder="Enter your vehicle model"
+                  placeholder={t`Enter your vehicle model`}
                   aria-required="true"
                   aria-invalid={Boolean(errors.model)}
                   aria-describedby={errors.model ? "custom-model-error" : undefined}
@@ -161,7 +165,7 @@ export default function VehicleMakeModelFields({
           id="model-catalog-error"
           role="alert"
           className="text-xs text-destructive"
-        >{modelsError}</div>}
+        >{getVehicleFormMessage(modelsError, i18n)}</div>}
       </div>
     </>
   );

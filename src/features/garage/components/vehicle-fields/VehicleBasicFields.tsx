@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import type { ReactNode } from "react";
 import VehicleMakeModelFields, { type VehicleMakeModelProps } from "@/features/garage/components/vehicle-fields/VehicleMakeModelFields";
@@ -10,13 +12,14 @@ type Props = { defaultValues?: Vehicle; } & (VehicleMakeModelProps | {
 });
 
 export default function VehicleBasicFields(props: Props) {
+  const { t } = useLingui();
   const { errors, defaultValues, onClearFieldError } = props;
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Basic information</legend>
-      <h2 className="section-title">Basic information</h2>
+      <legend className="sr-only"><Trans>Basic information</Trans></legend>
+      <h2 className="section-title"><Trans>Basic information</Trans></h2>
       <p className="mt-1 text-sm text-muted">
-        The essentials that identify your vehicle.
+        <Trans>The essentials that identify your vehicle.</Trans>
       </p>
       <div className="vehicle-fields-grid">
         {"makeModelFields" in props ? props.makeModelFields : <VehicleMakeModelFields
@@ -26,7 +29,7 @@ export default function VehicleBasicFields(props: Props) {
           htmlFor="manufactureYear"
           className="form-field"
         >
-          <span>Manufacture year *</span>
+          <span><Trans>Manufacture year *</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -36,7 +39,7 @@ export default function VehicleBasicFields(props: Props) {
             defaultValue={defaultValues?.manufactureYear ?? ""}
             type="number"
             aria-required="true"
-            placeholder="e.g. 2020"
+            placeholder={t`e.g. 2020`}
             min={0}
             aria-invalid={Boolean(errors.manufactureYear)}
             aria-describedby={errors.manufactureYear ? "manufactureYear-error" : undefined}
@@ -51,7 +54,7 @@ export default function VehicleBasicFields(props: Props) {
           htmlFor="trim"
           className="form-field"
         >
-          <span>Trim / variant</span>
+          <span><Trans>Trim / variant</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -60,7 +63,7 @@ export default function VehicleBasicFields(props: Props) {
             onInput={() => onClearFieldError?.("trim")}
             defaultValue={defaultValues?.trim ?? ""}
             type="text"
-            placeholder="e.g. 1.8 Hybrid Design"
+            placeholder={t`e.g. 1.8 Hybrid Design`}
             aria-invalid={Boolean(errors.trim)}
             aria-describedby={errors.trim ? "trim-error" : undefined}
           />
@@ -74,7 +77,7 @@ export default function VehicleBasicFields(props: Props) {
           htmlFor="nickname"
           className="form-field"
         >
-          <span>Nickname</span>
+          <span><Trans>Nickname</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -83,7 +86,7 @@ export default function VehicleBasicFields(props: Props) {
             onInput={() => onClearFieldError?.("nickname")}
             defaultValue={defaultValues?.nickname ?? ""}
             type="text"
-            placeholder="A name for your vehicle"
+            placeholder={t`A name for your vehicle`}
             aria-invalid={Boolean(errors.nickname)}
             aria-describedby={errors.nickname ? "nickname-error" : undefined}
           />
@@ -97,7 +100,7 @@ export default function VehicleBasicFields(props: Props) {
           htmlFor="vehicleUse"
           className="form-field"
         >
-          <span>Vehicle use</span>
+          <span><Trans>Vehicle use</Trans></span>
           <select
             aria-invalid={Boolean(errors.vehicleUse)}
             aria-describedby={errors.vehicleUse ? "vehicleUse-error" : undefined}
@@ -110,22 +113,22 @@ export default function VehicleBasicFields(props: Props) {
             <option
               value=""
             >
-              Not specified
+              <Trans>Not specified</Trans>
             </option>
             <option
               value="personal"
             >
-              Personal
+              <Trans>Personal</Trans>
             </option>
             <option
               value="business"
             >
-              Business
+              <Trans>Business</Trans>
             </option>
             <option
               value="mixed"
             >
-              Mixed
+              <Trans>Mixed</Trans>
             </option>
           </select>
           <VehicleFieldError

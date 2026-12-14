@@ -1,4 +1,7 @@
 "use client";
+
+import { useLingui } from "@lingui/react/macro";
+
 import Link from "next/link";
 import { X } from "lucide-react";
 import { buttonVariants } from "@/shared/components/ui/button";
@@ -14,12 +17,14 @@ import VehicleMileageFields from "../vehicle-fields/VehicleMileageFields";
 import VehiclePurchaseFields from "../vehicle-fields/VehiclePurchaseFields";
 import VehicleAdditionalDetails from "../vehicle-fields/VehicleAdditionalDetails";
 import type { VehicleMake } from "@/features/garage/types/vehicle-catalog";
+import { getVehicleFormMessage } from "@/features/garage/utils/getVehicleFormMessage";
 
 export default function AddVehicleForm({
   makes: initialMakes,
 }: {
   makes: VehicleMake[];
 }) {
+  const { t, i18n } = useLingui();
   const { autofill, submission, handleRegistrationChange } = useAddVehicleController(initialMakes);
 
   return (
@@ -101,7 +106,7 @@ export default function AddVehicleForm({
           (submission.state.error !== "Please correct the highlighted fields." ||
             Object.values(submission.fieldErrors).some(Boolean)) && (
           <p role="alert" className="text-sm text-destructive">
-            {submission.state.error}
+            {getVehicleFormMessage(submission.state.error, i18n)}
           </p>
         )}
         <div className="flex flex-wrap items-center justify-end gap-3">
@@ -113,7 +118,7 @@ export default function AddVehicleForm({
             })}
           >
             <X className="size-5" aria-hidden="true" />
-            {submission.state.savedVehicleId ? "Continue to garage" : "Cancel"}
+            {submission.state.savedVehicleId ? t`Continue to garage` : t`Cancel`}
           </Link>
           <SubmittingFormAddCar
             savedVehicleId={submission.state.savedVehicleId}

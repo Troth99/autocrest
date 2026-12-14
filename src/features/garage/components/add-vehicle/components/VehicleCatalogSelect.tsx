@@ -1,5 +1,7 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
+
 import { Combobox } from "@base-ui/react/combobox";
 import { Check, ChevronDown, Search } from "lucide-react";
 
@@ -31,6 +33,7 @@ export default function VehicleCatalogSelect({
   disabled,
   errorId,
 }: Props) {
+  const { t } = useLingui();
   function getOptionLabel(item: Option) {
     return item.name;
   }
@@ -67,9 +70,9 @@ export default function VehicleCatalogSelect({
     );
   };
 
-  const items: Option[] = [...options, { id: "other", name: "Other" }];
+  const items: Option[] = [...options, { id: "other", name: t`Other` }];
   const selectedItem = items.find((item) => item.id === value) ?? null;
-  const searchLabel = `Search ${label.toLowerCase()}`;
+  const searchLabel = t`Search: ${label}`;
 
   const handleValueChange = (item: Option | null) => {
     onChange(item?.id ?? "");

@@ -1,5 +1,7 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
+
 import { useFormStatus } from "react-dom";
 import { Check } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
@@ -10,14 +12,15 @@ type Props = {
 };
 
 export default function SubmittingFormAddCar({ savedVehicleId, hasPhoto }: Props) {
+  const { t } = useLingui();
   const { pending } = useFormStatus();
   const label = pending
-    ? "Saving..."
+    ? t`Saving...`
     : savedVehicleId
       ? hasPhoto
-        ? "Retry photo upload"
-        : "Continue to garage"
-      : "Add vehicle";
+        ? t`Retry photo upload`
+        : t`Continue to garage`
+      : t`Add vehicle`;
 
   return (
     <Button

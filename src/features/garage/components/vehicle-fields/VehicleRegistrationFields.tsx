@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { ChangeEvent } from "react";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
@@ -15,19 +17,20 @@ export default function VehicleRegistrationFields({
   defaultValues,
   errors,
 }: Props) {
+  const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Registration</legend>
-      <h2 className="section-title">Registration</h2>
+      <legend className="sr-only"><Trans>Registration</Trans></legend>
+      <h2 className="section-title"><Trans>Registration</Trans></h2>
       <p className="mt-1 text-sm text-muted">
-        Details from your vehicle registration documents.
+        <Trans>Details from your vehicle registration documents.</Trans>
       </p>
       <div className="vehicle-fields-grid">
         <label
           htmlFor="plate"
           className="form-field"
         >
-          <span>Registration plate</span>
+          <span><Trans>Registration plate</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -37,7 +40,7 @@ export default function VehicleRegistrationFields({
             defaultValue={values ? undefined : defaultValues?.plate ?? ""}
             onChange={onChange}
             type="text"
-            placeholder="e.g. CB1234AB"
+            placeholder={t`e.g. CB1234AB`}
             aria-invalid={Boolean(errors.plate)}
             aria-describedby={errors.plate ? "plate-error" : undefined}
           />
@@ -51,7 +54,7 @@ export default function VehicleRegistrationFields({
           htmlFor="vin"
           className="form-field"
         >
-          <span>VIN</span>
+          <span><Trans>VIN</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -61,7 +64,7 @@ export default function VehicleRegistrationFields({
             defaultValue={values ? undefined : defaultValues?.vin ?? ""}
             onChange={onChange}
             type="text"
-            placeholder="Vehicle identification number"
+            placeholder={t`Vehicle identification number`}
             aria-invalid={Boolean(errors.vin)}
             aria-describedby={errors.vin ? "vin-error" : undefined}
           />
@@ -75,7 +78,7 @@ export default function VehicleRegistrationFields({
           htmlFor="registrationCertificateNumber"
           className="form-field"
         >
-          <span>Registration certificate number</span>
+          <span><Trans>Registration certificate number</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -98,7 +101,7 @@ export default function VehicleRegistrationFields({
           htmlFor="registrationCountryCode"
           className="form-field"
         >
-          <span>Registration country code</span>
+          <span><Trans>Registration country code</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -107,7 +110,7 @@ export default function VehicleRegistrationFields({
             onInput={() => onClearFieldError?.("registrationCountryCode")}
             defaultValue={values ? undefined : defaultValues?.registrationCountryCode ?? ""}
             type="text"
-            placeholder="e.g. BG"
+            placeholder={t`e.g. BG`}
             aria-invalid={Boolean(errors.registrationCountryCode)}
             aria-describedby={errors.registrationCountryCode ? "registrationCountryCode-error" : undefined}
           />
@@ -121,7 +124,7 @@ export default function VehicleRegistrationFields({
           htmlFor="firstRegistrationDate"
           className="form-field"
         >
-          <span>First registration date</span>
+          <span><Trans>First registration date</Trans></span>
           <input
             data-slot="input"
             className="native-input"

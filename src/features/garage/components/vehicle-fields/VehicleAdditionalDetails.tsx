@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
@@ -13,15 +15,16 @@ export default function VehiclAdditionalDetails({
   errors,
   defaultValues,
 }: Props) {
+  const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Additional details</legend>
-      <h2 className="section-title">Additional details</h2>
+      <legend className="sr-only"><Trans>Additional details</Trans></legend>
+      <h2 className="section-title"><Trans>Additional details</Trans></h2>
       <label
         htmlFor="description"
         className="mt-4 form-field"
       >
-        Description
+        <Trans>Description</Trans>
         <textarea
           id="description"
           name="description"
@@ -30,7 +33,7 @@ export default function VehiclAdditionalDetails({
           aria-invalid={Boolean(errors.description)}
           aria-describedby={errors.description ? "description-error" : undefined}
           rows={4}
-          placeholder="Notes about your vehicle, modifications, or anything else you want to remember."
+          placeholder={t`Notes about your vehicle, modifications, or anything else you want to remember.`}
           className="form-textarea"
         />
         <VehicleFieldError
@@ -52,9 +55,9 @@ export default function VehiclAdditionalDetails({
           className="mt-1 size-4 accent-info"
         />
         <span>
-          Set as my primary vehicle
+          <Trans>Set as my primary vehicle</Trans>
           <span className="mt-1 block text-xs text-muted">
-            The vehicle you use most often.
+            <Trans>The vehicle you use most often.</Trans>
           </span>
         </span>
         <VehicleFieldError
