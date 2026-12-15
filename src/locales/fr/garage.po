@@ -15,6 +15,10 @@ msgstr "4WD"
 msgid "A name for your vehicle"
 msgstr "Un nom pour votre véhicule"
 
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:19
+msgid "A place for insurance, inspections and other vehicle documents is coming soon."
+msgstr "Un espace pour les assurances, les contrôles techniques et les autres documents du véhicule sera bientôt disponible."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:5
 msgid "A primary vehicle is already set. Uncheck 'Set as my primary vehicle' to add another vehicle."
 msgstr "Un véhicule principal est déjà défini. Décochez « Définir comme véhicule principal » pour ajouter un autre véhicule."
@@ -23,7 +27,11 @@ msgstr "Un véhicule principal est déjà défini. Décochez « Définir comme v
 msgid "A vehicle with these unique details already exists."
 msgstr "Un véhicule avec ces données uniques existe déjà."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:96
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Accessories"
+msgstr "Accessoires"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:95
 msgid "Add a photo to recognise your vehicle at a glance."
 msgstr "Ajoutez une photo pour reconnaître votre véhicule en un coup d'œil."
 
@@ -31,7 +39,23 @@ msgstr "Ajoutez une photo pour reconnaître votre véhicule en un coup d'œil."
 msgid "ADD A VEHICLE"
 msgstr "AJOUTER UN VÉHICULE"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:24
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:21
+msgid "Add expense"
+msgstr "Ajouter une dépense"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:119
+msgid "Add photo"
+msgstr "Ajouter une photo"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:118
+msgid "Add service"
+msgstr "Ajouter une intervention"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:32
+msgid "Add service record"
+msgstr "Ajouter une intervention d’entretien"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:23
 msgid "Add vehicle"
 msgstr "Ajouter le véhicule"
 
@@ -44,11 +68,28 @@ msgstr "Ajoutez votre véhicule"
 msgid "Additional details"
 msgstr "Informations complémentaires"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+msgid "Air conditioning"
+msgstr "Climatisation"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
+msgid "All vehicle expenses"
+msgstr "Toutes les dépenses du véhicule"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:110
+msgid "Already primary"
+msgstr "Déjà principal"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:35
+msgid "Amount"
+msgstr "Montant"
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:13
 msgid "ATV"
 msgstr "Quad"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:129
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Automatic"
 msgstr "Automatique"
 
@@ -61,16 +102,33 @@ msgstr "AWD"
 msgid "Back to my garage"
 msgstr "Retour à mon garage"
 
+#: src/features/garage/components/vehicle-details/VehicleDetails.tsx:40
+msgid "Back to My Garage"
+msgstr "Retour à mon garage"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:19
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:20
 msgid "Basic information"
 msgstr "Informations générales"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+msgid "Battery"
+msgstr "Batterie"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:192
 msgid "Before you scan"
 msgstr "Avant de scanner"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Bodywork & accessories"
+msgstr "Carrosserie et accessoires"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Brakes"
+msgstr "Freins"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:126
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Business"
 msgstr "Professionnel"
 
@@ -79,6 +137,8 @@ msgid "Camper"
 msgstr "Camping-car"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:361
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -86,10 +146,23 @@ msgstr "Annuler"
 msgid "Car"
 msgstr "Voiture"
 
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:33
+msgid "Category"
+msgstr "Catégorie"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:16
+msgid "Certificate number"
+msgstr "Numéro du certificat"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:154
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:93
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:118
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:92
 msgid "Change photo"
 msgstr "Changer la photo"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Charging"
+msgstr "Recharge"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:21
 msgid "Choose a currency when entering a purchase price."
@@ -108,12 +181,13 @@ msgstr "Choisissez un type de carburant."
 msgid "Choose a JPEG, PNG or WebP image."
 msgstr "Choisissez une image JPEG, PNG ou WebP."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:36
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:36
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:35
 #: src/features/garage/utils/getVehicleFormMessage.ts:52
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Choisissez une image JPG, PNG ou WebP de moins de 2 Mo."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:68
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:67
 msgid "Choose a JPG, PNG or WebP image. Maximum 2 MB."
 msgstr "Choisissez une image JPG, PNG ou WebP. Taille maximale : 2 Mo."
 
@@ -145,39 +219,83 @@ msgstr "Choisissez un type pour ouvrir le formulaire correspondant."
 msgid "Choose a valid option."
 msgstr "Choisissez une option valide."
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:22
+msgid "Choose a valid recorded date."
+msgstr "Choisissez une date de relevé valide."
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:65
+msgid "Choose another photo"
+msgstr "Choisir une autre photo"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:47
 msgid "Choose another photo. The prepared image versions are invalid."
 msgstr "Choisissez une autre photo. Les versions préparées de l'image sont invalides."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:120
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:119
 msgid "Choose file"
 msgstr "Choisir un fichier"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:154
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:93
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:92
 msgid "Choose photo"
 msgstr "Choisir une photo"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:112
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:111
 msgid "Choose vehicle photo"
 msgstr "Choisir une photo du véhicule"
 
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:89
+msgid "Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
+msgstr "Choisir une photo du véhicule (JPG, PNG ou WebP, 2 Mo maximum)"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Cleaning"
+msgstr "Nettoyage"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:184
+msgid "Close mileage form"
+msgstr "Fermer le formulaire de kilométrage"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:29
+msgid "Close vehicle details"
+msgstr "Fermer les détails du véhicule"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:95
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "CNG"
 msgstr "CNG"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:31
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:277
 msgid "Colour"
 msgstr "Couleur"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:58
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:22
 msgid "Coming soon"
 msgstr "Bientôt disponible"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:25
+msgid "Confirm this mileage adjustment before saving."
+msgstr "Confirmez cette correction du kilométrage avant d’enregistrer."
+
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:23
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:22
 msgid "Continue to garage"
 msgstr "Aller au garage"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Cooling system"
+msgstr "Système de refroidissement"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:220
+msgid "Correct an entry"
+msgstr "Corriger une saisie"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:228
+msgid "Correct an incorrect reading or recorded date. Lower mileage and earlier dates are allowed."
+msgstr "Corrigez un relevé ou une date erronés. Les kilométrages inférieurs et les dates antérieures sont autorisés."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:50
 msgid "Could not attach the photo to the vehicle."
@@ -186,6 +304,15 @@ msgstr "Impossible d'associer la photo au véhicule."
 #: src/features/garage/utils/getVehicleFormMessage.ts:41
 msgid "Could not complete the vehicle operation. Please try again."
 msgstr "Impossible de terminer l'opération sur le véhicule. Veuillez réessayer."
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:42
+msgid "Could not delete the vehicle. Please try again."
+msgstr "Impossible de supprimer le véhicule. Veuillez réessayer."
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:74
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:25
+msgid "Could not download the report. Please try again."
+msgstr "Impossible de télécharger le rapport. Veuillez réessayer."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:55
 msgid "Could not load models."
@@ -199,9 +326,13 @@ msgstr "Impossible de traiter le document. Veuillez réessayer."
 msgid "Could not read the document. Try a clearer photo."
 msgstr "Impossible de lire le document. Essayez avec une photo plus nette."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:51
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:50
 msgid "Could not read the photo. Please try again."
 msgstr "Impossible de lire la photo. Veuillez réessayer."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:68
+msgid "Could not remove photo."
+msgstr "Impossible de supprimer la photo."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:80
 msgid "Could not save the vehicle ({code}). Please try again."
@@ -219,6 +350,14 @@ msgstr "Impossible d'enregistrer le véhicule. Veuillez réessayer."
 msgid "Could not scan the document."
 msgstr "Impossible de scanner le document."
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:56
+msgid "Could not set the primary vehicle."
+msgstr "Impossible de définir le véhicule comme principal."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:103
+msgid "Could not update mileage."
+msgstr "Impossible de mettre à jour le kilométrage."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:45
 msgid "Could not update the vehicle photo. Please try again."
 msgstr "Impossible de mettre à jour la photo du véhicule. Veuillez réessayer."
@@ -235,13 +374,42 @@ msgstr "Impossible de vérifier votre session."
 msgid "Could not verify your session. Please try again."
 msgstr "Impossible de vérifier votre session. Veuillez réessayer."
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:13
+msgid "Country"
+msgstr "Pays"
+
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:77
 msgid "Currency code"
 msgstr "Code de devise"
 
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:95
+msgid "Current mileage"
+msgstr "Kilométrage actuel"
+
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:31
 msgid "Current mileage (km) *"
 msgstr "Kilométrage actuel (km) *"
+
+#. placeholder {0}: currentMileage.toLocaleString(i18n.locale)
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:205
+msgid "Current mileage: {0} km"
+msgstr "Kilométrage actuel : {0} km"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:34
+msgid "Date"
+msgstr "Date"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:93
+msgid "Delete permanently"
+msgstr "Supprimer définitivement"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:65
+msgid "Delete vehicle?"
+msgstr "Supprimer le véhicule ?"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:93
+msgid "Deleting..."
+msgstr "Suppression..."
 
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:27
 msgid "Description"
@@ -252,6 +420,7 @@ msgid "Details from your vehicle registration documents."
 msgstr "Informations figurant sur les documents d'immatriculation de votre véhicule."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:80
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Diesel"
 msgstr "Diesel"
 
@@ -267,9 +436,39 @@ msgstr "Le scan du document a échoué. Veuillez réessayer plus tard."
 msgid "Document scanning is not configured."
 msgstr "Le scan de documents n'est pas configuré."
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:36
+msgid "Document uploads and insurance records are coming soon."
+msgstr "L’ajout de documents et le suivi des assurances seront bientôt disponibles."
+
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:10
+msgid "Documents"
+msgstr "Documents"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:120
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:41
+msgid "Download vehicle report"
+msgstr "Télécharger le rapport du véhicule"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:22
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:144
 msgid "Drivetrain"
 msgstr "Transmission aux roues"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+msgid "Drivetrain & differential"
+msgstr "Transmission et différentiel"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:42
+msgid "Due at {mileage} km"
+msgstr "Prévu à {mileage} km"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:40
+msgid "Due at {mileage} km or <0>{date}</0>"
+msgstr "Prévu à {mileage} km ou le <0>{date}</0>"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:44
+msgid "Due on <0>{date}</0>"
+msgstr "Prévu le <0>{date}</0>"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:66
 msgid "e.g. 1.8 Hybrid Design"
@@ -303,17 +502,35 @@ msgstr "p. ex. CB1234AB"
 msgid "e.g. EUR"
 msgstr "p. ex. EUR"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:46
+msgid "Edit vehicle information"
+msgstr "Modifier les données du véhicule"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:83
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Electric"
 msgstr "Électrique"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Electrical system"
+msgstr "Système électrique"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:30
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:233
 msgid "Emissions standard"
 msgstr "Norme antipollution"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:24
+msgid "Engine capacity"
+msgstr "Cylindrée"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:180
 msgid "Engine capacity (cc)"
 msgstr "Cylindrée (cm³)"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Engine repair"
+msgstr "Réparation du moteur"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:52
 msgid "Engine, drivetrain and appearance. Leave unknown details blank."
@@ -330,6 +547,10 @@ msgstr "Saisissez un code à 3 lettres, par exemple EUR."
 #: src/features/garage/utils/getVehicleFormMessage.ts:9
 msgid "Enter a positive price with up to two decimal places."
 msgstr "Saisissez un prix positif avec au maximum deux décimales."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:24
+msgid "Enter a reason for this adjustment."
+msgstr "Indiquez le motif de cette correction."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:65
 msgid "Enter a valid date."
@@ -355,6 +576,14 @@ msgstr "Saisissez un nombre entier positif ou zéro."
 msgid "Enter a year from 1886 onwards."
 msgstr "Saisissez une année à partir de 1886."
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:21
+msgid "Enter the new mileage."
+msgstr "Saisissez le nouveau kilométrage."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:227
+msgid "Enter the replacement odometer reading. This may be lower and does not represent the vehicle’s total distance."
+msgstr "Saisissez le relevé du compteur de remplacement. Il peut être inférieur et ne représente pas la distance totale parcourue par le véhicule."
+
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:77
 msgid "Enter your vehicle make"
 msgstr "Saisissez la marque de votre véhicule"
@@ -365,36 +594,67 @@ msgid "Enter your vehicle model"
 msgstr "Saisissez le modèle de votre véhicule"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:250
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 1"
 msgstr "Euro 1"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:253
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 2"
 msgstr "Euro 2"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:256
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 3"
 msgstr "Euro 3"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:259
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 4"
 msgstr "Euro 4"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:262
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 5"
 msgstr "Euro 5"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:265
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 6"
 msgstr "Euro 6"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Exhaust system"
+msgstr "Système d’échappement"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:32
+msgid "Expense"
+msgstr "Dépense"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:19
+msgid "Expenses"
+msgstr "Dépenses"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:179
 msgid "Extract details"
 msgstr "Extraire les informations"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:14
+msgid "First registration"
+msgstr "Première immatriculation"
+
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:127
 msgid "First registration date"
 msgstr "Date de première immatriculation"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Fuel"
+msgstr "Carburant"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:20
+msgid "Fuel type"
+msgstr "Type de carburant"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:60
 msgid "Fuel type *"
@@ -408,9 +668,28 @@ msgstr "FWD"
 msgid "Gemini is temporarily unavailable. Automatic retries did not succeed. Please try again shortly."
 msgstr "Gemini est temporairement indisponible. Les tentatives automatiques ont échoué. Veuillez réessayer dans un instant."
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:87
+msgid "Generating PDF"
+msgstr "Création du PDF"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:120
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:136
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:41
+msgid "Generating PDF..."
+msgstr "Création du PDF..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:86
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Hybrid"
 msgstr "Hybride"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:325
+msgid "I confirm this adjustment replaces the current mileage reading and date."
+msgstr "Je confirme que cette correction remplace le kilométrage et la date actuels."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Insurance"
+msgstr "Assurance"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:46
 msgid "Invalid vehicle ID format."
@@ -419,6 +698,14 @@ msgstr "Le format de l'identifiant du véhicule est invalide."
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:150
 msgid "JPEG, PNG or WebP. Maximum 5 MB."
 msgstr "JPEG, PNG ou WebP. Taille maximale : 5 Mo."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:104
+msgid "JPG, PNG or WebP, maximum 2 MB"
+msgstr "JPG, PNG ou WebP, 2 Mo maximum"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:23
+msgid "Keep the reason under 500 characters."
+msgstr "Le motif ne doit pas dépasser 500 caractères."
 
 #: src/features/garage/components/add-vehicle/components/VehicleFormHeader.tsx:19
 msgid "Keep your vehicle's details together. Fields marked * are required."
@@ -429,9 +716,11 @@ msgid "Loading models..."
 msgstr "Chargement des modèles..."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "LPG"
 msgstr "LPG"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:53
 msgid "Make"
 msgstr "Marque"
@@ -445,6 +734,7 @@ msgid "Make name *"
 msgstr "Nom de la marque *"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:126
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Manual"
 msgstr "Manuelle"
 
@@ -465,6 +755,14 @@ msgstr "L'année de fabrication est trop éloignée dans le futur."
 msgid "Mileage"
 msgstr "Kilométrage"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:37
+msgid "Mileage cannot be lower than {mileage} km."
+msgstr "Le kilométrage ne peut pas être inférieur à {mileage} km."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
+msgid "Mileage corrected"
+msgstr "Kilométrage corrigé"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:18
 msgid "Mileage is required."
 msgstr "Le kilométrage est obligatoire."
@@ -482,9 +780,11 @@ msgid "Mileage recorded on"
 msgstr "Date du relevé kilométrique"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:131
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Mixed"
 msgstr "Mixte"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:16
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:123
 msgid "Model"
 msgstr "Modèle"
@@ -501,21 +801,70 @@ msgstr "Le modèle est obligatoire."
 msgid "Model name *"
 msgstr "Nom du modèle *"
 
+#. placeholder {0}: scheduledServices.length - 1
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:66
+msgid "More scheduled services ({0})"
+msgstr "Autres entretiens planifiés ({0})"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:87
+msgid "More vehicle actions"
+msgstr "Autres actions pour le véhicule"
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:12
 msgid "Motorcycle"
 msgstr "Moto"
 
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:233
+msgid "New mileage (km)"
+msgstr "Nouveau kilométrage (km)"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:219
+msgid "New reading"
+msgstr "Nouveau relevé"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:35
+msgid "Next service: {work}"
+msgstr "Prochain entretien : {work}"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:19
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:80
 msgid "Nickname"
 msgstr "Surnom"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:123
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:42
+msgid "No expenses recorded yet."
+msgstr "Aucune dépense enregistrée pour le moment."
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:122
 msgid "No file chosen"
 msgstr "Aucun fichier sélectionné"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleNotes.tsx:14
+msgid "No notes added yet."
+msgstr "Aucune note ajoutée pour le moment."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:56
+msgid "No photo added"
+msgstr "Aucune photo ajoutée"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleActivity.tsx:15
+msgid "No service records yet. Add a service to start your vehicle history."
+msgstr "Aucune intervention enregistrée pour le moment. Ajoutez-en une pour commencer l’historique du véhicule."
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:60
+msgid "No upcoming service recorded. Set a next-service date or mileage in a service record."
+msgstr "Aucun entretien à venir enregistré. Indiquez la date ou le kilométrage du prochain entretien dans une intervention."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:30
 msgid "No vehicle details were readable in this photo."
 msgstr "Aucune information du véhicule n'était lisible sur cette photo."
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:30
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:47
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:77
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:18
+msgid "Not provided"
+msgstr "Non renseigné"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:116
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:156
@@ -523,31 +872,60 @@ msgstr "Aucune information du véhicule n'était lisible sur cette photo."
 msgid "Not specified"
 msgstr "Non renseigné"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleNotes.tsx:12
+msgid "Notes"
+msgstr "Notes"
+
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:36
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Notes sur votre véhicule, ses modifications ou toute autre information à retenir."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:221
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
+msgid "Odometer replaced"
+msgstr "Compteur kilométrique remplacé"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Oil & filters"
+msgstr "Huile et filtres"
 
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:24
 msgid "Optional information about when you bought your vehicle."
 msgstr "Informations facultatives sur l'achat de votre véhicule."
 
-#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:74
+#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:98
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
 msgid "Other"
 msgstr "Autre"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Other service"
+msgstr "Autre intervention"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Parking & tolls"
+msgstr "Stationnement et péages"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:121
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Personal"
 msgstr "Personnel"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:77
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Petrol"
 msgstr "Essence"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:51
 msgid "Photo upload failed and its uploaded files could not be cleaned up."
 msgstr "L'envoi de la photo a échoué et les fichiers envoyés n'ont pas pu être supprimés."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:49
+msgid "Photo upload failed."
+msgstr "Échec de l’envoi de la photo."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:49
 msgid "Photo upload failed. Please try again."
@@ -570,12 +948,21 @@ msgid "Please sign in again."
 msgstr "Veuillez vous reconnecter."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:89
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "Plug-in hybrid"
 msgstr "Hybride rechargeable"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:29
+msgid "Power"
+msgstr "Puissance"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:206
 msgid "Power (hp)"
 msgstr "Puissance (ch)"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
+msgid "Primary"
+msgstr "Principal"
 
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:31
 msgid "Purchase date"
@@ -590,22 +977,54 @@ msgstr "Informations sur l'achat"
 msgid "Purchase price"
 msgstr "Prix d'achat"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:33
+msgid "Quick actions"
+msgstr "Actions rapides"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:108
 msgid "Quick autofill"
 msgstr "Remplissage automatique rapide"
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:82
+msgid "Read mileage"
+msgstr "Lire le kilométrage"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:179
 msgid "Reading document..."
 msgstr "Lecture du document..."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:130
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:129
 msgid "Ready to save"
 msgstr "Prêt à enregistrer"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:290
+msgid "Reason"
+msgstr "Motif"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:196
+msgid "Record your latest odometer reading."
+msgstr "Enregistrez le dernier relevé du compteur kilométrique."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:262
+msgid "Recorded date"
+msgstr "Date du relevé"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:20
+msgid "Recorded date cannot be earlier than the last mileage update."
+msgstr "La date du relevé ne peut pas précéder la dernière mise à jour du kilométrage."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:19
+msgid "Recorded date cannot be in the future."
+msgstr "La date du relevé ne peut pas être dans le futur."
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:23
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:24
 msgid "Registration"
 msgstr "Immatriculation"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:23
+msgid "Registration & documents"
+msgstr "Immatriculation et documents"
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:81
 msgid "Registration certificate number"
@@ -619,15 +1038,29 @@ msgstr "Code du pays d'immatriculation"
 msgid "Registration document: Part I or Part II"
 msgstr "Certificat d'immatriculation : partie I ou partie II"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:12
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:33
 msgid "Registration plate"
 msgstr "Numéro d'immatriculation"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:140
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:127
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:128
+msgid "Remove all vehicle photos"
+msgstr "Supprimer toutes les photos du véhicule"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:139
 msgid "Remove photo"
 msgstr "Supprimer la photo"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:22
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:129
+msgid "Remove vehicle"
+msgstr "Supprimer le véhicule"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:127
+msgid "Removing all photos"
+msgstr "Suppression de toutes les photos"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:21
 msgid "Retry photo upload"
 msgstr "Réessayer l'envoi de la photo"
 
@@ -639,7 +1072,13 @@ msgstr "Vérifiez et modifiez les informations extraites"
 msgid "RWD"
 msgstr "RWD"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:19
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
 msgid "Saving..."
 msgstr "Enregistrement..."
 
@@ -647,14 +1086,26 @@ msgstr "Enregistrement..."
 msgid "Scan complete."
 msgstr "Scan terminé."
 
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:65
+msgid "Scan odometer photo"
+msgstr "Scanner une photo du compteur"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:95
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:111
 msgid "Scan registration document"
 msgstr "Scanner le certificat d'immatriculation"
 
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:35
+msgid "Scanning failed."
+msgstr "Échec de l’analyse."
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:199
 msgid "Scanning fills the form. Your vehicle is saved when you select Add vehicle."
 msgstr "Le scan remplit le formulaire. Votre véhicule est enregistré lorsque vous sélectionnez « Ajouter le véhicule »."
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:73
+msgid "Scanning sends this photo to Google Gemini and may incur API usage costs. Check the detected reading before saving."
+msgstr "L’analyse envoie cette photo à Google Gemini et peut entraîner des frais d’utilisation de l’API. Vérifiez le relevé détecté avant d’enregistrer."
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:80
 msgid "Scanning took too long. Please try again."
@@ -664,10 +1115,15 @@ msgstr "Le scan a pris trop de temps. Veuillez réessayer."
 msgid "Scanning your document. Please wait..."
 msgstr "Scan de votre document. Veuillez patienter..."
 
-#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:76
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:82
+msgid "Scanning..."
+msgstr "Analyse..."
+
+#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:75
 msgid "Search: {label}"
 msgstr "Rechercher : {label}"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:32
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:300
 msgid "Seats"
 msgstr "Nombre de places"
@@ -680,22 +1136,52 @@ msgstr "Sélectionnez une photo nette de votre certificat d'immatriculation (par
 msgid "Select a photo, then extract the vehicle details."
 msgstr "Sélectionnez une photo, puis extrayez les informations du véhicule."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:77
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:76
 msgid "Selected vehicle photo"
 msgstr "Photo du véhicule sélectionnée"
 
+#. placeholder {0}: photo.name
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:70
+msgid "Selected: {0}"
+msgstr "Sélectionné : {0}"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:132
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Semi-automatic"
 msgstr "Semi-automatique"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
+msgid "Service history"
+msgstr "Historique d’entretien"
 
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:58
 msgid "Set as my primary vehicle"
 msgstr "Définir comme véhicule principal"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+msgid "Set as primary"
+msgstr "Définir comme principal"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:37
+msgid "Specifications"
+msgstr "Caractéristiques techniques"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+msgid "Suspension & steering"
+msgstr "Suspension et direction"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Tax & registration"
+msgstr "Taxes et immatriculation"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:49
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:50
 msgid "Technical specifications"
 msgstr "Caractéristiques techniques"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:33
+msgid "Technical specifications, registration information and personal notes for this vehicle."
+msgstr "Caractéristiques techniques, informations d’immatriculation et notes personnelles de ce véhicule."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:39
 msgid "The configured scanning model is unavailable for this API project."
@@ -754,17 +1240,42 @@ msgstr "Le véhicule que vous utilisez le plus souvent."
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Impossible d'ouvrir cette image. Veuillez choisir une autre photo."
 
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:69
+msgid "This vehicle and its photos will be permanently deleted. This action cannot be undone."
+msgstr "Ce véhicule et ses photos seront définitivement supprimés. Cette action est irréversible."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:48
 msgid "This vehicle is not available for photo upload."
 msgstr "L'envoi de photos n'est pas disponible pour ce véhicule."
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
+msgid "Three most recent vehicle expenses"
+msgstr "Les trois dernières dépenses du véhicule"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+msgid "Timing belt / chain"
+msgstr "Courroie / chaîne de distribution"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:25
+msgid "Total expenses"
+msgstr "Total des dépenses"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:17
 msgid "Trailer"
 msgstr "Remorque"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:21
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:84
+msgid "Transmission"
+msgstr "Boîte de vitesses"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:110
 msgid "Transmission *"
 msgstr "Boîte de vitesses *"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+msgid "Transmission & clutch"
+msgstr "Boîte de vitesses et embrayage"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:57
 msgid "Trim / variant"
@@ -774,9 +1285,35 @@ msgstr "Finition / variante"
 msgid "Truck"
 msgstr "Camion"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Tyres & wheels"
+msgstr "Pneus et roues"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:52
+msgid "Upcoming service"
+msgstr "Entretien à venir"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:178
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:193
+msgid "Update mileage"
+msgstr "Mettre à jour le kilométrage"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:212
+msgid "Update type"
+msgstr "Type de mise à jour"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:12
+msgid "Upload document"
+msgstr "Ajouter un document"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:144
 msgid "Upload registration document photo"
 msgstr "Importer une photo du certificat d'immatriculation"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:116
+msgid "Uploading..."
+msgstr "Envoi..."
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:195
 msgid "Use a clear, well-lit photograph"
@@ -786,19 +1323,51 @@ msgstr "Utilisez une photo nette et bien éclairée"
 msgid "Van"
 msgstr "Fourgon"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:18
+msgid "Variant"
+msgstr "Version"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:122
+msgid "Vehicle actions"
+msgstr "Actions pour le véhicule"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:20
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:28
+msgid "Vehicle details"
+msgstr "Informations du véhicule"
+
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:18
+msgid "Vehicle documents, together."
+msgstr "Tous les documents du véhicule réunis."
+
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:67
 msgid "Vehicle identification number"
 msgstr "Numéro d'identification du véhicule"
 
+#: src/features/garage/components/vehicle-details/VehicleDetails.tsx:43
+msgid "Vehicle overview"
+msgstr "Vue d’ensemble du véhicule"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:64
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:65
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:66
 msgid "Vehicle photo"
 msgstr "Photo du véhicule"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:17
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:103
 msgid "Vehicle use"
 msgstr "Usage du véhicule"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/components/ViewAllExpensesButton.tsx:14
+msgid "View all expenses"
+msgstr "Voir toutes les dépenses"
+
+#. placeholder {0}: vehicleServices.length
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:42
+msgid "View all service history ({0})"
+msgstr "Voir tout l’historique d’entretien ({0})"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:57
 msgid "VIN"
 msgstr "VIN"
@@ -806,6 +1375,11 @@ msgstr "VIN"
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:35
 msgid "What vehicle are you adding?"
 msgstr "Quel véhicule souhaitez-vous ajouter ?"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:17
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:76
+msgid "Year"
+msgstr "Année"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:43
 msgid "Your account is not allowed to save this vehicle. Check the vehicles access policies."

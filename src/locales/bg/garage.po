@@ -15,6 +15,10 @@ msgstr "4WD"
 msgid "A name for your vehicle"
 msgstr "Име за вашия автомобил"
 
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:19
+msgid "A place for insurance, inspections and other vehicle documents is coming soon."
+msgstr "Скоро ще има място за застраховки, технически прегледи и други документи за автомобила."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:5
 msgid "A primary vehicle is already set. Uncheck 'Set as my primary vehicle' to add another vehicle."
 msgstr "Вече имате основен автомобил. Премахнете отметката „Задаване като основен автомобил“, за да добавите друг."
@@ -23,7 +27,11 @@ msgstr "Вече имате основен автомобил. Премахне�
 msgid "A vehicle with these unique details already exists."
 msgstr "Вече съществува автомобил със същите уникални данни."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:96
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Accessories"
+msgstr "Аксесоари"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:95
 msgid "Add a photo to recognise your vehicle at a glance."
 msgstr "Добавете снимка, за да разпознавате автомобила си с един поглед."
 
@@ -31,7 +39,23 @@ msgstr "Добавете снимка, за да разпознавате авт
 msgid "ADD A VEHICLE"
 msgstr "ДОБАВЯНЕ НА ПРЕВОЗНО СРЕДСТВО"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:24
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:21
+msgid "Add expense"
+msgstr "Добавете разход"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:119
+msgid "Add photo"
+msgstr "Добавете снимка"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:118
+msgid "Add service"
+msgstr "Добавете обслужване"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:32
+msgid "Add service record"
+msgstr "Добавете сервизен запис"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:23
 msgid "Add vehicle"
 msgstr "Добавяне на автомобил"
 
@@ -44,11 +68,28 @@ msgstr "Добавете своя автомобил"
 msgid "Additional details"
 msgstr "Допълнителни данни"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+msgid "Air conditioning"
+msgstr "Климатик"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
+msgid "All vehicle expenses"
+msgstr "Всички разходи за автомобила"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:110
+msgid "Already primary"
+msgstr "Вече е основен"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:35
+msgid "Amount"
+msgstr "Сума"
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:13
 msgid "ATV"
 msgstr "АТВ"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:129
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Automatic"
 msgstr "Автоматична"
 
@@ -61,16 +102,33 @@ msgstr "AWD"
 msgid "Back to my garage"
 msgstr "Обратно към моя гараж"
 
+#: src/features/garage/components/vehicle-details/VehicleDetails.tsx:40
+msgid "Back to My Garage"
+msgstr "Обратно към моя гараж"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:19
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:20
 msgid "Basic information"
 msgstr "Основна информация"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+msgid "Battery"
+msgstr "Акумулатор"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:192
 msgid "Before you scan"
 msgstr "Преди да сканирате"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Bodywork & accessories"
+msgstr "Купе и аксесоари"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Brakes"
+msgstr "Спирачки"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:126
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Business"
 msgstr "Служебно"
 
@@ -79,6 +137,8 @@ msgid "Camper"
 msgstr "Кемпер"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:361
 msgid "Cancel"
 msgstr "Отказ"
 
@@ -86,10 +146,23 @@ msgstr "Отказ"
 msgid "Car"
 msgstr "Автомобил"
 
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:33
+msgid "Category"
+msgstr "Категория"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:16
+msgid "Certificate number"
+msgstr "Номер на свидетелството"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:154
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:93
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:118
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:92
 msgid "Change photo"
 msgstr "Промяна на снимката"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Charging"
+msgstr "Зареждане с ток"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:21
 msgid "Choose a currency when entering a purchase price."
@@ -108,12 +181,13 @@ msgstr "Изберете вид гориво."
 msgid "Choose a JPEG, PNG or WebP image."
 msgstr "Изберете изображение във формат JPEG, PNG или WebP."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:36
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:36
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:35
 #: src/features/garage/utils/getVehicleFormMessage.ts:52
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Изберете изображение във формат JPG, PNG или WebP с размер под 2 MB."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:68
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:67
 msgid "Choose a JPG, PNG or WebP image. Maximum 2 MB."
 msgstr "Изберете изображение във формат JPG, PNG или WebP. Максимален размер: 2 MB."
 
@@ -145,39 +219,83 @@ msgstr "Изберете тип превозно средство, за да о�
 msgid "Choose a valid option."
 msgstr "Изберете валидна опция."
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:22
+msgid "Choose a valid recorded date."
+msgstr "Изберете валидна дата на отчитане."
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:65
+msgid "Choose another photo"
+msgstr "Изберете друга снимка"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:47
 msgid "Choose another photo. The prepared image versions are invalid."
 msgstr "Изберете друга снимка. Подготвените версии на изображението са невалидни."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:120
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:119
 msgid "Choose file"
 msgstr "Избор на файл"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:154
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:93
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:92
 msgid "Choose photo"
 msgstr "Избор на снимка"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:112
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:111
 msgid "Choose vehicle photo"
 msgstr "Избор на снимка на автомобила"
 
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:89
+msgid "Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
+msgstr "Изберете снимка на автомобила (JPG, PNG или WebP, до 2 MB)"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Cleaning"
+msgstr "Почистване"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:184
+msgid "Close mileage form"
+msgstr "Затворете формуляра за пробег"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:29
+msgid "Close vehicle details"
+msgstr "Затворете данните за автомобила"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:95
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "CNG"
 msgstr "CNG"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:31
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:277
 msgid "Colour"
 msgstr "Цвят"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:58
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:22
 msgid "Coming soon"
 msgstr "Очаквайте скоро"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:25
+msgid "Confirm this mileage adjustment before saving."
+msgstr "Потвърдете корекцията на пробега, преди да запазите."
+
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:23
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:22
 msgid "Continue to garage"
 msgstr "Към гаража"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Cooling system"
+msgstr "Охладителна система"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:220
+msgid "Correct an entry"
+msgstr "Коригирайте запис"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:228
+msgid "Correct an incorrect reading or recorded date. Lower mileage and earlier dates are allowed."
+msgstr "Коригирайте грешно показание или дата на отчитане. Допускат се по-нисък пробег и по-ранна дата."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:50
 msgid "Could not attach the photo to the vehicle."
@@ -186,6 +304,15 @@ msgstr "Снимката не може да бъде добавена към а�
 #: src/features/garage/utils/getVehicleFormMessage.ts:41
 msgid "Could not complete the vehicle operation. Please try again."
 msgstr "Операцията с автомобила не може да бъде завършена. Моля, опитайте отново."
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:42
+msgid "Could not delete the vehicle. Please try again."
+msgstr "Автомобилът не можа да бъде изтрит. Опитайте отново."
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:74
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:25
+msgid "Could not download the report. Please try again."
+msgstr "Отчетът не можа да бъде изтеглен. Опитайте отново."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:55
 msgid "Could not load models."
@@ -199,9 +326,13 @@ msgstr "Документът не може да бъде обработен. М�
 msgid "Could not read the document. Try a clearer photo."
 msgstr "Документът не може да бъде разчетен. Опитайте с по-ясна снимка."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:51
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:50
 msgid "Could not read the photo. Please try again."
 msgstr "Снимката не може да бъде прочетена. Моля, опитайте отново."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:68
+msgid "Could not remove photo."
+msgstr "Снимката не можа да бъде премахната."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:80
 msgid "Could not save the vehicle ({code}). Please try again."
@@ -219,6 +350,14 @@ msgstr "Автомобилът не може да бъде запазен. Мо�
 msgid "Could not scan the document."
 msgstr "Документът не може да бъде сканиран."
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:56
+msgid "Could not set the primary vehicle."
+msgstr "Автомобилът не можа да бъде зададен като основен."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:103
+msgid "Could not update mileage."
+msgstr "Пробегът не можа да бъде актуализиран."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:45
 msgid "Could not update the vehicle photo. Please try again."
 msgstr "Снимката на автомобила не може да бъде обновена. Моля, опитайте отново."
@@ -235,13 +374,42 @@ msgstr "Сесията ви не може да бъде проверена."
 msgid "Could not verify your session. Please try again."
 msgstr "Сесията ви не може да бъде проверена. Моля, опитайте отново."
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:13
+msgid "Country"
+msgstr "Държава"
+
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:77
 msgid "Currency code"
 msgstr "Код на валутата"
 
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:95
+msgid "Current mileage"
+msgstr "Текущ пробег"
+
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:31
 msgid "Current mileage (km) *"
 msgstr "Текущ пробег (км) *"
+
+#. placeholder {0}: currentMileage.toLocaleString(i18n.locale)
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:205
+msgid "Current mileage: {0} km"
+msgstr "Текущ пробег: {0} km"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:34
+msgid "Date"
+msgstr "Дата"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:93
+msgid "Delete permanently"
+msgstr "Изтрийте окончателно"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:65
+msgid "Delete vehicle?"
+msgstr "Да се изтрие ли автомобилът?"
+
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:93
+msgid "Deleting..."
+msgstr "Изтриване..."
 
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:27
 msgid "Description"
@@ -252,6 +420,7 @@ msgid "Details from your vehicle registration documents."
 msgstr "Данни от регистрационните документи на автомобила."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:80
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Diesel"
 msgstr "Дизел"
 
@@ -267,9 +436,39 @@ msgstr "Сканирането на документа е неуспешно. М
 msgid "Document scanning is not configured."
 msgstr "Сканирането на документи не е настроено."
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:36
+msgid "Document uploads and insurance records are coming soon."
+msgstr "Качването на документи и записите за застраховки ще бъдат налични скоро."
+
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:10
+msgid "Documents"
+msgstr "Документи"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:120
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:41
+msgid "Download vehicle report"
+msgstr "Изтеглете отчет за автомобила"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:22
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:144
 msgid "Drivetrain"
 msgstr "Задвижване"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+msgid "Drivetrain & differential"
+msgstr "Задвижване и диференциал"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:42
+msgid "Due at {mileage} km"
+msgstr "При {mileage} km"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:40
+msgid "Due at {mileage} km or <0>{date}</0>"
+msgstr "При {mileage} km или на <0>{date}</0>"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:44
+msgid "Due on <0>{date}</0>"
+msgstr "На <0>{date}</0>"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:66
 msgid "e.g. 1.8 Hybrid Design"
@@ -303,17 +502,35 @@ msgstr "напр. CB1234AB"
 msgid "e.g. EUR"
 msgstr "напр. EUR"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:46
+msgid "Edit vehicle information"
+msgstr "Редактирайте данните за автомобила"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:83
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Electric"
 msgstr "Електричество"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Electrical system"
+msgstr "Електрическа система"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:30
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:233
 msgid "Emissions standard"
 msgstr "Екологичен стандарт"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:24
+msgid "Engine capacity"
+msgstr "Работен обем"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:180
 msgid "Engine capacity (cc)"
 msgstr "Работен обем (куб. см)"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+msgid "Engine repair"
+msgstr "Ремонт на двигателя"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:52
 msgid "Engine, drivetrain and appearance. Leave unknown details blank."
@@ -330,6 +547,10 @@ msgstr "Въведете трибуквен код, например EUR."
 #: src/features/garage/utils/getVehicleFormMessage.ts:9
 msgid "Enter a positive price with up to two decimal places."
 msgstr "Въведете положителна цена с до два знака след десетичната запетая."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:24
+msgid "Enter a reason for this adjustment."
+msgstr "Въведете причина за корекцията."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:65
 msgid "Enter a valid date."
@@ -355,6 +576,14 @@ msgstr "Въведете цяло положително число или ну�
 msgid "Enter a year from 1886 onwards."
 msgstr "Въведете година от 1886 г. нататък."
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:21
+msgid "Enter the new mileage."
+msgstr "Въведете новия пробег."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:227
+msgid "Enter the replacement odometer reading. This may be lower and does not represent the vehicle’s total distance."
+msgstr "Въведете показанието на новия километраж. То може да е по-ниско и не отразява общия пробег на автомобила."
+
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:77
 msgid "Enter your vehicle make"
 msgstr "Въведете марката на автомобила"
@@ -365,36 +594,67 @@ msgid "Enter your vehicle model"
 msgstr "Въведете модела на автомобила"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:250
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 1"
 msgstr "Euro 1"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:253
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 2"
 msgstr "Euro 2"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:256
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Euro 3"
 msgstr "Euro 3"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:259
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 4"
 msgstr "Euro 4"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:262
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 5"
 msgstr "Euro 5"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:265
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Euro 6"
 msgstr "Euro 6"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Exhaust system"
+msgstr "Изпускателна система"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:32
+msgid "Expense"
+msgstr "Разход"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:19
+msgid "Expenses"
+msgstr "Разходи"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:179
 msgid "Extract details"
 msgstr "Извличане на данни"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:14
+msgid "First registration"
+msgstr "Първа регистрация"
+
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:127
 msgid "First registration date"
 msgstr "Дата на първа регистрация"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Fuel"
+msgstr "Гориво"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:20
+msgid "Fuel type"
+msgstr "Вид гориво"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:60
 msgid "Fuel type *"
@@ -408,9 +668,28 @@ msgstr "FWD"
 msgid "Gemini is temporarily unavailable. Automatic retries did not succeed. Please try again shortly."
 msgstr "Gemini временно не е достъпен. Автоматичните повторни опити бяха неуспешни. Моля, опитайте след малко."
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:87
+msgid "Generating PDF"
+msgstr "Създаване на PDF"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:120
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:136
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:41
+msgid "Generating PDF..."
+msgstr "Създаване на PDF..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:86
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Hybrid"
 msgstr "Хибрид"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:325
+msgid "I confirm this adjustment replaces the current mileage reading and date."
+msgstr "Потвърждавам, че тази корекция заменя текущото показание за пробега и датата."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Insurance"
+msgstr "Застраховка"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:46
 msgid "Invalid vehicle ID format."
@@ -419,6 +698,14 @@ msgstr "Невалиден формат на идентификатора на �
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:150
 msgid "JPEG, PNG or WebP. Maximum 5 MB."
 msgstr "JPEG, PNG или WebP. Максимален размер: 5 MB."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:104
+msgid "JPG, PNG or WebP, maximum 2 MB"
+msgstr "JPG, PNG или WebP, до 2 MB"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:23
+msgid "Keep the reason under 500 characters."
+msgstr "Причината трябва да е до 500 знака."
 
 #: src/features/garage/components/add-vehicle/components/VehicleFormHeader.tsx:19
 msgid "Keep your vehicle's details together. Fields marked * are required."
@@ -429,9 +716,11 @@ msgid "Loading models..."
 msgstr "Зареждане на моделите..."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "LPG"
 msgstr "LPG"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:53
 msgid "Make"
 msgstr "Марка"
@@ -445,6 +734,7 @@ msgid "Make name *"
 msgstr "Наименование на марката *"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:126
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Manual"
 msgstr "Ръчна"
 
@@ -465,6 +755,14 @@ msgstr "Годината на производство е твърде напр�
 msgid "Mileage"
 msgstr "Пробег"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:37
+msgid "Mileage cannot be lower than {mileage} km."
+msgstr "Пробегът не може да е под {mileage} km."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
+msgid "Mileage corrected"
+msgstr "Коригиран пробег"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:18
 msgid "Mileage is required."
 msgstr "Пробегът е задължителен."
@@ -482,9 +780,11 @@ msgid "Mileage recorded on"
 msgstr "Дата на отчитане на пробега"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:131
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Mixed"
 msgstr "Лично и служебно"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:16
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:123
 msgid "Model"
 msgstr "Модел"
@@ -501,21 +801,70 @@ msgstr "Моделът е задължителен."
 msgid "Model name *"
 msgstr "Наименование на модела *"
 
+#. placeholder {0}: scheduledServices.length - 1
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:66
+msgid "More scheduled services ({0})"
+msgstr "Още планирани обслужвания ({0})"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:87
+msgid "More vehicle actions"
+msgstr "Още действия за автомобила"
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:12
 msgid "Motorcycle"
 msgstr "Мотоциклет"
 
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:233
+msgid "New mileage (km)"
+msgstr "Нов пробег (km)"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:219
+msgid "New reading"
+msgstr "Ново показание"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:35
+msgid "Next service: {work}"
+msgstr "Следващо обслужване: {work}"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:19
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:80
 msgid "Nickname"
 msgstr "Име на автомобила"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:123
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:42
+msgid "No expenses recorded yet."
+msgstr "Все още няма записани разходи."
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:122
 msgid "No file chosen"
 msgstr "Няма избран файл"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleNotes.tsx:14
+msgid "No notes added yet."
+msgstr "Все още няма добавени бележки."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:56
+msgid "No photo added"
+msgstr "Няма добавена снимка"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleActivity.tsx:15
+msgid "No service records yet. Add a service to start your vehicle history."
+msgstr "Все още няма сервизни записи. Добавете обслужване, за да започнете историята на автомобила."
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:60
+msgid "No upcoming service recorded. Set a next-service date or mileage in a service record."
+msgstr "Няма записано предстоящо обслужване. Задайте дата или пробег за следващото обслужване в сервизен запис."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:30
 msgid "No vehicle details were readable in this photo."
 msgstr "В тази снимка не са разчетени данни за автомобила."
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:30
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:47
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:77
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:18
+msgid "Not provided"
+msgstr "Няма данни"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:116
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:156
@@ -523,31 +872,60 @@ msgstr "В тази снимка не са разчетени данни за а
 msgid "Not specified"
 msgstr "Не е посочено"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleNotes.tsx:12
+msgid "Notes"
+msgstr "Бележки"
+
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:36
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Бележки за автомобила, модификации или друго, което искате да запомните."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:221
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
+msgid "Odometer replaced"
+msgstr "Сменен километраж"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Oil & filters"
+msgstr "Масло и филтри"
 
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:24
 msgid "Optional information about when you bought your vehicle."
 msgstr "Незадължителна информация за покупката на автомобила."
 
-#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:74
+#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:98
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
 msgid "Other"
 msgstr "Друго"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+msgid "Other service"
+msgstr "Друго обслужване"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+msgid "Parking & tolls"
+msgstr "Паркиране и пътни такси"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:121
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Personal"
 msgstr "Лично"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:77
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
 msgid "Petrol"
 msgstr "Бензин"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:51
 msgid "Photo upload failed and its uploaded files could not be cleaned up."
 msgstr "Качването на снимката е неуспешно, а качените файлове не могат да бъдат премахнати."
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:49
+msgid "Photo upload failed."
+msgstr "Качването на снимката е неуспешно."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:49
 msgid "Photo upload failed. Please try again."
@@ -570,12 +948,21 @@ msgid "Please sign in again."
 msgstr "Моля, влезте отново."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:89
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "Plug-in hybrid"
 msgstr "Plug-in хибрид"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:29
+msgid "Power"
+msgstr "Мощност"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:206
 msgid "Power (hp)"
 msgstr "Мощност (к.с.)"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
+msgid "Primary"
+msgstr "Основен"
 
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:31
 msgid "Purchase date"
@@ -590,22 +977,54 @@ msgstr "Данни за покупката"
 msgid "Purchase price"
 msgstr "Покупна цена"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:33
+msgid "Quick actions"
+msgstr "Бързи действия"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:108
 msgid "Quick autofill"
 msgstr "Бързо автоматично попълване"
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:82
+msgid "Read mileage"
+msgstr "Разчетете пробега"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:179
 msgid "Reading document..."
 msgstr "Разчитане на документа..."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:130
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:129
 msgid "Ready to save"
 msgstr "Готово за запазване"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:290
+msgid "Reason"
+msgstr "Причина"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:196
+msgid "Record your latest odometer reading."
+msgstr "Запишете последното показание на километража."
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:262
+msgid "Recorded date"
+msgstr "Дата на отчитане"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:20
+msgid "Recorded date cannot be earlier than the last mileage update."
+msgstr "Датата на отчитане не може да е преди последната актуализация на пробега."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:19
+msgid "Recorded date cannot be in the future."
+msgstr "Датата на отчитане не може да е в бъдещето."
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:23
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:24
 msgid "Registration"
 msgstr "Регистрация"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:23
+msgid "Registration & documents"
+msgstr "Регистрация и документи"
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:81
 msgid "Registration certificate number"
@@ -619,15 +1038,29 @@ msgstr "Код на държавата на регистрация"
 msgid "Registration document: Part I or Part II"
 msgstr "Свидетелство за регистрация: част I или част II"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:12
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:33
 msgid "Registration plate"
 msgstr "Регистрационен номер"
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:140
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:127
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:128
+msgid "Remove all vehicle photos"
+msgstr "Премахнете всички снимки на автомобила"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:139
 msgid "Remove photo"
 msgstr "Премахване на снимката"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:22
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:129
+msgid "Remove vehicle"
+msgstr "Премахнете автомобила"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:127
+msgid "Removing all photos"
+msgstr "Премахване на всички снимки"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:21
 msgid "Retry photo upload"
 msgstr "Нов опит за качване на снимката"
 
@@ -639,7 +1072,13 @@ msgstr "Прегледайте и редактирайте извлеченит�
 msgid "RWD"
 msgstr "RWD"
 
-#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:19
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
+msgid "Save"
+msgstr "Запазете"
+
+#: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
 msgid "Saving..."
 msgstr "Запазване..."
 
@@ -647,14 +1086,26 @@ msgstr "Запазване..."
 msgid "Scan complete."
 msgstr "Сканирането е завършено."
 
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:65
+msgid "Scan odometer photo"
+msgstr "Сканирайте снимка на километража"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:95
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:111
 msgid "Scan registration document"
 msgstr "Сканиране на свидетелството за регистрация"
 
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:35
+msgid "Scanning failed."
+msgstr "Сканирането е неуспешно."
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:199
 msgid "Scanning fills the form. Your vehicle is saved when you select Add vehicle."
 msgstr "Сканирането попълва формуляра. Автомобилът се запазва, когато изберете „Добавяне на автомобил“."
+
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:73
+msgid "Scanning sends this photo to Google Gemini and may incur API usage costs. Check the detected reading before saving."
+msgstr "Сканирането изпраща тази снимка до Google Gemini и може да доведе до разходи за използване на API. Проверете разчетеното показание, преди да запазите."
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:80
 msgid "Scanning took too long. Please try again."
@@ -664,10 +1115,15 @@ msgstr "Сканирането отне твърде много време. Мо
 msgid "Scanning your document. Please wait..."
 msgstr "Документът се сканира. Моля, изчакайте..."
 
-#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:76
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:82
+msgid "Scanning..."
+msgstr "Сканиране..."
+
+#: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:75
 msgid "Search: {label}"
 msgstr "Търсене: {label}"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:32
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:300
 msgid "Seats"
 msgstr "Брой места"
@@ -680,22 +1136,52 @@ msgstr "Изберете ясна снимка на свидетелството
 msgid "Select a photo, then extract the vehicle details."
 msgstr "Изберете снимка, след което извлечете данните за автомобила."
 
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:77
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:76
 msgid "Selected vehicle photo"
 msgstr "Избрана снимка на автомобила"
 
+#. placeholder {0}: photo.name
+#: src/features/garage/components/vehicle-details/components/mileage/OdometerPhotoScan.tsx:70
+msgid "Selected: {0}"
+msgstr "Избрано: {0}"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:132
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Semi-automatic"
 msgstr "Полуавтоматична"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
+msgid "Service history"
+msgstr "Сервизна история"
 
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:58
 msgid "Set as my primary vehicle"
 msgstr "Задаване като основен автомобил"
 
+#: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+msgid "Set as primary"
+msgstr "Задайте като основен"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:37
+msgid "Specifications"
+msgstr "Технически характеристики"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+msgid "Suspension & steering"
+msgstr "Окачване и кормилна уредба"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+msgid "Tax & registration"
+msgstr "Данъци и регистрация"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:49
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:50
 msgid "Technical specifications"
 msgstr "Технически характеристики"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:33
+msgid "Technical specifications, registration information and personal notes for this vehicle."
+msgstr "Технически характеристики, регистрационни данни и лични бележки за този автомобил."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:39
 msgid "The configured scanning model is unavailable for this API project."
@@ -754,17 +1240,42 @@ msgstr "Най-често използваният от вас автомоби�
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Това изображение не може да бъде отворено. Моля, изберете друга снимка."
 
+#: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:69
+msgid "This vehicle and its photos will be permanently deleted. This action cannot be undone."
+msgstr "Този автомобил и снимките му ще бъдат изтрити окончателно. Действието не може да бъде отменено."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:48
 msgid "This vehicle is not available for photo upload."
 msgstr "Не може да се качи снимка за този автомобил."
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
+msgid "Three most recent vehicle expenses"
+msgstr "Последните три разхода за автомобила"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+msgid "Timing belt / chain"
+msgstr "Ангренажен ремък / верига"
+
+#: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:25
+msgid "Total expenses"
+msgstr "Общо разходи"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:17
 msgid "Trailer"
 msgstr "Ремарке"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:21
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:84
+msgid "Transmission"
+msgstr "Скоростна кутия"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:110
 msgid "Transmission *"
 msgstr "Скоростна кутия *"
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+msgid "Transmission & clutch"
+msgstr "Скоростна кутия и съединител"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:57
 msgid "Trim / variant"
@@ -774,9 +1285,35 @@ msgstr "Ниво на оборудване / модификация"
 msgid "Truck"
 msgstr "Камион"
 
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+msgid "Tyres & wheels"
+msgstr "Гуми и джанти"
+
+#: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:52
+msgid "Upcoming service"
+msgstr "Предстоящо обслужване"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:178
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:193
+msgid "Update mileage"
+msgstr "Актуализирайте пробега"
+
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:212
+msgid "Update type"
+msgstr "Вид актуализация"
+
+#: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:12
+msgid "Upload document"
+msgstr "Качете документ"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:144
 msgid "Upload registration document photo"
 msgstr "Качване на снимка на свидетелството за регистрация"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:116
+msgid "Uploading..."
+msgstr "Качване..."
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:195
 msgid "Use a clear, well-lit photograph"
@@ -786,19 +1323,51 @@ msgstr "Използвайте ясна и добре осветена сним�
 msgid "Van"
 msgstr "Ван"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:18
+msgid "Variant"
+msgstr "Модификация"
+
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:122
+msgid "Vehicle actions"
+msgstr "Действия за автомобила"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:20
+#: src/features/garage/components/vehicle-details/components/information/VehicleInformationDialog.tsx:28
+msgid "Vehicle details"
+msgstr "Данни за превозното средство"
+
+#: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:18
+msgid "Vehicle documents, together."
+msgstr "Всички документи за автомобила на едно място."
+
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:67
 msgid "Vehicle identification number"
 msgstr "Идентификационен номер на автомобила"
 
+#: src/features/garage/components/vehicle-details/VehicleDetails.tsx:43
+msgid "Vehicle overview"
+msgstr "Преглед на автомобила"
+
+#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:64
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:65
-#: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:66
 msgid "Vehicle photo"
 msgstr "Снимка на автомобила"
 
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:17
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:103
 msgid "Vehicle use"
 msgstr "Начин на използване"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/components/ViewAllExpensesButton.tsx:14
+msgid "View all expenses"
+msgstr "Вижте всички разходи"
+
+#. placeholder {0}: vehicleServices.length
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:42
+msgid "View all service history ({0})"
+msgstr "Вижте цялата сервизна история ({0})"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:57
 msgid "VIN"
 msgstr "VIN"
@@ -806,6 +1375,11 @@ msgstr "VIN"
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:35
 msgid "What vehicle are you adding?"
 msgstr "Какво превозно средство добавяте?"
+
+#: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:17
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:76
+msgid "Year"
+msgstr "Година"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:43
 msgid "Your account is not allowed to save this vehicle. Check the vehicles access policies."

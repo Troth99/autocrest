@@ -1,5 +1,9 @@
 "use client";
 
+import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import {
   Download,
   LoaderCircle,
@@ -30,6 +34,7 @@ export default function VehicleActionsMenu({
   vehicleId: string;
   isPrimary: boolean;
 }) {
+  const { t, i18n } = useLingui();
   const router = useRouter();
   const [isSaving, setIsSaving] = useState(false);
   const [isExporting, setIsExporting] = useState(false);
@@ -48,7 +53,7 @@ export default function VehicleActionsMenu({
       router.refresh();
     } catch (error) {
       setExportError(
-        error instanceof Error ? error.message : "Could not set the primary vehicle.",
+        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not set the primary vehicle.`),
       );
     } finally {
       setIsSaving(false);
@@ -66,7 +71,7 @@ export default function VehicleActionsMenu({
       if (!vehicle) throw new Error("Vehicle not found.");
       await downloadVehicleReport(vehicle);
     } catch {
-      setExportError("Could not download the report. Please try again.");
+      setExportError(t`Could not download the report. Please try again.`);
     } finally {
       setIsExporting(false);
     }
@@ -79,7 +84,7 @@ export default function VehicleActionsMenu({
     <>
       <DropdownMenu modal={false}>
         <DropdownMenuTrigger
-          aria-label={isExporting ? "Generating PDF" : "More vehicle actions"}
+          aria-label={isExporting ? t`Generating PDF` : t`More vehicle actions`}
           aria-busy={isExporting}
           className="vehicle-detail-action size-10 cursor-pointer border-accent bg-accent/20 p-0 text-text-primary hover:bg-accent/30"
         >
@@ -100,9 +105,9 @@ export default function VehicleActionsMenu({
             className=" cursor-pointer gap-2 px-3 py-2.5"
           >
             <Star className="size-4" aria-hidden="true" />
-            {isSaving ? "Saving..." : "Set as primary"}
+            {isSaving ? t`Saving...` : t`Set as primary`}
             {isPrimary && (
-              <span className="ml-auto text-[10px]">Already primary</span>
+              <span className="ml-auto text-[10px]"><Trans>Already primary</Trans></span>
             )}
           </DropdownMenuItem>
 
@@ -112,7 +117,7 @@ export default function VehicleActionsMenu({
             className="cursor-pointer gap-2 px-3 py-2.5"
           >
             <Download className="size-4" aria-hidden="true" />{" "}
-            {isExporting ? "Generating PDF..." : "Export history"}
+            {isExporting ? t`Generating PDF...` : t`Download vehicle report`}
           </DropdownMenuItem>
 
           <DropdownMenuSeparator />
@@ -121,14 +126,14 @@ export default function VehicleActionsMenu({
             variant="destructive"
             className="cursor-pointer gap-2 px-3 py-2.5"
           >
-            <Trash2 className="size-4" aria-hidden="true" /> Remove vehicle
+            <Trash2 className="size-4" aria-hidden="true" /> <Trans>Remove vehicle</Trans>
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
 
       {isExporting && (
         <p role="status" className="sr-only">
-          Generating PDF...
+          <Trans>Generating PDF...</Trans>
         </p>
       )}
 

@@ -1,36 +1,40 @@
+import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
+import { Trans } from "@lingui/react/macro";
+import { t } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import { Cog } from "lucide-react";
-import { formatVehicleValue } from "@/features/garage/utils/formatVehicleValue";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 
-export default function VehicleSpecifications({
+export default async function VehicleSpecifications({
   vehicle,
 }: {
   vehicle: Vehicle;
 }) {
+  const i18n = await initLingui();
   const specs = [
-    ["Make", vehicle.make],
-    ["Model", vehicle.model],
-    ["Year", vehicle.manufactureYear],
-    ["Variant", vehicle.trim],
-    ["Nickname", vehicle.nickname],
-    ["Fuel type", vehicle.fuelType?.replaceAll("_", " ")],
-    ["Transmission", vehicle.transmission?.replaceAll("_", " ")],
-    ["Drivetrain", vehicle.drivetrain?.toUpperCase()],
+    [t(i18n)`Make`, vehicle.make],
+    [t(i18n)`Model`, vehicle.model],
+    [t(i18n)`Year`, vehicle.manufactureYear],
+    [t(i18n)`Variant`, vehicle.trim],
+    [t(i18n)`Nickname`, vehicle.nickname],
+    [t(i18n)`Fuel type`, vehicle.fuelType ? getVehicleDetailsMessage(vehicle.fuelType, i18n) : null],
+    [t(i18n)`Transmission`, vehicle.transmission ? getVehicleDetailsMessage(vehicle.transmission, i18n) : null],
+    [t(i18n)`Drivetrain`, vehicle.drivetrain?.toUpperCase()],
     [
-      "Engine capacity",
+      t(i18n)`Engine capacity`,
       vehicle.engineCc != null
-        ? `${vehicle.engineCc.toLocaleString("en-GB")} cc`
+        ? `${vehicle.engineCc.toLocaleString(i18n.locale)} cc`
         : null,
     ],
-    ["Power", vehicle.powerHp != null ? `${vehicle.powerHp} hp` : null],
-    ["Emissions standard", vehicle.euroStandard?.replaceAll("_", " ")],
-    ["Colour", vehicle.colour],
-    ["Seats", vehicle.seats],
+    [t(i18n)`Power`, vehicle.powerHp != null ? `${vehicle.powerHp} hp` : null],
+    [t(i18n)`Emissions standard`, vehicle.euroStandard ? getVehicleDetailsMessage(vehicle.euroStandard, i18n) : null],
+    [t(i18n)`Colour`, vehicle.colour],
+    [t(i18n)`Seats`, vehicle.seats],
   ] as const;
   return (
     <section className="section-card">
       <h2 className="mb-4 flex items-center gap-3 text-xl font-semibold tracking-tight">
-        <Cog className="size-5 text-info" aria-hidden="true" /> Specifications
+        <Cog className="size-5 text-info" aria-hidden="true" /> <Trans>Specifications</Trans>
       </h2>
       <dl className="divide-y divide-line">
         {specs.map(([label, value]) => (
@@ -40,7 +44,7 @@ export default function VehicleSpecifications({
           >
             <dt className="text-muted">{label}</dt>
             <dd className="wrap-break-word font-medium capitalize">
-              {formatVehicleValue(value)}
+              {value == null || value === "" ? t(i18n)`Not provided` : String(value)}
             </dd>
           </div>
         ))}

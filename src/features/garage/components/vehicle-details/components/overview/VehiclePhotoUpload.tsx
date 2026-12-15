@@ -1,5 +1,9 @@
 "use client";
 
+import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+
+import { useLingui } from "@lingui/react/macro";
+
 import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Camera, LoaderCircle, X } from "lucide-react";
@@ -18,6 +22,7 @@ export default function VehiclePhotoUpload({
   vehicleId,
   hasPhoto,
 }: Props) {
+  const { t, i18n } = useLingui();
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const uploadInProgress = useRef(false);
@@ -28,7 +33,7 @@ export default function VehiclePhotoUpload({
   async function handleUpload(file: File) {
     if (uploadInProgress.current) return;
     if (file.size === 0 || file.size > 2 * 1024 * 1024) {
-      setError("Choose a JPG, PNG or WebP image under 2 MB.");
+      setError(t`Choose a JPG, PNG or WebP image under 2 MB.`);
       return;
     }
     uploadInProgress.current = true;
@@ -41,7 +46,7 @@ export default function VehiclePhotoUpload({
       if (result.error !== null) throw new Error(result.error);
       router.refresh();
     } catch (error) {
-      setError(error instanceof Error ? error.message : "Photo upload failed.");
+      setError(getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Photo upload failed.`));
     } finally {
       uploadInProgress.current = false;
       setIsUploading(false);
@@ -60,7 +65,7 @@ export default function VehiclePhotoUpload({
       router.refresh();
     } catch (error) {
       setError(
-        error instanceof Error ? error.message : "Could not remove photo.",
+        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not remove photo.`),
       );
     } finally {
       uploadInProgress.current = false;
@@ -81,7 +86,7 @@ export default function VehiclePhotoUpload({
         ref={inputRef}
         type="file"
         accept="image/jpeg,image/png,image/webp"
-        aria-label="Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
+        aria-label={t`Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)`}
         className="hidden"
         disabled={isUploading || isRemoving}
         onChange={async (event) => {
@@ -96,7 +101,7 @@ export default function VehiclePhotoUpload({
           disabled={isUploading || isRemoving}
           className="vehicle-detail-action cursor-pointer"
           onClick={() => inputRef.current?.click()}
-          title="JPG, PNG or WebP, maximum 2 MB"
+          title={t`JPG, PNG or WebP, maximum 2 MB`}
         >
           {isUploading ? (
             <LoaderCircle
@@ -108,10 +113,10 @@ export default function VehiclePhotoUpload({
           )}
           <span role="status">
             {isUploading
-              ? "Uploading..."
+              ? t`Uploading...`
               : hasPhoto
-                ? "Change photo"
-                : "Add photo"}
+                ? t`Change photo`
+                : t`Add photo`}
           </span>
         </button>
         {hasPhoto && (
@@ -119,8 +124,8 @@ export default function VehiclePhotoUpload({
             type="button"
             onClick={handleRemove}
             disabled={isUploading || isRemoving}
-            aria-label={isRemoving ? "Removing all photos" : "Remove all vehicle photos"}
-            title="Remove all vehicle photos"
+            aria-label={isRemoving ? t`Removing all photos` : t`Remove all vehicle photos`}
+            title={t`Remove all vehicle photos`}
             className="vehicle-detail-action enabled:cursor-pointer enabled:hover:border-destructive enabled:hover:bg-destructive/10 enabled:hover:text-destructive focus-visible:outline-2 focus-visible:outline-destructive"
           >
             {isRemoving ? (

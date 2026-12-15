@@ -1,5 +1,9 @@
 "use client";
 
+import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { Dialog } from "@base-ui/react/dialog";
 import Modal from "@/shared/components/Modal/Modal";
 import { useState } from "react";
@@ -17,6 +21,7 @@ export default function DeleteVehicleDialog({
   onOpenChange,
   vehicleId,
 }: Props) {
+  const { t, i18n } = useLingui();
   const router = useRouter();
   const [isDeleting, setIsDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -34,9 +39,7 @@ export default function DeleteVehicleDialog({
       router.refresh();
     } catch (error) {
       setError(
-        error instanceof Error
-          ? error.message
-          : "Could not delete the vehicle. Please try again.",
+        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not delete the vehicle. Please try again.`),
       );
       setIsDeleting(false);
     }
@@ -59,12 +62,12 @@ export default function DeleteVehicleDialog({
       }}
     >
       <Dialog.Title className="text-xl font-semibold">
-        Delete vehicle?
+        <Trans>Delete vehicle?</Trans>
       </Dialog.Title>
 
       <Dialog.Description className="mt-3 text-sm text-muted">
-        This vehicle and its photos will be permanently deleted. This action
-        cannot be undone.
+        <Trans>This vehicle and its photos will be permanently deleted. This action
+        cannot be undone.</Trans>
       </Dialog.Description>
 
       {error && (
@@ -78,7 +81,7 @@ export default function DeleteVehicleDialog({
           disabled={isDeleting}
           className="button-base button-secondary px-4 py-2 disabled:opacity-50"
         >
-          Cancel
+          <Trans>Cancel</Trans>
         </Dialog.Close>
 
         <button
@@ -87,7 +90,7 @@ export default function DeleteVehicleDialog({
           disabled={isDeleting}
           className="button-base cursor-pointer bg-destructive px-4 py-2 text-white disabled:cursor-wait disabled:opacity-50"
         >
-          {isDeleting ? "Deleting..." : "Delete permanently"}
+          {isDeleting ? t`Deleting...` : t`Delete permanently`}
         </button>
       </div>
     </Modal>

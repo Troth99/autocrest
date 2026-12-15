@@ -1,13 +1,12 @@
+import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
+import { Trans } from "@lingui/react/macro";
+import { t } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import { ReceiptText } from "lucide-react";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import { expenseCategoryLabels } from "@/features/garage/constants/expense-category-labels";
 import { formatDate } from "@/shared/utils/formatDate";
 import styles from "./vehicle-expenses.module.css";
-
-const currencyFormatter = new Intl.NumberFormat("en-IE", {
-  style: "currency",
-  currency: "EUR",
-});
 
 type Props = {
   expenses: VehicleExpense[];
@@ -15,30 +14,32 @@ type Props = {
   emptyMessage?: string;
 };
 
-export default function ExpenseTable({
+export default async function ExpenseTable({
   expenses,
   compact = false,
-  emptyMessage = "No expenses recorded yet.",
+  emptyMessage,
 }: Props) {
+  const i18n = await initLingui();
+  const currencyFormatter = new Intl.NumberFormat(i18n.locale, { style: "currency", currency: "EUR" });
   return (
     <div className={!compact ? styles.transactions : "mt-5 overflow-x-auto"}>
       <table className="w-full min-w-[32rem] text-left text-sm">
         <caption className="sr-only">
-          {!compact ? "All vehicle expenses" : "Three most recent vehicle expenses"}
+          {!compact ? t(i18n)`All vehicle expenses` : t(i18n)`Three most recent vehicle expenses`}
         </caption>
         <thead className="border-b border-line text-text-secondary">
           <tr>
-            <th scope="col" className="py-3 pr-4 font-medium">Expense</th>
-            <th scope="col" className="py-3 pr-4 font-medium">Category</th>
-            <th scope="col" className="py-3 pr-4 font-medium">Date</th>
-            <th scope="col" className="py-3 text-right font-medium">Amount</th>
+            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Expense</Trans></th>
+            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Category</Trans></th>
+            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Date</Trans></th>
+            <th scope="col" className="py-3 text-right font-medium"><Trans>Amount</Trans></th>
           </tr>
         </thead>
         <tbody className="divide-y divide-line border-b border-line">
           {expenses.length === 0 && (
             <tr>
               <td colSpan={4} className="py-4 text-text-secondary">
-                {emptyMessage}
+                {emptyMessage ?? t(i18n)`No expenses recorded yet.`}
               </td>
             </tr>
           )}
@@ -58,11 +59,11 @@ export default function ExpenseTable({
               </th>
               <td className="py-4 pr-4 text-text-secondary">
                 <span className={!compact ? styles.category : undefined}>
-                  {expenseCategoryLabels[expense.category] ?? expense.category}
+                  {getVehicleDetailsMessage(expenseCategoryLabels[expense.category] ?? expense.category, i18n)}
                 </span>
               </td>
               <td className="whitespace-nowrap py-4 pr-4 text-text-secondary">
-                <time dateTime={expense.date}>{formatDate(expense.date)}</time>
+                <time dateTime={expense.date}>{formatDate(expense.date, i18n.locale)}</time>
               </td>
               <td className="py-4 text-right font-semibold tabular-nums">
                 {currencyFormatter.format(Number(expense.amount))}

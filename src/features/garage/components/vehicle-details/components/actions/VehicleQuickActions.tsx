@@ -1,5 +1,7 @@
 "use client";
 
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import Link from "next/link";
 import { useState } from "react";
 import { ChevronRight, Download, FileUp, LoaderCircle, Pencil } from "lucide-react";
@@ -7,6 +9,7 @@ import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 
 export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }) {
+  const { t } = useLingui();
   const [isExporting, setIsExporting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -19,7 +22,7 @@ export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }
       if (!vehicle) throw new Error("Vehicle not found.");
       await downloadVehicleReport(vehicle);
     } catch {
-      setError("Could not download the report. Please try again.");
+      setError(t`Could not download the report. Please try again.`);
     } finally {
       setIsExporting(false);
     }
@@ -27,20 +30,20 @@ export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }
 
   return (
     <section aria-labelledby="quick-actions-heading" className="section-card h-full min-w-0">
-      <h2 id="quick-actions-heading" className="text-lg font-semibold">Quick actions</h2>
+      <h2 id="quick-actions-heading" className="text-lg font-semibold"><Trans>Quick actions</Trans></h2>
       <div className="mt-3 divide-y divide-line">
         <button type="button" disabled className="vehicle-quick-action">
           <FileUp className="size-4 shrink-0" aria-hidden="true" />
-          Upload document <span className="ml-auto text-xs text-muted">Coming soon</span>
+          <Trans>Upload document</Trans> <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
         </button>
         <button type="button" onClick={handleDownload} disabled={isExporting} className="vehicle-quick-action" aria-busy={isExporting}>
           {isExporting ? <LoaderCircle className="size-4 shrink-0 animate-spin" aria-hidden="true" /> : <Download className="size-4 shrink-0" aria-hidden="true" />}
-          {isExporting ? "Generating PDF..." : "Download vehicle report"}
+          {isExporting ? t`Generating PDF...` : t`Download vehicle report`}
           <ChevronRight className="ml-auto size-4 shrink-0" aria-hidden="true" />
         </button>
         <Link href={`/vehicles/${vehicleId}/edit-vehicle`} className="vehicle-quick-action">
           <Pencil className="size-4 shrink-0" aria-hidden="true" />
-          Edit vehicle information <ChevronRight className="ml-auto size-4 shrink-0" aria-hidden="true" />
+          <Trans>Edit vehicle information</Trans> <ChevronRight className="ml-auto size-4 shrink-0" aria-hidden="true" />
         </Link>
       </div>
       {error && <p role="alert" className="mt-3 text-sm text-destructive">{error}</p>}
