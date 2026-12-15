@@ -7,6 +7,18 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: bg\n"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:25
+msgid "1. Add your vehicle"
+msgstr "1. Добавете автомобила си"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:42
+msgid "2. Record maintenance"
+msgstr "2. Записвайте обслужванията"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:59
+msgid "3. Check what is due"
+msgstr "3. Проверявайте какво предстои"
+
 #: src/features/marketing/components/ModulesSection.tsx:36
 msgid "A clear, chronological record of every service, repair and update."
 msgstr "Ясна хронология на всяко обслужване, ремонт и промяна."
@@ -35,6 +47,14 @@ msgstr "Добавяйте обслужвания, ремонти и разхо�
 #: src/features/marketing/components/HowItWorksSection.tsx:6
 msgid "Add your vehicle"
 msgstr "Добавете превозното си средство"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:18
+msgid "Add your vehicle, record the work done and check when the next service is recommended."
+msgstr "Добавете автомобила си, запишете извършената работа и проверете кога се препоръчва следващото обслужване."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:46
+msgid "After a service or repair, add the date, mileage and work performed. Include replaced parts, workshop details and parts and labour costs so you have a record of the visit."
+msgstr "След обслужване или ремонт добавете датата, пробега и извършената работа. Включете сменените части, данните за сервиза и разходите за части и труд, за да запазите информацията за посещението."
 
 #: src/features/marketing/components/ModulesSection.tsx:9
 msgid "Annual inspection"
@@ -108,9 +128,14 @@ msgstr "От разпилени записи до цялостна истори�
 msgid "Help Center"
 msgstr "Помощен център"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:12
 #: src/shared/components/Footer/SiteFooter.tsx:45
 msgid "How it works"
 msgstr "Как работи"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:34
+msgid "If you manage more than one vehicle, choose a primary vehicle and find the others by make, model, nickname or registration plate."
+msgstr "Ако управлявате повече от един автомобил, изберете основен и намирайте останалите по марка, модел, прякор или регистрационен номер."
 
 #: src/features/marketing/components/OwnershipSection.tsx:14
 msgid "Keep photos of your vehicle, work, and important details in one place."
@@ -123,6 +148,10 @@ msgstr "Пазете основната информация за всяко п�
 #: src/features/marketing/components/HowItWorksSection.tsx:15
 msgid "Keep track of upcoming service and stay in control."
 msgstr "Следете предстоящото обслужване и дръжте всичко под контрол."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:15
+msgid "Keep track of your vehicle, one update at a time."
+msgstr "Следете автомобила си с всяка нова актуализация."
 
 #: src/features/marketing/components/HeroSection.tsx:40
 msgid "Keep your vehicle details, service history and next steps together."
@@ -176,6 +205,10 @@ msgstr "Едно място за автомобилите ви, необходи
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Едно място за превозните ви средства, тяхната история и всичко предстоящо."
 
+#: src/features/marketing/components/HowItWorksPage.tsx:77
+msgid "Open your garage"
+msgstr "Отворете гаража си"
+
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
 msgid "Other"
 msgstr "Друго"
@@ -200,6 +233,10 @@ msgstr "Продуктови връзки в долния колонтитул"
 msgid "Ready for the<0/>road ahead?"
 msgstr "Готови ли сте за<0/>пътя напред?"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:75
+msgid "Ready to add your first vehicle?"
+msgstr "Готови ли сте да добавите първия си автомобил?"
+
 #: src/features/marketing/components/HowItWorksSection.tsx:10
 msgid "Record the work"
 msgstr "Записвайте извършеното"
@@ -219,6 +256,10 @@ msgstr "План за развитие"
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:61
 msgid "Save the details that help later: what was done, when it happened, the mileage and the cost."
 msgstr "Запазвайте данните, които ще са ви полезни по-късно: какво е направено, кога, при какъв пробег и на каква цена."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:29
+msgid "Save your vehicle details and add a photo. You can enter the information yourself or scan a registration document to help fill in the form. Review the scanned details before saving."
+msgstr "Запазете данните за автомобила си и добавете снимка. Можете да въведете информацията сами или да сканирате регистрационен документ, за да попълните формуляра по-лесно. Проверете сканираните данни, преди да ги запазите."
 
 #: src/features/marketing/components/HeroSection.tsx:47
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:95
@@ -294,6 +335,10 @@ msgstr "Развиваме данните за автомобилите и се�
 msgid "What matters to us"
 msgstr "Какво е важно за нас"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:63
+msgid "When adding a service record, include the next recommended service date or mileage. Those details appear on the vehicle page for you to refer to later."
+msgstr "Когато добавяте сервизен запис, включете препоръчителната дата или пробег за следващото обслужване. Тези данни се показват на страницата на автомобила за бъдеща справка."
+
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:84
 msgid "Where we are heading"
 msgstr "Накъде се развиваме"
@@ -314,9 +359,17 @@ msgstr "Защо създадохме AutoCrest"
 msgid "Year"
 msgstr "Година"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:51
+msgid "You can also update the vehicle mileage between services to keep the reading current."
+msgstr "Можете да актуализирате пробега и между обслужванията, за да поддържате показанието актуално."
+
 #: src/features/marketing/components/HeroSection.tsx:31
 msgid "YOUR PERSONAL VEHICLE SPACE"
 msgstr "ВАШЕТО ЛИЧНО МЯСТО ЗА ПРЕВОЗНИ СРЕДСТВА"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:68
+msgid "Your saved records stay together in the garage. You can look back at previous work or download a PDF summary of your vehicle details."
+msgstr "Запазените записи остават заедно в гаража. Можете да преглеждате предишни дейности или да изтеглите PDF обобщение на данните за автомобила си."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
 #: src/shared/components/Footer/SiteFooter.tsx:69

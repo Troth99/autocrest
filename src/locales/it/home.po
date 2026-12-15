@@ -7,6 +7,18 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: it\n"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:25
+msgid "1. Add your vehicle"
+msgstr "1. Aggiungi il tuo veicolo"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:42
+msgid "2. Record maintenance"
+msgstr "2. Registra la manutenzione"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:59
+msgid "3. Check what is due"
+msgstr "3. Controlla le prossime scadenze"
+
 #: src/features/marketing/components/ModulesSection.tsx:36
 msgid "A clear, chronological record of every service, repair and update."
 msgstr "Un registro chiaro e cronologico di ogni intervento, riparazione e aggiornamento."
@@ -35,6 +47,14 @@ msgstr "Aggiungi interventi, riparazioni e costi quando si verificano."
 #: src/features/marketing/components/HowItWorksSection.tsx:6
 msgid "Add your vehicle"
 msgstr "Aggiungi il tuo veicolo"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:18
+msgid "Add your vehicle, record the work done and check when the next service is recommended."
+msgstr "Aggiungi il tuo veicolo, registra i lavori eseguiti e controlla quando è consigliato il prossimo intervento di manutenzione."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:46
+msgid "After a service or repair, add the date, mileage and work performed. Include replaced parts, workshop details and parts and labour costs so you have a record of the visit."
+msgstr "Dopo un intervento di manutenzione o una riparazione, aggiungi data, chilometraggio e lavori eseguiti. Includi i ricambi sostituiti, i dati dell’officina e i costi dei ricambi e della manodopera per conservare una registrazione della visita."
 
 #: src/features/marketing/components/ModulesSection.tsx:9
 msgid "Annual inspection"
@@ -108,9 +128,14 @@ msgstr "Da appunti sparsi a una storia completa."
 msgid "Help Center"
 msgstr "Centro assistenza"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:12
 #: src/shared/components/Footer/SiteFooter.tsx:45
 msgid "How it works"
 msgstr "Come funziona"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:34
+msgid "If you manage more than one vehicle, choose a primary vehicle and find the others by make, model, nickname or registration plate."
+msgstr "Se gestisci più veicoli, scegli quello principale e trova gli altri per marca, modello, soprannome o targa."
 
 #: src/features/marketing/components/OwnershipSection.tsx:14
 msgid "Keep photos of your vehicle, work, and important details in one place."
@@ -123,6 +148,10 @@ msgstr "Conserva le informazioni essenziali di ogni veicolo in un unico posto."
 #: src/features/marketing/components/HowItWorksSection.tsx:15
 msgid "Keep track of upcoming service and stay in control."
 msgstr "Tieni sotto controllo i prossimi interventi."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:15
+msgid "Keep track of your vehicle, one update at a time."
+msgstr "Tieni sotto controllo il tuo veicolo, un aggiornamento alla volta."
 
 #: src/features/marketing/components/HeroSection.tsx:40
 msgid "Keep your vehicle details, service history and next steps together."
@@ -176,6 +205,10 @@ msgstr "Un unico posto per i tuoi veicoli, gli interventi necessari e la cronolo
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Un unico posto per i tuoi veicoli, la loro storia e tutto ciò che verrà."
 
+#: src/features/marketing/components/HowItWorksPage.tsx:77
+msgid "Open your garage"
+msgstr "Apri il tuo garage"
+
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
 msgid "Other"
 msgstr "Altro"
@@ -200,6 +233,10 @@ msgstr "Link del prodotto nel piè di pagina"
 msgid "Ready for the<0/>road ahead?"
 msgstr "Pronto per la<0/>strada che ti aspetta?"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:75
+msgid "Ready to add your first vehicle?"
+msgstr "Vuoi aggiungere il tuo primo veicolo?"
+
 #: src/features/marketing/components/HowItWorksSection.tsx:10
 msgid "Record the work"
 msgstr "Registra gli interventi"
@@ -219,6 +256,10 @@ msgstr "Piano di sviluppo"
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:61
 msgid "Save the details that help later: what was done, when it happened, the mileage and the cost."
 msgstr "Salva i dettagli che saranno utili in seguito: cosa è stato fatto, quando, a quale chilometraggio e a quale costo."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:29
+msgid "Save your vehicle details and add a photo. You can enter the information yourself or scan a registration document to help fill in the form. Review the scanned details before saving."
+msgstr "Salva i dati del veicolo e aggiungi una foto. Puoi inserire le informazioni manualmente o scansionare un documento di immatricolazione per compilare il modulo più facilmente. Controlla i dati scansionati prima di salvare."
 
 #: src/features/marketing/components/HeroSection.tsx:47
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:95
@@ -294,6 +335,10 @@ msgstr "Stiamo ampliando i dati dei veicoli e la cronologia degli interventi, co
 msgid "What matters to us"
 msgstr "Ciò che conta per noi"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:63
+msgid "When adding a service record, include the next recommended service date or mileage. Those details appear on the vehicle page for you to refer to later."
+msgstr "Quando aggiungi un intervento, indica la data o il chilometraggio consigliato per la prossima manutenzione. Questi dati compaiono nella pagina del veicolo per consultarli in seguito."
+
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:84
 msgid "Where we are heading"
 msgstr "Dove stiamo andando"
@@ -314,9 +359,17 @@ msgstr "Perché abbiamo creato AutoCrest"
 msgid "Year"
 msgstr "Anno"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:51
+msgid "You can also update the vehicle mileage between services to keep the reading current."
+msgstr "Puoi anche aggiornare il chilometraggio tra un intervento e l’altro per mantenerlo aggiornato."
+
 #: src/features/marketing/components/HeroSection.tsx:31
 msgid "YOUR PERSONAL VEHICLE SPACE"
 msgstr "IL TUO SPAZIO PERSONALE PER I VEICOLI"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:68
+msgid "Your saved records stay together in the garage. You can look back at previous work or download a PDF summary of your vehicle details."
+msgstr "Le registrazioni salvate restano riunite nel garage. Puoi consultare i lavori precedenti o scaricare un riepilogo PDF dei dati del tuo veicolo."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
 #: src/shared/components/Footer/SiteFooter.tsx:69

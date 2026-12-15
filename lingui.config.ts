@@ -13,6 +13,7 @@ export default defineConfig({
       include: [
         "<rootDir>/src/features/marketing/components/*Section.tsx",
         "<rootDir>/src/features/marketing/components/WhyAutoCrestPage.tsx",
+        "<rootDir>/src/features/marketing/components/HowItWorksPage.tsx",
         "<rootDir>/src/shared/components/VehicleTypes",
         "<rootDir>/src/shared/components/Footer",
       ],

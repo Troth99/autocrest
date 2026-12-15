@@ -7,6 +7,18 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: nb\n"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:25
+msgid "1. Add your vehicle"
+msgstr "1. Legg til kjøretøyet ditt"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:42
+msgid "2. Record maintenance"
+msgstr "2. Registrer vedlikehold"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:59
+msgid "3. Check what is due"
+msgstr "3. Se hva som står for tur"
+
 #: src/features/marketing/components/ModulesSection.tsx:36
 msgid "A clear, chronological record of every service, repair and update."
 msgstr "En oversiktlig, kronologisk historikk over all service, alle reparasjoner og oppdateringer."
@@ -35,6 +47,14 @@ msgstr "Legg til service, reparasjoner og kostnader etter hvert."
 #: src/features/marketing/components/HowItWorksSection.tsx:6
 msgid "Add your vehicle"
 msgstr "Legg til kjøretøyet ditt"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:18
+msgid "Add your vehicle, record the work done and check when the next service is recommended."
+msgstr "Legg til kjøretøyet ditt, registrer utført arbeid og se når neste service anbefales."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:46
+msgid "After a service or repair, add the date, mileage and work performed. Include replaced parts, workshop details and parts and labour costs so you have a record of the visit."
+msgstr "Etter service eller reparasjon legger du til dato, kilometerstand og utført arbeid. Ta med utskiftede deler, verkstedopplysninger og kostnader for deler og arbeid, slik at du har en oversikt over besøket."
 
 #: src/features/marketing/components/ModulesSection.tsx:9
 msgid "Annual inspection"
@@ -108,9 +128,14 @@ msgstr "Fra spredte notater til en samlet historie."
 msgid "Help Center"
 msgstr "Hjelpesenter"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:12
 #: src/shared/components/Footer/SiteFooter.tsx:45
 msgid "How it works"
 msgstr "Slik fungerer det"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:34
+msgid "If you manage more than one vehicle, choose a primary vehicle and find the others by make, model, nickname or registration plate."
+msgstr "Hvis du administrerer flere kjøretøy, velger du et primært kjøretøy og finner de andre etter merke, modell, kallenavn eller registreringsnummer."
 
 #: src/features/marketing/components/OwnershipSection.tsx:14
 msgid "Keep photos of your vehicle, work, and important details in one place."
@@ -123,6 +148,10 @@ msgstr "Samle de viktigste opplysningene om hvert kjøretøy på ett sted."
 #: src/features/marketing/components/HowItWorksSection.tsx:15
 msgid "Keep track of upcoming service and stay in control."
 msgstr "Hold oversikt over kommende service og behold kontrollen."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:15
+msgid "Keep track of your vehicle, one update at a time."
+msgstr "Hold oversikt over kjøretøyet ditt, én oppdatering om gangen."
 
 #: src/features/marketing/components/HeroSection.tsx:40
 msgid "Keep your vehicle details, service history and next steps together."
@@ -176,6 +205,10 @@ msgstr "Ett sted for kjøretøyene dine, arbeidet de trenger og historikken du v
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Ett sted for kjøretøyene dine, historikken deres og alt som kommer videre."
 
+#: src/features/marketing/components/HowItWorksPage.tsx:77
+msgid "Open your garage"
+msgstr "Åpne garasjen din"
+
 #: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
 msgid "Other"
 msgstr "Annet"
@@ -200,6 +233,10 @@ msgstr "Produktlenker i bunnteksten"
 msgid "Ready for the<0/>road ahead?"
 msgstr "Klar for<0/>veien videre?"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:75
+msgid "Ready to add your first vehicle?"
+msgstr "Klar til å legge til ditt første kjøretøy?"
+
 #: src/features/marketing/components/HowItWorksSection.tsx:10
 msgid "Record the work"
 msgstr "Registrer arbeidet"
@@ -219,6 +256,10 @@ msgstr "Utviklingsplan"
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:61
 msgid "Save the details that help later: what was done, when it happened, the mileage and the cost."
 msgstr "Lagre detaljene som er nyttige senere: hva som ble gjort, når, kilometerstanden og kostnaden."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:29
+msgid "Save your vehicle details and add a photo. You can enter the information yourself or scan a registration document to help fill in the form. Review the scanned details before saving."
+msgstr "Lagre kjøretøyopplysningene dine og legg til et bilde. Du kan skrive inn informasjonen selv eller skanne et vognkort for å fylle ut skjemaet enklere. Kontroller de skannede opplysningene før du lagrer."
 
 #: src/features/marketing/components/HeroSection.tsx:47
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:95
@@ -294,6 +335,10 @@ msgstr "Vi bygger videre på kjøretøyopplysninger og servicehistorikk, med pla
 msgid "What matters to us"
 msgstr "Det som er viktig for oss"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:63
+msgid "When adding a service record, include the next recommended service date or mileage. Those details appear on the vehicle page for you to refer to later."
+msgstr "Når du legger til en serviceoppføring, tar du med anbefalt dato eller kilometerstand for neste service. Disse opplysningene vises på kjøretøysiden, slik at du kan se dem senere."
+
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:84
 msgid "Where we are heading"
 msgstr "Veien videre"
@@ -314,9 +359,17 @@ msgstr "Hvorfor vi laget AutoCrest"
 msgid "Year"
 msgstr "År"
 
+#: src/features/marketing/components/HowItWorksPage.tsx:51
+msgid "You can also update the vehicle mileage between services to keep the reading current."
+msgstr "Du kan også oppdatere kilometerstanden mellom servicene for å holde den oppdatert."
+
 #: src/features/marketing/components/HeroSection.tsx:31
 msgid "YOUR PERSONAL VEHICLE SPACE"
 msgstr "DITT PERSONLIGE STED FOR KJØRETØY"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:68
+msgid "Your saved records stay together in the garage. You can look back at previous work or download a PDF summary of your vehicle details."
+msgstr "De lagrede oppføringene dine er samlet i garasjen. Du kan se tidligere arbeid eller laste ned et PDF-sammendrag av kjøretøyopplysningene dine."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
 #: src/shared/components/Footer/SiteFooter.tsx:69
