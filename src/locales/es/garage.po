@@ -7,6 +7,11 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: es\n"
 
+#. placeholder {0}: vehicleReports.length
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:50
+msgid "{0, plural, one {# record} other {# records}}"
+msgstr "{0, plural, one {# registro} other {# registros}}"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:168
 msgid "4WD"
 msgstr "4WD"
@@ -27,7 +32,7 @@ msgstr "Ya hay un vehículo principal. Desmarca «Establecer como mi vehículo p
 msgid "A vehicle with these unique details already exists."
 msgstr "Ya existe un vehículo con estos datos únicos."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:41
 msgid "Accessories"
 msgstr "Accesorios"
 
@@ -52,6 +57,7 @@ msgid "Add service"
 msgstr "Añadir mantenimiento"
 
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:32
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:34
 msgid "Add service record"
 msgstr "Añadir registro de mantenimiento"
 
@@ -68,7 +74,7 @@ msgstr "Añade tu vehículo"
 msgid "Additional details"
 msgstr "Datos adicionales"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:28
 msgid "Air conditioning"
 msgstr "Aire acondicionado"
 
@@ -89,7 +95,7 @@ msgid "ATV"
 msgstr "Quad"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:129
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
 msgid "Automatic"
 msgstr "Automática"
 
@@ -106,12 +112,16 @@ msgstr "Volver a mi garaje"
 msgid "Back to My Garage"
 msgstr "Volver a mi garaje"
 
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:17
+msgid "Back to vehicle"
+msgstr "Volver al vehículo"
+
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:19
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:20
 msgid "Basic information"
 msgstr "Información básica"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:23
 msgid "Battery"
 msgstr "Batería"
 
@@ -119,16 +129,16 @@ msgstr "Batería"
 msgid "Before you scan"
 msgstr "Antes de escanear"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:33
 msgid "Bodywork & accessories"
 msgstr "Carrocería y accesorios"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:21
 msgid "Brakes"
 msgstr "Frenos"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:126
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:18
 msgid "Business"
 msgstr "Profesional"
 
@@ -138,7 +148,7 @@ msgstr "Autocaravana"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
 #: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:361
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:30
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -160,7 +170,7 @@ msgstr "Número del certificado"
 msgid "Change photo"
 msgstr "Cambiar foto"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:36
 msgid "Charging"
 msgstr "Recarga eléctrica"
 
@@ -219,7 +229,7 @@ msgstr "Elige un tipo para abrir el formulario correspondiente."
 msgid "Choose a valid option."
 msgstr "Elige una opción válida."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:22
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:47
 msgid "Choose a valid recorded date."
 msgstr "Elige una fecha de lectura válida."
 
@@ -248,11 +258,11 @@ msgstr "Elegir foto del vehículo"
 msgid "Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
 msgstr "Elegir foto del vehículo (JPG, PNG o WebP, máximo 2 MB)"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:40
 msgid "Cleaning"
 msgstr "Limpieza"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:184
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:46
 msgid "Close mileage form"
 msgstr "Cerrar formulario de kilometraje"
 
@@ -261,7 +271,7 @@ msgid "Close vehicle details"
 msgstr "Cerrar detalles del vehículo"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:95
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
 msgid "CNG"
 msgstr "CNG"
 
@@ -276,7 +286,7 @@ msgstr "Color"
 msgid "Coming soon"
 msgstr "Próximamente"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:25
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:50
 msgid "Confirm this mileage adjustment before saving."
 msgstr "Confirma este ajuste del kilometraje antes de guardar."
 
@@ -285,15 +295,15 @@ msgstr "Confirma este ajuste del kilometraje antes de guardar."
 msgid "Continue to garage"
 msgstr "Ir al garaje"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:29
 msgid "Cooling system"
 msgstr "Sistema de refrigeración"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:220
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:157
 msgid "Correct an entry"
 msgstr "Corregir un registro"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:228
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:165
 msgid "Correct an incorrect reading or recorded date. Lower mileage and earlier dates are allowed."
 msgstr "Corrige una lectura o una fecha incorrecta. Se permiten kilometrajes inferiores y fechas anteriores."
 
@@ -354,7 +364,8 @@ msgstr "No se ha podido escanear el documento."
 msgid "Could not set the primary vehicle."
 msgstr "No se ha podido establecer el vehículo como principal."
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:103
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:92
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:100
 msgid "Could not update mileage."
 msgstr "No se ha podido actualizar el kilometraje."
 
@@ -391,7 +402,7 @@ msgid "Current mileage (km) *"
 msgstr "Kilometraje actual (km) *"
 
 #. placeholder {0}: currentMileage.toLocaleString(i18n.locale)
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:205
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:142
 msgid "Current mileage: {0} km"
 msgstr "Kilometraje actual: {0} km"
 
@@ -420,7 +431,7 @@ msgid "Details from your vehicle registration documents."
 msgstr "Datos de los documentos de matriculación de tu vehículo."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:80
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
 msgid "Diesel"
 msgstr "Diésel"
 
@@ -454,7 +465,7 @@ msgstr "Descargar informe del vehículo"
 msgid "Drivetrain"
 msgstr "Tracción"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Drivetrain & differential"
 msgstr "Transmisión y diferencial"
 
@@ -507,11 +518,11 @@ msgid "Edit vehicle information"
 msgstr "Editar datos del vehículo"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:83
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
 msgid "Electric"
 msgstr "Eléctrico"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:30
 msgid "Electrical system"
 msgstr "Sistema eléctrico"
 
@@ -528,7 +539,7 @@ msgstr "Cilindrada"
 msgid "Engine capacity (cc)"
 msgstr "Cilindrada (cm³)"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:31
 msgid "Engine repair"
 msgstr "Reparación del motor"
 
@@ -548,7 +559,7 @@ msgstr "Introduce un código de 3 letras, como EUR."
 msgid "Enter a positive price with up to two decimal places."
 msgstr "Introduce un precio positivo con hasta dos decimales."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:24
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:49
 msgid "Enter a reason for this adjustment."
 msgstr "Introduce un motivo para este ajuste."
 
@@ -576,11 +587,11 @@ msgstr "Introduce un número entero positivo o cero."
 msgid "Enter a year from 1886 onwards."
 msgstr "Introduce un año a partir de 1886."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:21
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:46
 msgid "Enter the new mileage."
 msgstr "Introduce el nuevo kilometraje."
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:227
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:164
 msgid "Enter the replacement odometer reading. This may be lower and does not represent the vehicle’s total distance."
 msgstr "Introduce la lectura del cuentakilómetros de sustitución. Puede ser inferior y no representa la distancia total recorrida por el vehículo."
 
@@ -594,36 +605,40 @@ msgid "Enter your vehicle model"
 msgstr "Introduce el modelo de tu vehículo"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:250
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:51
 msgid "Euro 1"
 msgstr "Euro 1"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:253
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:52
 msgid "Euro 2"
 msgstr "Euro 2"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:256
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:26
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:53
 msgid "Euro 3"
 msgstr "Euro 3"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:259
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:54
 msgid "Euro 4"
 msgstr "Euro 4"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:262
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:55
 msgid "Euro 5"
 msgstr "Euro 5"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:265
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:56
 msgid "Euro 6"
 msgstr "Euro 6"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:25
+msgid "Every visit. Every repair. All in one place."
+msgstr "Cada visita al taller. Cada reparación. Todo en un solo lugar."
+
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:32
 msgid "Exhaust system"
 msgstr "Sistema de escape"
 
@@ -648,7 +663,7 @@ msgid "First registration date"
 msgstr "Fecha de primera matriculación"
 
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:35
 msgid "Fuel"
 msgstr "Combustible"
 
@@ -679,15 +694,15 @@ msgid "Generating PDF..."
 msgstr "Generando PDF..."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:86
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:6
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
 msgid "Hybrid"
 msgstr "Híbrido"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:325
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:238
 msgid "I confirm this adjustment replaces the current mileage reading and date."
 msgstr "Confirmo que este ajuste sustituye la lectura del kilometraje y la fecha actuales."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:37
 msgid "Insurance"
 msgstr "Seguro"
 
@@ -703,7 +718,7 @@ msgstr "JPEG, PNG o WebP. Máximo 5 MB."
 msgid "JPG, PNG or WebP, maximum 2 MB"
 msgstr "JPG, PNG o WebP, máximo 2 MB"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:23
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:48
 msgid "Keep the reason under 500 characters."
 msgstr "El motivo no debe superar los 500 caracteres."
 
@@ -716,9 +731,13 @@ msgid "Loading models..."
 msgstr "Cargando modelos..."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"
 msgstr "LPG"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:47
+msgid "Maintenance log"
+msgstr "Registro de mantenimiento"
 
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:53
@@ -734,7 +753,7 @@ msgid "Make name *"
 msgstr "Nombre de la marca *"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:126
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:14
 msgid "Manual"
 msgstr "Manual"
 
@@ -755,7 +774,7 @@ msgstr "El año de fabricación está demasiado lejos en el futuro."
 msgid "Mileage"
 msgstr "Kilometraje"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:37
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:66
 msgid "Mileage cannot be lower than {mileage} km."
 msgstr "El kilometraje no puede ser inferior a {mileage} km."
 
@@ -780,7 +799,7 @@ msgid "Mileage recorded on"
 msgstr "Fecha de lectura del kilometraje"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:131
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:19
 msgid "Mixed"
 msgstr "Mixto"
 
@@ -814,11 +833,11 @@ msgstr "Más acciones del vehículo"
 msgid "Motorcycle"
 msgstr "Moto"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:233
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:170
 msgid "New mileage (km)"
 msgstr "Nuevo kilometraje (km)"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:219
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:156
 msgid "New reading"
 msgstr "Nueva lectura"
 
@@ -862,7 +881,7 @@ msgstr "No se han podido leer datos del vehículo en esta foto."
 #: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:30
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:47
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:77
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:18
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:43
 msgid "Not provided"
 msgstr "No indicado"
 
@@ -880,12 +899,12 @@ msgstr "Notas"
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Notas sobre tu vehículo, modificaciones o cualquier otra cosa que quieras recordar."
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:221
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
 msgid "Odometer replaced"
 msgstr "Cuentakilómetros sustituido"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:20
 msgid "Oil & filters"
 msgstr "Aceite y filtros"
 
@@ -896,21 +915,21 @@ msgstr "Información opcional sobre la compra de tu vehículo."
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:98
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:42
 msgid "Other"
 msgstr "Otro"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:15
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:34
 msgid "Other service"
 msgstr "Otro mantenimiento"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:39
 msgid "Parking & tolls"
 msgstr "Aparcamiento y peajes"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:121
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:9
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:17
 msgid "Personal"
 msgstr "Personal"
 
@@ -948,7 +967,7 @@ msgid "Please sign in again."
 msgstr "Vuelve a iniciar sesión."
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:89
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:7
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
 msgid "Plug-in hybrid"
 msgstr "Híbrido enchufable"
 
@@ -997,23 +1016,23 @@ msgstr "Leyendo documento..."
 msgid "Ready to save"
 msgstr "Listo para guardar"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:290
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:211
 msgid "Reason"
 msgstr "Motivo"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:196
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:58
 msgid "Record your latest odometer reading."
 msgstr "Registra la última lectura del cuentakilómetros."
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:262
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:191
 msgid "Recorded date"
 msgstr "Fecha de lectura"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:20
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:45
 msgid "Recorded date cannot be earlier than the last mileage update."
 msgstr "La fecha de lectura no puede ser anterior a la última actualización del kilometraje."
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:19
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:44
 msgid "Recorded date cannot be in the future."
 msgstr "La fecha de lectura no puede ser futura."
 
@@ -1072,13 +1091,13 @@ msgstr "Revisa y edita los datos extraídos"
 msgid "RWD"
 msgstr "RWD"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:21
 msgid "Save"
 msgstr "Guardar"
 
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:352
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:21
 msgid "Saving..."
 msgstr "Guardando..."
 
@@ -1146,11 +1165,12 @@ msgid "Selected: {0}"
 msgstr "Seleccionado: {0}"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:132
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:8
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
 msgid "Semi-automatic"
 msgstr "Semiautomática"
 
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:23
 msgid "Service history"
 msgstr "Historial de mantenimiento"
 
@@ -1166,11 +1186,11 @@ msgstr "Establecer como principal"
 msgid "Specifications"
 msgstr "Especificaciones técnicas"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:13
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Suspension & steering"
 msgstr "Suspensión y dirección"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:16
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:38
 msgid "Tax & registration"
 msgstr "Impuestos y matriculación"
 
@@ -1252,7 +1272,7 @@ msgstr "No se puede subir una foto para este vehículo."
 msgid "Three most recent vehicle expenses"
 msgstr "Los tres gastos más recientes del vehículo"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:11
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:24
 msgid "Timing belt / chain"
 msgstr "Correa / cadena de distribución"
 
@@ -1273,7 +1293,7 @@ msgstr "Cambio"
 msgid "Transmission *"
 msgstr "Transmisión *"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:12
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:25
 msgid "Transmission & clutch"
 msgstr "Cambio y embrague"
 
@@ -1285,7 +1305,7 @@ msgstr "Acabado / variante"
 msgid "Truck"
 msgstr "Camión"
 
-#: src/features/garage/utils/getVehicleDetailsMessage.ts:10
+#: src/features/garage/utils/getVehicleDetailsMessage.ts:22
 msgid "Tyres & wheels"
 msgstr "Neumáticos y ruedas"
 
@@ -1293,12 +1313,12 @@ msgstr "Neumáticos y ruedas"
 msgid "Upcoming service"
 msgstr "Próximo mantenimiento"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:178
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:193
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:40
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:55
 msgid "Update mileage"
 msgstr "Actualizar kilometraje"
 
-#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:212
+#: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:149
 msgid "Update type"
 msgstr "Tipo de actualización"
 
@@ -1343,6 +1363,10 @@ msgstr "Todos los documentos del vehículo, juntos."
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:67
 msgid "Vehicle identification number"
 msgstr "Número de identificación del vehículo"
+
+#: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:22
+msgid "Vehicle maintenance"
+msgstr "Mantenimiento del vehículo"
 
 #: src/features/garage/components/vehicle-details/VehicleDetails.tsx:43
 msgid "Vehicle overview"
