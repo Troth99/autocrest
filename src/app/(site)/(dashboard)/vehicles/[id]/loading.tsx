@@ -1,3 +1,5 @@
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
 
 function SkeletonDetails() {
@@ -16,11 +18,12 @@ function SkeletonDetails() {
   );
 }
 
-export default function Loading() {
+export default async function Loading() {
+  await initLingui();
   return (
     <NavigationLoading>
     <main role="status" aria-busy="true" className="page-shell">
-      <span className="sr-only">Loading vehicle details...</span>
+      <span className="sr-only"><Trans>Loading vehicle details...</Trans></span>
 
       <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
         <div className="section-card">

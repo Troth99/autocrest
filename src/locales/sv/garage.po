@@ -730,6 +730,10 @@ msgstr "Samla fordonets uppgifter på ett ställe. Fält markerade med * är obl
 msgid "Loading models..."
 msgstr "Läser in modeller..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Laddar fordonet..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

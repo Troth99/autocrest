@@ -1,8 +1,11 @@
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
 
 import { LoaderCircle } from "lucide-react";
 
-export default function Loading() {
+export default async function Loading() {
+  await initLingui();
   return (
     <NavigationLoading>
     <main
@@ -14,7 +17,7 @@ export default function Loading() {
         className="size-5 shrink-0 text-accent-text motion-safe:animate-spin"
         aria-hidden="true"
       />
-      <p className="section-description">Checking your sign-in...</p>
+      <p className="section-description"><Trans>Checking your sign-in...</Trans></p>
     </main>
   </NavigationLoading>
   );

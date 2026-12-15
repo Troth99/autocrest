@@ -237,3 +237,40 @@ msgstr "Profil und Sicherheit"
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:22
 msgid "YOUR WORKSPACE"
 msgstr "DEIN ARBEITSBEREICH"
+
+#: src/app/(site)/(verification)/verify-2fa/loading.tsx:20
+msgid "Checking your sign-in..."
+msgstr "Deine Anmeldung wird überprüft..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/maintenance/service-history/loading.tsx:23
+msgid "Getting your service history…"
+msgstr "Servicehistorie wird geladen…"
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:22
+msgid "Getting your vehicles ready."
+msgstr "Deine Fahrzeuge werden vorbereitet."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/edit-vehicle/loading.tsx:33
+msgid "Loading edit form..."
+msgstr "Bearbeitungsformular wird geladen..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/(overview)/@table/loading.tsx:8
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/loading.tsx:10
+msgid "Loading expenses..."
+msgstr "Ausgaben werden geladen..."
+
+#: src/shared/components/NavigationProgress/NavigationLoading.tsx:12
+msgid "Loading page..."
+msgstr "Seite wird geladen..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/loading.tsx:26
+msgid "Loading vehicle details..."
+msgstr "Fahrzeugdaten werden geladen..."
+
+#: src/shared/components/Loader/Loader.tsx:24
+msgid "Loading..."
+msgstr "Wird geladen..."
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:20
+msgid "Opening your garage..."
+msgstr "Deine Garage wird geöffnet..."

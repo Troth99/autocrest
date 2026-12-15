@@ -1,3 +1,5 @@
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
 
 function SkeletonField() {
@@ -23,11 +25,12 @@ function SkeletonSection() {
     );
 }
 
-export default function Loading() {
+export default async function Loading() {
+  await initLingui();
     return (
     <NavigationLoading>
         <main role="status" className="page-shell">
-            <span className="sr-only">Loading edit form...</span>
+            <span className="sr-only"><Trans>Loading edit form...</Trans></span>
             <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
                 <div className="h-10 w-64 max-w-full rounded-lg bg-info-soft" />
                 <div className="grid gap-5 xl:grid-cols-2">

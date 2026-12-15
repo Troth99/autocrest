@@ -730,6 +730,10 @@ msgstr "Samle kjøretøyopplysningene dine på ett sted. Felter merket med * er 
 msgid "Loading models..."
 msgstr "Laster modeller..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Laster inn kjøretøyet..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

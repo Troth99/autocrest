@@ -730,6 +730,10 @@ msgstr "Tutti i dati del veicolo in un unico posto. I campi contrassegnati con *
 msgid "Loading models..."
 msgstr "Caricamento dei modelli..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Caricamento del veicolo..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

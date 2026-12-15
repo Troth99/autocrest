@@ -730,6 +730,10 @@ msgstr "Rassemblez les informations de votre véhicule au même endroit. Les cha
 msgid "Loading models..."
 msgstr "Chargement des modèles..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Chargement du véhicule..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

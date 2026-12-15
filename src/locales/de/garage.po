@@ -730,6 +730,10 @@ msgstr "Alle Fahrzeugdaten an einem Ort. Mit * markierte Felder sind Pflichtfeld
 msgid "Loading models..."
 msgstr "Modelle werden geladen..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Fahrzeug wird geladen..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

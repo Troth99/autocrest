@@ -730,6 +730,10 @@ msgstr "Съхранявайте данните за автомобила си �
 msgid "Loading models..."
 msgstr "Зареждане на моделите..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Зареждане на автомобила..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

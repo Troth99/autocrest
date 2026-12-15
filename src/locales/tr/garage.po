@@ -730,6 +730,10 @@ msgstr "Aracınızın bilgilerini tek bir yerde tutun. * ile işaretli alanlar z
 msgid "Loading models..."
 msgstr "Modeller yükleniyor..."
 
+#: src/features/garage/components/garage-home/VehicleCardReveal.tsx:49
+msgid "Loading vehicle..."
+msgstr "Araç yükleniyor..."
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:92
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:11
 msgid "LPG"

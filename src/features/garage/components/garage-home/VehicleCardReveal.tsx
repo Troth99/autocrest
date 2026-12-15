@@ -1,5 +1,6 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
 import { useCallback, useState, type ReactNode } from "react";
 import LoadingSpinner from "@/shared/components/Loader/Loader";
 
@@ -8,6 +9,7 @@ type Props = {
 };
 
 export default function VehicleCardReveal({ children }: Props) {
+  const { t } = useLingui();
   const [isReady, setIsReady] = useState(false);
 
   const checkLoadedPhoto = useCallback((container: HTMLDivElement | null) => {
@@ -44,7 +46,7 @@ export default function VehicleCardReveal({ children }: Props) {
       onLoadCapture={handlePhotoReady}
       onErrorCapture={handlePhotoReady}
     >
-      {!isReady && <LoadingSpinner message="Loading vehicle..." />}
+      {!isReady && <LoadingSpinner message={t`Loading vehicle...`} />}
       <div hidden={!isReady}>{children}</div>
     </div>
   );

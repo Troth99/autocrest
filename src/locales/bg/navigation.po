@@ -237,3 +237,40 @@ msgstr "Профил и сигурност"
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:22
 msgid "YOUR WORKSPACE"
 msgstr "ВАШЕТО ПРОСТРАНСТВО"
+
+#: src/app/(site)/(verification)/verify-2fa/loading.tsx:20
+msgid "Checking your sign-in..."
+msgstr "Проверка на входа в акаунта..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/maintenance/service-history/loading.tsx:23
+msgid "Getting your service history…"
+msgstr "Зареждане на сервизната история…"
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:22
+msgid "Getting your vehicles ready."
+msgstr "Подготвяме автомобилите ви."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/edit-vehicle/loading.tsx:33
+msgid "Loading edit form..."
+msgstr "Зареждане на формуляра за редактиране..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/(overview)/@table/loading.tsx:8
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/loading.tsx:10
+msgid "Loading expenses..."
+msgstr "Зареждане на разходите..."
+
+#: src/shared/components/NavigationProgress/NavigationLoading.tsx:12
+msgid "Loading page..."
+msgstr "Зареждане на страницата..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/loading.tsx:26
+msgid "Loading vehicle details..."
+msgstr "Зареждане на данните за автомобила..."
+
+#: src/shared/components/Loader/Loader.tsx:24
+msgid "Loading..."
+msgstr "Зареждане..."
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:20
+msgid "Opening your garage..."
+msgstr "Отваряне на гаража ви..."

@@ -1,3 +1,4 @@
+import { Trans } from "@lingui/react/macro";
 import { LoaderCircle } from "lucide-react";
 
 type Props = {
@@ -5,7 +6,7 @@ type Props = {
 };
 
 export default function LoadingSpinner({
-    message = "Loading...",
+    message,
 }: Props) {
     return (
         <div
@@ -17,7 +18,7 @@ export default function LoadingSpinner({
                 className="size-8 text-accent-text motion-safe:animate-spin"
                 aria-hidden="true"
             />
-            <p className="section-title">{message}</p>
+            <p className="section-title">{message ?? <Trans>Loading...</Trans>}</p>
         </div>
     );
 }

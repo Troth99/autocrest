@@ -1,10 +1,13 @@
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
-export default function ExpensesLoading() {
+export default async function ExpensesLoading() {
+  await initLingui();
   return (
     <main className="page-shell" role="status" aria-busy="true">
       <ScrollReset />
-      <span className="sr-only">Loading expenses...</span>
+      <span className="sr-only"><Trans>Loading expenses...</Trans></span>
       <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
         <div className="h-4 w-32 rounded bg-info-soft" />
         <div className="flex flex-wrap items-center justify-between gap-4">
