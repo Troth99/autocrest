@@ -1,7 +1,6 @@
 import type { VehicleServiceRecordDetails } from "@/features/garage/types/vehicle-service-record";
 import { formatVehicleValue } from "@/features/garage/utils/formatVehicleValue";
-import { formatDate } from "@/shared/utils/formatDate";
-import { ClipboardList, Droplets, Package, ShieldCheck } from "lucide-react";
+import { ClipboardList, Droplets, Package } from "lucide-react";
 
 
 export default function AdditionalDetails({ vehicleReportById }: { vehicleReportById: VehicleServiceRecordDetails }) {
@@ -91,29 +90,7 @@ export default function AdditionalDetails({ vehicleReportById }: { vehicleReport
                     </dl>
                 </section>
 
-                <section className="min-w-0 border-t border-line pt-5">
-                    <h2 className="maintenance-section-title"><span className="maintenance-section-icon">
-                        <ShieldCheck className="size-4" aria-hidden="true" /></span>Warranty limits</h2>
 
-                    <dl className="mt-4 grid gap-5 sm:grid-cols-2">
-                        <div className="maintenance-detail-field">
-                            <dt className="maintenance-detail-label">Valid until</dt>
-                            <dd className="maintenance-detail-value">
-                                {vehicleReportById.warrantyDate ? (
-                                    <time dateTime={vehicleReportById.warrantyDate}>
-                                        {formatDate(vehicleReportById.warrantyDate)}
-                                    </time>
-                                ) : "Not provided"}
-                            </dd>
-                        </div>
-                        <div className="maintenance-detail-field">
-                            <dt className="maintenance-detail-label">Odometer limit</dt>
-                            <dd className="maintenance-detail-value">{vehicleReportById.warrantyMileageKm != null
-                                ? `${vehicleReportById.warrantyMileageKm.toLocaleString("en-GB")} km`
-                                : "Not provided"}</dd>
-                        </div>
-                    </dl>
-                </section>
             </div>
         </>
     )

@@ -53,7 +53,7 @@ export default function RecordVehicleDetails({
                     <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
                         <span>
                             <span className="section-title block">Technical details & notes</span>
-                            <span className="mt-1 block text-sm text-muted">Parts, fluids, warranty and service notes</span>
+                            <span className="mt-1 block text-sm text-muted">Parts, fluids and service notes</span>
                         </span>
                         <ChevronDown className="size-5 shrink-0 text-info transition-transform group-open:rotate-180" aria-hidden="true" />
                     </summary>

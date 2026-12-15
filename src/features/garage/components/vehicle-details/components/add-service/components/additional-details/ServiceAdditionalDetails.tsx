@@ -3,7 +3,6 @@ import { Trans, useLingui } from "@lingui/react/macro";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import ServiceReplacedPart from "./ServiceReplacedPart";
 import ServiceFluids from "./ServiceFluids";
-import ServiceWarranty from "./ServiceWarranty";
 import type { Props } from "@/features/garage/types/add-service-form";
 
 export default function ServiceAdditionalDetails({
@@ -17,7 +16,7 @@ export default function ServiceAdditionalDetails({
       </summary>
 
       <p className="mt-2 text-xs text-muted">
-        <Trans>Add parts, fluids, warranty information or notes when you need them.</Trans>
+        <Trans>Add parts, fluids or notes when you need them.</Trans>
       </p>
 
       <div className="mt-5 space-y-5">
@@ -73,7 +72,6 @@ export default function ServiceAdditionalDetails({
           <FieldError message={errors.invoiceNumber} />
         </div>
 
-        <ServiceWarranty errors={errors} />
 
         <div className="grid gap-2">
           <label htmlFor="recommended-work" className="form-field-label">

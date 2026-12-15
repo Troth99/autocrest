@@ -54,8 +54,8 @@ msgid "Add expense"
 msgstr "Lägg till utgift"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:20
-msgid "Add parts, fluids, warranty information or notes when you need them."
-msgstr "Lägg till delar, vätskor, garantiuppgifter eller anteckningar vid behov."
+msgid "Add parts, fluids or notes when you need them."
+msgstr "Lägg till delar, vätskor eller anteckningar vid behov."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:119
 msgid "Add photo"
@@ -1097,10 +1097,6 @@ msgstr "Anteckningar"
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Anteckningar om fordonet, modifieringar eller annat du vill komma ihåg."
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:30
-msgid "Odometer limit (km)"
-msgstr "Mätarställningsgräns (km)"
-
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
 msgid "Odometer replaced"
@@ -1707,10 +1703,6 @@ msgstr "Laddar upp..."
 msgid "Use a clear, well-lit photograph"
 msgstr "Använd ett tydligt foto med bra belysning"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:18
-msgid "Valid until"
-msgstr "Giltig till"
-
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:14
 msgid "Van"
 msgstr "Skåpbil"
@@ -1767,10 +1759,6 @@ msgstr "Visa all servicehistorik ({0})"
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:57
 msgid "VIN"
 msgstr "VIN"
-
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:12
-msgid "Warranty limits"
-msgstr "Garantigränser"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:35
 msgid "What vehicle are you adding?"

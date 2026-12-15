@@ -54,8 +54,8 @@ msgid "Add expense"
 msgstr "Ajouter une dépense"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:20
-msgid "Add parts, fluids, warranty information or notes when you need them."
-msgstr "Ajoutez des pièces, des fluides, des informations de garantie ou des notes selon vos besoins."
+msgid "Add parts, fluids or notes when you need them."
+msgstr "Ajoutez des pièces, des fluides ou des notes selon vos besoins."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:119
 msgid "Add photo"
@@ -1097,10 +1097,6 @@ msgstr "Notes"
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Notes sur votre véhicule, ses modifications ou toute autre information à retenir."
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:30
-msgid "Odometer limit (km)"
-msgstr "Limite du compteur kilométrique (km)"
-
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
 msgid "Odometer replaced"
@@ -1707,10 +1703,6 @@ msgstr "Envoi..."
 msgid "Use a clear, well-lit photograph"
 msgstr "Utilisez une photo nette et bien éclairée"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:18
-msgid "Valid until"
-msgstr "Valable jusqu’au"
-
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:14
 msgid "Van"
 msgstr "Fourgon"
@@ -1767,10 +1759,6 @@ msgstr "Voir tout l’historique d’entretien ({0})"
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:57
 msgid "VIN"
 msgstr "VIN"
-
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:12
-msgid "Warranty limits"
-msgstr "Limites de garantie"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:35
 msgid "What vehicle are you adding?"
