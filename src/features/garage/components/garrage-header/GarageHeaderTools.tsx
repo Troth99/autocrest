@@ -9,7 +9,6 @@ import {
   Fuel,
   Plus,
   ReceiptText,
-  Search,
   Wrench,
   Warehouse,
 } from "lucide-react";
@@ -23,42 +22,6 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/shared/components/ui/dropdown-menu";
-
-export function GarageSearch() {
-  const { t } = useLingui();
-  return (
-    <form
-      action="/garrage"
-      role="search"
-      className="w-full"
-    >
-      <label htmlFor="garage-search" className="sr-only">
-        <Trans>Search your garage by vehicle name or plate</Trans>
-      </label>
-      <div className="relative">
-        <Search
-          className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted"
-          aria-hidden="true"
-        />
-        <input
-          id="garage-search"
-          name="q"
-          type="search"
-          maxLength={100}
-          placeholder={t`Search your garage…`}
-          className="form-input py-2.5 pl-12 pr-14"
-        />
-        <button
-          type="submit"
-          aria-label={t`Search garage`}
-          className="garage-search-submit"
-        >
-          <Search className="size-4" aria-hidden="true" />
-        </button>
-      </div>
-    </form>
-  );
-}
 
 export default function GarageHeaderTools() {
   const { t } = useLingui();

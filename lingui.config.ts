@@ -26,8 +26,10 @@ export default defineConfig({
         "<rootDir>/src/shared/components/AccountNavigation",
         "<rootDir>/src/shared/components/Loader",
         "<rootDir>/src/shared/components/NavigationProgress",
+        "<rootDir>/src/shared/components/Modal",
         "<rootDir>/src/app/**/loading.tsx",
         "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",
+        "<rootDir>/src/features/garage/components/garrage-header/GarageSearch.tsx",
       ],
     },
     {
@@ -36,8 +38,14 @@ export default defineConfig({
     },
     {
       path: "<rootDir>/src/locales/{locale}/garage",
-      include: ["<rootDir>/src/features/garage"],
-      exclude: ["<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx"],
+      include: [
+        "<rootDir>/src/features/garage",
+        "<rootDir>/src/app/**/@modal/**/add-record/page.tsx",
+      ],
+      exclude: [
+        "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",
+        "<rootDir>/src/features/garage/components/garrage-header/GarageSearch.tsx",
+      ],
     },
     {
       path: "<rootDir>/src/locales/{locale}/profile",

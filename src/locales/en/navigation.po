@@ -274,3 +274,7 @@ msgstr "Loading..."
 #: src/app/(site)/(dashboard)/garrage/loading.tsx:20
 msgid "Opening your garage..."
 msgstr "Opening your garage..."
+
+#: src/shared/components/Modal/Modal.tsx:62
+msgid "Close modal"
+msgstr "Close modal"

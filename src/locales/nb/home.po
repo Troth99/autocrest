@@ -36,7 +36,7 @@ msgid "A service date on a receipt. A mileage reading in a photo. Important deta
 msgstr "En servicedato på en kvittering. En kilometerstand på et bilde. Viktige detaljer du hadde tenkt å skrive ned. Over tid kan det bli vanskeligere enn nødvendig å holde oversikt over et kjøretøy."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:53
+#: src/shared/components/Footer/SiteFooter.tsx:46
 msgid "About AutoCrest"
 msgstr "Om AutoCrest"
 
@@ -92,7 +92,7 @@ msgstr "Bil"
 msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
 msgstr "Biler, motorsykler, ATV-er, varebiler, lastebiler, bobiler, tilhengere og mer – i én garasje."
 
-#: src/shared/components/Footer/SiteFooter.tsx:63
+#: src/shared/components/Footer/SiteFooter.tsx:56
 msgid "Cookie Information"
 msgstr "Informasjon om informasjonskapsler"
 
@@ -116,7 +116,7 @@ msgstr "Hver reise.<0/><1>Én garasje.</1>"
 msgid "Export service history, costs, and key details in a clear PDF."
 msgstr "Eksporter servicehistorikk, kostnader og viktige opplysninger til en oversiktlig PDF."
 
-#: src/shared/components/Footer/SiteFooter.tsx:44
+#: src/shared/components/Footer/SiteFooter.tsx:37
 msgid "Features"
 msgstr "Funksjoner"
 
@@ -124,12 +124,12 @@ msgstr "Funksjoner"
 msgid "From scattered records to a story."
 msgstr "Fra spredte notater til en samlet historie."
 
-#: src/shared/components/Footer/SiteFooter.tsx:54
+#: src/shared/components/Footer/SiteFooter.tsx:47
 msgid "Help Center"
 msgstr "Hjelpesenter"
 
 #: src/features/marketing/components/HowItWorksPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:45
+#: src/shared/components/Footer/SiteFooter.tsx:38
 msgid "How it works"
 msgstr "Slik fungerer det"
 
@@ -161,11 +161,11 @@ msgstr "Samle kjøretøyopplysninger, servicehistorikk og neste steg på ett ste
 msgid "Keep your vehicles, their history and next steps together in one simple garage."
 msgstr "Samle kjøretøyene dine, historikken deres og neste steg i én enkel garasje."
 
-#: src/shared/components/Footer/SiteFooter.tsx:59
+#: src/shared/components/Footer/SiteFooter.tsx:52
 msgid "Legal"
 msgstr "Juridisk informasjon"
 
-#: src/shared/components/Footer/SiteFooter.tsx:58
+#: src/shared/components/Footer/SiteFooter.tsx:51
 msgid "Legal footer links"
 msgstr "Juridiske lenker i bunnteksten"
 
@@ -201,7 +201,7 @@ msgstr "Olje- og filterbytte"
 msgid "One place for your vehicles, the work they need and the history you want to keep."
 msgstr "Ett sted for kjøretøyene dine, arbeidet de trenger og historikken du vil ta vare på."
 
-#: src/shared/components/Footer/SiteFooter.tsx:37
+#: src/shared/components/Footer/SiteFooter.tsx:30
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Ett sted for kjøretøyene dine, historikken deres og alt som kommer videre."
 
@@ -213,7 +213,7 @@ msgstr "Åpne garasjen din"
 msgid "Other"
 msgstr "Annet"
 
-#: src/shared/components/Footer/SiteFooter.tsx:62
+#: src/shared/components/Footer/SiteFooter.tsx:55
 msgid "Privacy Policy"
 msgstr "Personvernerklæring"
 
@@ -221,11 +221,11 @@ msgstr "Personvernerklæring"
 msgid "Private photos"
 msgstr "Private bilder"
 
-#: src/shared/components/Footer/SiteFooter.tsx:42
+#: src/shared/components/Footer/SiteFooter.tsx:35
 msgid "Product"
 msgstr "Produkt"
 
-#: src/shared/components/Footer/SiteFooter.tsx:41
+#: src/shared/components/Footer/SiteFooter.tsx:34
 msgid "Product footer links"
 msgstr "Produktlenker i bunnteksten"
 
@@ -241,15 +241,15 @@ msgstr "Klar til å legge til ditt første kjøretøy?"
 msgid "Record the work"
 msgstr "Registrer arbeidet"
 
-#: src/shared/components/Footer/SiteFooter.tsx:51
+#: src/shared/components/Footer/SiteFooter.tsx:44
 msgid "Resources"
 msgstr "Ressurser"
 
-#: src/shared/components/Footer/SiteFooter.tsx:50
+#: src/shared/components/Footer/SiteFooter.tsx:43
 msgid "Resources footer links"
 msgstr "Ressurslenker i bunnteksten"
 
-#: src/shared/components/Footer/SiteFooter.tsx:46
+#: src/shared/components/Footer/SiteFooter.tsx:39
 msgid "Roadmap"
 msgstr "Utviklingsplan"
 
@@ -291,7 +291,7 @@ msgstr "Start med det viktigste, og legg til mer etter hvert. Garasjen skal gjø
 msgid "Start your garage"
 msgstr "Opprett garasjen din"
 
-#: src/shared/components/Footer/SiteFooter.tsx:61
+#: src/shared/components/Footer/SiteFooter.tsx:54
 msgid "Terms of Service"
 msgstr "Bruksvilkår"
 
@@ -372,6 +372,6 @@ msgid "Your saved records stay together in the garage. You can look back at prev
 msgstr "De lagrede oppføringene dine er samlet i garasjen. Du kan se tidligere arbeid eller laste ned et PDF-sammendrag av kjøretøyopplysningene dine."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
-#: src/shared/components/Footer/SiteFooter.tsx:69
+#: src/shared/components/Footer/SiteFooter.tsx:62
 msgid "Your vehicles. Your records. One garage."
 msgstr "Dine kjøretøy. Dine opplysninger. Én garasje."

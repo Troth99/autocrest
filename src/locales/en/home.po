@@ -36,7 +36,7 @@ msgid "A service date on a receipt. A mileage reading in a photo. Important deta
 msgstr "A service date on a receipt. A mileage reading in a photo. Important details you meant to write down. Over time, keeping track of a vehicle can become harder than it needs to be."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:53
+#: src/shared/components/Footer/SiteFooter.tsx:46
 msgid "About AutoCrest"
 msgstr "About AutoCrest"
 
@@ -92,7 +92,7 @@ msgstr "Car"
 msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
 msgstr "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
 
-#: src/shared/components/Footer/SiteFooter.tsx:63
+#: src/shared/components/Footer/SiteFooter.tsx:56
 msgid "Cookie Information"
 msgstr "Cookie Information"
 
@@ -116,7 +116,7 @@ msgstr "Every journey.<0/><1>One garage.</1>"
 msgid "Export service history, costs, and key details in a clear PDF."
 msgstr "Export service history, costs, and key details in a clear PDF."
 
-#: src/shared/components/Footer/SiteFooter.tsx:44
+#: src/shared/components/Footer/SiteFooter.tsx:37
 msgid "Features"
 msgstr "Features"
 
@@ -124,12 +124,12 @@ msgstr "Features"
 msgid "From scattered records to a story."
 msgstr "From scattered records to a story."
 
-#: src/shared/components/Footer/SiteFooter.tsx:54
+#: src/shared/components/Footer/SiteFooter.tsx:47
 msgid "Help Center"
 msgstr "Help Center"
 
 #: src/features/marketing/components/HowItWorksPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:45
+#: src/shared/components/Footer/SiteFooter.tsx:38
 msgid "How it works"
 msgstr "How it works"
 
@@ -161,11 +161,11 @@ msgstr "Keep your vehicle details, service history and next steps together."
 msgid "Keep your vehicles, their history and next steps together in one simple garage."
 msgstr "Keep your vehicles, their history and next steps together in one simple garage."
 
-#: src/shared/components/Footer/SiteFooter.tsx:59
+#: src/shared/components/Footer/SiteFooter.tsx:52
 msgid "Legal"
 msgstr "Legal"
 
-#: src/shared/components/Footer/SiteFooter.tsx:58
+#: src/shared/components/Footer/SiteFooter.tsx:51
 msgid "Legal footer links"
 msgstr "Legal footer links"
 
@@ -201,7 +201,7 @@ msgstr "Oil & filter change"
 msgid "One place for your vehicles, the work they need and the history you want to keep."
 msgstr "One place for your vehicles, the work they need and the history you want to keep."
 
-#: src/shared/components/Footer/SiteFooter.tsx:37
+#: src/shared/components/Footer/SiteFooter.tsx:30
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "One place for your vehicles, their history and whatever comes next."
 
@@ -213,7 +213,7 @@ msgstr "Open your garage"
 msgid "Other"
 msgstr "Other"
 
-#: src/shared/components/Footer/SiteFooter.tsx:62
+#: src/shared/components/Footer/SiteFooter.tsx:55
 msgid "Privacy Policy"
 msgstr "Privacy Policy"
 
@@ -221,11 +221,11 @@ msgstr "Privacy Policy"
 msgid "Private photos"
 msgstr "Private photos"
 
-#: src/shared/components/Footer/SiteFooter.tsx:42
+#: src/shared/components/Footer/SiteFooter.tsx:35
 msgid "Product"
 msgstr "Product"
 
-#: src/shared/components/Footer/SiteFooter.tsx:41
+#: src/shared/components/Footer/SiteFooter.tsx:34
 msgid "Product footer links"
 msgstr "Product footer links"
 
@@ -241,15 +241,15 @@ msgstr "Ready to add your first vehicle?"
 msgid "Record the work"
 msgstr "Record the work"
 
-#: src/shared/components/Footer/SiteFooter.tsx:51
+#: src/shared/components/Footer/SiteFooter.tsx:44
 msgid "Resources"
 msgstr "Resources"
 
-#: src/shared/components/Footer/SiteFooter.tsx:50
+#: src/shared/components/Footer/SiteFooter.tsx:43
 msgid "Resources footer links"
 msgstr "Resources footer links"
 
-#: src/shared/components/Footer/SiteFooter.tsx:46
+#: src/shared/components/Footer/SiteFooter.tsx:39
 msgid "Roadmap"
 msgstr "Roadmap"
 
@@ -291,7 +291,7 @@ msgstr "Start with the essentials and add more over time. Your garage should fit
 msgid "Start your garage"
 msgstr "Start your garage"
 
-#: src/shared/components/Footer/SiteFooter.tsx:61
+#: src/shared/components/Footer/SiteFooter.tsx:54
 msgid "Terms of Service"
 msgstr "Terms of Service"
 
@@ -372,6 +372,6 @@ msgid "Your saved records stay together in the garage. You can look back at prev
 msgstr "Your saved records stay together in the garage. You can look back at previous work or download a PDF summary of your vehicle details."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
-#: src/shared/components/Footer/SiteFooter.tsx:69
+#: src/shared/components/Footer/SiteFooter.tsx:62
 msgid "Your vehicles. Your records. One garage."
 msgstr "Your vehicles. Your records. One garage."

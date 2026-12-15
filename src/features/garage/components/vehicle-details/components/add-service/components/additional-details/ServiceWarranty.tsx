@@ -1,3 +1,5 @@
+import { Trans } from "@lingui/react/macro";
+
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import type { Props as VehicleAddServiceProps } from "@/features/garage/types/add-service-form";
 
@@ -6,13 +8,13 @@ export default function ServiceWarranty({    errors,
     return (
         <fieldset className="space-y-4 service-detail-group">
             <legend className="px-2 text-sm font-semibold">
-                Warranty limits
+                <Trans>Warranty limits</Trans>
             </legend>
 
             <div className="grid gap-4 sm:grid-cols-2">
                 <div className="grid gap-2">
                     <label htmlFor="warranty-date" className="text-sm">
-                        Valid until
+                        <Trans>Valid until</Trans>
                     </label>
                     <input data-slot="input"
                         id="warranty-date" name="warrantyDate"
@@ -24,7 +26,7 @@ export default function ServiceWarranty({    errors,
 
                 <div className="grid gap-2">
                     <label htmlFor="warranty-mileage" className="text-sm">
-                        Odometer limit (km)
+                        <Trans>Odometer limit (km)</Trans>
                     </label>
                     <input data-slot="input"
                         id="warranty-mileage" name="warrantyMileageKm"

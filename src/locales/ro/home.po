@@ -36,7 +36,7 @@ msgid "A service date on a receipt. A mileage reading in a photo. Important deta
 msgstr "O dată de revizie pe o chitanță. Un kilometraj într-o fotografie. Detalii importante pe care voiai să le notezi. În timp, evidența unui vehicul poate deveni mai complicată decât ar trebui."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:53
+#: src/shared/components/Footer/SiteFooter.tsx:46
 msgid "About AutoCrest"
 msgstr "Despre AutoCrest"
 
@@ -92,7 +92,7 @@ msgstr "Mașină"
 msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
 msgstr "Mașini, motociclete, ATV-uri, furgonete, camioane, autorulote, remorci și multe altele – într-un singur garaj."
 
-#: src/shared/components/Footer/SiteFooter.tsx:63
+#: src/shared/components/Footer/SiteFooter.tsx:56
 msgid "Cookie Information"
 msgstr "Informații despre cookie-uri"
 
@@ -116,7 +116,7 @@ msgstr "Fiecare călătorie.<0/><1>Un singur garaj.</1>"
 msgid "Export service history, costs, and key details in a clear PDF."
 msgstr "Exportă istoricul de service, costurile și detaliile esențiale într-un PDF clar."
 
-#: src/shared/components/Footer/SiteFooter.tsx:44
+#: src/shared/components/Footer/SiteFooter.tsx:37
 msgid "Features"
 msgstr "Funcționalități"
 
@@ -124,12 +124,12 @@ msgstr "Funcționalități"
 msgid "From scattered records to a story."
 msgstr "De la înregistrări răzlețe la o poveste."
 
-#: src/shared/components/Footer/SiteFooter.tsx:54
+#: src/shared/components/Footer/SiteFooter.tsx:47
 msgid "Help Center"
 msgstr "Centru de ajutor"
 
 #: src/features/marketing/components/HowItWorksPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:45
+#: src/shared/components/Footer/SiteFooter.tsx:38
 msgid "How it works"
 msgstr "Cum funcționează"
 
@@ -161,11 +161,11 @@ msgstr "Păstrează laolaltă detaliile vehiculului, istoricul de service și pa
 msgid "Keep your vehicles, their history and next steps together in one simple garage."
 msgstr "Reunește vehiculele, istoricul lor și pașii următori într-un singur garaj simplu."
 
-#: src/shared/components/Footer/SiteFooter.tsx:59
+#: src/shared/components/Footer/SiteFooter.tsx:52
 msgid "Legal"
 msgstr "Informații juridice"
 
-#: src/shared/components/Footer/SiteFooter.tsx:58
+#: src/shared/components/Footer/SiteFooter.tsx:51
 msgid "Legal footer links"
 msgstr "Linkuri juridice din subsol"
 
@@ -201,7 +201,7 @@ msgstr "Schimb de ulei și filtru"
 msgid "One place for your vehicles, the work they need and the history you want to keep."
 msgstr "Un singur loc pentru vehiculele tale, lucrările necesare și istoricul pe care vrei să-l păstrezi."
 
-#: src/shared/components/Footer/SiteFooter.tsx:37
+#: src/shared/components/Footer/SiteFooter.tsx:30
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Un singur loc pentru vehiculele tale, istoricul lor și tot ce urmează."
 
@@ -213,7 +213,7 @@ msgstr "Deschide garajul"
 msgid "Other"
 msgstr "Altele"
 
-#: src/shared/components/Footer/SiteFooter.tsx:62
+#: src/shared/components/Footer/SiteFooter.tsx:55
 msgid "Privacy Policy"
 msgstr "Politica de confidențialitate"
 
@@ -221,11 +221,11 @@ msgstr "Politica de confidențialitate"
 msgid "Private photos"
 msgstr "Fotografii private"
 
-#: src/shared/components/Footer/SiteFooter.tsx:42
+#: src/shared/components/Footer/SiteFooter.tsx:35
 msgid "Product"
 msgstr "Produs"
 
-#: src/shared/components/Footer/SiteFooter.tsx:41
+#: src/shared/components/Footer/SiteFooter.tsx:34
 msgid "Product footer links"
 msgstr "Linkuri despre produs din subsol"
 
@@ -241,15 +241,15 @@ msgstr "Ești gata să adaugi primul vehicul?"
 msgid "Record the work"
 msgstr "Înregistrează lucrările"
 
-#: src/shared/components/Footer/SiteFooter.tsx:51
+#: src/shared/components/Footer/SiteFooter.tsx:44
 msgid "Resources"
 msgstr "Resurse"
 
-#: src/shared/components/Footer/SiteFooter.tsx:50
+#: src/shared/components/Footer/SiteFooter.tsx:43
 msgid "Resources footer links"
 msgstr "Linkuri către resurse din subsol"
 
-#: src/shared/components/Footer/SiteFooter.tsx:46
+#: src/shared/components/Footer/SiteFooter.tsx:39
 msgid "Roadmap"
 msgstr "Plan de dezvoltare"
 
@@ -291,7 +291,7 @@ msgstr "Începe cu informațiile esențiale și adaugă mai multe în timp. Gara
 msgid "Start your garage"
 msgstr "Creează-ți garajul"
 
-#: src/shared/components/Footer/SiteFooter.tsx:61
+#: src/shared/components/Footer/SiteFooter.tsx:54
 msgid "Terms of Service"
 msgstr "Termeni de utilizare"
 
@@ -372,6 +372,6 @@ msgid "Your saved records stay together in the garage. You can look back at prev
 msgstr "Înregistrările salvate rămân împreună în garaj. Poți consulta lucrările anterioare sau descărca un rezumat PDF al datelor vehiculului."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
-#: src/shared/components/Footer/SiteFooter.tsx:69
+#: src/shared/components/Footer/SiteFooter.tsx:62
 msgid "Your vehicles. Your records. One garage."
 msgstr "Vehiculele tale. Înregistrările tale. Un singur garaj."

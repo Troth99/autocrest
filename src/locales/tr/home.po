@@ -36,7 +36,7 @@ msgid "A service date on a receipt. A mileage reading in a photo. Important deta
 msgstr "Bir makbuzdaki bakım tarihi. Bir fotoğraftaki kilometre değeri. Not almayı düşündüğünüz önemli ayrıntılar. Zamanla bir aracın takibini yapmak gereğinden fazla zorlaşabilir."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:53
+#: src/shared/components/Footer/SiteFooter.tsx:46
 msgid "About AutoCrest"
 msgstr "AutoCrest hakkında"
 
@@ -92,7 +92,7 @@ msgstr "Otomobil"
 msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
 msgstr "Otomobiller, motosikletler, ATV’ler, minibüsler, kamyonlar, karavanlar, römorklar ve daha fazlası tek garajda."
 
-#: src/shared/components/Footer/SiteFooter.tsx:63
+#: src/shared/components/Footer/SiteFooter.tsx:56
 msgid "Cookie Information"
 msgstr "Çerez bilgileri"
 
@@ -116,7 +116,7 @@ msgstr "Her yolculuk.<0/><1>Tek garaj.</1>"
 msgid "Export service history, costs, and key details in a clear PDF."
 msgstr "Servis geçmişini, masrafları ve temel bilgileri anlaşılır bir PDF olarak dışa aktarın."
 
-#: src/shared/components/Footer/SiteFooter.tsx:44
+#: src/shared/components/Footer/SiteFooter.tsx:37
 msgid "Features"
 msgstr "Özellikler"
 
@@ -124,12 +124,12 @@ msgstr "Özellikler"
 msgid "From scattered records to a story."
 msgstr "Dağınık kayıtlardan eksiksiz bir hikâyeye."
 
-#: src/shared/components/Footer/SiteFooter.tsx:54
+#: src/shared/components/Footer/SiteFooter.tsx:47
 msgid "Help Center"
 msgstr "Yardım merkezi"
 
 #: src/features/marketing/components/HowItWorksPage.tsx:12
-#: src/shared/components/Footer/SiteFooter.tsx:45
+#: src/shared/components/Footer/SiteFooter.tsx:38
 msgid "How it works"
 msgstr "Nasıl çalışır"
 
@@ -161,11 +161,11 @@ msgstr "Araç bilgilerini, servis geçmişini ve sonraki adımları bir arada tu
 msgid "Keep your vehicles, their history and next steps together in one simple garage."
 msgstr "Araçlarınızı, geçmişlerini ve sonraki adımları tek, kullanışlı bir garajda bir araya getirin."
 
-#: src/shared/components/Footer/SiteFooter.tsx:59
+#: src/shared/components/Footer/SiteFooter.tsx:52
 msgid "Legal"
 msgstr "Yasal bilgiler"
 
-#: src/shared/components/Footer/SiteFooter.tsx:58
+#: src/shared/components/Footer/SiteFooter.tsx:51
 msgid "Legal footer links"
 msgstr "Alt bilgi yasal bağlantıları"
 
@@ -201,7 +201,7 @@ msgstr "Yağ ve filtre değişimi"
 msgid "One place for your vehicles, the work they need and the history you want to keep."
 msgstr "Araçlarınız, ihtiyaç duydukları işlemler ve saklamak istediğiniz geçmiş için tek bir yer."
 
-#: src/shared/components/Footer/SiteFooter.tsx:37
+#: src/shared/components/Footer/SiteFooter.tsx:30
 msgid "One place for your vehicles, their history and whatever comes next."
 msgstr "Araçlarınız, geçmişleri ve bundan sonrası için tek bir yer."
 
@@ -213,7 +213,7 @@ msgstr "Garajınızı açın"
 msgid "Other"
 msgstr "Diğer"
 
-#: src/shared/components/Footer/SiteFooter.tsx:62
+#: src/shared/components/Footer/SiteFooter.tsx:55
 msgid "Privacy Policy"
 msgstr "Gizlilik politikası"
 
@@ -221,11 +221,11 @@ msgstr "Gizlilik politikası"
 msgid "Private photos"
 msgstr "Özel fotoğraflar"
 
-#: src/shared/components/Footer/SiteFooter.tsx:42
+#: src/shared/components/Footer/SiteFooter.tsx:35
 msgid "Product"
 msgstr "Ürün"
 
-#: src/shared/components/Footer/SiteFooter.tsx:41
+#: src/shared/components/Footer/SiteFooter.tsx:34
 msgid "Product footer links"
 msgstr "Alt bilgi ürün bağlantıları"
 
@@ -241,15 +241,15 @@ msgstr "İlk aracınızı eklemeye hazır mısınız?"
 msgid "Record the work"
 msgstr "Yapılan işleri kaydedin"
 
-#: src/shared/components/Footer/SiteFooter.tsx:51
+#: src/shared/components/Footer/SiteFooter.tsx:44
 msgid "Resources"
 msgstr "Kaynaklar"
 
-#: src/shared/components/Footer/SiteFooter.tsx:50
+#: src/shared/components/Footer/SiteFooter.tsx:43
 msgid "Resources footer links"
 msgstr "Alt bilgi kaynak bağlantıları"
 
-#: src/shared/components/Footer/SiteFooter.tsx:46
+#: src/shared/components/Footer/SiteFooter.tsx:39
 msgid "Roadmap"
 msgstr "Yol haritası"
 
@@ -291,7 +291,7 @@ msgstr "Temel bilgilerle başlayın ve zamanla daha fazlasını ekleyin. Garajı
 msgid "Start your garage"
 msgstr "Garajınızı oluşturun"
 
-#: src/shared/components/Footer/SiteFooter.tsx:61
+#: src/shared/components/Footer/SiteFooter.tsx:54
 msgid "Terms of Service"
 msgstr "Kullanım koşulları"
 
@@ -372,6 +372,6 @@ msgid "Your saved records stay together in the garage. You can look back at prev
 msgstr "Kaydettiğiniz kayıtlar garajda bir arada kalır. Önceki işlemleri inceleyebilir veya araç bilgilerinizin PDF özetini indirebilirsiniz."
 
 #: src/features/marketing/components/WhyAutoCrestPage.tsx:93
-#: src/shared/components/Footer/SiteFooter.tsx:69
+#: src/shared/components/Footer/SiteFooter.tsx:62
 msgid "Your vehicles. Your records. One garage."
 msgstr "Araçlarınız. Kayıtlarınız. Tek garaj."

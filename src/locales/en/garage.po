@@ -44,9 +44,18 @@ msgstr "Add a photo to recognise your vehicle at a glance."
 msgid "ADD A VEHICLE"
 msgstr "ADD A VEHICLE"
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/@modal/(.)maintenance/add-record/page.tsx:18
+#: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:70
+msgid "Add car service"
+msgstr "Add car service"
+
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:21
 msgid "Add expense"
 msgstr "Add expense"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:20
+msgid "Add parts, fluids, warranty information or notes when you need them."
+msgstr "Add parts, fluids, warranty information or notes when you need them."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:119
 msgid "Add photo"
@@ -74,6 +83,15 @@ msgstr "Add your vehicle"
 msgid "Additional details"
 msgstr "Additional details"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:16
+msgid "Additional details (optional)"
+msgstr "Additional details (optional)"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:94
+msgid "Additional notes"
+msgstr "Additional notes"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:34
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:28
 msgid "Air conditioning"
 msgstr "Air conditioning"
@@ -89,6 +107,10 @@ msgstr "Already primary"
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:35
 msgid "Amount"
 msgstr "Amount"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:100
+msgid "Any other details you want to keep."
+msgstr "Any other details you want to keep."
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:13
 msgid "ATV"
@@ -121,6 +143,7 @@ msgstr "Back to vehicle"
 msgid "Basic information"
 msgstr "Basic information"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:29
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:23
 msgid "Battery"
 msgstr "Battery"
@@ -129,13 +152,27 @@ msgstr "Battery"
 msgid "Before you scan"
 msgstr "Before you scan"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:39
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:33
 msgid "Bodywork & accessories"
 msgstr "Bodywork & accessories"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:28
+msgid "Brake fluid"
+msgstr "Brake fluid"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:27
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:21
 msgid "Brakes"
 msgstr "Brakes"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:33
+msgid "Brand"
+msgstr "Brand"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:58
+msgid "Brand / specification"
+msgstr "Brand / specification"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:126
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:18
@@ -148,6 +185,7 @@ msgstr "Camper"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
 #: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
+#: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:114
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:30
 msgid "Cancel"
 msgstr "Cancel"
@@ -155,6 +193,10 @@ msgstr "Cancel"
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:11
 msgid "Car"
 msgstr "Car"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:51
+msgid "Catalogue number"
+msgstr "Catalogue number"
 
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:33
 msgid "Category"
@@ -286,6 +328,10 @@ msgstr "Colour"
 msgid "Coming soon"
 msgstr "Coming soon"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:53
+msgid "Completed — no further work needed"
+msgstr "Completed — no further work needed"
+
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:50
 msgid "Confirm this mileage adjustment before saving."
 msgstr "Confirm this mileage adjustment before saving."
@@ -295,6 +341,11 @@ msgstr "Confirm this mileage adjustment before saving."
 msgid "Continue to garage"
 msgstr "Continue to garage"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:29
+msgid "Coolant"
+msgstr "Coolant"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:35
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:29
 msgid "Cooling system"
 msgstr "Cooling system"
@@ -306,6 +357,10 @@ msgstr "Correct an entry"
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:165
 msgid "Correct an incorrect reading or recorded date. Lower mileage and earlier dates are allowed."
 msgstr "Correct an incorrect reading or recorded date. Lower mileage and earlier dates are allowed."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceCost.tsx:11
+msgid "Cost (optional)"
+msgstr "Cost (optional)"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:50
 msgid "Could not attach the photo to the vehicle."
@@ -343,6 +398,10 @@ msgstr "Could not read the photo. Please try again."
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:68
 msgid "Could not remove photo."
 msgstr "Could not remove photo."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:24
+msgid "Could not save the service. Please try again."
+msgstr "Could not save the service. Please try again."
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:80
 msgid "Could not save the vehicle ({code}). Please try again."
@@ -410,6 +469,10 @@ msgstr "Current mileage: {0} km"
 msgid "Date"
 msgstr "Date"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:101
+msgid "Date *"
+msgstr "Date *"
+
 #: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:93
 msgid "Delete permanently"
 msgstr "Delete permanently"
@@ -422,6 +485,18 @@ msgstr "Delete vehicle?"
 msgid "Deleting..."
 msgstr "Deleting..."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:89
+msgid "Describe the reason for your visit"
+msgstr "Describe the reason for your visit"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:55
+msgid "Describe the service"
+msgstr "Describe the service"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:149
+msgid "Describe what was checked, repaired or replaced."
+msgstr "Describe what was checked, repaired or replaced."
+
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:27
 msgid "Description"
 msgstr "Description"
@@ -429,6 +504,10 @@ msgstr "Description"
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:26
 msgid "Details from your vehicle registration documents."
 msgstr "Details from your vehicle registration documents."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:72
+msgid "Diagnostics"
+msgstr "Diagnostics"
 
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:7
@@ -465,6 +544,7 @@ msgstr "Download vehicle report"
 msgid "Drivetrain"
 msgstr "Drivetrain"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:32
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:26
 msgid "Drivetrain & differential"
 msgstr "Drivetrain & differential"
@@ -476,6 +556,14 @@ msgstr "Due at {mileage} km"
 #: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:40
 msgid "Due at {mileage} km or <0>{date}</0>"
 msgstr "Due at {mileage} km or <0>{date}</0>"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceReminder.tsx:39
+msgid "Due at mileage (km)"
+msgstr "Due at mileage (km)"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceReminder.tsx:25
+msgid "Due date"
+msgstr "Due date"
 
 #: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:44
 msgid "Due on <0>{date}</0>"
@@ -497,6 +585,10 @@ msgstr "e.g. 1798"
 msgid "e.g. 2020"
 msgstr "e.g. 2020"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:63
+msgid "e.g. 5W-30, manufacturer approval"
+msgstr "e.g. 5W-30, manufacturer approval"
+
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:40
 msgid "e.g. 85000"
 msgstr "e.g. 85000"
@@ -513,6 +605,22 @@ msgstr "e.g. CB1234AB"
 msgid "e.g. EUR"
 msgstr "e.g. EUR"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:69
+msgid "e.g. INV-2026-001"
+msgstr "e.g. INV-2026-001"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:31
+msgid "e.g. Noise when braking, oil leak..."
+msgstr "e.g. Noise when braking, oil leak..."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:23
+msgid "e.g. Oil filter"
+msgstr "e.g. Oil filter"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:86
+msgid "e.g. Replace front brake discs at the next visit."
+msgstr "e.g. Replace front brake discs at the next visit."
+
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:46
 msgid "Edit vehicle information"
 msgstr "Edit vehicle information"
@@ -522,6 +630,7 @@ msgstr "Edit vehicle information"
 msgid "Electric"
 msgstr "Electric"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:36
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:30
 msgid "Electrical system"
 msgstr "Electrical system"
@@ -539,6 +648,11 @@ msgstr "Engine capacity"
 msgid "Engine capacity (cc)"
 msgstr "Engine capacity (cc)"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:24
+msgid "Engine oil"
+msgstr "Engine oil"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:37
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:31
 msgid "Engine repair"
 msgstr "Engine repair"
@@ -559,10 +673,27 @@ msgstr "Enter a 3-letter code, such as EUR."
 msgid "Enter a positive price with up to two decimal places."
 msgstr "Enter a positive price with up to two decimal places."
 
+#: src/features/garage/utils/getServiceFormMessage.ts:7
+msgid "Enter a price of zero or greater with up to two decimal places."
+msgstr "Enter a price of zero or greater with up to two decimal places."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:13
+msgid "Enter a quantity greater than zero with up to two decimal places."
+msgstr "Enter a quantity greater than zero with up to two decimal places."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:88
+msgid "Enter a reason for the visit."
+msgstr "Enter a reason for the visit."
+
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:49
 msgid "Enter a reason for this adjustment."
 msgstr "Enter a reason for this adjustment."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:54
+msgid "Enter a service description."
+msgstr "Enter a service description."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:6
 #: src/features/garage/utils/getVehicleFormMessage.ts:65
 msgid "Enter a valid date."
 msgstr "Enter a valid date."
@@ -579,6 +710,14 @@ msgstr "Enter a valid number within the allowed range."
 msgid "Enter a whole number greater than zero, or leave this field blank."
 msgstr "Enter a whole number greater than zero, or leave this field blank."
 
+#: src/features/garage/utils/getServiceFormMessage.ts:11
+msgid "Enter a whole number greater than zero."
+msgstr "Enter a whole number greater than zero."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:9
+msgid "Enter a whole number, zero or greater."
+msgstr "Enter a whole number, zero or greater."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:7
 msgid "Enter a whole positive number or zero."
 msgstr "Enter a whole positive number or zero."
@@ -586,6 +725,14 @@ msgstr "Enter a whole positive number or zero."
 #: src/features/garage/utils/getVehicleFormMessage.ts:14
 msgid "Enter a year from 1886 onwards."
 msgstr "Enter a year from 1886 onwards."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:47
+msgid "Enter the fluid type"
+msgstr "Enter the fluid type"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:46
+msgid "Enter the fluid type."
+msgstr "Enter the fluid type."
 
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:46
 msgid "Enter the new mileage."
@@ -638,6 +785,7 @@ msgstr "Euro 6"
 msgid "Every visit. Every repair. All in one place."
 msgstr "Every visit. Every repair. All in one place."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:38
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:32
 msgid "Exhaust system"
 msgstr "Exhaust system"
@@ -662,6 +810,18 @@ msgstr "First registration"
 msgid "First registration date"
 msgstr "First registration date"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:20
+msgid "Fluid type"
+msgstr "Fluid type"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:15
+msgid "Fluids used"
+msgstr "Fluids used"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:56
+msgid "Follow-up visit needed"
+msgstr "Follow-up visit needed"
+
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:35
 msgid "Fuel"
@@ -678,6 +838,10 @@ msgstr "Fuel type *"
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:159
 msgid "FWD"
 msgstr "FWD"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:26
+msgid "Gear / differential oil"
+msgstr "Gear / differential oil"
 
 #: src/features/garage/utils/getVehicleFormMessage.ts:34
 msgid "Gemini is temporarily unavailable. Automatic retries did not succeed. Please try again shortly."
@@ -710,6 +874,10 @@ msgstr "Insurance"
 msgid "Invalid vehicle ID format."
 msgstr "Invalid vehicle ID format."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:63
+msgid "Invoice / work order number"
+msgstr "Invoice / work order number"
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:150
 msgid "JPEG, PNG or WebP. Maximum 5 MB."
 msgstr "JPEG, PNG or WebP. Maximum 5 MB."
@@ -725,6 +893,10 @@ msgstr "Keep the reason under 500 characters."
 #: src/features/garage/components/add-vehicle/components/VehicleFormHeader.tsx:19
 msgid "Keep your vehicle's details together. Fields marked * are required."
 msgstr "Keep your vehicle's details together. Fields marked * are required."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceCost.tsx:32
+msgid "Labor (€)"
+msgstr "Labor (€)"
 
 #: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:131
 msgid "Loading models..."
@@ -773,10 +945,22 @@ msgstr "Manufacture year is required."
 msgid "Manufacture year is too far in the future."
 msgstr "Manufacture year is too far in the future."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:38
+msgid "Manufacturer"
+msgstr "Manufacturer"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:73
+msgid "Manufacturer recall"
+msgstr "Manufacturer recall"
+
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:21
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:22
 msgid "Mileage"
 msgstr "Mileage"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:114
+msgid "Mileage (km) *"
+msgstr "Mileage (km) *"
 
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:66
 msgid "Mileage cannot be lower than {mileage} km."
@@ -786,10 +970,12 @@ msgstr "Mileage cannot be lower than {mileage} km."
 msgid "Mileage corrected"
 msgstr "Mileage corrected"
 
+#: src/features/garage/utils/getServiceFormMessage.ts:18
 #: src/features/garage/utils/getVehicleFormMessage.ts:18
 msgid "Mileage is required."
 msgstr "Mileage is required."
 
+#: src/features/garage/utils/getServiceFormMessage.ts:10
 #: src/features/garage/utils/getVehicleFormMessage.ts:20
 msgid "Mileage is too large."
 msgstr "Mileage is too large."
@@ -837,6 +1023,10 @@ msgstr "More vehicle actions"
 msgid "Motorcycle"
 msgstr "Motorcycle"
 
+#: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:68
+msgid "My garage / Service"
+msgstr "My garage / Service"
+
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:170
 msgid "New mileage (km)"
 msgstr "New mileage (km)"
@@ -844,6 +1034,10 @@ msgstr "New mileage (km)"
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:156
 msgid "New reading"
 msgstr "New reading"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceReminder.tsx:15
+msgid "Next service reminder (optional)"
+msgstr "Next service reminder (optional)"
 
 #: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:35
 msgid "Next service: {work}"
@@ -903,11 +1097,16 @@ msgstr "Notes"
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Notes about your vehicle, modifications, or anything else you want to remember."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:30
+msgid "Odometer limit (km)"
+msgstr "Odometer limit (km)"
+
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
 msgid "Odometer replaced"
 msgstr "Odometer replaced"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:26
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:20
 msgid "Oil & filters"
 msgstr "Oil & filters"
@@ -918,6 +1117,9 @@ msgstr "Optional information about when you bought your vehicle."
 
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:30
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:40
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:74
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:98
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:13
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:42
@@ -931,6 +1133,22 @@ msgstr "Other service"
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:39
 msgid "Parking & tolls"
 msgstr "Parking & tolls"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:18
+msgid "Part name"
+msgstr "Part name"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:46
+msgid "Part number"
+msgstr "Part number"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:55
+msgid "Partially resolved"
+msgstr "Partially resolved"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceCost.tsx:16
+msgid "Parts (€)"
+msgstr "Parts (€)"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:121
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:17
@@ -983,6 +1201,14 @@ msgstr "Power"
 msgid "Power (hp)"
 msgstr "Power (hp)"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:27
+msgid "Power steering fluid"
+msgstr "Power steering fluid"
+
+#: src/features/garage/utils/getServiceFormMessage.ts:8
+msgid "Price is too large."
+msgstr "Price is too large."
+
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
 msgid "Primary"
 msgstr "Primary"
@@ -999,6 +1225,18 @@ msgstr "Purchase details"
 #: src/features/garage/components/vehicle-fields/VehiclePurchaseFields.tsx:53
 msgid "Purchase price"
 msgstr "Purchase price"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:60
+msgid "Quantity"
+msgstr "Quantity"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:71
+msgid "Quantity (litres)"
+msgstr "Quantity (litres)"
+
+#: src/features/garage/utils/getServiceFormMessage.ts:12
+msgid "Quantity is too large."
+msgstr "Quantity is too large."
 
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:33
 msgid "Quick actions"
@@ -1023,6 +1261,18 @@ msgstr "Ready to save"
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:211
 msgid "Reason"
 msgstr "Reason"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:66
+msgid "Reason for visit"
+msgstr "Reason for visit"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:80
+msgid "Recommended future repairs"
+msgstr "Recommended future repairs"
+
+#: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:73
+msgid "Record maintenance or a repair. Start with the service type, date and mileage."
+msgstr "Record maintenance or a repair. Start with the service type, date and mileage."
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:58
 msgid "Record your latest odometer reading."
@@ -1083,6 +1333,14 @@ msgstr "Remove vehicle"
 msgid "Removing all photos"
 msgstr "Removing all photos"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:71
+msgid "Repair"
+msgstr "Repair"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceReplacedPart.tsx:13
+msgid "Replaced part"
+msgstr "Replaced part"
+
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:21
 msgid "Retry photo upload"
 msgstr "Retry photo upload"
@@ -1099,8 +1357,13 @@ msgstr "RWD"
 msgid "Save"
 msgstr "Save"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
+msgid "Save service"
+msgstr "Save service"
+
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+#: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:21
 msgid "Saving..."
 msgstr "Saving..."
@@ -1142,6 +1405,10 @@ msgstr "Scanning your document. Please wait..."
 msgid "Scanning..."
 msgstr "Scanning..."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:70
+msgid "Scheduled maintenance"
+msgstr "Scheduled maintenance"
+
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:75
 msgid "Search: {label}"
 msgstr "Search: {label}"
@@ -1159,6 +1426,42 @@ msgstr "Select a clear photo of your registration document (Part I or Part II)."
 msgid "Select a photo, then extract the vehicle details."
 msgstr "Select a photo, then extract the vehicle details."
 
+#: src/features/garage/utils/getServiceFormMessage.ts:14
+msgid "Select a service."
+msgstr "Select a service."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:19
+msgid "Select a valid fluid."
+msgstr "Select a valid fluid."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:16
+msgid "Select a valid reason."
+msgstr "Select a valid reason."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:20
+msgid "Select a valid service outcome."
+msgstr "Select a valid service outcome."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:15
+msgid "Select a valid service."
+msgstr "Select a valid service."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:23
+msgid "Select fluid"
+msgstr "Select fluid"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:51
+msgid "Select outcome"
+msgstr "Select outcome"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:69
+msgid "Select reason"
+msgstr "Select reason"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:25
+msgid "Select service"
+msgstr "Select service"
+
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:76
 msgid "Selected vehicle photo"
 msgstr "Selected vehicle photo"
@@ -1173,10 +1476,31 @@ msgstr "Selected: {0}"
 msgid "Semi-automatic"
 msgstr "Semi-automatic"
 
+#: src/features/garage/utils/getServiceFormMessage.ts:17
+msgid "Service date is required."
+msgstr "Service date is required."
+
+#: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:86
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:17
+msgid "Service details"
+msgstr "Service details"
+
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:23
 msgid "Service history"
 msgstr "Service history"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:44
+msgid "Service outcome"
+msgstr "Service outcome"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:22
+msgid "Service type *"
+msgstr "Service type *"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceReminder.tsx:19
+msgid "Set a date, a mileage target, or both."
+msgstr "Set a date, a mileage target, or both."
 
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:58
 msgid "Set as my primary vehicle"
@@ -1190,9 +1514,38 @@ msgstr "Set as primary"
 msgid "Specifications"
 msgstr "Specifications"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:38
+msgid "Specify fluid *"
+msgstr "Specify fluid *"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:80
+msgid "Specify reason *"
+msgstr "Specify reason *"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:46
+msgid "Specify service *"
+msgstr "Specify service *"
+
+#: src/features/garage/utils/getServiceFormMessage.ts:23
+msgid "Specify the fluid."
+msgstr "Specify the fluid."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:22
+msgid "Specify the reason for your visit."
+msgstr "Specify the reason for your visit."
+
+#: src/features/garage/utils/getServiceFormMessage.ts:21
+msgid "Specify the service."
+msgstr "Specify the service."
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:33
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Suspension & steering"
 msgstr "Suspension & steering"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:26
+msgid "Symptoms before service"
+msgstr "Symptoms before service"
 
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:38
 msgid "Tax & registration"
@@ -1260,6 +1613,10 @@ msgstr "The vehicle details do not meet a database rule. Check the supplied valu
 msgid "The vehicle you use most often."
 msgstr "The vehicle you use most often."
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceCost.tsx:48
+msgid "This cost will also appear in your vehicle expenses."
+msgstr "This cost will also appear in your vehicle expenses."
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:56
 msgid "This image could not be opened. Please choose another photo."
 msgstr "This image could not be opened. Please choose another photo."
@@ -1276,6 +1633,7 @@ msgstr "This vehicle is not available for photo upload."
 msgid "Three most recent vehicle expenses"
 msgstr "Three most recent vehicle expenses"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:30
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:24
 msgid "Timing belt / chain"
 msgstr "Timing belt / chain"
@@ -1297,9 +1655,14 @@ msgstr "Transmission"
 msgid "Transmission *"
 msgstr "Transmission *"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:31
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:25
 msgid "Transmission & clutch"
 msgstr "Transmission & clutch"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:25
+msgid "Transmission oil"
+msgstr "Transmission oil"
 
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:57
 msgid "Trim / variant"
@@ -1309,6 +1672,7 @@ msgstr "Trim / variant"
 msgid "Truck"
 msgstr "Truck"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:28
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:22
 msgid "Tyres & wheels"
 msgstr "Tyres & wheels"
@@ -1342,6 +1706,10 @@ msgstr "Uploading..."
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:195
 msgid "Use a clear, well-lit photograph"
 msgstr "Use a clear, well-lit photograph"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:18
+msgid "Valid until"
+msgstr "Valid until"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:14
 msgid "Van"
@@ -1400,9 +1768,25 @@ msgstr "View all service history ({0})"
 msgid "VIN"
 msgstr "VIN"
 
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceWarranty.tsx:12
+msgid "Warranty limits"
+msgstr "Warranty limits"
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:35
 msgid "What vehicle are you adding?"
 msgstr "What vehicle are you adding?"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:144
+msgid "Work performed"
+msgstr "Work performed"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:130
+msgid "Workshop / mechanic"
+msgstr "Workshop / mechanic"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:135
+msgid "Workshop name or DIY"
+msgstr "Workshop name or DIY"
 
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:17
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:76

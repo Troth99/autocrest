@@ -274,3 +274,7 @@ msgstr "Se încarcă..."
 #: src/app/(site)/(dashboard)/garrage/loading.tsx:20
 msgid "Opening your garage..."
 msgstr "Se deschide garajul tău..."
+
+#: src/shared/components/Modal/Modal.tsx:62
+msgid "Close modal"
+msgstr "Închide fereastra"

@@ -3,7 +3,7 @@ import VehicleCardReveal from "@/features/garage/components/garage-home/VehicleC
 import { Suspense } from "react";
 import GarageHeader from "@/features/garage/components/garrage-header/GarageHeader";
 import GarageOverview from "@/features/garage/components/garage-home/GarageOverview";
-import { GarageSearch } from "@/features/garage/components/garrage-header/GarageHeaderTools";
+import { GarageSearch } from "@/features/garage/components/garrage-header/GarageSearch";
 import AddVehicleButton from "@/features/garage/components/garage-home/AddVehicleButton";
 import { getGarageVehicleSelection } from "@/features/garage/utils/getGarageVehicleSelection";
 import type { Vehicle } from "@/features/garage/types/vehicle";

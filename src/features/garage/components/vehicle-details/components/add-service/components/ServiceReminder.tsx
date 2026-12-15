@@ -1,3 +1,5 @@
+import { Trans } from "@lingui/react/macro";
+
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import type { Props as VehicleAddServiceProps } from "@/features/garage/types/add-service-form";
 
@@ -10,17 +12,17 @@ export default function ServiceReminder({
       className="content-card vehicle-form-section"
     >
       <h2 id="next-service-reminder-heading" className="section-title">
-        Next service reminder (optional)
+        <Trans>Next service reminder (optional)</Trans>
       </h2>
 
       <p className="mt-2 text-xs text-muted">
-        Set a date, a mileage target, or both.
+        <Trans>Set a date, a mileage target, or both.</Trans>
       </p>
 
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <div className="grid gap-2">
           <label htmlFor="next-service-date" className="text-sm">
-            Due date
+            <Trans>Due date</Trans>
           </label>
           <input
             data-slot="input"
@@ -34,7 +36,7 @@ export default function ServiceReminder({
 
         <div className="grid gap-2">
           <label htmlFor="next-service-mileage" className="text-sm">
-            Due at mileage (km)
+            <Trans>Due at mileage (km)</Trans>
           </label>
           <input
             data-slot="input"

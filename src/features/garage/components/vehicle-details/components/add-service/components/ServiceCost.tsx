@@ -1,3 +1,5 @@
+import { Trans } from "@lingui/react/macro";
+
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { Props as VehicleAddServiceProps } from "@/features/garage/types/add-service-form";
 
@@ -6,12 +8,12 @@ export default function ServiceCost({
 }: VehicleAddServiceProps) {
     return (
         <>
-            <h2 className="section-title">Cost (optional)</h2>
+            <h2 className="section-title"><Trans>Cost (optional)</Trans></h2>
 
             <div className="grid gap-4 sm:grid-cols-2">
                 <div className="grid gap-2">
                     <label htmlFor="parts-cost" className="text-sm">
-                        Parts (€)
+                        <Trans>Parts (€)</Trans>
                     </label>
                     <input data-slot="input"
                         id="parts-cost"
@@ -27,7 +29,7 @@ export default function ServiceCost({
 
                 <div className="grid gap-2">
                     <label htmlFor="labor-cost" className="text-sm">
-                        Labor (€)
+                        <Trans>Labor (€)</Trans>
                     </label>
                     <input data-slot="input"
                         id="labor-cost"
@@ -43,7 +45,7 @@ export default function ServiceCost({
             </div>
 
             <p className="text-xs text-muted">
-                This cost will also appear in your vehicle expenses.
+                <Trans>This cost will also appear in your vehicle expenses.</Trans>
             </p>
         </>
     )

@@ -274,3 +274,7 @@ msgstr "Зареждане..."
 #: src/app/(site)/(dashboard)/garrage/loading.tsx:20
 msgid "Opening your garage..."
 msgstr "Отваряне на гаража ви..."
+
+#: src/shared/components/Modal/Modal.tsx:62
+msgid "Close modal"
+msgstr "Затворете прозореца"

@@ -1,5 +1,6 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
 import { Dialog } from "@base-ui/react/dialog";
 import { X } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -26,6 +27,7 @@ export default function Modal({
   popupProps,
   backdropClassName,
 }: Props) {
+  const { t } = useLingui();
   const router = useRouter();
 
   function handleOpenChange(open: boolean) {
@@ -57,7 +59,7 @@ export default function Modal({
               </Dialog.Title>
               <Dialog.Close
                 type="button"
-                aria-label="Close modal"
+                aria-label={t`Close modal`}
                 className="cursor-pointer rounded-lg p-2 text-slate-400 hover:bg-white/5"
               >
                 <X className="size-5" aria-hidden="true" />

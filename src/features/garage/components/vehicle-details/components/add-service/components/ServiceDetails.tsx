@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { useState } from "react";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import type { Props } from "@/features/garage/types/add-service-form";
@@ -5,41 +7,42 @@ import type { Props } from "@/features/garage/types/add-service-form";
 
 export default function ServiceDetails({    errors,
 }: Props) {
+  const { t } = useLingui();
     const [serviceType, setServiceType] = useState("");
     const [visitReason, setVisitReason] = useState("");
 
     return (
         <>
-            <h2 className="section-title">Service details</h2>
+            <h2 className="section-title"><Trans>Service details</Trans></h2>
 
             <div className="grid items-start gap-4 sm:grid-cols-2">
                 <div className="grid gap-2">
                     <label htmlFor="service-type" className="form-field-label">
-                        Service type *
+                        <Trans>Service type *</Trans>
                     </label>
                     <select id="service-type" className="form-select" name="serviceType" value={serviceType} onChange={(event) => setServiceType(event.target.value)}>
-                        <option value="">Select service</option>
-                        <option value="oil">Oil & filters</option>
-                        <option value="brakes">Brakes</option>
-                        <option value="tires">Tires & wheels</option>
-                        <option value="battery">Battery</option>
-                        <option value="timing">Engine timing belt / chain</option>
-                        <option value="transmission">Transmission & clutch</option>
-                        <option value="drivetrain">Drivetrain & differential</option>
-                        <option value="suspension">Suspension & steering</option>
-                        <option value="air-conditioning">Air conditioning</option>
-                        <option value="cooling">Cooling system</option>
-                        <option value="electrical">Electrical system</option>
-                        <option value="engine">Engine repair</option>
-                        <option value="exhaust">Exhaust system</option>
-                        <option value="bodywork">Bodywork & accessories</option>
-                        <option value="other">Other</option>
+                        <option value=""><Trans>Select service</Trans></option>
+                        <option value="oil"><Trans>Oil & filters</Trans></option>
+                        <option value="brakes"><Trans>Brakes</Trans></option>
+                        <option value="tires"><Trans>Tyres & wheels</Trans></option>
+                        <option value="battery"><Trans>Battery</Trans></option>
+                        <option value="timing"><Trans>Timing belt / chain</Trans></option>
+                        <option value="transmission"><Trans>Transmission & clutch</Trans></option>
+                        <option value="drivetrain"><Trans>Drivetrain & differential</Trans></option>
+                        <option value="suspension"><Trans>Suspension & steering</Trans></option>
+                        <option value="air-conditioning"><Trans>Air conditioning</Trans></option>
+                        <option value="cooling"><Trans>Cooling system</Trans></option>
+                        <option value="electrical"><Trans>Electrical system</Trans></option>
+                        <option value="engine"><Trans>Engine repair</Trans></option>
+                        <option value="exhaust"><Trans>Exhaust system</Trans></option>
+                        <option value="bodywork"><Trans>Bodywork & accessories</Trans></option>
+                        <option value="other"><Trans>Other</Trans></option>
                     </select>
                     <FieldError message={errors.serviceType} />
                     {serviceType === "other" && (
                         <div className="grid gap-2">
                             <label htmlFor="custom-service-type" className="form-field-label">
-                                Specify service *
+                                <Trans>Specify service *</Trans>
                             </label>
                             <input
                                 data-slot="input"
@@ -47,8 +50,8 @@ export default function ServiceDetails({    errors,
                                 type="text"
                                 required
                                 pattern={".*\\S.*"}
-                                title="Enter a service description."
-                                placeholder="Describe the service"
+                                title={t`Enter a service description.`}
+                                placeholder={t`Describe the service`}
                                 className="native-input"
                                 name="customServiceType"
                             />
@@ -59,21 +62,21 @@ export default function ServiceDetails({    errors,
 
                 <div className="grid gap-2">
                     <label htmlFor="visit-reason" className="form-field-label" >
-                        Reason for visit
+                        <Trans>Reason for visit</Trans>
                     </label>
                     <select id="visit-reason" className="form-select" name="visitReason" value={visitReason} onChange={(event) => setVisitReason(event.target.value)}>
-                        <option value="">Select reason</option>
-                        <option value="scheduled">Scheduled maintenance</option>
-                        <option value="repair">Repair</option>
-                        <option value="diagnostics">Diagnostics</option>
-                        <option value="recall">Manufacturer recall</option>
-                        <option value="other">Other</option>
+                        <option value=""><Trans>Select reason</Trans></option>
+                        <option value="scheduled"><Trans>Scheduled maintenance</Trans></option>
+                        <option value="repair"><Trans>Repair</Trans></option>
+                        <option value="diagnostics"><Trans>Diagnostics</Trans></option>
+                        <option value="recall"><Trans>Manufacturer recall</Trans></option>
+                        <option value="other"><Trans>Other</Trans></option>
                     </select>
                     <FieldError message={errors.visitReason} />
                     {visitReason === "other" && (
                         <div className="grid gap-2">
                             <label htmlFor="custom-visit-reason" className="form-field-label">
-                                Specify reason *
+                                <Trans>Specify reason *</Trans>
                             </label>
                             <input
                                 data-slot="input"
@@ -81,8 +84,8 @@ export default function ServiceDetails({    errors,
                                 type="text"
                                 required
                                 pattern={".*\\S.*"}
-                                title="Enter a reason for the visit."
-                                placeholder="Describe the reason for your visit"
+                                title={t`Enter a reason for the visit.`}
+                                placeholder={t`Describe the reason for your visit`}
                                 className="native-input"
                                 name="customVisitReason"
                             />
@@ -94,7 +97,7 @@ export default function ServiceDetails({    errors,
             <div className="grid gap-4 sm:grid-cols-2">
                 <div className="grid gap-2">
                     <label htmlFor="service-date" className="form-field-label">
-                        Date *
+                        <Trans>Date *</Trans>
                     </label>
                     <input data-slot="input"
                         id="service-date"
@@ -107,7 +110,7 @@ export default function ServiceDetails({    errors,
 
                 <div className="grid gap-2">
                     <label htmlFor="service-mileage" className="form-field-label">
-                        Mileage (km) *
+                        <Trans>Mileage (km) *</Trans>
                     </label>
                     <input data-slot="input"
                         id="service-mileage"
@@ -123,12 +126,12 @@ export default function ServiceDetails({    errors,
             </div>
             <div className="grid gap-2">
                 <label htmlFor="service-provider" className="form-field-label">
-                    Workshop / mechanic
+                    <Trans>Workshop / mechanic</Trans>
                 </label>
                 <input data-slot="input"
                     id="service-provider"
                     type="text"
-                    placeholder="Workshop name or DIY"
+                    placeholder={t`Workshop name or DIY`}
                     className="native-input"
                     name="provider"
                 />
@@ -137,12 +140,12 @@ export default function ServiceDetails({    errors,
 
             <div className="grid gap-2">
                 <label htmlFor="service-work" className="form-field-label">
-                    Work performed
+                    <Trans>Work performed</Trans>
                 </label>
                 <textarea
                     id="service-work"
                     rows={3}
-                    placeholder="Describe what was checked, repaired or replaced."
+                    placeholder={t`Describe what was checked, repaired or replaced.`}
                     className="form-textarea"
                     name="workPerformed"
                 />
