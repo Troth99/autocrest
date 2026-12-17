@@ -52,6 +52,7 @@ msgstr "Et hovedkjøretøy er allerede angitt. Fjern avmerkingen for «Angi som 
 msgid "A vehicle with these unique details already exists."
 msgstr "Et kjøretøy med disse unike opplysningene finnes allerede."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:84
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:41
 msgid "Accessories"
 msgstr "Tilbehør"
@@ -69,6 +70,7 @@ msgstr "LEGG TIL ET KJØRETØY"
 msgid "Add car service"
 msgstr "Legg til service"
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/add/page.tsx:24
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:21
 msgid "Add expense"
 msgstr "Legg til utgift"
@@ -132,6 +134,26 @@ msgstr "Allerede primært"
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:35
 msgid "Amount"
 msgstr "Beløp"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:106
+msgid "Amount (EUR)"
+msgstr "Beløp (EUR)"
+
+#: src/features/garage/validators/add-expense-validator.ts:39
+msgid "Amount is required."
+msgstr "Skriv inn et beløp."
+
+#: src/features/garage/validators/add-expense-validator.ts:49
+msgid "Amount is too large."
+msgstr "Beløpet er for høyt."
+
+#: src/features/garage/validators/add-expense-validator.ts:48
+msgid "Amount must be greater than zero."
+msgstr "Beløpet må være større enn null."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:131
+msgid "Any extra details about this expense"
+msgstr "Flere opplysninger om denne utgiften"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:98
 msgid "Any other details you want to keep."
@@ -213,6 +235,7 @@ msgstr "Bobil"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
 #: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:152
 #: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:114
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:30
 msgid "Cancel"
@@ -227,6 +250,7 @@ msgstr "Bil"
 msgid "Catalogue number"
 msgstr "Katalognummer"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:66
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:33
 msgid "Category"
 msgstr "Kategori"
@@ -241,6 +265,7 @@ msgstr "Vognkortnummer"
 msgid "Change photo"
 msgstr "Endre bilde"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:79
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:36
 msgid "Charging"
 msgstr "Lading"
@@ -333,6 +358,7 @@ msgstr "Velg bilde av kjøretøyet"
 msgid "Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
 msgstr "Velg kjøretøybilde (JPG, PNG eller WebP, maks. 2 MB)"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:83
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:40
 msgid "Cleaning"
 msgstr "Rengjøring"
@@ -367,7 +393,7 @@ msgstr "Farge"
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:60
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:65
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:70
-#: src/features/garage/components/garage-home/GarageOverview.tsx:70
+#: src/features/garage/components/garage-home/GarageOverview.tsx:68
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
 #: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:22
 msgid "Coming soon"
@@ -444,6 +470,11 @@ msgstr "Kunne ikke lese bildet. Prøv igjen."
 msgid "Could not remove photo."
 msgstr "Kunne ikke fjerne bildet."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:36
+#: src/features/garage/services/vehicle-expensses.service.ts:41
+msgid "Could not save the expense. Please try again."
+msgstr "Utgiften kunne ikke lagres. Prøv igjen."
+
 #: src/features/garage/utils/getServiceFormMessage.ts:24
 msgid "Could not save the service. Please try again."
 msgstr "Kunne ikke lagre servicen. Prøv igjen."
@@ -510,6 +541,7 @@ msgstr "Nåværende kilometerstand (km) *"
 msgid "Current mileage: {0} km"
 msgstr "Nåværende kilometerstand: {0} km"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:92
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:34
 msgid "Date"
 msgstr "Dato"
@@ -579,7 +611,7 @@ msgstr "Opplasting av dokumenter og forsikringsoversikt kommer snart."
 msgid "Documents"
 msgstr "Dokumenter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:24
+#: src/features/garage/components/garage-home/GarageOverview.tsx:22
 msgid "Documents & deadlines"
 msgstr "Dokumenter og frister"
 
@@ -641,6 +673,10 @@ msgstr "f.eks. 5W-30, produsentgodkjenning"
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:40
 msgid "e.g. 85000"
 msgstr "f.eks. 85000"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:57
+msgid "e.g. Annual insurance"
+msgstr "f.eks. Årsforsikring"
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:113
 msgid "e.g. BG"
@@ -748,6 +784,7 @@ msgstr "Oppgi en beskrivelse av servicen."
 
 #: src/features/garage/utils/getServiceFormMessage.ts:6
 #: src/features/garage/utils/getVehicleFormMessage.ts:65
+#: src/features/garage/validators/add-expense-validator.ts:35
 msgid "Enter a valid date."
 msgstr "Skriv inn en gyldig dato."
 
@@ -778,6 +815,10 @@ msgstr "Skriv inn et positivt heltall eller null."
 #: src/features/garage/utils/getVehicleFormMessage.ts:14
 msgid "Enter a year from 1886 onwards."
 msgstr "Skriv inn et årstall fra 1886 eller senere."
+
+#: src/features/garage/validators/add-expense-validator.ts:42
+msgid "Enter an amount with up to two decimal places."
+msgstr "Skriv inn et beløp med maksimalt to desimaler."
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:47
 msgid "Enter the fluid type"
@@ -838,7 +879,7 @@ msgstr "Euro 6"
 msgid "Every visit. Every repair. All in one place."
 msgstr "Hvert verkstedbesøk. Hver reparasjon. Alt på ett sted."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:50
+#: src/features/garage/components/garage-home/GarageOverview.tsx:48
 msgid "Everything for your vehicles, in one place."
 msgstr "Alt for kjøretøyene dine på ett sted."
 
@@ -851,11 +892,31 @@ msgstr "Eksosanlegg"
 msgid "Expense"
 msgstr "Utgift"
 
+#: src/features/garage/validators/add-expense-validator.ts:34
+msgid "Expense date is required."
+msgstr "Oppgi datoen for utgiften."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:48
+msgid "Expense details"
+msgstr "Opplysninger om utgiften"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:51
+msgid "Expense name"
+msgstr "Navn på utgiften"
+
+#: src/features/garage/validators/add-expense-validator.ts:10
+msgid "Expense name is required."
+msgstr "Skriv inn et navn på utgiften."
+
+#: src/features/garage/validators/add-expense-validator.ts:11
+msgid "Expense name must be 120 characters or fewer."
+msgstr "Navnet kan ha maksimalt 120 tegn."
+
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:19
 msgid "Expenses"
 msgstr "Utgifter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+#: src/features/garage/components/garage-home/GarageOverview.tsx:26
 msgid "Expiry reminders"
 msgstr "Påminnelser om utløpsdatoer"
 
@@ -884,6 +945,7 @@ msgid "Follow-up visit needed"
 msgstr "Nytt verkstedbesøk nødvendig"
 
 #: src/features/garage/components/garage-home/VehicleCard.tsx:99
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:78
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:35
 msgid "Fuel"
@@ -897,7 +959,7 @@ msgstr "Drivstofftype"
 msgid "Fuel type *"
 msgstr "Drivstofftype *"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+#: src/features/garage/components/garage-home/GarageOverview.tsx:32
 msgid "Fuel, repairs & other expenses"
 msgstr "Drivstoff, reparasjoner og andre utgifter"
 
@@ -905,7 +967,7 @@ msgstr "Drivstoff, reparasjoner og andre utgifter"
 msgid "FWD"
 msgstr "FWD"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:47
+#: src/features/garage/components/garage-home/GarageOverview.tsx:45
 msgid "Garage organiser"
 msgstr "Garasjeoversikt"
 
@@ -936,11 +998,12 @@ msgstr "Hybrid"
 msgid "I confirm this adjustment replaces the current mileage reading and date."
 msgstr "Jeg bekrefter at denne justeringen erstatter nåværende kilometerstand og dato."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:37
 msgid "Insurance"
 msgstr "Forsikring"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+#: src/features/garage/components/garage-home/GarageOverview.tsx:26
 msgid "Insurance & inspection"
 msgstr "Forsikring og EU-kontroll"
 
@@ -952,7 +1015,7 @@ msgstr "Ugyldig format på kjøretøy-ID."
 msgid "Invoice / work order number"
 msgstr "Faktura- / arbeidsordrenummer"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:31
+#: src/features/garage/components/garage-home/GarageOverview.tsx:29
 msgid "Invoices & expenses"
 msgstr "Fakturaer og utgifter"
 
@@ -964,11 +1027,11 @@ msgstr "JPEG, PNG eller WebP. Maksimalt 5 MB."
 msgid "JPG, PNG or WebP, maximum 2 MB"
 msgstr "JPG, PNG eller WebP, maks. 2 MB"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:27
+#: src/features/garage/components/garage-home/GarageOverview.tsx:25
 msgid "Keep insurance, inspections and vehicle documents in one place."
 msgstr "Samle forsikringer, kontrollrapporter og kjøretøydokumenter på ett sted."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:14
+#: src/features/garage/components/garage-home/GarageOverview.tsx:12
 msgid "Keep repairs, oil changes and your next service together."
 msgstr "Hold oversikt over reparasjoner, oljeskift og neste service."
 
@@ -1192,9 +1255,17 @@ msgstr "Ikke angitt"
 msgid "Notes"
 msgstr "Notater"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:124
+msgid "Notes (optional)"
+msgstr "Notater (valgfritt)"
+
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:36
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Notater om kjøretøyet, endringer eller annet du vil huske."
+
+#: src/features/garage/validators/add-expense-validator.ts:54
+msgid "Notes must be 2000 characters or fewer."
+msgstr "Notatene kan ha maksimalt 2000 tegn."
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
@@ -1210,13 +1281,14 @@ msgstr "Olje og filtre"
 msgid "Optional information about when you bought your vehicle."
 msgstr "Valgfrie opplysninger om kjøpet av kjøretøyet."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:33
+#: src/features/garage/components/garage-home/GarageOverview.tsx:31
 msgid "Organise receipts and see what each vehicle costs to run."
 msgstr "Organiser kvitteringer og følg driftskostnadene for hvert kjøretøy."
 
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:69
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:85
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:30
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:40
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:74
@@ -1230,6 +1302,7 @@ msgstr "Annet"
 msgid "Other service"
 msgstr "Annen service"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:82
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:39
 msgid "Parking & tolls"
 msgstr "Parkering og bompenger"
@@ -1370,7 +1443,7 @@ msgstr "Grunn"
 msgid "Reason for visit"
 msgstr "Grunn til besøket"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+#: src/features/garage/components/garage-home/GarageOverview.tsx:32
 msgid "Receipts & invoices"
 msgstr "Kvitteringer og fakturaer"
 
@@ -1378,9 +1451,17 @@ msgstr "Kvitteringer og fakturaer"
 msgid "Recommended future repairs"
 msgstr "Anbefalte fremtidige reparasjoner"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:44
+msgid "Record fuel, insurance, parking and other costs for this vehicle."
+msgstr "Registrer drivstoff, forsikring, parkering og andre kostnader for kjøretøyet."
+
 #: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:73
 msgid "Record maintenance or a repair. Start with the service type, date and mileage."
 msgstr "Registrer vedlikehold eller reparasjon. Start med servicetype, dato og kilometerstand."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:140
+msgid "Record repair and maintenance costs through Add service to keep them linked to the service record."
+msgstr "Registrer reparasjons- og vedlikeholdskostnader via «Legg til service» slik at de knyttes til serviceoppføringen."
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:58
 msgid "Record your latest odometer reading."
@@ -1465,12 +1546,17 @@ msgstr "RWD"
 msgid "Save"
 msgstr "Lagre"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/components/AddExpenseButton.tsx:16
+msgid "Save expense"
+msgstr "Lagre utgift"
+
 #: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
 msgid "Save service"
 msgstr "Lagre service"
 
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+#: src/features/garage/components/vehicle-details/components/add-expense/components/AddExpenseButton.tsx:16
 #: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:21
 msgid "Saving..."
@@ -1526,6 +1612,14 @@ msgstr "Søk: {label}"
 msgid "Seats"
 msgstr "Antall seter"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:76
+msgid "Select a category"
+msgstr "Velg en kategori"
+
+#: src/features/garage/validators/add-expense-validator.ts:15
+msgid "Select a category."
+msgstr "Velg en kategori."
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:114
 msgid "Select a clear photo of your registration document (Part I or Part II)."
 msgstr "Velg et tydelig bilde av vognkortet ditt (del I eller del II)."
@@ -1537,6 +1631,10 @@ msgstr "Velg et bilde, og hent deretter kjøretøyopplysningene."
 #: src/features/garage/utils/getServiceFormMessage.ts:14
 msgid "Select a service."
 msgstr "Velg en service."
+
+#: src/features/garage/validators/add-expense-validator.ts:28
+msgid "Select a valid category."
+msgstr "Velg en gyldig kategori."
 
 #: src/features/garage/utils/getServiceFormMessage.ts:19
 msgid "Select a valid fluid."
@@ -1588,7 +1686,7 @@ msgstr "Valgt: {0}"
 msgid "Semi-automatic"
 msgstr "Halvautomatisk"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:12
+#: src/features/garage/components/garage-home/GarageOverview.tsx:10
 msgid "Service & maintenance"
 msgstr "Service og vedlikehold"
 
@@ -1601,7 +1699,7 @@ msgstr "Servicedato er påkrevd."
 msgid "Service details"
 msgstr "Serviceopplysninger"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:15
+#: src/features/garage/components/garage-home/GarageOverview.tsx:13
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:23
 msgid "Service history"
@@ -1631,7 +1729,7 @@ msgstr "Angi som primært"
 msgid "Show all vehicles"
 msgstr "Vis alle kjøretøy"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+#: src/features/garage/components/garage-home/GarageOverview.tsx:19
 msgid "Size, DOT & installation mileage"
 msgstr "Dimensjon, DOT og kilometerstand ved montering"
 
@@ -1663,7 +1761,7 @@ msgstr "Oppgi grunnen til besøket."
 msgid "Specify the service."
 msgstr "Oppgi servicen."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+#: src/features/garage/components/garage-home/GarageOverview.tsx:19
 msgid "Summer · Winter · All-season"
 msgstr "Sommer · Vinter · Helår"
 
@@ -1676,6 +1774,7 @@ msgstr "Hjuloppheng og styring"
 msgid "Symptoms before service"
 msgstr "Symptomer før service"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:81
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:38
 msgid "Tax & registration"
 msgstr "Avgifter og registrering"
@@ -1758,6 +1857,10 @@ msgstr "Dette kjøretøyet og bildene slettes permanent. Handlingen kan ikke ang
 msgid "This vehicle is not available for photo upload."
 msgstr "Det er ikke mulig å laste opp bilder for dette kjøretøyet."
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:34
+msgid "This vehicle may have been removed, or it isn't available in your garage."
+msgstr "Kjøretøyet kan ha blitt fjernet eller er ikke tilgjengelig i garasjen din."
+
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
 msgid "Three most recent vehicle expenses"
 msgstr "De tre siste kjøretøyutgiftene"
@@ -1771,7 +1874,7 @@ msgstr "Registerreim / registerkjede"
 msgid "Total expenses"
 msgstr "Totale utgifter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:20
+#: src/features/garage/components/garage-home/GarageOverview.tsx:18
 msgid "Track your summer and winter sets, sizes and tyre changes."
 msgstr "Hold oversikt over sommer- og vinterdekk, dimensjoner og dekkskift."
 
@@ -1811,7 +1914,7 @@ msgstr "Lastebil"
 msgid "Try a different vehicle name or registration plate."
 msgstr "Prøv et annet kjøretøynavn eller registreringsnummer."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:18
+#: src/features/garage/components/garage-home/GarageOverview.tsx:16
 msgid "Tyre sets"
 msgstr "Dekksett"
 
@@ -1820,7 +1923,7 @@ msgstr "Dekksett"
 msgid "Tyres & wheels"
 msgstr "Dekk og hjul"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:15
+#: src/features/garage/components/garage-home/GarageOverview.tsx:13
 msgid "Upcoming maintenance"
 msgstr "Kommende vedlikehold"
 
@@ -1883,6 +1986,10 @@ msgstr "Kjøretøyets identifikasjonsnummer"
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:22
 msgid "Vehicle maintenance"
 msgstr "Vedlikehold av kjøretøyet"
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:31
+msgid "Vehicle not found"
+msgstr "Fant ikke kjøretøyet"
 
 #: src/features/garage/components/vehicle-details/VehicleDetails.tsx:43
 msgid "Vehicle overview"
@@ -1977,11 +2084,3 @@ msgstr "Kjøretøyene dine"
 #: src/features/garage/components/garrage-header/GarageHeader.tsx:31
 msgid "Your vehicles, organised."
 msgstr "Kjøretøyene dine, i orden."
-
-#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:31
-msgid "Vehicle not found"
-msgstr "Fant ikke kjøretøyet"
-
-#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:34
-msgid "This vehicle may have been removed, or it isn't available in your garage."
-msgstr "Kjøretøyet kan ha blitt fjernet eller er ikke tilgjengelig i garasjen din."

@@ -52,6 +52,7 @@ msgstr "Ett huvudfordon är redan angett. Avmarkera ”Ange som mitt huvudfordon
 msgid "A vehicle with these unique details already exists."
 msgstr "Ett fordon med dessa unika uppgifter finns redan."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:84
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:41
 msgid "Accessories"
 msgstr "Tillbehör"
@@ -69,6 +70,7 @@ msgstr "LÄGG TILL ETT FORDON"
 msgid "Add car service"
 msgstr "Lägg till service"
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/add/page.tsx:24
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:21
 msgid "Add expense"
 msgstr "Lägg till utgift"
@@ -132,6 +134,26 @@ msgstr "Redan primärt"
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:35
 msgid "Amount"
 msgstr "Belopp"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:106
+msgid "Amount (EUR)"
+msgstr "Belopp (EUR)"
+
+#: src/features/garage/validators/add-expense-validator.ts:39
+msgid "Amount is required."
+msgstr "Ange ett belopp."
+
+#: src/features/garage/validators/add-expense-validator.ts:49
+msgid "Amount is too large."
+msgstr "Beloppet är för stort."
+
+#: src/features/garage/validators/add-expense-validator.ts:48
+msgid "Amount must be greater than zero."
+msgstr "Beloppet måste vara större än noll."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:131
+msgid "Any extra details about this expense"
+msgstr "Ytterligare information om utgiften"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:98
 msgid "Any other details you want to keep."
@@ -213,6 +235,7 @@ msgstr "Husbil"
 
 #: src/features/garage/components/add-vehicle/AddVehicleForm.tsx:121
 #: src/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog.tsx:84
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:152
 #: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:114
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:30
 msgid "Cancel"
@@ -227,6 +250,7 @@ msgstr "Bil"
 msgid "Catalogue number"
 msgstr "Katalognummer"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:66
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:33
 msgid "Category"
 msgstr "Kategori"
@@ -241,6 +265,7 @@ msgstr "Registreringsbevisets nummer"
 msgid "Change photo"
 msgstr "Byt foto"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:79
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:36
 msgid "Charging"
 msgstr "Laddning"
@@ -333,6 +358,7 @@ msgstr "Välj foto av fordonet"
 msgid "Choose vehicle photo (JPG, PNG or WebP, maximum 2 MB)"
 msgstr "Välj fordonsfoto (JPG, PNG eller WebP, högst 2 MB)"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:83
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:40
 msgid "Cleaning"
 msgstr "Rengöring"
@@ -367,7 +393,7 @@ msgstr "Färg"
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:60
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:65
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:70
-#: src/features/garage/components/garage-home/GarageOverview.tsx:70
+#: src/features/garage/components/garage-home/GarageOverview.tsx:68
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
 #: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:22
 msgid "Coming soon"
@@ -444,6 +470,11 @@ msgstr "Det gick inte att läsa fotot. Försök igen."
 msgid "Could not remove photo."
 msgstr "Det gick inte att ta bort fotot."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:36
+#: src/features/garage/services/vehicle-expensses.service.ts:41
+msgid "Could not save the expense. Please try again."
+msgstr "Utgiften kunde inte sparas. Försök igen."
+
 #: src/features/garage/utils/getServiceFormMessage.ts:24
 msgid "Could not save the service. Please try again."
 msgstr "Det gick inte att spara servicen. Försök igen."
@@ -510,6 +541,7 @@ msgstr "Aktuell mätarställning (km) *"
 msgid "Current mileage: {0} km"
 msgstr "Aktuell mätarställning: {0} km"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:92
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:34
 msgid "Date"
 msgstr "Datum"
@@ -579,7 +611,7 @@ msgstr "Uppladdning av dokument och försäkringsuppgifter kommer snart."
 msgid "Documents"
 msgstr "Dokument"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:24
+#: src/features/garage/components/garage-home/GarageOverview.tsx:22
 msgid "Documents & deadlines"
 msgstr "Dokument och viktiga datum"
 
@@ -641,6 +673,10 @@ msgstr "t.ex. 5W-30, tillverkargodkännande"
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:40
 msgid "e.g. 85000"
 msgstr "t.ex. 85000"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:57
+msgid "e.g. Annual insurance"
+msgstr "t.ex. Årsförsäkring"
 
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:113
 msgid "e.g. BG"
@@ -748,6 +784,7 @@ msgstr "Ange en beskrivning av servicen."
 
 #: src/features/garage/utils/getServiceFormMessage.ts:6
 #: src/features/garage/utils/getVehicleFormMessage.ts:65
+#: src/features/garage/validators/add-expense-validator.ts:35
 msgid "Enter a valid date."
 msgstr "Ange ett giltigt datum."
 
@@ -778,6 +815,10 @@ msgstr "Ange ett positivt heltal eller noll."
 #: src/features/garage/utils/getVehicleFormMessage.ts:14
 msgid "Enter a year from 1886 onwards."
 msgstr "Ange ett årtal från 1886 eller senare."
+
+#: src/features/garage/validators/add-expense-validator.ts:42
+msgid "Enter an amount with up to two decimal places."
+msgstr "Ange ett belopp med högst två decimaler."
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:47
 msgid "Enter the fluid type"
@@ -838,7 +879,7 @@ msgstr "Euro 6"
 msgid "Every visit. Every repair. All in one place."
 msgstr "Varje verkstadsbesök. Varje reparation. Allt på ett ställe."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:50
+#: src/features/garage/components/garage-home/GarageOverview.tsx:48
 msgid "Everything for your vehicles, in one place."
 msgstr "Allt för dina fordon på ett ställe."
 
@@ -851,11 +892,31 @@ msgstr "Avgassystem"
 msgid "Expense"
 msgstr "Utgift"
 
+#: src/features/garage/validators/add-expense-validator.ts:34
+msgid "Expense date is required."
+msgstr "Ange datum för utgiften."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:48
+msgid "Expense details"
+msgstr "Uppgifter om utgiften"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:51
+msgid "Expense name"
+msgstr "Utgiftens namn"
+
+#: src/features/garage/validators/add-expense-validator.ts:10
+msgid "Expense name is required."
+msgstr "Ange ett namn på utgiften."
+
+#: src/features/garage/validators/add-expense-validator.ts:11
+msgid "Expense name must be 120 characters or fewer."
+msgstr "Namnet får innehålla högst 120 tecken."
+
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:19
 msgid "Expenses"
 msgstr "Utgifter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+#: src/features/garage/components/garage-home/GarageOverview.tsx:26
 msgid "Expiry reminders"
 msgstr "Påminnelser om sista giltighetsdag"
 
@@ -884,6 +945,7 @@ msgid "Follow-up visit needed"
 msgstr "Återbesök behövs"
 
 #: src/features/garage/components/garage-home/VehicleCard.tsx:99
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:78
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:35
 msgid "Fuel"
@@ -897,7 +959,7 @@ msgstr "Bränsletyp"
 msgid "Fuel type *"
 msgstr "Bränsletyp *"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+#: src/features/garage/components/garage-home/GarageOverview.tsx:32
 msgid "Fuel, repairs & other expenses"
 msgstr "Bränsle, reparationer och övriga utgifter"
 
@@ -905,7 +967,7 @@ msgstr "Bränsle, reparationer och övriga utgifter"
 msgid "FWD"
 msgstr "FWD"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:47
+#: src/features/garage/components/garage-home/GarageOverview.tsx:45
 msgid "Garage organiser"
 msgstr "Garageöversikt"
 
@@ -936,11 +998,12 @@ msgstr "Hybrid"
 msgid "I confirm this adjustment replaces the current mileage reading and date."
 msgstr "Jag bekräftar att denna justering ersätter den aktuella mätarställningen och datumet."
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:37
 msgid "Insurance"
 msgstr "Försäkring"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+#: src/features/garage/components/garage-home/GarageOverview.tsx:26
 msgid "Insurance & inspection"
 msgstr "Försäkring och besiktning"
 
@@ -952,7 +1015,7 @@ msgstr "Ogiltigt format på fordons-ID."
 msgid "Invoice / work order number"
 msgstr "Faktura- / arbetsordernummer"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:31
+#: src/features/garage/components/garage-home/GarageOverview.tsx:29
 msgid "Invoices & expenses"
 msgstr "Fakturor och utgifter"
 
@@ -964,11 +1027,11 @@ msgstr "JPEG, PNG eller WebP. Högst 5 MB."
 msgid "JPG, PNG or WebP, maximum 2 MB"
 msgstr "JPG, PNG eller WebP, högst 2 MB"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:27
+#: src/features/garage/components/garage-home/GarageOverview.tsx:25
 msgid "Keep insurance, inspections and vehicle documents in one place."
 msgstr "Samla försäkringar, besiktningar och fordonsdokument på ett ställe."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:14
+#: src/features/garage/components/garage-home/GarageOverview.tsx:12
 msgid "Keep repairs, oil changes and your next service together."
 msgstr "Håll koll på reparationer, oljebyten och nästa service."
 
@@ -1192,9 +1255,17 @@ msgstr "Inte angivet"
 msgid "Notes"
 msgstr "Anteckningar"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:124
+msgid "Notes (optional)"
+msgstr "Anteckningar (valfritt)"
+
 #: src/features/garage/components/vehicle-fields/VehicleAdditionalDetails.tsx:36
 msgid "Notes about your vehicle, modifications, or anything else you want to remember."
 msgstr "Anteckningar om fordonet, modifieringar eller annat du vill komma ihåg."
+
+#: src/features/garage/validators/add-expense-validator.ts:54
+msgid "Notes must be 2000 characters or fewer."
+msgstr "Anteckningarna får innehålla högst 2000 tecken."
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageForm.tsx:158
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:102
@@ -1210,13 +1281,14 @@ msgstr "Olja och filter"
 msgid "Optional information about when you bought your vehicle."
 msgstr "Valfria uppgifter om köpet av fordonet."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:33
+#: src/features/garage/components/garage-home/GarageOverview.tsx:31
 msgid "Organise receipts and see what each vehicle costs to run."
 msgstr "Ordna kvitton och följ driftskostnaderna för varje fordon."
 
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
 #: src/features/garage/components/garage-home/AddVehicleButton.tsx:69
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:85
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:30
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:40
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:74
@@ -1230,6 +1302,7 @@ msgstr "Övrigt"
 msgid "Other service"
 msgstr "Annan service"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:82
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:39
 msgid "Parking & tolls"
 msgstr "Parkering och vägavgifter"
@@ -1370,7 +1443,7 @@ msgstr "Anledning"
 msgid "Reason for visit"
 msgstr "Anledning till besöket"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+#: src/features/garage/components/garage-home/GarageOverview.tsx:32
 msgid "Receipts & invoices"
 msgstr "Kvitton och fakturor"
 
@@ -1378,9 +1451,17 @@ msgstr "Kvitton och fakturor"
 msgid "Recommended future repairs"
 msgstr "Rekommenderade framtida reparationer"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:44
+msgid "Record fuel, insurance, parking and other costs for this vehicle."
+msgstr "Registrera bränsle, försäkring, parkering och andra kostnader för fordonet."
+
 #: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:73
 msgid "Record maintenance or a repair. Start with the service type, date and mileage."
 msgstr "Registrera service eller reparation. Börja med servicetyp, datum och mätarställning."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:140
+msgid "Record repair and maintenance costs through Add service to keep them linked to the service record."
+msgstr "Registrera reparations- och underhållskostnader via ”Lägg till service” så att de kopplas till serviceposten."
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:58
 msgid "Record your latest odometer reading."
@@ -1465,12 +1546,17 @@ msgstr "RWD"
 msgid "Save"
 msgstr "Spara"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/components/AddExpenseButton.tsx:16
+msgid "Save expense"
+msgstr "Spara utgift"
+
 #: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
 msgid "Save service"
 msgstr "Spara service"
 
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:18
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
+#: src/features/garage/components/vehicle-details/components/add-expense/components/AddExpenseButton.tsx:16
 #: src/features/garage/components/vehicle-details/components/add-service/components/AddServiceButton.tsx:18
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileageButtons.tsx:21
 msgid "Saving..."
@@ -1526,6 +1612,14 @@ msgstr "Sök: {label}"
 msgid "Seats"
 msgstr "Antal säten"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:76
+msgid "Select a category"
+msgstr "Välj en kategori"
+
+#: src/features/garage/validators/add-expense-validator.ts:15
+msgid "Select a category."
+msgstr "Välj en kategori."
+
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:114
 msgid "Select a clear photo of your registration document (Part I or Part II)."
 msgstr "Välj ett tydligt foto av registreringsbeviset (del I eller del II)."
@@ -1537,6 +1631,10 @@ msgstr "Välj ett foto och hämta sedan fordonsuppgifterna."
 #: src/features/garage/utils/getServiceFormMessage.ts:14
 msgid "Select a service."
 msgstr "Välj en service."
+
+#: src/features/garage/validators/add-expense-validator.ts:28
+msgid "Select a valid category."
+msgstr "Välj en giltig kategori."
 
 #: src/features/garage/utils/getServiceFormMessage.ts:19
 msgid "Select a valid fluid."
@@ -1588,7 +1686,7 @@ msgstr "Valt: {0}"
 msgid "Semi-automatic"
 msgstr "Halvautomatisk"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:12
+#: src/features/garage/components/garage-home/GarageOverview.tsx:10
 msgid "Service & maintenance"
 msgstr "Service och underhåll"
 
@@ -1601,7 +1699,7 @@ msgstr "Servicedatum krävs."
 msgid "Service details"
 msgstr "Serviceuppgifter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:15
+#: src/features/garage/components/garage-home/GarageOverview.tsx:13
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:23
 msgid "Service history"
@@ -1631,7 +1729,7 @@ msgstr "Ange som primärt"
 msgid "Show all vehicles"
 msgstr "Visa alla fordon"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+#: src/features/garage/components/garage-home/GarageOverview.tsx:19
 msgid "Size, DOT & installation mileage"
 msgstr "Dimension, DOT och mätarställning vid montering"
 
@@ -1663,7 +1761,7 @@ msgstr "Ange anledningen till besöket."
 msgid "Specify the service."
 msgstr "Ange servicen."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+#: src/features/garage/components/garage-home/GarageOverview.tsx:19
 msgid "Summer · Winter · All-season"
 msgstr "Sommar · Vinter · Året runt"
 
@@ -1676,6 +1774,7 @@ msgstr "Fjädring och styrning"
 msgid "Symptoms before service"
 msgstr "Symtom före service"
 
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:81
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:38
 msgid "Tax & registration"
 msgstr "Skatt och registrering"
@@ -1758,6 +1857,10 @@ msgstr "Detta fordon och dess foton tas bort permanent. Åtgärden kan inte ång
 msgid "This vehicle is not available for photo upload."
 msgstr "Det går inte att ladda upp foton för det här fordonet."
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:34
+msgid "This vehicle may have been removed, or it isn't available in your garage."
+msgstr "Fordonet kan ha tagits bort eller är inte tillgängligt i ditt garage."
+
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable.tsx:28
 msgid "Three most recent vehicle expenses"
 msgstr "De tre senaste fordonsutgifterna"
@@ -1771,7 +1874,7 @@ msgstr "Kamrem / kamkedja"
 msgid "Total expenses"
 msgstr "Totala utgifter"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:20
+#: src/features/garage/components/garage-home/GarageOverview.tsx:18
 msgid "Track your summer and winter sets, sizes and tyre changes."
 msgstr "Håll koll på dina sommar- och vinterdäck, dimensioner och däckbyten."
 
@@ -1811,7 +1914,7 @@ msgstr "Lastbil"
 msgid "Try a different vehicle name or registration plate."
 msgstr "Prova ett annat fordonsnamn eller registreringsnummer."
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:18
+#: src/features/garage/components/garage-home/GarageOverview.tsx:16
 msgid "Tyre sets"
 msgstr "Däckuppsättningar"
 
@@ -1820,7 +1923,7 @@ msgstr "Däckuppsättningar"
 msgid "Tyres & wheels"
 msgstr "Däck och hjul"
 
-#: src/features/garage/components/garage-home/GarageOverview.tsx:15
+#: src/features/garage/components/garage-home/GarageOverview.tsx:13
 msgid "Upcoming maintenance"
 msgstr "Kommande underhåll"
 
@@ -1883,6 +1986,10 @@ msgstr "Fordonets identifikationsnummer"
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:22
 msgid "Vehicle maintenance"
 msgstr "Fordonsunderhåll"
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:31
+msgid "Vehicle not found"
+msgstr "Fordonet hittades inte"
 
 #: src/features/garage/components/vehicle-details/VehicleDetails.tsx:43
 msgid "Vehicle overview"
@@ -1977,11 +2084,3 @@ msgstr "Dina fordon"
 #: src/features/garage/components/garrage-header/GarageHeader.tsx:31
 msgid "Your vehicles, organised."
 msgstr "Dina fordon, i ordning."
-
-#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:31
-msgid "Vehicle not found"
-msgstr "Fordonet hittades inte"
-
-#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:34
-msgid "This vehicle may have been removed, or it isn't available in your garage."
-msgstr "Fordonet kan ha tagits bort eller är inte tillgängligt i ditt garage."
