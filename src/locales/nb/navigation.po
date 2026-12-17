@@ -278,3 +278,27 @@ msgstr "Åpner garasjen din..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Lukk dialogen"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Feil vei"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Denne veien fører ingen steder."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Selv de beste sjåførene kjører feil iblant. Siden kan ha blitt flyttet, eller lenken kan være feil."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Til forsiden"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Min garasje"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Feil 404 · Fant ikke siden"

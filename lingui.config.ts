@@ -28,6 +28,7 @@ export default defineConfig({
         "<rootDir>/src/shared/components/NavigationProgress",
         "<rootDir>/src/shared/components/Modal",
         "<rootDir>/src/app/**/loading.tsx",
+        "<rootDir>/src/app/not-found.tsx",
         "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",
         "<rootDir>/src/features/garage/components/garrage-header/GarageSearch.tsx",
       ],

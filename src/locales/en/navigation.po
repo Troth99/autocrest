@@ -278,3 +278,27 @@ msgstr "Opening your garage..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Close modal"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Wrong turn"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "This road leads nowhere."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Back to home"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "My garage"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Error 404 · Page not found"

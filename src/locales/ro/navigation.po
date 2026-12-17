@@ -278,3 +278,27 @@ msgstr "Se deschide garajul tău..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Închide fereastra"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Ai greșit drumul"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Drumul acesta nu duce nicăieri."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Chiar și cei mai buni șoferi ratează câte un viraj. Pagina poate fi mutată sau linkul poate fi incorect."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Înapoi la pagina principală"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Garajul meu"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Eroare 404 · Pagina nu a fost găsită"

@@ -1,8 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, House } from "lucide-react";
 import styles from "./not-found.module.css";
+import { Trans } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 
-export default function NotFound() {
+export default async function NotFound() {
+  await initLingui();
   return (
     <main className={`page-shell ${styles.page}`}>
       <section aria-labelledby="not-found-heading" className={styles.content}>
@@ -22,24 +25,24 @@ export default function NotFound() {
           </div>
           <span className={styles.digit}>4</span>
         </div>
-        <p className={`eyebrow ${styles.badge}`}>Wrong turn</p>
+        <p className={`eyebrow ${styles.badge}`}><Trans>Wrong turn</Trans></p>
         <h1 id="not-found-heading" className={styles.heading}>
-          This road leads nowhere.
+          <Trans>This road leads nowhere.</Trans>
         </h1>
         <p className={`section-description ${styles.description}`}>
-          Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit.
+          <Trans>Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit.</Trans>
         </p>
         <div className={styles.actions}>
           <Link href="/" className={`button-base button-primary ${styles.action}`}>
             <House className={styles.icon} aria-hidden="true" />
-            Back to home
+            <Trans>Back to home</Trans>
           </Link>
           <Link href="/garrage" className={`button-base button-secondary ${styles.action}`}>
-            My garage
+            <Trans>My garage</Trans>
             <ArrowRight className={styles.icon} aria-hidden="true" />
           </Link>
         </div>
-        <p className={styles.caption}>Error 404 · Page not found</p>
+        <p className={styles.caption}><Trans>Error 404 · Page not found</Trans></p>
       </section>
     </main>
   );

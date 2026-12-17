@@ -278,3 +278,27 @@ msgstr "Garajınız açılıyor..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Pencereyi kapat"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Yanlış yola saptın"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Bu yol bir yere çıkmıyor."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "En iyi sürücüler bile bazen bir dönüşü kaçırır. Bu sayfa taşınmış veya bağlantı geçersiz olabilir."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Ana sayfaya dön"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Garajım"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Hata 404 · Sayfa bulunamadı"

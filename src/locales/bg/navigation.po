@@ -278,3 +278,27 @@ msgstr "Отваряне на гаража ви..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Затворете прозореца"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Грешен завой"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Този път не води никъде."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Дори най-добрите шофьори пропускат завой. Страницата може да е преместена или връзката да е невалидна."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Към началната страница"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Моят гараж"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Грешка 404 · Страницата не е намерена"

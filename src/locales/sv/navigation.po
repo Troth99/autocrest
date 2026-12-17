@@ -278,3 +278,27 @@ msgstr "Öppnar ditt garage..."
 #: src/shared/components/Modal/Modal.tsx:62
 msgid "Close modal"
 msgstr "Stäng dialogrutan"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Fel väg"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Den här vägen leder ingenstans."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Även de bästa förarna missar en avfart ibland. Sidan kan ha flyttats eller så är länken felaktig."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Till startsidan"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Mitt garage"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Fel 404 · Sidan hittades inte"
