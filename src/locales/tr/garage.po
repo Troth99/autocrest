@@ -12,6 +12,26 @@ msgstr ""
 msgid "{0, plural, one {# record} other {# records}}"
 msgstr "{0, plural, one {# kayıt} other {# kayıt}}"
 
+#. placeholder {0}: matchingVehicles.length
+#: src/features/garage/GaragePage.tsx:42
+msgid "{0, plural, one {# result} other {# results}} for <0>“{query}”</0>"
+msgstr "<0>“{query}”</0> için {0, plural, one {# sonuç} other {# sonuç}}"
+
+#. placeholder {0}: vehicles.length
+#: src/features/garage/GaragePage.tsx:57
+msgid "{0, plural, one {# vehicle} other {# vehicles}}"
+msgstr "{0, plural, one {# araç} other {# araç}}"
+
+#. placeholder {0}: vehicle.engineCc.toLocaleString(i18n.locale)
+#: src/features/garage/components/garage-home/VehicleCard.tsx:122
+msgid "{0} cc"
+msgstr "{0} cm³"
+
+#. placeholder {0}: vehicle.powerHp
+#: src/features/garage/components/garage-home/VehicleCard.tsx:111
+msgid "{0} hp"
+msgstr "{0} bg"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:168
 msgid "4WD"
 msgstr "4WD"
@@ -53,7 +73,7 @@ msgstr "Servis işlemi ekle"
 msgid "Add expense"
 msgstr "Gider ekle"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:20
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:19
 msgid "Add parts, fluids or notes when you need them."
 msgstr "Gerektiğinde parça, sıvı veya not ekleyin."
 
@@ -71,8 +91,13 @@ msgid "Add service record"
 msgstr "Servis kaydı ekle"
 
 #: src/features/garage/components/add-vehicle/components/SubmittingFormAddCar.tsx:23
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:26
 msgid "Add vehicle"
 msgstr "Araç ekle"
+
+#: src/features/garage/GaragePage.tsx:71
+msgid "Add your first vehicle to keep its details and history together."
+msgstr "Bilgilerini ve geçmişini bir arada tutmak için ilk aracını ekle."
 
 #: src/features/garage/components/add-vehicle/components/VehicleFormHeader.tsx:16
 msgid "Add your vehicle"
@@ -83,11 +108,11 @@ msgstr "Aracınızı ekleyin"
 msgid "Additional details"
 msgstr "Ek bilgiler"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:16
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:15
 msgid "Additional details (optional)"
 msgstr "Ek ayrıntılar (isteğe bağlı)"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:94
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:92
 msgid "Additional notes"
 msgstr "Ek notlar"
 
@@ -108,11 +133,12 @@ msgstr "Zaten birincil"
 msgid "Amount"
 msgstr "Tutar"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:100
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:98
 msgid "Any other details you want to keep."
 msgstr "Saklamak istediğiniz diğer ayrıntılar."
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:13
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:44
 msgid "ATV"
 msgstr "ATV"
 
@@ -180,6 +206,7 @@ msgid "Business"
 msgstr "İş amaçlı"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:16
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:59
 msgid "Camper"
 msgstr "Karavan"
 
@@ -191,6 +218,7 @@ msgid "Cancel"
 msgstr "İptal"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:11
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:35
 msgid "Car"
 msgstr "Otomobil"
 
@@ -292,6 +320,10 @@ msgstr "Dosya seç"
 msgid "Choose photo"
 msgstr "Fotoğraf seç"
 
+#: src/features/garage/components/garage-home/VehicleSelect.tsx:29
+msgid "Choose vehicle"
+msgstr "Araç seç"
+
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:111
 msgid "Choose vehicle photo"
 msgstr "Araç fotoğrafı seç"
@@ -303,6 +335,10 @@ msgstr "Araç fotoğrafı seçin (JPG, PNG veya WebP, en fazla 2 MB)"
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:40
 msgid "Cleaning"
 msgstr "Temizlik"
+
+#: src/features/garage/GaragePage.tsx:48
+msgid "Clear search"
+msgstr "Aramayı temizle"
 
 #: src/features/garage/components/vehicle-details/components/mileage/UpdateMileage.tsx:46
 msgid "Close mileage form"
@@ -323,12 +359,20 @@ msgid "Colour"
 msgstr "Renk"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:58
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:40
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:45
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:50
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:55
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:60
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:65
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:70
+#: src/features/garage/components/garage-home/GarageOverview.tsx:70
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:37
 #: src/features/garage/components/vehicle-details/components/vehicleDocuments/VehicleDocuments.tsx:22
 msgid "Coming soon"
 msgstr "Yakında"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:53
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:52
 msgid "Completed — no further work needed"
 msgstr "Tamamlandı — başka işlem gerekmiyor"
 
@@ -534,6 +578,10 @@ msgstr "Belge yükleme ve sigorta kayıtları yakında kullanıma sunulacak."
 msgid "Documents"
 msgstr "Belgeler"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:24
+msgid "Documents & deadlines"
+msgstr "Belgeler ve son tarihler"
+
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:120
 #: src/features/garage/components/vehicle-details/components/actions/VehicleQuickActions.tsx:41
 msgid "Download vehicle report"
@@ -605,11 +653,11 @@ msgstr "ör. CB1234AB"
 msgid "e.g. EUR"
 msgstr "ör. EUR"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:69
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:68
 msgid "e.g. INV-2026-001"
 msgstr "ör. INV-2026-001"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:31
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:30
 msgid "e.g. Noise when braking, oil leak..."
 msgstr "ör. fren yaparken ses, yağ kaçağı..."
 
@@ -617,7 +665,7 @@ msgstr "ör. fren yaparken ses, yağ kaçağı..."
 msgid "e.g. Oil filter"
 msgstr "ör. yağ filtresi"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:86
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:84
 msgid "e.g. Replace front brake discs at the next visit."
 msgstr "ör. Bir sonraki ziyarette ön fren disklerini değiştirin."
 
@@ -639,6 +687,10 @@ msgstr "Elektrik sistemi"
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:233
 msgid "Emissions standard"
 msgstr "Emisyon standardı"
+
+#: src/features/garage/components/garage-home/VehicleCard.tsx:119
+msgid "Engine"
+msgstr "Motor"
 
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:24
 msgid "Engine capacity"
@@ -785,6 +837,10 @@ msgstr "Euro 6"
 msgid "Every visit. Every repair. All in one place."
 msgstr "Her servis ziyareti. Her onarım. Hepsi bir arada."
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:50
+msgid "Everything for your vehicles, in one place."
+msgstr "Araçlarınla ilgili her şey tek bir yerde."
+
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:38
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:32
 msgid "Exhaust system"
@@ -797,6 +853,10 @@ msgstr "Gider"
 #: src/features/garage/components/vehicle-details/components/vehicleExpenses/VehicleExpenses.tsx:19
 msgid "Expenses"
 msgstr "Giderler"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+msgid "Expiry reminders"
+msgstr "Son tarih hatırlatmaları"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:179
 msgid "Extract details"
@@ -818,10 +878,11 @@ msgstr "Sıvı türü"
 msgid "Fluids used"
 msgstr "Kullanılan sıvılar"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:56
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:55
 msgid "Follow-up visit needed"
 msgstr "Tekrar ziyaret gerekiyor"
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:99
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:80
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:35
 msgid "Fuel"
@@ -835,9 +896,17 @@ msgstr "Yakıt türü"
 msgid "Fuel type *"
 msgstr "Yakıt türü *"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+msgid "Fuel, repairs & other expenses"
+msgstr "Yakıt, onarım ve diğer giderler"
+
 #: src/features/garage/components/vehicle-fields/VehicleTechnicalFields.tsx:159
 msgid "FWD"
 msgstr "FWD"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:47
+msgid "Garage organiser"
+msgstr "Garaj yönetimi"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:26
 msgid "Gear / differential oil"
@@ -870,13 +939,21 @@ msgstr "Bu düzeltmenin mevcut kilometre değerini ve tarihi değiştirdiğini o
 msgid "Insurance"
 msgstr "Sigorta"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:28
+msgid "Insurance & inspection"
+msgstr "Sigorta ve muayene"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:46
 msgid "Invalid vehicle ID format."
 msgstr "Araç kimliği biçimi geçersiz."
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:63
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:62
 msgid "Invoice / work order number"
 msgstr "Fatura / iş emri numarası"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:31
+msgid "Invoices & expenses"
+msgstr "Faturalar ve giderler"
 
 #: src/features/garage/components/add-vehicle/components/VehicleDocumentScan.tsx:150
 msgid "JPEG, PNG or WebP. Maximum 5 MB."
@@ -885,6 +962,14 @@ msgstr "JPEG, PNG veya WebP. En fazla 5 MB."
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:104
 msgid "JPG, PNG or WebP, maximum 2 MB"
 msgstr "JPG, PNG veya WebP, en fazla 2 MB"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:27
+msgid "Keep insurance, inspections and vehicle documents in one place."
+msgstr "Sigorta, muayene ve araç belgelerini tek bir yerde sakla."
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:14
+msgid "Keep repairs, oil changes and your next service together."
+msgstr "Onarımları, yağ değişimlerini ve bir sonraki bakımı bir arada takip et."
 
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:48
 msgid "Keep the reason under 500 characters."
@@ -953,6 +1038,7 @@ msgstr "Üretici"
 msgid "Manufacturer recall"
 msgstr "Üretici geri çağırması"
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:90
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:21
 #: src/features/garage/components/vehicle-fields/VehicleMileageFields.tsx:22
 msgid "Mileage"
@@ -1020,8 +1106,13 @@ msgid "More vehicle actions"
 msgstr "Diğer araç işlemleri"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:12
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:39
 msgid "Motorcycle"
 msgstr "Motosiklet"
+
+#: src/features/garage/components/garrage-header/GarageHeader.tsx:19
+msgid "My Garage"
+msgstr "Garajım"
 
 #: src/features/garage/components/vehicle-details/components/add-service/AddServices.tsx:68
 msgid "My garage / Service"
@@ -1056,10 +1147,15 @@ msgstr "Henüz gider kaydı yok."
 msgid "No file chosen"
 msgstr "Dosya seçilmedi"
 
+#: src/features/garage/GaragePage.tsx:80
+msgid "No matching vehicles"
+msgstr "Eşleşen araç bulunamadı"
+
 #: src/features/garage/components/vehicle-details/components/information/VehicleNotes.tsx:14
 msgid "No notes added yet."
 msgstr "Henüz not eklenmedi."
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:56
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:56
 msgid "No photo added"
 msgstr "Fotoğraf eklenmedi"
@@ -1076,6 +1172,8 @@ msgstr "Yaklaşan bakım kaydı yok. Bir servis kaydında sonraki bakım tarihin
 msgid "No vehicle details were readable in this photo."
 msgstr "Bu fotoğrafta okunabilir araç bilgisi bulunamadı."
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:112
+#: src/features/garage/components/garage-home/VehicleCard.tsx:123
 #: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:30
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:47
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:77
@@ -1111,8 +1209,13 @@ msgstr "Yağ ve filtreler"
 msgid "Optional information about when you bought your vehicle."
 msgstr "Aracınızı satın almanızla ilgili isteğe bağlı bilgiler."
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:33
+msgid "Organise receipts and see what each vehicle costs to run."
+msgstr "Fişlerini düzenle ve her aracın kullanım maliyetini takip et."
+
 #: src/features/garage/components/add-vehicle/components/VehicleCatalogSelect.tsx:73
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:18
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:69
 #: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceFluids.tsx:30
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:40
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:74
@@ -1138,7 +1241,7 @@ msgstr "Parça adı"
 msgid "Part number"
 msgstr "Parça numarası"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:55
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:54
 msgid "Partially resolved"
 msgstr "Kısmen giderildi"
 
@@ -1189,6 +1292,7 @@ msgstr "Lütfen tekrar giriş yapın."
 msgid "Plug-in hybrid"
 msgstr "Şarj edilebilir hibrit"
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:108
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:29
 msgid "Power"
 msgstr "Güç"
@@ -1205,6 +1309,9 @@ msgstr "Direksiyon hidroliği"
 msgid "Price is too large."
 msgstr "Fiyat çok yüksek."
 
+#: src/features/garage/components/garage-home/VehicleCard.tsx:61
+#: src/features/garage/components/garage-home/VehicleSelect.tsx:44
+#: src/features/garage/components/garage-home/VehicleSelect.tsx:88
 #: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
 msgid "Primary"
 msgstr "Birincil"
@@ -1262,7 +1369,11 @@ msgstr "Neden"
 msgid "Reason for visit"
 msgstr "Ziyaret nedeni"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:80
+#: src/features/garage/components/garage-home/GarageOverview.tsx:34
+msgid "Receipts & invoices"
+msgstr "Fişler ve faturalar"
+
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:78
 msgid "Recommended future repairs"
 msgstr "Önerilen sonraki onarımlar"
 
@@ -1446,7 +1557,7 @@ msgstr "Geçerli bir servis işlemi seçin."
 msgid "Select fluid"
 msgstr "Sıvı seçin"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:51
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:50
 msgid "Select outcome"
 msgstr "Sonuç seçin"
 
@@ -1457,6 +1568,10 @@ msgstr "Neden seçin"
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:25
 msgid "Select service"
 msgstr "Servis işlemi seçin"
+
+#: src/features/garage/components/garage-home/VehicleSelect.tsx:95
+msgid "Selected"
+msgstr "Seçili"
 
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:76
 msgid "Selected vehicle photo"
@@ -1472,6 +1587,10 @@ msgstr "Seçilen: {0}"
 msgid "Semi-automatic"
 msgstr "Yarı otomatik"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:12
+msgid "Service & maintenance"
+msgstr "Servis ve bakım"
+
 #: src/features/garage/utils/getServiceFormMessage.ts:17
 msgid "Service date is required."
 msgstr "Servis tarihi zorunludur."
@@ -1481,12 +1600,13 @@ msgstr "Servis tarihi zorunludur."
 msgid "Service details"
 msgstr "Servis ayrıntıları"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:15
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:25
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory.tsx:23
 msgid "Service history"
 msgstr "Servis geçmişi"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:44
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:43
 msgid "Service outcome"
 msgstr "Servis sonucu"
 
@@ -1505,6 +1625,14 @@ msgstr "Birincil aracım olarak ayarla"
 #: src/features/garage/components/vehicle-details/components/actions/VehicleActionsMenu.tsx:108
 msgid "Set as primary"
 msgstr "Birincil olarak ayarla"
+
+#: src/features/garage/GaragePage.tsx:89
+msgid "Show all vehicles"
+msgstr "Tüm araçları göster"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+msgid "Size, DOT & installation mileage"
+msgstr "Ebat, DOT ve montaj kilometresi"
 
 #: src/features/garage/components/vehicle-details/components/information/VehicleSpecifications.tsx:37
 msgid "Specifications"
@@ -1534,12 +1662,16 @@ msgstr "Ziyaret nedeninizi belirtin."
 msgid "Specify the service."
 msgstr "Servis işlemini belirtin."
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:21
+msgid "Summer · Winter · All-season"
+msgstr "Yaz · Kış · Dört mevsim"
+
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:33
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:27
 msgid "Suspension & steering"
 msgstr "Süspansiyon ve direksiyon"
 
-#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:26
+#: src/features/garage/components/vehicle-details/components/add-service/components/additional-details/ServiceAdditionalDetails.tsx:25
 msgid "Symptoms before service"
 msgstr "Servis öncesi belirtiler"
 
@@ -1638,7 +1770,12 @@ msgstr "Triger kayışı / zinciri"
 msgid "Total expenses"
 msgstr "Toplam giderler"
 
+#: src/features/garage/components/garage-home/GarageOverview.tsx:20
+msgid "Track your summer and winter sets, sizes and tyre changes."
+msgstr "Yazlık ve kışlık lastik setlerini, ebatlarını ve değişimlerini takip et."
+
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:17
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:64
 msgid "Trailer"
 msgstr "Römork"
 
@@ -1665,13 +1802,26 @@ msgid "Trim / variant"
 msgstr "Donanım / versiyon"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:15
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:54
 msgid "Truck"
 msgstr "Kamyon"
+
+#: src/features/garage/GaragePage.tsx:83
+msgid "Try a different vehicle name or registration plate."
+msgstr "Farklı bir araç adı veya plaka dene."
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:18
+msgid "Tyre sets"
+msgstr "Lastik setleri"
 
 #: src/features/garage/components/vehicle-details/components/add-service/components/ServiceDetails.tsx:28
 #: src/features/garage/utils/getVehicleDetailsMessage.ts:22
 msgid "Tyres & wheels"
 msgstr "Lastikler ve jantlar"
+
+#: src/features/garage/components/garage-home/GarageOverview.tsx:15
+msgid "Upcoming maintenance"
+msgstr "Yaklaşan bakım"
 
 #: src/features/garage/components/vehicle-details/components/reminders/VehicleReminders.tsx:52
 msgid "Upcoming service"
@@ -1704,6 +1854,7 @@ msgid "Use a clear, well-lit photograph"
 msgstr "Net ve iyi aydınlatılmış bir fotoğraf kullanın"
 
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:14
+#: src/features/garage/components/garage-home/AddVehicleButton.tsx:49
 msgid "Van"
 msgstr "Minibüs"
 
@@ -1741,6 +1892,10 @@ msgstr "Araç özeti"
 msgid "Vehicle photo"
 msgstr "Araç fotoğrafı"
 
+#: src/features/garage/components/garage-home/VehicleSwitcher.tsx:20
+msgid "Vehicle photos could not be loaded. Refresh to try again."
+msgstr "Araç fotoğrafları yüklenemedi. Tekrar denemek için sayfayı yenile."
+
 #: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:17
 #: src/features/garage/components/vehicle-fields/VehicleBasicFields.tsx:103
 msgid "Vehicle use"
@@ -1754,6 +1909,10 @@ msgstr "Tüm giderleri görüntüle"
 #: src/features/garage/components/vehicle-details/components/vehicleHistory/VehicleServiceHistory.tsx:42
 msgid "View all service history ({0})"
 msgstr "Tüm servis geçmişini görüntüle ({0})"
+
+#: src/features/garage/components/garage-home/VehicleCard.tsx:133
+msgid "View details"
+msgstr "Ayrıntıları görüntüle"
 
 #: src/features/garage/components/vehicle-details/components/information/VehicleRegistration.tsx:15
 #: src/features/garage/components/vehicle-fields/VehicleRegistrationFields.tsx:57
@@ -1797,6 +1956,23 @@ msgstr "Tarayıcınız görseli hazırlayamadı."
 msgid "Your current odometer reading, in kilometres."
 msgstr "Kilometre sayacınızın güncel değeri, kilometre olarak."
 
+#: src/features/garage/GaragePage.tsx:68
+msgid "Your garage is empty"
+msgstr "Garajın boş"
+
+#: src/features/garage/components/garage-home/VehicleCard.tsx:66
+#: src/features/garage/components/garage-home/VehicleSelect.tsx:35
+msgid "Your vehicle"
+msgstr "Aracın"
+
 #: src/features/garage/utils/getVehicleFormMessage.ts:54
 msgid "Your vehicle is saved, but its photo could not be uploaded. Retry below or continue to the garage."
 msgstr "Aracınız kaydedildi ancak fotoğrafı yüklenemedi. Aşağıdan tekrar deneyin veya garaja gidin."
+
+#: src/features/garage/GaragePage.tsx:54
+msgid "Your vehicles"
+msgstr "Araçların"
+
+#: src/features/garage/components/garrage-header/GarageHeader.tsx:31
+msgid "Your vehicles, organised."
+msgstr "Araçların, düzenli bir şekilde."

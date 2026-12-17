@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import Link from "next/link";
 import { CarFront, Check, ChevronDown } from "lucide-react";
@@ -21,16 +22,17 @@ export default function VehicleSelect({
     selectedVehicle,
     query = "",
 }: Props) {
+  const { t } = useLingui();
     return (
         <DropdownMenu>
             <DropdownMenuTrigger
-                aria-label="Choose vehicle"
+                aria-label={t`Choose vehicle`}
                 className="button-base panel-card max-w-full cursor-pointer gap-3 rounded-xl px-4 py-2.5 text-text-primary hover:translate-y-0 hover:border-accent"
             >
                 <CarFront className="size-5 shrink-0" aria-hidden="true" />
 
                 <span className="min-w-0 text-left">
-                    <span className="block text-xs font-medium text-muted">Your vehicle</span>
+                    <span className="block text-xs font-medium text-muted"><Trans>Your vehicle</Trans></span>
                     <span className="block max-w-44 truncate text-base">
                         {selectedVehicle.make} {selectedVehicle.model}
                     </span>
@@ -39,7 +41,7 @@ export default function VehicleSelect({
                 {selectedVehicle.isPrimary && (
                     <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-accent px-2 py-1 text-xs font-semibold text-ink">
                         <Check className="size-3.5" aria-hidden="true" />
-                        Primary
+                        <Trans>Primary</Trans>
                     </span>
                 )}
 
@@ -83,14 +85,14 @@ export default function VehicleSelect({
 
                         {vehicle.isPrimary && (
                             <span className="shrink-0 rounded-full bg-accent px-2 py-1 text-[11px] font-semibold text-ink">
-                                Primary
+                                <Trans>Primary</Trans>
                             </span>
                         )}
 
                         {vehicle.id === selectedVehicle.id && (
                             <>
                                 <Check className="size-4 text-info" aria-hidden="true" />
-                                <span className="sr-only">Selected</span>
+                                <span className="sr-only"><Trans>Selected</Trans></span>
                             </>
                         )}
                     </DropdownMenuItem>

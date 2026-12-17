@@ -1,3 +1,5 @@
+import { Trans, Plural } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import VehicleSwitcher from "@/features/garage/components/garage-home/VehicleSwitcher";
 import VehicleCardReveal from "@/features/garage/components/garage-home/VehicleCardReveal";
 import { Suspense } from "react";
@@ -16,7 +18,8 @@ type Props = {
   selectedVehicleId?: string;
 };
 
-export default function GaragePage({ vehicles, query = "", selectedVehicleId }: Props) {
+export default async function GaragePage({ vehicles, query = "", selectedVehicleId }: Props) {
+  await initLingui();
   const { matchingVehicles, orderedVehicles, selectedVehicle } =
     getGarageVehicleSelection(vehicles, query, selectedVehicleId);
 
@@ -36,23 +39,22 @@ export default function GaragePage({ vehicles, query = "", selectedVehicleId }: 
             {query && (
               <div className="garage-search-summary">
                 <p className="text-muted">
-                  {matchingVehicles.length} results for{" "}
-                  <span className="font-medium text-text-primary">“{query}”</span>
+                  <Trans><Plural value={matchingVehicles.length} one="# result" other="# results" /> for <span className="font-medium text-text-primary">“{query}”</span></Trans>
                 </p>
                 <Link
                   href="/garrage"
                   className="font-semibold text-info hover:text-info-strong"
                 >
-                  Clear search
+                  <Trans>Clear search</Trans>
                 </Link>
               </div>
             )}
             <div className="sr-only">
               <h2 id="vehicles-heading" className="sr-only">
-                Your vehicles
+                <Trans>Your vehicles</Trans>
               </h2>
               <span className="rounded-full border border-line px-3 py-1 text-xs text-muted">
-                {vehicles.length} {vehicles.length === 1 ? "vehicle" : "vehicles"}
+                <Plural value={vehicles.length} one="# vehicle" other="# vehicles" />
               </span>
             </div>
 
@@ -63,10 +65,10 @@ export default function GaragePage({ vehicles, query = "", selectedVehicleId }: 
                   aria-hidden="true"
                 />
                 <h3 className="mt-5 text-xl font-semibold text-text-primary">
-                  Your garage is empty
+                  <Trans>Your garage is empty</Trans>
                 </h3>
                 <p className="mt-2 section-description">
-                  Add your first vehicle to keep its details and history together.
+                  <Trans>Add your first vehicle to keep its details and history together.</Trans>
                 </p>
                 <div className="mt-6">
                   <AddVehicleButton />
@@ -75,16 +77,16 @@ export default function GaragePage({ vehicles, query = "", selectedVehicleId }: 
             ) : matchingVehicles.length === 0 ? (
               <div className="panel-card px-6 py-14 text-center">
                 <h3 className="text-xl font-semibold text-text-primary">
-                  No matching vehicles
+                  <Trans>No matching vehicles</Trans>
                 </h3>
                 <p className="mt-2 section-description">
-                  Try a different vehicle name or registration plate.
+                  <Trans>Try a different vehicle name or registration plate.</Trans>
                 </p>
                 <Link
                   href="/garrage"
                   className="mt-5 inline-flex text-sm font-semibold text-info"
                 >
-                  Show all vehicles
+                  <Trans>Show all vehicles</Trans>
                 </Link>
               </div>
             ) : selectedVehicle ? (

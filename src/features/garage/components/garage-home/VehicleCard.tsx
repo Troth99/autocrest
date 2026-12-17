@@ -1,3 +1,7 @@
+import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
+import { Trans } from "@lingui/react/macro";
+import { t } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -16,7 +20,8 @@ type Props = {
   photoSrcSet?: string;
 };
 
-export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
+export default async function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
+  const i18n = await initLingui();
   const name = `${vehicle.make} ${vehicle.model}`;
   const details = [
     vehicle.manufactureYear,
@@ -48,17 +53,17 @@ export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
               className="garage-car-motion size-16 stroke-[1.25]"
               aria-hidden="true"
             />
-            <span className="detail-label">No photo added</span>
+            <span className="detail-label"><Trans>No photo added</Trans></span>
           </div>
         )}
         {vehicle.isPrimary && (
           <span className="vehicle-card-primary">
-            <Check className="size-3.5" aria-hidden="true" /> Primary
+            <Check className="size-3.5" aria-hidden="true" /> <Trans>Primary</Trans>
           </span>
         )}
       </div>
       <div className="flex min-w-0 flex-col p-6 @min-[44rem]:p-7 @min-[56rem]:p-8">
-        <p className="detail-label mb-3 uppercase tracking-widest">Your vehicle</p>
+        <p className="detail-label mb-3 uppercase tracking-widest"><Trans>Your vehicle</Trans></p>
         <div className="flex flex-wrap items-start justify-between gap-2">
           <h3 className="min-w-0 wrap-break-word text-3xl font-semibold tracking-tight text-text-primary">
             {name}
@@ -74,7 +79,7 @@ export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
         )}
         {vehicle.transmission && (
           <p className="mt-1 text-sm capitalize text-muted">
-            {vehicle.transmission.replaceAll("_", " ")}
+            {getVehicleDetailsMessage(vehicle.transmission, i18n)}
           </p>
         )}
 
@@ -82,40 +87,40 @@ export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
           <div className="vehicle-card-stat">
             <Gauge className="vehicle-card-stat-icon" aria-hidden="true" />
             <div className="min-w-0">
-              <dt className="detail-label">Mileage</dt>
+              <dt className="detail-label"><Trans>Mileage</Trans></dt>
               <dd className="vehicle-card-stat-value">
-                {vehicle.mileageKm.toLocaleString("en-GB")} km
+                {vehicle.mileageKm.toLocaleString(i18n.locale)} km
               </dd>
             </div>
           </div>
           <div className="vehicle-card-stat">
             <Fuel className="vehicle-card-stat-icon" aria-hidden="true" />
             <div className="min-w-0">
-              <dt className="detail-label">Fuel</dt>
+              <dt className="detail-label"><Trans>Fuel</Trans></dt>
               <dd className="vehicle-card-stat-value">
-                {vehicle.fuelType?.replaceAll("_", " ") ?? "Not provided"}
+                {getVehicleDetailsMessage(vehicle.fuelType || "Not provided", i18n)}
               </dd>
             </div>
           </div>
           <div className="vehicle-card-stat">
             <Cog className="vehicle-card-stat-icon" aria-hidden="true" />
             <div className="min-w-0">
-              <dt className="detail-label">Power</dt>
+              <dt className="detail-label"><Trans>Power</Trans></dt>
               <dd className="vehicle-card-stat-value">
                 {vehicle.powerHp !== null
-                  ? `${vehicle.powerHp} hp`
-                  : "Not provided"}
+                  ? t(i18n)`${vehicle.powerHp} hp`
+                  : t(i18n)`Not provided`}
               </dd>
             </div>
           </div>
           <div className="vehicle-card-stat">
             <Settings2 className="vehicle-card-stat-icon" aria-hidden="true" />
             <div className="min-w-0">
-              <dt className="detail-label">Engine</dt>
+              <dt className="detail-label"><Trans>Engine</Trans></dt>
               <dd className="vehicle-card-stat-value">
                 {vehicle.engineCc !== null
-                  ? `${vehicle.engineCc.toLocaleString("en-GB")} cc`
-                  : "Not provided"}
+                  ? t(i18n)`${vehicle.engineCc.toLocaleString(i18n.locale)} cc`
+                  : t(i18n)`Not provided`}
               </dd>
             </div>
           </div>
@@ -125,7 +130,7 @@ export default function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
             href={`/vehicles/${vehicle.id}`}
             className="button-base button-primary flex w-full items-center justify-between px-5 py-3.5 text-sm"
           >
-            <span>View details</span>
+            <span><Trans>View details</Trans></span>
             <ArrowUpRight className="size-4" aria-hidden="true" />
           </Link>
         </div>
