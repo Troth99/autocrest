@@ -6,7 +6,8 @@ import useEditVehicleCatalog from "@/features/garage/hooks/useEditVehicleCatalog
 import { updateVehicle } from "@/features/garage/services/vehicles.service";
 import { resolveVehicleMakeModel } from "@/features/garage/utils/resolveVehicleMakeModel";
 import { ArrowLeft, X } from "lucide-react";
-import { buttonVariants } from "@/shared/components/ui/button";
+import { Trans, useLingui } from "@lingui/react/macro";
+import { getVehicleFormMessage } from "@/features/garage/utils/getVehicleFormMessage";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import type { VehicleFormState } from "@/features/garage/types/add-vehicle-form";
 import type { VehicleDocumentFormValues } from "@/features/garage/types/vehicle-document-form";
@@ -29,6 +30,7 @@ export function EditVehicleForm({
   makes: initialMakes,
   models: initialModels,
 }: Props) {
+  const { i18n } = useLingui();
   const detailsUrl = `/vehicles/${vehicle.id}`;
 
   const name = `${vehicle.make} ${vehicle.model}`;
@@ -71,14 +73,13 @@ export function EditVehicleForm({
         href={detailsUrl}
         className="mb-6 inline-flex items-center gap-2 text-sm text-muted hover:text-info"
       >
-        <ArrowLeft className="size-4" aria-hidden="true" /> Back to vehicle
-        details
+        <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to vehicle details</Trans>
       </Link>
       <header className="mb-6">
-        <p className="vehicle-heading-eyebrow">My garage / Edit vehicle</p>
-        <h1 className="vehicle-heading-title">Edit {name}</h1>
+        <p className="vehicle-heading-eyebrow"><Trans>My garage / Edit vehicle</Trans></p>
+        <h1 className="vehicle-heading-title"><Trans>Edit {name}</Trans></h1>
         <p className="mt-2 text-sm text-muted">
-          Keep your vehicle details up to date.
+          <Trans>Keep your vehicle details up to date.</Trans>
         </p>
       </header>
 
@@ -129,18 +130,15 @@ export function EditVehicleForm({
         </fieldset>
         {state.error && (
           <p role="alert" className="text-sm text-destructive">
-            {state.error}
+            {getVehicleFormMessage(state.error, i18n)}
           </p>
         )}
         <div className="flex flex-wrap items-center justify-end gap-3">
           <Link
             href={detailsUrl}
-            className={buttonVariants({
-              variant: "outline",
-              className: "h-12 gap-2.5 px-6 text-base",
-            })}
+            className="button-base button-secondary h-12 gap-2.5 bg-panel px-6 text-base"
           >
-            <X className="size-5" aria-hidden="true" /> Cancel
+            <X className="size-5" aria-hidden="true" /> <Trans>Cancel</Trans>
           </Link>
           <SubmitEditVehicleButton isLoadingModels={catalog.isLoadingModels} />
         </div>

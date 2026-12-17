@@ -36,7 +36,16 @@ msgstr "Ein Konto mit dieser E-Mail-Adresse existiert bereits."
 msgid "At least 8 characters"
 msgstr "Mindestens 8 Zeichen"
 
+#: src/features/auth/components/MfaLoginForm.tsx:90
+msgid "Authenticator"
+msgstr "Authenticator-App"
+
+#: src/features/auth/components/MfaLoginForm.tsx:113
+msgid "Authenticator code"
+msgstr "Authentifizierungscode"
+
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/MfaLoginForm.tsx:71
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
@@ -90,6 +99,10 @@ msgstr "Mit Google fortfahren"
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
 msgid "Could not change your password. Please try again."
 msgstr "Dein Passwort konnte nicht geändert werden. Bitte versuche es erneut."
+
+#: src/features/auth/components/MfaLoginForm.tsx:40
+msgid "Could not complete verification. Please try again."
+msgstr "Die Bestätigung konnte nicht abgeschlossen werden. Bitte versuche es erneut."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
@@ -161,6 +174,10 @@ msgstr "Gib ein neues Passwort ein"
 msgid "Enter a valid email address."
 msgstr "Gib eine gültige E-Mail-Adresse ein."
 
+#: src/features/auth/components/MfaLoginForm.tsx:79
+msgid "Enter the six-digit code from your authenticator app to continue."
+msgstr "Gib den sechsstelligen Code aus deiner Authenticator-App ein, um fortzufahren."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
 msgid "Enter your current password"
 msgstr "Gib dein aktuelles Passwort ein"
@@ -227,6 +244,10 @@ msgstr "Neues Passwort"
 msgid "New password must be different from your current password."
 msgstr "Das neue Passwort muss sich von deinem aktuellen Passwort unterscheiden."
 
+#: src/features/auth/components/MfaLoginForm.tsx:83
+msgid "No supported authenticator was found. Sign out and contact support if this continues."
+msgstr "Es wurde keine unterstützte Authenticator-App gefunden. Melde dich ab und kontaktiere den Support, falls das Problem weiterhin besteht."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "oder mit E-Mail fortfahren"
@@ -266,6 +287,10 @@ msgstr "Bitte melde dich erneut an, bevor du dein Passwort änderst."
 msgid "Please sign in again."
 msgstr "Bitte melde dich erneut an."
 
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Please wait..."
+msgstr "Bitte warten..."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
 msgid "Re-enter your new password"
 msgstr "Gib dein neues Passwort erneut ein"
@@ -273,6 +298,10 @@ msgstr "Gib dein neues Passwort erneut ein"
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
 msgstr "Angemeldet bleiben"
+
+#: src/features/auth/components/MfaLoginForm.tsx:52
+msgid "Select an authenticator to continue."
+msgstr "Wähle eine Authenticator-App aus, um fortzufahren."
 
 #: src/features/auth/components/SendResetLinkButton.tsx:17
 msgid "Send reset link"
@@ -290,6 +319,10 @@ msgstr "Passwort anzeigen"
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Anmelden"
+
+#: src/features/auth/components/MfaLoginForm.tsx:160
+msgid "Sign out and use another account"
+msgstr "Abmelden und ein anderes Konto verwenden"
 
 #: src/features/auth/components/LoginForm.tsx:121
 msgid "Signing in..."
@@ -346,6 +379,14 @@ msgstr "Benutzername"
 #: src/features/auth/validators/register.validator.ts:9
 msgid "Username must have at least 3 characters."
 msgstr "Der Benutzername muss mindestens 3 Zeichen enthalten."
+
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Verify and continue"
+msgstr "Bestätigen und fortfahren"
+
+#: src/features/auth/components/MfaLoginForm.tsx:76
+msgid "Verify your sign-in"
+msgstr "Bestätige deine Anmeldung"
 
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"

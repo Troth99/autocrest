@@ -6,6 +6,8 @@ import { ShieldCheck } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import { logoutUser } from "@/features/auth/services/auth.service";
 import { verifyMfaCode } from "@/features/auth/services/mfa.service";
+import { Trans, useLingui } from "@lingui/react/macro";
+import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";
 
 export default function MfaLoginForm({
   factors,
@@ -14,6 +16,7 @@ export default function MfaLoginForm({
   factors: { id: string; name: string }[];
   nextPath?: "/" | "/reset-password";
 }) {
+  const { t, i18n } = useLingui();
   const router = useRouter();
   const inputId = useId();
   const pending = useRef(false);
@@ -30,10 +33,11 @@ export default function MfaLoginForm({
     try {
       await action();
     } catch (cause) {
+      const message = getMfaErrorMessage(cause, i18n);
       setError(
-        cause instanceof Error
-          ? cause.message
-          : "Could not complete verification. Please try again.",
+        message && (i18n.locale === "en" || !(cause instanceof Error) || message !== cause.message)
+          ? message
+          : t`Could not complete verification. Please try again.`,
       );
     } finally {
       pending.current = false;
@@ -44,8 +48,10 @@ export default function MfaLoginForm({
   async function verify(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     await run(async () => {
-      if (!factors.some((factor) => factor.id === factorId))
-        throw new Error("Select an authenticator to continue.");
+      if (!factors.some((factor) => factor.id === factorId)) {
+        setError(t`Select an authenticator to continue.`);
+        return;
+      }
       await verifyMfaCode(factorId, code);
       setCode("");
       router.replace(nextPath);
@@ -62,27 +68,26 @@ export default function MfaLoginForm({
       <span className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent/10 text-accent-text">
         <ShieldCheck className="size-6" />
       </span>
-      <span className="eyebrow">AUTOCREST ACCOUNT</span>
+      <span className="eyebrow"><Trans>AUTOCREST ACCOUNT</Trans></span>
       <h1
         id={`${inputId}-title`}
         className="mt-4 text-3xl font-semibold tracking-tight text-text-primary"
       >
-        Verify your sign-in
+        <Trans>Verify your sign-in</Trans>
       </h1>
       <p className="mt-3 section-description">
-        Enter the six-digit code from your authenticator app to continue.
+        <Trans>Enter the six-digit code from your authenticator app to continue.</Trans>
       </p>
       {factors.length === 0 && (
         <p role="alert" className="mt-4 text-sm text-destructive">
-          No supported authenticator was found. Sign out and contact support if
-          this continues.
+          <Trans>No supported authenticator was found. Sign out and contact support if this continues.</Trans>
         </p>
       )}
       <form className="mt-6 grid gap-4" onSubmit={verify}>
         {factors.length > 1 && (
           <div className="grid gap-2">
             <label className="field-label" htmlFor={`${inputId}-factor`}>
-              Authenticator
+              <Trans>Authenticator</Trans>
             </label>
             <select
               id={`${inputId}-factor`}
@@ -105,7 +110,7 @@ export default function MfaLoginForm({
         )}
         <div className="grid gap-2">
           <label className="field-label" htmlFor={inputId}>
-            Authenticator code
+            <Trans>Authenticator code</Trans>
           </label>
           <input
             data-slot="input"
@@ -137,7 +142,7 @@ export default function MfaLoginForm({
           disabled={busy || !factorId}
           className="button-primary button-base h-12 w-full cursor-pointer text-sm font-semibold md:text-base"
         >
-          {busy ? "Please wait..." : "Verify and continue"}
+          {busy ? t`Please wait...` : t`Verify and continue`}
         </Button>
         <Button
           type="button"
@@ -152,7 +157,7 @@ export default function MfaLoginForm({
             });
           }}
         >
-          Sign out and use another account
+          <Trans>Sign out and use another account</Trans>
         </Button>
       </form>
     </section>

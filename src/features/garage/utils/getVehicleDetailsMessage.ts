@@ -3,6 +3,19 @@ import { msg } from "@lingui/core/macro";
 import { getVehicleFormMessage } from "./getVehicleFormMessage";
 
 const messages: Record<string, MessageDescriptor> = {
+  "Scheduled maintenance": msg`Scheduled maintenance`,
+  "Repair": msg`Repair`,
+  "Diagnostics": msg`Diagnostics`,
+  "Manufacturer recall": msg`Manufacturer recall`,
+  "Engine oil": msg`Engine oil`,
+  "Transmission oil": msg`Transmission oil`,
+  "Gear / differential oil": msg`Gear / differential oil`,
+  "Power steering fluid": msg`Power steering fluid`,
+  "Brake fluid": msg`Brake fluid`,
+  "Coolant": msg`Coolant`,
+  "Completed — no further work needed": msg`Completed — no further work needed`,
+  "Partially resolved": msg`Partially resolved`,
+  "Follow-up visit needed": msg`Follow-up visit needed`,
   petrol: msg`Petrol`,
   diesel: msg`Diesel`,
   electric: msg`Electric`,

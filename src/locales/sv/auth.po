@@ -36,7 +36,16 @@ msgstr "Det finns redan ett konto med den här e-postadressen."
 msgid "At least 8 characters"
 msgstr "Minst 8 tecken"
 
+#: src/features/auth/components/MfaLoginForm.tsx:90
+msgid "Authenticator"
+msgstr "Autentiseringsapp"
+
+#: src/features/auth/components/MfaLoginForm.tsx:113
+msgid "Authenticator code"
+msgstr "Autentiseringskod"
+
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/MfaLoginForm.tsx:71
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
@@ -90,6 +99,10 @@ msgstr "Fortsätt med Google"
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
 msgid "Could not change your password. Please try again."
 msgstr "Det gick inte att ändra ditt lösenord. Försök igen."
+
+#: src/features/auth/components/MfaLoginForm.tsx:40
+msgid "Could not complete verification. Please try again."
+msgstr "Verifieringen kunde inte slutföras. Försök igen."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
@@ -161,6 +174,10 @@ msgstr "Ange ett nytt lösenord"
 msgid "Enter a valid email address."
 msgstr "Ange en giltig e-postadress."
 
+#: src/features/auth/components/MfaLoginForm.tsx:79
+msgid "Enter the six-digit code from your authenticator app to continue."
+msgstr "Ange den sexsiffriga koden från din autentiseringsapp för att fortsätta."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
 msgid "Enter your current password"
 msgstr "Ange ditt nuvarande lösenord"
@@ -227,6 +244,10 @@ msgstr "Nytt lösenord"
 msgid "New password must be different from your current password."
 msgstr "Det nya lösenordet måste skilja sig från ditt nuvarande lösenord."
 
+#: src/features/auth/components/MfaLoginForm.tsx:83
+msgid "No supported authenticator was found. Sign out and contact support if this continues."
+msgstr "Ingen autentiseringsapp som stöds hittades. Logga ut och kontakta supporten om problemet kvarstår."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "eller fortsätt med e-post"
@@ -266,6 +287,10 @@ msgstr "Logga in igen innan du ändrar ditt lösenord."
 msgid "Please sign in again."
 msgstr "Logga in igen."
 
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Please wait..."
+msgstr "Vänta..."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
 msgid "Re-enter your new password"
 msgstr "Ange ditt nya lösenord igen"
@@ -273,6 +298,10 @@ msgstr "Ange ditt nya lösenord igen"
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
 msgstr "Kom ihåg mig"
+
+#: src/features/auth/components/MfaLoginForm.tsx:52
+msgid "Select an authenticator to continue."
+msgstr "Välj en autentiseringsapp för att fortsätta."
 
 #: src/features/auth/components/SendResetLinkButton.tsx:17
 msgid "Send reset link"
@@ -290,6 +319,10 @@ msgstr "Visa lösenord"
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Logga in"
+
+#: src/features/auth/components/MfaLoginForm.tsx:160
+msgid "Sign out and use another account"
+msgstr "Logga ut och använd ett annat konto"
 
 #: src/features/auth/components/LoginForm.tsx:121
 msgid "Signing in..."
@@ -346,6 +379,14 @@ msgstr "Användarnamn"
 #: src/features/auth/validators/register.validator.ts:9
 msgid "Username must have at least 3 characters."
 msgstr "Användarnamnet måste innehålla minst 3 tecken."
+
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Verify and continue"
+msgstr "Verifiera och fortsätt"
+
+#: src/features/auth/components/MfaLoginForm.tsx:76
+msgid "Verify your sign-in"
+msgstr "Bekräfta din inloggning"
 
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"

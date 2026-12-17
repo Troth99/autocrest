@@ -44,7 +44,7 @@ export default function VehiclAdditionalDetails({
 
       <label
         htmlFor="isPrimary"
-        className="mt-5 flex items-start gap-3 text-sm text-text-secondary"
+        className="mt-5 flex cursor-pointer items-start gap-3 text-sm text-text-secondary"
       >
         <input
           id="isPrimary"
@@ -52,7 +52,7 @@ export default function VehiclAdditionalDetails({
           onInput={() => onClearFieldError?.("isPrimary")}
           defaultChecked={defaultValues?.isPrimary ?? false}
           type="checkbox"
-          className="mt-1 size-4 accent-info"
+          className="mt-1 size-4 cursor-pointer accent-info disabled:cursor-not-allowed"
         />
         <span>
           <Trans>Set as my primary vehicle</Trans>

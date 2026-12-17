@@ -6,11 +6,8 @@ import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import { getAllVehicleExpenses } from "@/features/garage/services/vehicle-expensses.service";
 import ExpenseCategoryFilter from "@/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseCategoryFilter";
 import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
-
-const currencyFormatter = new Intl.NumberFormat("en-IE", {
-  style: "currency",
-  currency: "EUR",
-});
+import { Trans } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 
 export default async function ExpensesLayout({
   children,
@@ -21,6 +18,11 @@ export default async function ExpensesLayout({
   table: ReactNode;
   params: Promise<{ id: string }>;
 }) {
+  const i18n = await initLingui();
+  const currencyFormatter = new Intl.NumberFormat(i18n.locale, {
+    style: "currency",
+    currency: "EUR",
+  });
   const { id } = await params;
   const vehicle = await getVehicleById(id);
   if (!vehicle) notFound();
@@ -32,32 +34,32 @@ export default async function ExpensesLayout({
     <main className="page-shell space-y-6">
       <ScrollReset />
       <Link href={`/vehicles/${vehicle.id}`} className="inline-flex items-center gap-2 text-sm font-medium text-text-secondary hover:text-accent">
-        <ArrowLeft className="size-4" aria-hidden="true" /> Back to vehicle
+        <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to vehicle</Trans>
       </Link>
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="page-title">All expenses</h1>
-          <p className="mt-2 text-sm text-text-secondary">Track and review your vehicle spending.</p>
+          <h1 className="page-title"><Trans>All expenses</Trans></h1>
+          <p className="mt-2 text-sm text-text-secondary"><Trans>Track and review your vehicle spending.</Trans></p>
         </div>
         <Link href={`/vehicles/${vehicle.id}/expenses/add`} prefetch={true} className="vehicle-detail-action">
-          <Plus className="size-4" aria-hidden="true" /> Add expense
+          <Plus className="size-4" aria-hidden="true" /> <Trans>Add expense</Trans>
         </Link>
       </header>
       <div className="flex flex-wrap items-center gap-x-10 gap-y-4 border-y border-border-input dark:border-line/60 py-5">
         <div>
-          <p className="text-sm text-text-secondary">Total expenses</p>
+          <p className="text-sm text-text-secondary"><Trans>Total expenses</Trans></p>
           <p className="mt-1 text-3xl font-semibold tracking-tight">{currencyFormatter.format(total)}</p>
         </div>
         <div className="border-l border-border-input dark:border-line/60 pl-10">
-          <p className="text-sm text-text-secondary">Recorded expenses</p>
-          <p className="mt-1 text-3xl font-semibold tracking-tight tabular-nums">{expenses.length}</p>
+          <p className="text-sm text-text-secondary"><Trans>Recorded expenses</Trans></p>
+          <p className="mt-1 text-3xl font-semibold tracking-tight tabular-nums">{expenses.length.toLocaleString(i18n.locale)}</p>
         </div>
       </div>
       <section aria-labelledby="transactions-heading">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 id="transactions-heading" className="text-base font-semibold">Transactions</h2>
-            <p className="mt-1 text-sm text-text-secondary">Most recent first</p>
+            <h2 id="transactions-heading" className="text-base font-semibold"><Trans>Transactions</Trans></h2>
+            <p className="mt-1 text-sm text-text-secondary"><Trans>Most recent first</Trans></p>
           </div>
           <ExpenseCategoryFilter vehicleId={vehicle.id} />
         </div>

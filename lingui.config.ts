@@ -45,6 +45,7 @@ export default defineConfig({
         "<rootDir>/src/app/**/@modal/**/add-record/page.tsx",
         "<rootDir>/src/app/**/expenses/add/page.tsx",
         "<rootDir>/src/app/**/@modal/**/expenses/add/page.tsx",
+        "<rootDir>/src/app/**/expenses/(overview)/layout.tsx",
       ],
       exclude: [
         "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",

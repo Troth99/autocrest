@@ -36,7 +36,16 @@ msgstr "Det finnes allerede en konto med denne e-postadressen."
 msgid "At least 8 characters"
 msgstr "Minst 8 tegn"
 
+#: src/features/auth/components/MfaLoginForm.tsx:90
+msgid "Authenticator"
+msgstr "Autentiseringsapp"
+
+#: src/features/auth/components/MfaLoginForm.tsx:113
+msgid "Authenticator code"
+msgstr "Autentiseringskode"
+
 #: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/MfaLoginForm.tsx:71
 #: src/features/auth/components/RegisterForm.tsx:17
 msgid "AUTOCREST ACCOUNT"
 msgstr "AUTOCREST-KONTO"
@@ -90,6 +99,10 @@ msgstr "Fortsett med Google"
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
 msgid "Could not change your password. Please try again."
 msgstr "Kunne ikke endre passordet ditt. Prøv igjen."
+
+#: src/features/auth/components/MfaLoginForm.tsx:40
+msgid "Could not complete verification. Please try again."
+msgstr "Bekreftelsen kunne ikke fullføres. Prøv igjen."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
@@ -161,6 +174,10 @@ msgstr "Skriv inn et nytt passord"
 msgid "Enter a valid email address."
 msgstr "Skriv inn en gyldig e-postadresse."
 
+#: src/features/auth/components/MfaLoginForm.tsx:79
+msgid "Enter the six-digit code from your authenticator app to continue."
+msgstr "Skriv inn den sekssifrede koden fra autentiseringsappen din for å fortsette."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
 msgid "Enter your current password"
 msgstr "Skriv inn det nåværende passordet ditt"
@@ -227,6 +244,10 @@ msgstr "Nytt passord"
 msgid "New password must be different from your current password."
 msgstr "Det nye passordet må være forskjellig fra det nåværende passordet."
 
+#: src/features/auth/components/MfaLoginForm.tsx:83
+msgid "No supported authenticator was found. Sign out and contact support if this continues."
+msgstr "Fant ingen støttet autentiseringsapp. Logg ut og kontakt kundestøtte hvis problemet vedvarer."
+
 #: src/features/auth/components/LoginForm.tsx:59
 msgid "or continue with email"
 msgstr "eller fortsett med e-post"
@@ -266,6 +287,10 @@ msgstr "Logg inn på nytt før du endrer passordet ditt."
 msgid "Please sign in again."
 msgstr "Logg inn på nytt."
 
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Please wait..."
+msgstr "Vennligst vent..."
+
 #: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
 msgid "Re-enter your new password"
 msgstr "Skriv inn det nye passordet ditt på nytt"
@@ -273,6 +298,10 @@ msgstr "Skriv inn det nye passordet ditt på nytt"
 #: src/features/auth/components/LoginForm.tsx:112
 msgid "Remember me"
 msgstr "Husk meg"
+
+#: src/features/auth/components/MfaLoginForm.tsx:52
+msgid "Select an authenticator to continue."
+msgstr "Velg en autentiseringsapp for å fortsette."
 
 #: src/features/auth/components/SendResetLinkButton.tsx:17
 msgid "Send reset link"
@@ -290,6 +319,10 @@ msgstr "Vis passord"
 #: src/features/auth/components/RegisterForm.tsx:109
 msgid "Sign in"
 msgstr "Logg inn"
+
+#: src/features/auth/components/MfaLoginForm.tsx:160
+msgid "Sign out and use another account"
+msgstr "Logg ut og bruk en annen konto"
 
 #: src/features/auth/components/LoginForm.tsx:121
 msgid "Signing in..."
@@ -346,6 +379,14 @@ msgstr "Brukernavn"
 #: src/features/auth/validators/register.validator.ts:9
 msgid "Username must have at least 3 characters."
 msgstr "Brukernavnet må inneholde minst 3 tegn."
+
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Verify and continue"
+msgstr "Bekreft og fortsett"
+
+#: src/features/auth/components/MfaLoginForm.tsx:76
+msgid "Verify your sign-in"
+msgstr "Bekreft innloggingen din"
 
 #: src/features/auth/components/LoginForm.tsx:41
 msgid "Welcome <0>back</0>"
