@@ -41,6 +41,7 @@ export default defineConfig({
       path: "<rootDir>/src/locales/{locale}/garage",
       include: [
         "<rootDir>/src/features/garage",
+        "<rootDir>/src/app/**/vehicles/**/not-found.tsx",
         "<rootDir>/src/app/**/@modal/**/add-record/page.tsx",
       ],
       exclude: [

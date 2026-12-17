@@ -151,6 +151,7 @@ msgstr "Automatico"
 msgid "AWD"
 msgstr "AWD"
 
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:38
 #: src/features/garage/components/add-vehicle/components/VehicleFormHeader.tsx:12
 #: src/features/garage/components/add-vehicle/components/VehicleTypeSelection.tsx:29
 msgid "Back to my garage"
@@ -1976,3 +1977,11 @@ msgstr "I tuoi veicoli"
 #: src/features/garage/components/garrage-header/GarageHeader.tsx:31
 msgid "Your vehicles, organised."
 msgstr "I tuoi veicoli, in ordine."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:31
+msgid "Vehicle not found"
+msgstr "Veicolo non trovato"
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/not-found.tsx:34
+msgid "This vehicle may have been removed, or it isn't available in your garage."
+msgstr "Questo veicolo potrebbe essere stato rimosso o non essere disponibile nel tuo garage."
