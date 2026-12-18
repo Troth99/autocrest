@@ -59,7 +59,7 @@ export default function UserMenu({
         className="cursor-pointer rounded-full outline-none ring-1 ring-line transition-shadow hover:ring-border-input focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
       >
         <Avatar>
-          {avatarUrl && <AvatarImage src={avatarUrl} alt={username} />}
+          {avatarUrl && <AvatarImage src={avatarUrl} alt={username} referrerPolicy="no-referrer" />}
           <AvatarFallback className="bg-info-soft text-info">
             <UserIcon className="size-4" />
           </AvatarFallback>

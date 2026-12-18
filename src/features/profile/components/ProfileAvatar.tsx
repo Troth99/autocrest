@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { cn } from "cn";
 
 export default function ProfileAvatar({
@@ -21,6 +22,10 @@ export default function ProfileAvatar({
   priority?: boolean;
 }) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const [failedOptimizedSrc, setFailedOptimizedSrc] = useState<string | null>(null);
+  const optimizeImage = Boolean(
+    src?.startsWith("https://lh3.googleusercontent.com/a/") && src !== failedOptimizedSrc,
+  );
   const showImage = Boolean(src && src !== failedSrc);
 
   return (
@@ -31,20 +36,23 @@ export default function ProfileAvatar({
       >
         {initials}
       </span>
-      {showImage && (
-        // The saved URL is already resized on upload; paint it without a loading-state gate.
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          key={src}
-          src={src!}
+      {showImage && src && (
+        <Image
+          key={`${src}-${optimizeImage}`}
+          src={src}
           alt={alt}
           referrerPolicy="no-referrer"
           width={size}
           height={size}
+          sizes={`${size}px`}
+          unoptimized={!optimizeImage}
           loading={priority ? "eager" : undefined}
           fetchPriority={priority ? "high" : undefined}
           className="absolute inset-0 size-full object-cover"
-          onError={() => setFailedSrc(src)}
+          onError={() => {
+            if (optimizeImage) setFailedOptimizedSrc(src);
+            else setFailedSrc(src);
+          }}
         />
       )}
     </span>

@@ -2,6 +2,16 @@ import type { NextConfig } from "next";
 import { linguiMacroSwcPlugin } from "@lingui/swc-plugin/options";
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "lh3.googleusercontent.com",
+        pathname: "/a/**",
+        search: "",
+      },
+    ],
+  },
   experimental: {
     swcPlugins: [linguiMacroSwcPlugin()],
     agentUpgrade: "security",
