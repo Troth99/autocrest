@@ -1,11 +1,7 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 
 import { Mail, Phone } from "lucide-react";
-import {
-  Avatar,
-  AvatarFallback,
-  AvatarImage,
-} from "@/shared/components/ui/avatar";
+import ProfileAvatar from "@/features/profile/components/ProfileAvatar";
 
 type Props = {
   name: string;
@@ -23,14 +19,14 @@ export default function EditProfilePreview({
   return (
     <aside className="rounded-2xl border border-line bg-panel px-6 py-10 sm:px-8">
       <div className="flex flex-col items-center text-center">
-        <Avatar className="size-32 sm:size-40">
-          {avatarUrl && (
-            <AvatarImage src={avatarUrl} alt={t`Profile picture of ${name}`} />
-          )}
-          <AvatarFallback className="bg-linear-to-br from-info-soft to-info/30 text-5xl font-medium text-info sm:text-6xl">
-
-          </AvatarFallback>
-        </Avatar>
+        <ProfileAvatar
+          src={avatarUrl}
+          alt={t`Profile picture of ${name}`}
+          initials=""
+          size={160}
+          className="size-32 sm:size-40"
+          fallbackClassName="bg-linear-to-br from-info-soft to-info/30 text-5xl font-medium text-info sm:text-6xl"
+        />
         <h2 className="mt-6 w-full wrap-break-word text-2xl font-semibold tracking-tight">
           {name}
         </h2>

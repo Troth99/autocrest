@@ -3,11 +3,7 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useRef, type ChangeEvent } from "react";
-import {
-  Avatar,
-  AvatarFallback,
-  AvatarImage,
-} from "@/shared/components/ui/avatar";
+import ProfileAvatar from "@/features/profile/components/ProfileAvatar";
 import { Button } from "@/shared/components/ui/button";
 import { Camera } from "lucide-react";
 import { getEditProfileMessage } from "@/features/profile/utils/getEditProfileMessage";
@@ -90,17 +86,14 @@ export default function ProfileAvatarSelector({
       </p>
       <div className="profile-avatar-upload">
         <div className="relative shrink-0">
-          <Avatar className="size-24 ring-4 ring-info/10">
-            {(avatarPreview || avatarUrl) && (
-              <AvatarImage
-                src={avatarPreview || avatarUrl}
-                alt={t`Profile photo preview`}
-              />
-            )}
-            <AvatarFallback className="bg-info-soft text-2xl font-medium text-info">
-              {initials}
-            </AvatarFallback>
-          </Avatar>
+          <ProfileAvatar
+            src={avatarPreview || avatarUrl || null}
+            alt={t`Profile photo preview`}
+            initials={initials}
+            size={96}
+            className="size-24 ring-4 ring-info/10"
+            fallbackClassName="bg-info-soft text-2xl font-medium text-info"
+          />
           <span className="profile-avatar-badge">
             <Camera className="size-4" aria-hidden="true" />
           </span>
