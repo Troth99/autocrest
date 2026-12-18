@@ -2283,3 +2283,15 @@ msgstr "Araç raporu"
 #: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
 msgid "Vehicle type"
 msgstr "Araç türü"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:112
+msgid "cc"
+msgstr "cm³"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:120
+msgid "hp"
+msgstr "bg"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:175
+msgid "km"
+msgstr "km"

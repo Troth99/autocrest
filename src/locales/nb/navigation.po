@@ -314,3 +314,36 @@ msgstr "Vi jobber med denne funksjonen. Kom tilbake snart for å se hva som er n
 #: src/shared/components/comingSoon/ComingSoon.tsx:45
 msgid "Go back"
 msgstr "Tilbake"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "Hele kjøretøyets livsløp samlet på ett sted."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Kunne ikke starte installasjonen. Bruk nettlesermenyen for å installere AutoCrest."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Opprett garasjen din"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "Selv garasjer har dårlige dager."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "Vi kunne ikke laste inn opplysningene dine. Prøv igjen senere."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Hele garasjen din på ett sted."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Profilen din traff en fartsdump."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Garasjen din kan ikke lastes inn akkurat nå. Prøv igjen senere."

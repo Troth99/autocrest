@@ -2283,3 +2283,15 @@ msgstr "Отчет за превозното средство"
 #: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
 msgid "Vehicle type"
 msgstr "Тип превозно средство"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:112
+msgid "cc"
+msgstr "см³"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:120
+msgid "hp"
+msgstr "к.с."
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:175
+msgid "km"
+msgstr "км"

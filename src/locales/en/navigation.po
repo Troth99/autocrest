@@ -314,3 +314,36 @@ msgstr "We’re working on this feature. Check back soon to see what’s new."
 #: src/shared/components/comingSoon/ComingSoon.tsx:45
 msgid "Go back"
 msgstr "Go back"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "A connected view of your vehicle's lifecycle."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Could not start installation. Use your browser menu to install AutoCrest."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Create your garage"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "Even garages have bad days."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "We couldn't load your details. Please try again later."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Your garage, all in one place."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Your profile hit a speed bump."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Yours won't start right now. Please try again later."

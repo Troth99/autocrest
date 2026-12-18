@@ -1,5 +1,7 @@
 "use client";
 
+import { Trans } from "@lingui/react/macro";
+
 import { Angry } from "lucide-react";
 
 export default function Error() {
@@ -14,10 +16,10 @@ export default function Error() {
           <Angry className="size-16" strokeWidth={1.5} aria-hidden="true" />
                 </div>
                 <h1 id="garage-error-heading" className="section-title">
-          Even garages have bad days.
+          <Trans>Even garages have bad days.</Trans>
                 </h1>
         <p className="section-description mt-2">
-          Yours won&apos;t start right now. Please try again later.
+          <Trans>Yours won&apos;t start right now. Please try again later.</Trans>
         </p>
             </section>
         </main>

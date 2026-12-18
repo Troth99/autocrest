@@ -1,5 +1,7 @@
 "use client";
 
+import { Trans } from "@lingui/react/macro";
+
 import { Angry } from "lucide-react";
 
 export default function Error() {
@@ -14,10 +16,10 @@ export default function Error() {
           <Angry className="size-16" strokeWidth={1.5} aria-hidden="true" />
         </div>
         <h1 id="profile-error-heading" className="section-title">
-          Your profile hit a speed bump.
+          <Trans>Your profile hit a speed bump.</Trans>
         </h1>
         <p className="section-description mt-2">
-          We couldn&apos;t load your details. Please try again later.
+          <Trans>We couldn&apos;t load your details. Please try again later.</Trans>
         </p>
       </section>
     </main>

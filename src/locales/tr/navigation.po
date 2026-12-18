@@ -314,3 +314,36 @@ msgstr "Bu özellik üzerinde çalışıyoruz. Yenilikleri görmek için yakınd
 #: src/shared/components/comingSoon/ComingSoon.tsx:45
 msgid "Go back"
 msgstr "Geri dön"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "Aracınızın tüm yaşam döngüsü tek bir yerde."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Yükleme başlatılamadı. AutoCrest’i yüklemek için tarayıcı menüsünü kullanın."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Garajınızı oluşturun"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "Garajların da kötü günleri olur."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "Bilgileriniz yüklenemedi. Lütfen daha sonra tekrar deneyin."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Garajınızdaki her şey tek bir yerde."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Profiliniz bir engele takıldı."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Garajınız şu anda yüklenemiyor. Lütfen daha sonra tekrar deneyin."

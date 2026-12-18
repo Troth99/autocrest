@@ -314,3 +314,36 @@ msgstr "Работим по тази функция. Проверете отно
 #: src/shared/components/comingSoon/ComingSoon.tsx:45
 msgid "Go back"
 msgstr "Назад"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "Всичко за вашето превозно средство на едно място."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Инсталирането не можа да започне. Използвайте менюто на браузъра, за да инсталирате AutoCrest."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Създайте своя гараж"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "И гаражите имат лоши дни."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "Не успяхме да заредим данните ви. Опитайте отново по-късно."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Всичко за вашия гараж на едно място."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Профилът ви срещна препятствие."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Гаражът ви не може да се зареди в момента. Опитайте отново по-късно."

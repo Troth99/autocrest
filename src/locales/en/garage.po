@@ -2283,3 +2283,15 @@ msgstr "Vehicle report"
 #: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
 msgid "Vehicle type"
 msgstr "Vehicle type"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:112
+msgid "cc"
+msgstr "cc"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:120
+msgid "hp"
+msgstr "hp"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:175
+msgid "km"
+msgstr "km"

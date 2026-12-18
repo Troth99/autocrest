@@ -314,3 +314,36 @@ msgstr "Wir arbeiten an dieser Funktion. Schauen Sie bald wieder vorbei, um die 
 #: src/shared/components/comingSoon/ComingSoon.tsx:45
 msgid "Go back"
 msgstr "Zurück"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "Alles rund um Ihr Fahrzeug an einem Ort."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Die Installation konnte nicht gestartet werden. Installieren Sie AutoCrest über das Browsermenü."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Erstellen Sie Ihre Garage"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "Auch Garagen haben mal einen schlechten Tag."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "Ihre Angaben konnten nicht geladen werden. Bitte versuchen Sie es später erneut."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Ihre Garage, alles an einem Ort."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Ihr Profil ist auf ein Hindernis gestoßen."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Ihre Garage lässt sich gerade nicht laden. Bitte versuchen Sie es später erneut."

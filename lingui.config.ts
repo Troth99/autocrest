@@ -30,6 +30,9 @@ export default defineConfig({
         "<rootDir>/src/shared/components/comingSoon",
         "<rootDir>/src/app/**/loading.tsx",
         "<rootDir>/src/app/not-found.tsx",
+        "<rootDir>/src/app/**/error.tsx",
+        "<rootDir>/src/app/layout.tsx",
+        "<rootDir>/src/app/manifest.ts",
         "<rootDir>/src/features/garage/components/garrage-header/GarageHeaderTools.tsx",
         "<rootDir>/src/features/garage/components/garrage-header/GarageSearch.tsx",
       ],
@@ -42,6 +45,7 @@ export default defineConfig({
       path: "<rootDir>/src/locales/{locale}/garage",
       include: [
         "<rootDir>/src/features/garage",
+        "<rootDir>/src/app/**/vehicles/**/page.tsx",
         "<rootDir>/src/app/**/vehicles/**/not-found.tsx",
         "<rootDir>/src/app/**/@modal/**/add-record/page.tsx",
         "<rootDir>/src/app/**/expenses/add/page.tsx",

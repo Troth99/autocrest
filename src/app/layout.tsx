@@ -1,3 +1,4 @@
+import { msg } from "@lingui/core/macro";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -23,10 +24,13 @@ const geistMono = Geist_Mono({
   preload: false,
 });
 
-export const metadata: Metadata = {
-  title: "AutoCrest",
-  description: "A connected view of your vehicle's lifecycle.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const i18n = await initLingui();
+  return {
+    title: "AutoCrest",
+    description: i18n._(msg`A connected view of your vehicle's lifecycle.`),
+  };
+}
 
 export const viewport: Viewport = {
   themeColor: "#111113",

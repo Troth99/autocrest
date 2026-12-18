@@ -22,6 +22,12 @@ Font.register({
 
 export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; i18n: I18n }) {
   const t = i18n._.bind(i18n);
+  const dateFormat = new Intl.DateTimeFormat(i18n.locale, {
+    year: "numeric", month: "2-digit", day: "2-digit", timeZone: "UTC",
+  });
+  const formatDate = (value: string | null) => value
+    ? dateFormat.format(new Date(`${value.slice(0, 10)}T00:00:00Z`))
+    : t(msg`Not provided`);
 
   const vehicleTypeLabels = {
     car: msg`Car`,
@@ -103,7 +109,7 @@ export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; 
               <Text style={styles.label}>{t(msg`Engine capacity`)}</Text>
               <Text>
                 {vehicle.engineCc != null
-                  ? `${vehicle.engineCc} cc`
+                  ? `${vehicle.engineCc.toLocaleString(i18n.locale)} ${t(msg`cc`)}`
                   : t(msg`Not provided`)}
               </Text>
             </View>
@@ -111,7 +117,7 @@ export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; 
               <Text style={styles.label}>{t(msg`Power`)}</Text>
               <Text>
                 {vehicle.powerHp != null
-                  ? `${vehicle.powerHp} hp`
+                  ? `${vehicle.powerHp.toLocaleString(i18n.locale)} ${t(msg`hp`)}`
                   : t(msg`Not provided`)}
               </Text>
             </View>
@@ -129,11 +135,13 @@ export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; 
           <View style={styles.grid}>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`First registration`)}</Text>
-              <Text>{vehicle.firstRegistrationDate ?? t(msg`Not provided`)}</Text>
+              <Text>{formatDate(vehicle.firstRegistrationDate)}</Text>
             </View>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Registration country`)}</Text>
-              <Text>{vehicle.registrationCountryCode ?? t(msg`Not provided`)}</Text>
+              <Text>{vehicle.registrationCountryCode
+                ? new Intl.DisplayNames([i18n.locale], { type: "region" }).of(vehicle.registrationCountryCode)
+                : t(msg`Not provided`)}</Text>
             </View>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Registration certificate number`)}</Text>
@@ -143,7 +151,7 @@ export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; 
             </View>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Purchase date`)}</Text>
-              <Text>{vehicle.purchaseDate ?? t(msg`Not provided`)}</Text>
+              <Text>{formatDate(vehicle.purchaseDate)}</Text>
             </View>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Purchase price`)}</Text>
@@ -164,12 +172,12 @@ export default function VehicleReportPdf({ vehicle, i18n }: { vehicle: Vehicle; 
           <View style={styles.grid}>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Current odometer reading`)}</Text>
-              <Text>{`${vehicle.mileageKm.toLocaleString(i18n.locale)} km`}</Text>
+              <Text>{`${vehicle.mileageKm.toLocaleString(i18n.locale)} ${t(msg`km`)}`}</Text>
             </View>
             <View style={styles.row} wrap={false}>
               <Text style={styles.label}>{t(msg`Mileage recorded on`)}</Text>
               <Text>
-                {vehicle.mileageRecordedAt?.slice(0, 10) ?? t(msg`Not provided`)}
+                {formatDate(vehicle.mileageRecordedAt)}
               </Text>
             </View>
           </View>
