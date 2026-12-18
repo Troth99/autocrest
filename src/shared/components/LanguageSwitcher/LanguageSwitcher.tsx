@@ -1,8 +1,9 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import { createPortal } from "react-dom";
 import { Trans, useLingui } from "@lingui/react/macro";
-import { Check, ChevronDown, Globe } from "lucide-react";
+import { Check, ChevronDown, Globe, LoaderCircle } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -26,6 +27,7 @@ export default function LanguageSwitcher({ initialLanguage }: { initialLanguage:
   const languageLabel = currentLanguage.label;
 
   function handleLanguageChange(language: LanguageCode) {
+    if (language === selectedLanguage || isSaving) return;
     setHasError(false);
     
     startTransition(async () => {
@@ -39,6 +41,17 @@ export default function LanguageSwitcher({ initialLanguage }: { initialLanguage:
 
   return (
     <>
+    {isSaving && createPortal(
+      <div
+        role="status"
+        aria-busy="true"
+        className="fixed inset-0 z-[100] flex cursor-wait items-center justify-center bg-black/40"
+      >
+        <LoaderCircle className="size-10 text-white motion-safe:animate-spin" aria-hidden="true" />
+        <span className="sr-only"><Trans>Loading page...</Trans></span>
+      </div>,
+      document.body,
+    )}
     <DropdownMenu modal={false}>
       <DropdownMenuTrigger
         disabled={isSaving}
