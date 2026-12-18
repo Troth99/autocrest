@@ -227,7 +227,7 @@ msgstr "Giderler"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
 msgid "Garage"
-msgstr ""
+msgstr "Garaj"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:73

@@ -227,7 +227,7 @@ msgstr "Dépenses"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
 msgid "Garage"
-msgstr ""
+msgstr "Garage"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:73

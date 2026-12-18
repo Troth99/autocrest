@@ -227,7 +227,7 @@ msgstr "Utgifter"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
 msgid "Garage"
-msgstr ""
+msgstr "Garasje"
 
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
 #: src/shared/components/AccountNavigation/AccountNavigation.tsx:73
