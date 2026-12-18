@@ -2247,3 +2247,39 @@ msgstr "Araçların"
 #: src/features/garage/components/garrage-header/GarageHeader.tsx:31
 msgid "Your vehicles, organised."
 msgstr "Araçların, düzenli bir şekilde."
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Current odometer reading"
+msgstr "Güncel kilometre sayacı değeri"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Manufacture year"
+msgstr "Üretim yılı"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Registration and purchase"
+msgstr "Tescil ve satın alma"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Registration country"
+msgstr "Tescil ülkesi"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "This report contains information recorded in AutoCrest by the vehicle owner."
+msgstr "Bu rapor, araç sahibi tarafından AutoCrest’e kaydedilen bilgileri içerir."
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Trim"
+msgstr "Donanım seviyesi"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle identity"
+msgstr "Araç kimliği"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle report"
+msgstr "Araç raporu"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle type"
+msgstr "Araç türü"

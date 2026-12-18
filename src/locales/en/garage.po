@@ -2247,3 +2247,39 @@ msgstr "Your vehicles"
 #: src/features/garage/components/garrage-header/GarageHeader.tsx:31
 msgid "Your vehicles, organised."
 msgstr "Your vehicles, organised."
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Current odometer reading"
+msgstr "Current odometer reading"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Manufacture year"
+msgstr "Manufacture year"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Registration and purchase"
+msgstr "Registration and purchase"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Registration country"
+msgstr "Registration country"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "This report contains information recorded in AutoCrest by the vehicle owner."
+msgstr "This report contains information recorded in AutoCrest by the vehicle owner."
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Trim"
+msgstr "Trim"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle identity"
+msgstr "Vehicle identity"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle report"
+msgstr "Vehicle report"
+
+#: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx
+msgid "Vehicle type"
+msgstr "Vehicle type"

@@ -9,7 +9,7 @@ import { getVehicleById } from "@/features/garage/services/vehicles.service";
 import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 
 export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }) {
-  const { t } = useLingui();
+  const { t, i18n } = useLingui();
   const [isExporting, setIsExporting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -20,7 +20,7 @@ export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }
     try {
       const vehicle = await getVehicleById(vehicleId);
       if (!vehicle) throw new Error("Vehicle not found.");
-      await downloadVehicleReport(vehicle);
+      await downloadVehicleReport(vehicle, i18n);
     } catch {
       setError(t`Could not download the report. Please try again.`);
     } finally {

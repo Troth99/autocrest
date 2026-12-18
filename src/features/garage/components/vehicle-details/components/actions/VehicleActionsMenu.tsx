@@ -69,7 +69,7 @@ export default function VehicleActionsMenu({
       const vehicle = await getVehicleById(vehicleId);
 
       if (!vehicle) throw new Error("Vehicle not found.");
-      await downloadVehicleReport(vehicle);
+      await downloadVehicleReport(vehicle, i18n);
     } catch {
       setExportError(t`Could not download the report. Please try again.`);
     } finally {
