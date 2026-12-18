@@ -1,4 +1,6 @@
-import { Trans, useLingui } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 
 import { CalendarDays, KeyRound, PencilLine } from "lucide-react";
 import Link from "next/link";
@@ -10,7 +12,7 @@ import {
   AvatarImage,
 } from "@/shared/components/ui/avatar";
 
-export default function ProfileHero({
+export default async function ProfileHero({
   name,
   email,
   memberSince,
@@ -21,7 +23,8 @@ export default function ProfileHero({
   memberSince: string;
   avatarUrl: string | null;
 }) {
-  const { t } = useLingui();
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const initials = getInitials(name, email);
 
   return (
@@ -30,15 +33,15 @@ export default function ProfileHero({
         <Avatar className="size-20 rounded-[1.7rem] ring-4 ring-info-soft after:rounded-[1.7rem] after:border-accent/35">
           {avatarUrl && (
             <AvatarImage
-              // Keep the LCP image in the initial HTML instead of waiting for hydration.
+              // Let the browser paint the image above the fallback before hydration.
               keepMounted
               src={avatarUrl}
-              alt={t`Profile picture of ${name}`}
+              alt={t(msg`Profile picture of ${name}`)}
               width={80}
               height={80}
               loading="eager"
               fetchPriority="high"
-              className="absolute inset-0 rounded-[1.7rem] data-loading:invisible data-error:invisible"
+              className="absolute inset-0 z-10 rounded-[1.7rem] data-error:invisible"
             />
           )}
           <AvatarFallback className="rounded-[1.7rem] bg-accent/10 text-2xl font-bold tracking-tighter text-accent-text">
@@ -53,7 +56,7 @@ export default function ProfileHero({
           </div>
         </div>
         <p className="break-all text-xs text-muted">{email}</p>
-        <nav aria-label={t`Profile sections`} className="grid gap-2 text-sm">
+        <nav aria-label={t(msg`Profile sections`)} className="grid gap-2 text-sm">
           <a
             href="#personal-information"
             className="rounded-lg bg-info-soft px-3 py-2 text-info"
@@ -97,6 +100,7 @@ export default function ProfileHero({
             <KeyRound />
             <Trans>Change password</Trans>
           </Link>
+          
         </div>
       </div>
     </section>

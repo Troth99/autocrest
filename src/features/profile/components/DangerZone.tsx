@@ -1,9 +1,11 @@
+import { initLingui } from "@/shared/lib/i18n/server";
 import { Trans } from "@lingui/react/macro";
 
 import { Button } from "@/shared/components/ui/button";
 import { CircleAlert, Trash2 } from "lucide-react";
 
-export default function DangerZone() {
+export default async function DangerZone() {
+  await initLingui();
   return (
     <section className="mt-5 rounded-3xl border border-destructive/25 bg-destructive/5 p-6 sm:p-7">
       <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">

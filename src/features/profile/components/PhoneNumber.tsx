@@ -1,10 +1,12 @@
-import { useLingui } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 
 import { parsePhoneNumberFromString as parsePhoneNumber } from "libphonenumber-js";
 import flags from "react-phone-number-input/flags";
 
-export default function PhoneNumber({ value }: { value: string | null }) {
-  const { t, i18n } = useLingui();
+export default async function PhoneNumber({ value }: { value: string | null }) {
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const phoneNumber = value ? parsePhoneNumber(value, "BG") : undefined;
   const country = phoneNumber?.country;
   const Flag = country ? flags[country] : undefined;
@@ -23,7 +25,7 @@ export default function PhoneNumber({ value }: { value: string | null }) {
         </span>
       ) : null}
       <span>
-        {phoneNumber?.formatInternational() ?? (value || t`Not added`)}
+        {phoneNumber?.formatInternational() ?? (value || t(msg`Not added`))}
       </span>
     </span>
   );

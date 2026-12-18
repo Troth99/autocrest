@@ -1,18 +1,21 @@
-import { Trans, useLingui } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 
 import type { ProfileCompletionProps } from "@/features/profile/types/ProfileCompletion.types";
 import Link from "next/link";
 import { ArrowRight, Check, Circle } from "lucide-react";
 
-export default function ProfileCompletion({ user }: ProfileCompletionProps) {
-  const { t } = useLingui();
+export default async function ProfileCompletion({ user }: ProfileCompletionProps) {
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const fields = [
-    { label: t`Full name`, value: user.fullName },
-    { label: t`Username`, value: user.username },
-    { label: t`Profile photo`, value: user.avatarUrl },
-    { label: t`Phone number`, value: user.phone },
-    { label: t`City`, value: user.city },
-    { label: t`Bio`, value: user.bio },
+    { label: t(msg`Full name`), value: user.fullName },
+    { label: t(msg`Username`), value: user.username },
+    { label: t(msg`Profile photo`), value: user.avatarUrl },
+    { label: t(msg`Phone number`), value: user.phone },
+    { label: t(msg`City`), value: user.city },
+    { label: t(msg`Bio`), value: user.bio },
   ];
   const steps = fields.map(({ label, value }) => ({
     label,
@@ -39,7 +42,7 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
       </div>
       <div
         role="progressbar"
-        aria-label={t`Profile completion`}
+        aria-label={t(msg`Profile completion`)}
         aria-valuenow={percentage}
         aria-valuemin={0}
         aria-valuemax={100}
@@ -78,7 +81,7 @@ export default function ProfileCompletion({ user }: ProfileCompletionProps) {
             ) : (
               <Link
                 href={href}
-                aria-label={t`Complete profile field: ${label}`}
+                aria-label={t(msg`Complete profile field: ${label}`)}
                 className="profile-completion-link"
               >
                 <Trans>Add</Trans> <ArrowRight className="size-3" aria-hidden="true" />
