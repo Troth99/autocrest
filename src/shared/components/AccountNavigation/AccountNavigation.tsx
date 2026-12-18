@@ -1,8 +1,6 @@
 "use client";
 
 import { Trans, useLingui } from "@lingui/react/macro";
-
-
 import { useId, useState } from "react";
 import { usePathname } from "next/navigation";
 import NavLink from "@/shared/components/NavLink/NavLink";
