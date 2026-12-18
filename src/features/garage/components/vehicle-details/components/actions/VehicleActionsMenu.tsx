@@ -5,8 +5,6 @@ import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetail
 import { Trans, useLingui } from "@lingui/react/macro";
 
 import {
-  Download,
-  LoaderCircle,
   MoreHorizontal,
   Star,
   Trash2,
@@ -20,10 +18,8 @@ import {
 } from "@/shared/components/ui/dropdown-menu";
 import { useRouter } from "next/navigation";
 import {
-  getVehicleById,
   setPrimaryVehicle,
 } from "@/features/garage/services/vehicles.service";
-import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 import { useState } from "react";
 import DeleteVehicleDialog from "@/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog";
 
@@ -37,7 +33,6 @@ export default function VehicleActionsMenu({
   const { t, i18n } = useLingui();
   const router = useRouter();
   const [isSaving, setIsSaving] = useState(false);
-  const [isExporting, setIsExporting] = useState(false);
   const [exportError, setExportError] = useState<string | null>(null);
   const [isDeleteOpen, setIsDeleteOpen] = useState(false);
 
@@ -60,23 +55,6 @@ export default function VehicleActionsMenu({
     }
   }
 
-  const exportHandler = async () => {
-    if (isExporting) return;
-    setIsExporting(true);
-    setExportError(null);
-    try {
-      // Fetch the latest saved details with the existing ownership check.
-      const vehicle = await getVehicleById(vehicleId);
-
-      if (!vehicle) throw new Error("Vehicle not found.");
-      await downloadVehicleReport(vehicle, i18n);
-    } catch {
-      setExportError(t`Could not download the report. Please try again.`);
-    } finally {
-      setIsExporting(false);
-    }
-  };
-
   function handleOpenDelete() {
     setIsDeleteOpen(true);
   }
@@ -84,15 +62,11 @@ export default function VehicleActionsMenu({
     <>
       <DropdownMenu modal={false}>
         <DropdownMenuTrigger
-          aria-label={isExporting ? t`Generating PDF` : t`More vehicle actions`}
-          aria-busy={isExporting}
+
           className="vehicle-detail-action size-10 cursor-pointer border-accent bg-accent/20 p-0 text-text-primary hover:bg-accent/30"
         >
-          {isExporting ? (
-            <LoaderCircle className="size-5 animate-spin" aria-hidden="true" />
-          ) : (
-            <MoreHorizontal className="size-5" aria-hidden="true" />
-          )}
+          <MoreHorizontal className="size-5" aria-hidden="true" />
+
         </DropdownMenuTrigger>
         <DropdownMenuContent
           align="end"
@@ -111,15 +85,6 @@ export default function VehicleActionsMenu({
             )}
           </DropdownMenuItem>
 
-          <DropdownMenuItem
-            onClick={exportHandler}
-            disabled={isExporting}
-            className="cursor-pointer gap-2 px-3 py-2.5"
-          >
-            <Download className="size-4" aria-hidden="true" />{" "}
-            {isExporting ? t`Generating PDF...` : t`Download vehicle report`}
-          </DropdownMenuItem>
-
           <DropdownMenuSeparator />
           <DropdownMenuItem
             onClick={handleOpenDelete}
@@ -130,12 +95,6 @@ export default function VehicleActionsMenu({
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
-
-      {isExporting && (
-        <p role="status" className="sr-only">
-          <Trans>Generating PDF...</Trans>
-        </p>
-      )}
 
       {exportError && (
         <p role="alert" className="text-sm text-destructive">

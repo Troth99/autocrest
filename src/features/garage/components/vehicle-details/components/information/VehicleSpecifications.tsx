@@ -12,6 +12,7 @@ export default async function VehicleSpecifications({
 }) {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
+  
   const specs = [
     [t(msg`Make`), vehicle.make],
     [t(msg`Model`), vehicle.model],
@@ -32,6 +33,7 @@ export default async function VehicleSpecifications({
     [t(msg`Colour`), vehicle.colour],
     [t(msg`Seats`), vehicle.seats],
   ] as const;
+
   return (
     <section className="section-card">
       <h2 className="mb-4 flex items-center gap-3 text-xl font-semibold tracking-tight">
