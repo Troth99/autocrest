@@ -302,3 +302,15 @@ msgstr "Il mio garage"
 #: src/app/not-found.tsx:45
 msgid "Error 404 · Page not found"
 msgstr "Errore 404 · Pagina non trovata"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:39
+msgid "Something new is on the way"
+msgstr "Qualcosa di nuovo sta arrivando"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:41
+msgid "We’re working on this feature. Check back soon to see what’s new."
+msgstr "Stiamo lavorando a questa funzionalità. Torna presto per scoprire le novità."
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:45
+msgid "Go back"
+msgstr "Indietro"

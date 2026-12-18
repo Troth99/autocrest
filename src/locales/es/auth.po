@@ -230,7 +230,7 @@ msgstr "Correo electrónico o contraseña incorrectos."
 
 #: src/features/auth/components/LoginForm.tsx:44
 msgid "Keep track of your vehicles, service history, and upcoming maintenance."
-msgstr ""
+msgstr "Lleva un seguimiento de tus vehículos, su historial de servicio y el próximo mantenimiento."
 
 #: src/features/auth/components/RegisterForm.tsx:22
 msgid "Keep your vehicles, service history, and maintenance plans in one place."

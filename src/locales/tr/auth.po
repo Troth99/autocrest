@@ -230,7 +230,7 @@ msgstr "Geçersiz e-posta veya parola."
 
 #: src/features/auth/components/LoginForm.tsx:44
 msgid "Keep track of your vehicles, service history, and upcoming maintenance."
-msgstr ""
+msgstr "Araçlarınızı, servis geçmişini ve yaklaşan bakımları takip edin."
 
 #: src/features/auth/components/RegisterForm.tsx:22
 msgid "Keep your vehicles, service history, and maintenance plans in one place."

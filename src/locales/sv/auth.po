@@ -230,7 +230,7 @@ msgstr "Felaktig e-postadress eller lösenord."
 
 #: src/features/auth/components/LoginForm.tsx:44
 msgid "Keep track of your vehicles, service history, and upcoming maintenance."
-msgstr ""
+msgstr "Håll koll på dina fordon, deras servicehistorik och kommande underhåll."
 
 #: src/features/auth/components/RegisterForm.tsx:22
 msgid "Keep your vehicles, service history, and maintenance plans in one place."

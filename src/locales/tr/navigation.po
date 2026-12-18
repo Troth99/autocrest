@@ -302,3 +302,15 @@ msgstr "Garajım"
 #: src/app/not-found.tsx:45
 msgid "Error 404 · Page not found"
 msgstr "Hata 404 · Sayfa bulunamadı"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:39
+msgid "Something new is on the way"
+msgstr "Yeni bir özellik yolda"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:41
+msgid "We’re working on this feature. Check back soon to see what’s new."
+msgstr "Bu özellik üzerinde çalışıyoruz. Yenilikleri görmek için yakında tekrar ziyaret edin."
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:45
+msgid "Go back"
+msgstr "Geri dön"

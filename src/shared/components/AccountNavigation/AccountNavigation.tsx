@@ -44,15 +44,18 @@ export default function AccountNavigation() {
         <div className="shrink-0">
           <h2 className="account-navigation-heading"><Trans>Garage</Trans></h2>
           <div className="flex flex-col gap-1">
+            
             <NavLink href="/garrage" onClick={() => setIsOpen(false)}>
               <CarFront className="size-5 shrink-0" aria-hidden="true" />
               <Trans>My Garage</Trans>
             </NavLink>
+
             <span aria-disabled="true" className="account-navigation-placeholder">
               <FileText className="size-5 shrink-0" aria-hidden="true" />
               <span><Trans>Documents</Trans></span>
               <span className="account-navigation-badge"><Trans>Coming soon</Trans></span>
             </span>
+
             <NavLink href="/expenses" onClick={() => setIsOpen(false)}>
               <ReceiptText className="size-5 shrink-0" aria-hidden="true" />
               <span><Trans>Expenses</Trans></span>
