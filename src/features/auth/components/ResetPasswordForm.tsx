@@ -1,5 +1,6 @@
 "use client";
 
+import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
@@ -11,8 +12,12 @@ import type { ResetPasswordValues } from "@/features/auth/validators/password-re
 import { logoutUser } from "@/features/auth/services/auth.service";
 
 export default function ResetPasswordForm() {
+
+  const { t, i18n } = useLingui();
   const inputId = useId();
+
   const router = useRouter();
+
   const [signOutError, setSignOutError] = useState("");
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [errors, setErrors] = useState<Partial<ResetPasswordValues>>({});
@@ -30,7 +35,7 @@ export default function ResetPasswordForm() {
     } catch {
       // The password is already saved; retry only signing out, not the update.
       setSignOutError(
-        "Your password has been reset, but we could not sign you out. Please try again.",
+        t`Your password has been reset, but we could not sign you out. Please try again.`,
       );
       setIsSigningOut(false);
     }
@@ -41,7 +46,7 @@ export default function ResetPasswordForm() {
       newPassword: String(formData.get("newPassword") ?? ""),
       confirmPassword: String(formData.get("confirmPassword") ?? ""),
     };
-    const fieldErrors = validateResetPassword(values);
+    const fieldErrors = validateResetPassword(values, i18n);
     setErrors(fieldErrors);
     setError("");
 
@@ -49,16 +54,27 @@ export default function ResetPasswordForm() {
 
     setBusy(true);
     try {
-      await resetPassword(values);
+      await resetPassword(values, i18n);
       // Once saved, only retry signing out if navigation cannot complete.
       setSuccess(true);
       await finishRecovery();
     } catch (cause) {
-      setError(
-        cause instanceof Error
-          ? cause.message
-          : "Something went wrong. Please try again.",
-      );
+      let message = t`Something went wrong. Please try again.`;
+      if (cause instanceof Error) {
+        switch (cause.message) {
+          case "Your reset session has expired. Request a new password reset link.":
+            message = t`Your reset session has expired. Request a new password reset link.`;
+            break;
+          case "Complete two-factor authentication before resetting your password.":
+            message = t`Complete two-factor authentication before resetting your password.`;
+            break;
+        }
+        if ("code" in cause) {
+          if (cause.code === "same_password") message = t`New password must be different from your current password.`;
+          if (cause.code === "weak_password") message = t`Please choose a stronger password.`;
+        }
+      }
+      setError(message);
     } finally {
       setBusy(false);
     }
@@ -66,14 +82,14 @@ export default function ResetPasswordForm() {
 
   return (
     <section aria-labelledby={`${inputId}-title`}>
-      <span className="eyebrow">ACCOUNT RECOVERY</span>
+      <span className="eyebrow"><Trans>ACCOUNT RECOVERY</Trans></span>
       <h1 id={`${inputId}-title`} className="auth-form-title mt-4">
-        Choose a new password
+        <Trans>Choose a new password</Trans>
       </h1>
       {success ? (
         <div className="mt-6 grid gap-5">
           <p role="status" className="text-sm text-text-primary">
-            Your password has been reset successfully.
+            <Trans>Your password has been reset successfully.</Trans>
           </p>
           {signOutError && (
             <p role="alert" className="text-sm text-destructive">
@@ -87,8 +103,8 @@ export default function ResetPasswordForm() {
             className="button-base button-primary h-12 cursor-pointer"
           >
             {isSigningOut
-              ? "Returning to sign in..."
-              : "Sign out and continue to sign in"}
+              ? t`Returning to sign in...`
+              : t`Sign out and continue to sign in`}
           </Button>
         </div>
       ) : (
@@ -102,14 +118,14 @@ export default function ResetPasswordForm() {
           <fieldset disabled={busy} className="grid gap-5">
             <PasswordField
               id={`${inputId}-new`}
-              label="New password"
+              label={t`New password`}
               error={errors.newPassword}
               name="newPassword"
               onChange={() => setErrors((current) => ({ ...current, newPassword: undefined }))}
             />
             <PasswordField
               id={`${inputId}-confirm`}
-              label="Confirm new password"
+              label={t`Confirm new password`}
               hint={null}
               error={errors.confirmPassword}
               name="confirmPassword"
@@ -126,13 +142,13 @@ export default function ResetPasswordForm() {
             disabled={busy}
             className="button-base button-primary h-12 cursor-pointer"
           >
-            {busy ? "Updating password..." : "Reset password"}
+            {busy ? t`Updating password...` : t`Reset password`}
           </Button>
           <Link
             href="/forgot-password"
             className="text-sm text-info underline underline-offset-4"
           >
-            Request a new reset link
+            <Trans>Request a new reset link</Trans>
           </Link>
         </form>
       )}

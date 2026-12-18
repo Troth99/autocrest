@@ -1,10 +1,12 @@
+"use server";
+
+import { cache } from "react";
 import type { AppUser } from "@/shared/types/currentUser";
-import "server-only";
 import { createClient } from "@/lib/supabase/server";
 import { cookies } from "next/headers";
 import { getAuthenticatedUser } from "@/shared/services/auth-user.service";
 
-export default async function getCurrentUser(): Promise<{
+const getCurrentUser = cache(async function getCurrentUser(): Promise<{
   user: AppUser | null;
   profileError: string | null;
 }> {
@@ -42,4 +44,6 @@ export default async function getCurrentUser(): Promise<{
     // Let consumers handle profile errors while keeping the Auth user available.
     profileError: profileError ? "Unable to load your profile" : null,
   };
-}
+});
+
+export default getCurrentUser;

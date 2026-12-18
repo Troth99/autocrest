@@ -1,4 +1,5 @@
 "use client"
+import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import AddExpenseButton from "./components/AddExpenseButton";
 import { useState } from "react";
@@ -12,6 +13,7 @@ type Props = {
 };
 
 export default function AddExpense({ vehicleId }: Props) {
+  const { t } = useLingui();
   const [errors, setErrors] = useState<AddExpenseFormState>({ error: null, fieldErrors: {} });
   const router = useRouter();
 
@@ -31,7 +33,7 @@ export default function AddExpense({ vehicleId }: Props) {
 
     } catch {
       setErrors({
-        error: "Could not save the expense. Please try again.",
+        error: t`Could not save the expense. Please try again.`,
         fieldErrors: {},
       });
     }
@@ -39,20 +41,20 @@ export default function AddExpense({ vehicleId }: Props) {
   return (
     <form className="vehicle-form grid min-w-0 gap-5" action={addExpenseHandler}>
       <p className="section-description">
-        Record fuel, insurance, parking and other costs for this vehicle.
+        <Trans>Record fuel, insurance, parking and other costs for this vehicle.</Trans>
       </p>
 
       <fieldset className="grid min-w-0 gap-4">
-        <legend className="sr-only">Expense details</legend>
+        <legend className="sr-only"><Trans>Expense details</Trans></legend>
 
         <div className="grid gap-2">
-          <label htmlFor="expense-title" className="form-field-label">Expense name</label>
+          <label htmlFor="expense-title" className="form-field-label"><Trans>Expense name</Trans></label>
           <input
             data-slot="input"
             id="expense-title"
             name="title"
             className="native-input"
-            placeholder="e.g. Annual insurance"
+            placeholder={t`e.g. Annual insurance`}
             maxLength={120}
             aria-invalid={Boolean(errors.fieldErrors.title)}
             aria-describedby={errors.fieldErrors.title ? "expense-title-error" : undefined}
@@ -61,7 +63,7 @@ export default function AddExpense({ vehicleId }: Props) {
         </div>
 
         <div className="grid gap-2">
-          <label htmlFor="expense-category" className="form-field-label">Category</label>
+          <label htmlFor="expense-category" className="form-field-label"><Trans>Category</Trans></label>
           <select
             id="expense-category"
             name="category"
@@ -71,23 +73,23 @@ export default function AddExpense({ vehicleId }: Props) {
             aria-describedby={errors.fieldErrors.category ? "expense-category-error" : undefined}
           >
             <option value="" disabled hidden>
-              Select a category
+              <Trans>Select a category</Trans>
             </option>
-            <option value="fuel">Fuel</option>
-            <option value="charging">Charging</option>
-            <option value="insurance">Insurance</option>
-            <option value="tax-registration">Tax &amp; registration</option>
-            <option value="parking-tolls">Parking &amp; tolls</option>
-            <option value="cleaning">Cleaning</option>
-            <option value="accessories">Accessories</option>
-            <option value="other">Other</option>
+            <option value="fuel"><Trans>Fuel</Trans></option>
+            <option value="charging"><Trans>Charging</Trans></option>
+            <option value="insurance"><Trans>Insurance</Trans></option>
+            <option value="tax-registration"><Trans>Tax &amp; registration</Trans></option>
+            <option value="parking-tolls"><Trans>Parking &amp; tolls</Trans></option>
+            <option value="cleaning"><Trans>Cleaning</Trans></option>
+            <option value="accessories"><Trans>Accessories</Trans></option>
+            <option value="other"><Trans>Other</Trans></option>
           </select>
           <FieldError message={errors.fieldErrors.category} />
         </div>
 
         <div className="grid items-start gap-4 sm:grid-cols-2">
           <div className="grid gap-2">
-            <label htmlFor="expense-date" className="form-field-label">Date</label>
+            <label htmlFor="expense-date" className="form-field-label"><Trans>Date</Trans></label>
             <input
               data-slot="input"
               id="expense-date"
@@ -101,7 +103,7 @@ export default function AddExpense({ vehicleId }: Props) {
           </div>
 
           <div className="grid gap-2">
-            <label htmlFor="expense-amount" className="text-sm">Amount (EUR)</label>
+            <label htmlFor="expense-amount" className="text-sm"><Trans>Amount (EUR)</Trans></label>
             <input
               data-slot="input"
               id="expense-amount"
@@ -119,14 +121,14 @@ export default function AddExpense({ vehicleId }: Props) {
         </div>
 
         <div className="grid gap-2">
-          <label htmlFor="expense-notes" className="form-field-label">Notes (optional)</label>
+          <label htmlFor="expense-notes" className="form-field-label"><Trans>Notes (optional)</Trans></label>
           <textarea
             id="expense-notes"
             name="notes"
             rows={3}
             maxLength={2000}
             className="form-textarea"
-            placeholder="Any extra details about this expense"
+            placeholder={t`Any extra details about this expense`}
             aria-invalid={Boolean(errors.fieldErrors.notes)}
             aria-describedby={errors.fieldErrors.notes ? "expense-notes-error" : undefined}
           />
@@ -135,8 +137,7 @@ export default function AddExpense({ vehicleId }: Props) {
       </fieldset>
 
       <p className="field-description">
-        Record repair and maintenance costs through Add service to keep them linked
-        to the service record.
+        <Trans>Record repair and maintenance costs through Add service to keep them linked to the service record.</Trans>
       </p>
 
       {errors.error && (
@@ -148,7 +149,7 @@ export default function AddExpense({ vehicleId }: Props) {
           href={`/vehicles/${vehicleId}`}
           className="button-base button-secondary px-5 py-2.5"
         >
-          Cancel
+          <Trans>Cancel</Trans>
         </Link>
         <AddExpenseButton />
       </footer>

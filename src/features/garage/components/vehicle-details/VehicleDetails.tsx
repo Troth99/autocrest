@@ -1,3 +1,6 @@
+import { Trans } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import VehicleInformationDialog from "./components/information/VehicleInformationDialog";
 import VehicleHeading from "./components/overview/VehicleHeading";
 import VehicleSpecifications from "./components/information/VehicleSpecifications";
@@ -21,22 +24,24 @@ type Props = {
   vehicleServices: VehicleServiceRecord[];
 };
 
-export default function VehicleDetails({
+export default async function VehicleDetails({
   vehicle,
   photoUrl,
   photoSrcSet,
   vehicleServices,
 }: Props) {
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <div className="space-y-4">
       <Link
         href="/garrage"
         className="inline-flex items-center gap-2 rounded text-sm font-medium text-text-secondary outline-offset-4 hover:text-accent focus-visible:outline-2 focus-visible:outline-focus"
       >
-        <ArrowLeft className="size-4" aria-hidden="true" /> Back to My Garage
+        <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to My Garage</Trans>
       </Link>
       <section
-        aria-label="Vehicle overview"
+        aria-label={t(msg`Vehicle overview`)}
         className="overflow-hidden rounded-xl border border-line bg-panel shadow-sm"
       >
         <VehicleHeading

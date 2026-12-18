@@ -1,3 +1,6 @@
+"use client";
+
+import { Trans, useLingui } from "@lingui/react/macro";
 import { Eye, EyeOff } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
@@ -14,9 +17,10 @@ export function PasswordField({
   id,
   label,
   error,
-  hint = "At least 8 characters",
+  hint = <Trans>At least 8 characters</Trans>,
   ...props
 }: PasswordFieldProps) {
+  const { t } = useLingui();
   const [showPassword, setShowPassword] = useState(false);
 
   return (
@@ -29,7 +33,7 @@ export function PasswordField({
         <input
           id={id}
           type={showPassword ? "text" : "password"}
-          placeholder="Create a strong password"
+          placeholder={t`Create a strong password`}
           autoComplete="new-password"
           className="form-input pr-12"
           {...props}
@@ -41,7 +45,7 @@ export function PasswordField({
           tabIndex={-1}
           variant="ghost"
           size="icon"
-          aria-label={showPassword ? "Hide password" : "Show password"}
+          aria-label={showPassword ? t`Hide password` : t`Show password`}
           onClick={() => setShowPassword((visible) => !visible)}
           className="absolute right-1 bottom-2.5 top-auto cursor-pointer"
         >

@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -16,6 +17,7 @@ export default function ForgotPasswordForm({
 }: {
   invalidLink?: boolean;
 }) {
+  const { t } = useLingui();
   const inputId = useId();
   const router = useRouter();
   const [errors, setErrors] = useState<{ email?: string }>({});
@@ -35,7 +37,7 @@ export default function ForgotPasswordForm({
       router.replace("/login");
       router.refresh();
     } catch {
-      setSignOutError("Could not sign out. Please try again.");
+      setSignOutError(t`Could not sign out. Please try again.`);
       setIsSigningOut(false);
     }
   }
@@ -95,9 +97,10 @@ export default function ForgotPasswordForm({
       setSuccess(true);
     } catch (cause) {
       setError(
-        cause instanceof Error
-          ? cause.message
-          : "Something went wrong. Please try again.",
+        cause instanceof Error && "code" in cause &&
+          (cause.code === "over_email_send_rate_limit" || cause.code === "over_request_rate_limit")
+          ? t`Too many requests. Please wait a moment before trying again.`
+          : t`Something went wrong. Please try again.`,
       );
     } finally {
       setBusy(false);
@@ -105,21 +108,21 @@ export default function ForgotPasswordForm({
   }
   return (
     <section aria-labelledby={`${inputId}-title`}>
-      <span className="eyebrow">ACCOUNT RECOVERY</span>
+      <span className="eyebrow"><Trans>ACCOUNT RECOVERY</Trans></span>
       {!success && (
         <>
           <h1 id={`${inputId}-title`} className="auth-form-title mt-4">
-            Forgot your password?
+            <Trans>Forgot your password?</Trans>
           </h1>
           <p className="mt-3 section-description">
-            Enter your email and we will send you a password reset link.
+            <Trans>Enter your email and we will send you a password reset link.</Trans>
           </p>
         </>
       )}
       {invalidLink && !success && (
         <p role="alert" className="mt-5 text-sm text-destructive">
-          This reset link is invalid or has expired. Request a new link and open
-          it in the browser where you requested it.
+          <Trans>This reset link is invalid or has expired. Request a new link and open
+          it in the browser where you requested it.</Trans>
         </p>
       )}
       {success ? (
@@ -139,7 +142,7 @@ export default function ForgotPasswordForm({
         >
           <div className="grid gap-2">
             <label className="field-label" htmlFor={inputId}>
-              Email address
+              <Trans>Email address</Trans>
             </label>
             <input
               id={inputId}
@@ -158,7 +161,7 @@ export default function ForgotPasswordForm({
                 role="alert"
                 className="text-sm text-destructive"
               >
-                {errors.email}
+                <Trans>Enter a valid email address.</Trans>
               </p>
             )}
           </div>
@@ -182,10 +185,10 @@ export default function ForgotPasswordForm({
           disabled={busy || isSigningOut}
           className="cursor-pointer text-sm text-info underline underline-offset-4 disabled:cursor-not-allowed"
         >
-          {isSigningOut ? "Signing out..." : "Back to sign in"}
+          {isSigningOut ? t`Signing out...` : t`Back to sign in`}
         </button>
         <Link href="/" className="button-base button-secondary px-4 py-2 text-sm">
-          Home
+          <Trans>Home</Trans>
         </Link>
       </div>
     </section>

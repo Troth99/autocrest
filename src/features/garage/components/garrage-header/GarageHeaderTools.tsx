@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Trans, useLingui } from "@lingui/react/macro";
 import {
   Bell,
   CarFront,
@@ -8,7 +9,6 @@ import {
   Fuel,
   Plus,
   ReceiptText,
-  Search,
   Wrench,
   Warehouse,
 } from "lucide-react";
@@ -23,42 +23,8 @@ import {
   DropdownMenuTrigger,
 } from "@/shared/components/ui/dropdown-menu";
 
-export function GarageSearch() {
-  return (
-    <form
-      action="/garrage"
-      role="search"
-      className="w-full"
-    >
-      <label htmlFor="garage-search" className="sr-only">
-        Search your garage by vehicle name or plate
-      </label>
-      <div className="relative">
-        <Search
-          className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted"
-          aria-hidden="true"
-        />
-        <input
-          id="garage-search"
-          name="q"
-          type="search"
-          maxLength={100}
-          placeholder="Search your garage…"
-          className="form-input py-2.5 pl-12 pr-14"
-        />
-        <button
-          type="submit"
-          aria-label="Search garage"
-          className="garage-search-submit"
-        >
-          <Search className="size-4" aria-hidden="true" />
-        </button>
-      </div>
-    </form>
-  );
-}
-
 export default function GarageHeaderTools() {
+  const { t } = useLingui();
   const router = useRouter();
   return (
     <>
@@ -67,7 +33,7 @@ export default function GarageHeaderTools() {
         className="button-base button-secondary gap-2 border border-border-input px-3 py-2.5 text-sm dark:border-line"
       >
         <Warehouse className="size-4" aria-hidden="true" />
-        My Garage
+        <Trans>My Garage</Trans>
       </Link>
       <DropdownMenu modal={false}>
         <DropdownMenuTrigger
@@ -77,7 +43,7 @@ export default function GarageHeaderTools() {
           className="action-button cursor-pointer gap-2 px-3 py-2.5 transition-colors hover:bg-accent-strong focus-visible:outline-2 focus-visible:outline-focus sm:px-4"
         >
           <Plus className="size-4" aria-hidden="true" />
-          Add
+          <Trans>Add</Trans>
           <ChevronDown className="size-4" aria-hidden="true" />
         </DropdownMenuTrigger>
         <DropdownMenuContent
@@ -89,30 +55,30 @@ export default function GarageHeaderTools() {
             render={<Link href="/vehicles/add-vehicle" prefetch />}
             className="cursor-pointer gap-3 rounded-xl px-3 py-3"
           >
-            <CarFront className="size-5" /> Add vehicle
+            <CarFront className="size-5" /> <Trans>Add vehicle</Trans>
           </DropdownMenuItem>
           <DropdownMenuSeparator />
 
           {[
-            { label: "Fuel entry", icon: Fuel },
-            { label: "Expense", icon: ReceiptText },
-            { label: "Service record", icon: Wrench },
-          ].map(({ label, icon: Icon }) => (
+            { id: "fuel", label: t`Fuel entry`, icon: Fuel },
+            { id: "expense", label: t`Expense`, icon: ReceiptText },
+            { id: "service", label: t`Service record`, icon: Wrench },
+          ].map(({ id, label, icon: Icon }) => (
             <DropdownMenuItem
-              key={label}
+              key={id}
               disabled
               className="gap-3 rounded-xl px-3 py-3"
             >
               <Icon className="size-5" />
               {label}
-              <span className="ml-auto text-[10px]">Coming soon</span>
+              <span className="ml-auto text-[10px]"><Trans>Coming soon</Trans></span>
             </DropdownMenuItem>
           ))}
         </DropdownMenuContent>
       </DropdownMenu>
       <DropdownMenu>
         <DropdownMenuTrigger
-          aria-label="Reminders"
+          aria-label={t`Reminders`}
           className="cursor-pointer rounded-xl p-2.5 text-muted transition-colors hover:bg-info-soft hover:text-info focus-visible:outline-2 focus-visible:outline-focus"
         >
           <Bell className="size-5" aria-hidden="true" />
@@ -124,11 +90,11 @@ export default function GarageHeaderTools() {
         >
           <DropdownMenuGroup>
             <DropdownMenuLabel className="p-0 text-sm text-text-primary">
-              Vehicle reminders
+              <Trans>Vehicle reminders</Trans>
             </DropdownMenuLabel>
           </DropdownMenuGroup>
           <p className="mt-2 section-description">
-            Maintenance, insurance, and inspection reminders are coming soon.
+            <Trans>Maintenance, insurance, and inspection reminders are coming soon.</Trans>
           </p>
         </DropdownMenuContent>
       </DropdownMenu>

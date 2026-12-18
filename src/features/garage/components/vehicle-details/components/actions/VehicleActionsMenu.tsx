@@ -1,8 +1,10 @@
 "use client";
 
+import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import {
-  Download,
-  LoaderCircle,
   MoreHorizontal,
   Star,
   Trash2,
@@ -16,10 +18,8 @@ import {
 } from "@/shared/components/ui/dropdown-menu";
 import { useRouter } from "next/navigation";
 import {
-  getVehicleById,
   setPrimaryVehicle,
 } from "@/features/garage/services/vehicles.service";
-import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 import { useState } from "react";
 import DeleteVehicleDialog from "@/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog";
 
@@ -30,9 +30,9 @@ export default function VehicleActionsMenu({
   vehicleId: string;
   isPrimary: boolean;
 }) {
+  const { t, i18n } = useLingui();
   const router = useRouter();
   const [isSaving, setIsSaving] = useState(false);
-  const [isExporting, setIsExporting] = useState(false);
   const [exportError, setExportError] = useState<string | null>(null);
   const [isDeleteOpen, setIsDeleteOpen] = useState(false);
 
@@ -48,29 +48,12 @@ export default function VehicleActionsMenu({
       router.refresh();
     } catch (error) {
       setExportError(
-        error instanceof Error ? error.message : "Could not set the primary vehicle.",
+        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not set the primary vehicle.`),
       );
     } finally {
       setIsSaving(false);
     }
   }
-
-  const exportHandler = async () => {
-    if (isExporting) return;
-    setIsExporting(true);
-    setExportError(null);
-    try {
-      // Fetch the latest saved details with the existing ownership check.
-      const vehicle = await getVehicleById(vehicleId);
-
-      if (!vehicle) throw new Error("Vehicle not found.");
-      await downloadVehicleReport(vehicle);
-    } catch {
-      setExportError("Could not download the report. Please try again.");
-    } finally {
-      setIsExporting(false);
-    }
-  };
 
   function handleOpenDelete() {
     setIsDeleteOpen(true);
@@ -79,15 +62,11 @@ export default function VehicleActionsMenu({
     <>
       <DropdownMenu modal={false}>
         <DropdownMenuTrigger
-          aria-label={isExporting ? "Generating PDF" : "More vehicle actions"}
-          aria-busy={isExporting}
+
           className="vehicle-detail-action size-10 cursor-pointer border-accent bg-accent/20 p-0 text-text-primary hover:bg-accent/30"
         >
-          {isExporting ? (
-            <LoaderCircle className="size-5 animate-spin" aria-hidden="true" />
-          ) : (
-            <MoreHorizontal className="size-5" aria-hidden="true" />
-          )}
+          <MoreHorizontal className="size-5" aria-hidden="true" />
+
         </DropdownMenuTrigger>
         <DropdownMenuContent
           align="end"
@@ -100,19 +79,10 @@ export default function VehicleActionsMenu({
             className=" cursor-pointer gap-2 px-3 py-2.5"
           >
             <Star className="size-4" aria-hidden="true" />
-            {isSaving ? "Saving..." : "Set as primary"}
+            {isSaving ? t`Saving...` : t`Set as primary`}
             {isPrimary && (
-              <span className="ml-auto text-[10px]">Already primary</span>
+              <span className="ml-auto text-[10px]"><Trans>Already primary</Trans></span>
             )}
-          </DropdownMenuItem>
-
-          <DropdownMenuItem
-            onClick={exportHandler}
-            disabled={isExporting}
-            className="cursor-pointer gap-2 px-3 py-2.5"
-          >
-            <Download className="size-4" aria-hidden="true" />{" "}
-            {isExporting ? "Generating PDF..." : "Export history"}
           </DropdownMenuItem>
 
           <DropdownMenuSeparator />
@@ -121,16 +91,10 @@ export default function VehicleActionsMenu({
             variant="destructive"
             className="cursor-pointer gap-2 px-3 py-2.5"
           >
-            <Trash2 className="size-4" aria-hidden="true" /> Remove vehicle
+            <Trash2 className="size-4" aria-hidden="true" /> <Trans>Remove vehicle</Trans>
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
-
-      {isExporting && (
-        <p role="status" className="sr-only">
-          Generating PDF...
-        </p>
-      )}
 
       {exportError && (
         <p role="alert" className="text-sm text-destructive">

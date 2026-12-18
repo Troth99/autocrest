@@ -75,8 +75,6 @@ export const addServiceSchema = z.object({
   serviceOutcome: z.enum(["", "completed", "partial", "follow-up"],
     { error: "Select a valid service outcome." }).transform((value) => value || null),
   invoiceNumber: optionalText,
-  warrantyDate: optionalDate,
-  warrantyMileageKm: optionalMileage,
   recommendedWork: optionalText,
   notes: optionalText,
   nextServiceDate: optionalDate,

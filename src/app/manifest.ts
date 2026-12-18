@@ -1,11 +1,14 @@
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import type { MetadataRoute } from "next";
 
-export default function manifest(): MetadataRoute.Manifest {
+export default async function manifest(): Promise<MetadataRoute.Manifest> {
+  const i18n = await initLingui();
   return {
     id: "/",
     name: "AutoCrest",
     short_name: "AutoCrest",
-    description: "A connected view of your vehicle's lifecycle.",
+    description: i18n._(msg`A connected view of your vehicle's lifecycle.`),
     start_url: "/",
     scope: "/",
     display: "standalone",

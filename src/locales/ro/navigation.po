@@ -1,0 +1,349 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 17:39+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: ro\n"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:69
+#: src/shared/components/Header/HamburgerNavigation.tsx:103
+#: src/shared/components/Header/HamburgerNavigation.tsx:109
+#: src/shared/components/Header/HeaderNavigation.tsx:22
+msgid "Account"
+msgstr "Cont"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:83
+msgid "Add"
+msgstr "Adaugă"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:95
+msgid "Add vehicle"
+msgstr "Adaugă vehicul"
+
+#: src/shared/components/LanguageSwitcher/LanguageSwitcher.tsx:43
+msgid "Choose language. Selected: {languageLabel}"
+msgstr "Alege limba. Selectată: {languageLabel}"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:44
+msgid "Close navigation menu"
+msgstr "Închide meniul de navigare"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:111
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:40
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:54
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:63
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:78
+msgid "Coming soon"
+msgstr "În curând"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:89
+#: src/shared/components/Header/SiteHeader.tsx:50
+msgid "Contacts"
+msgstr "Contact"
+
+#: src/shared/components/LanguageSwitcher/LanguageSwitcher.tsx:71
+msgid "Could not save your language. Please try again."
+msgstr "Limba nu a putut fi salvată. Încearcă din nou."
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:43
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:86
+msgid "Dark"
+msgstr "Întunecată"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:101
+msgid "Expense"
+msgstr "Cheltuială"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:59
+msgid "Explore"
+msgstr "Explorează"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:100
+msgid "Fuel entry"
+msgstr "Înregistrare alimentare"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:81
+#: src/shared/components/Header/SiteHeader.tsx:47
+msgid "Help"
+msgstr "Ajutor"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:73
+#: src/shared/components/Header/SiteHeader.tsx:44
+msgid "How it works"
+msgstr "Cum funcționează"
+
+#: src/shared/components/Header/InstallAppButton.tsx:111
+msgid "Install AutoCrest"
+msgstr "Instalează AutoCrest"
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Installation could not open. Use your browser menu to install AutoCrest."
+msgstr "Instalarea nu a putut fi deschisă. Folosește meniul browserului pentru a instala AutoCrest."
+
+#: src/shared/components/Header/InstallAppButton.tsx:111
+msgid "Installing…"
+msgstr "Se instalează…"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:119
+msgid "Keep your vehicles and their history together."
+msgstr "Păstrează vehiculele și istoricul lor într-un singur loc."
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:41
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:75
+msgid "Light"
+msgstr "Luminoasă"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:105
+msgid "Log out"
+msgstr "Deconectare"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:105
+msgid "Logging out..."
+msgstr "Se deconectează..."
+
+#: src/shared/components/Header/SiteHeader.tsx:19
+msgid "Main navigation"
+msgstr "Navigare principală"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:134
+msgid "Maintenance, insurance, and inspection reminders are coming soon."
+msgstr "Mementourile pentru întreținere, asigurare și inspecție vor fi disponibile în curând."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Make room for your garage"
+msgstr "Fă loc garajului tău"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:58
+msgid "Mobile navigation"
+msgstr "Navigare mobilă"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:73
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:49
+msgid "My Garage"
+msgstr "Garajul meu"
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:58
+msgid "Open account menu"
+msgstr "Deschide meniul contului"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:36
+msgid "Open navigation menu"
+msgstr "Deschide meniul de navigare"
+
+#: src/shared/components/Header/InstallAppButton.tsx:34
+msgid "Open this site in Safari, tap Share, then Add to Home Screen."
+msgstr "Deschide acest site în Safari, apasă Partajare, apoi Adaugă pe ecranul principal."
+
+#: src/shared/components/Header/InstallAppButton.tsx:36
+msgid "Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon."
+msgstr "Deschide meniul browserului și alege Instalează aplicația sau Adaugă pe ecranul principal. Dacă AutoCrest este deja instalat, deschide-l din pictograma sa."
+
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:87
+msgid "Profile"
+msgstr "Profil"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:118
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:62
+msgid "Reminders"
+msgstr "Mementouri"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:53
+msgid "Search garage"
+msgstr "Caută în garaj"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:36
+msgid "Search your garage by vehicle name or plate"
+msgstr "Caută în garaj după numele vehiculului sau numărul de înmatriculare"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:48
+msgid "Search your garage…"
+msgstr "Caută în garaj…"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:102
+msgid "Service record"
+msgstr "Înregistrare service"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:77
+#: src/shared/components/Header/UserMenu/UserMenu.tsx:94
+msgid "Settings"
+msgstr "Setări"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:124
+#: src/shared/components/Header/HeaderNavigation.tsx:30
+msgid "Sign in"
+msgstr "Autentificare"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:136
+#: src/shared/components/Header/HeaderNavigation.tsx:36
+msgid "Start your garage"
+msgstr "Creează-ți garajul"
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:44
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:45
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:64
+msgid "System"
+msgstr "Sistem"
+
+#: src/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector.tsx:52
+msgid "Theme"
+msgstr "Temă"
+
+#: src/features/garage/components/garrage-header/GarageHeaderTools.tsx:130
+msgid "Vehicle reminders"
+msgstr "Mementouri pentru vehicule"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:65
+#: src/shared/components/Header/SiteHeader.tsx:41
+msgid "Why AutoCrest"
+msgstr "De ce AutoCrest"
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, connected."
+msgstr "Garajul tău, conectat."
+
+#: src/shared/components/Header/InstallAppButton.tsx:114
+msgid "Your garage, one tap away"
+msgstr "Garajul tău, la o atingere distanță"
+
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:20
+msgid "Account navigation"
+msgstr "Navigarea contului"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:39
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:53
+msgid "Documents"
+msgstr "Documente"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:58
+msgid "Expenses"
+msgstr "Cheltuieli"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:45
+msgid "Garage"
+msgstr "Garaj"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:32
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:73
+msgid "Profile & security"
+msgstr "Profil și securitate"
+
+#: src/shared/components/AccountNavigation/AccountNavigation.tsx:22
+msgid "YOUR WORKSPACE"
+msgstr "SPAȚIUL TĂU DE LUCRU"
+
+#: src/app/(site)/(verification)/verify-2fa/loading.tsx:20
+msgid "Checking your sign-in..."
+msgstr "Se verifică autentificarea..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/maintenance/service-history/loading.tsx:23
+msgid "Getting your service history…"
+msgstr "Se încarcă istoricul de service…"
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:22
+msgid "Getting your vehicles ready."
+msgstr "Pregătim vehiculele tale."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/edit-vehicle/loading.tsx:33
+msgid "Loading edit form..."
+msgstr "Se încarcă formularul de editare..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/(overview)/@table/loading.tsx:8
+#: src/app/(site)/(dashboard)/vehicles/[id]/expenses/loading.tsx:10
+msgid "Loading expenses..."
+msgstr "Se încarcă cheltuielile..."
+
+#: src/shared/components/NavigationProgress/NavigationLoading.tsx:12
+msgid "Loading page..."
+msgstr "Se încarcă pagina..."
+
+#: src/app/(site)/(dashboard)/vehicles/[id]/loading.tsx:26
+msgid "Loading vehicle details..."
+msgstr "Se încarcă datele vehiculului..."
+
+#: src/shared/components/Loader/Loader.tsx:24
+msgid "Loading..."
+msgstr "Se încarcă..."
+
+#: src/app/(site)/(dashboard)/garrage/loading.tsx:20
+msgid "Opening your garage..."
+msgstr "Se deschide garajul tău..."
+
+#: src/shared/components/Modal/Modal.tsx:62
+msgid "Close modal"
+msgstr "Închide fereastra"
+
+#: src/app/not-found.tsx:28
+msgid "Wrong turn"
+msgstr "Ai greșit drumul"
+
+#: src/app/not-found.tsx:30
+msgid "This road leads nowhere."
+msgstr "Drumul acesta nu duce nicăieri."
+
+#: src/app/not-found.tsx:33
+msgid "Even the best drivers miss a turn. This page may have moved, or the link took a wrong exit."
+msgstr "Chiar și cei mai buni șoferi ratează câte un viraj. Pagina poate fi mutată sau linkul poate fi incorect."
+
+#: src/app/not-found.tsx:38
+msgid "Back to home"
+msgstr "Înapoi la pagina principală"
+
+#: src/app/not-found.tsx:41
+msgid "My garage"
+msgstr "Garajul meu"
+
+#: src/app/not-found.tsx:45
+msgid "Error 404 · Page not found"
+msgstr "Eroare 404 · Pagina nu a fost găsită"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:39
+msgid "Something new is on the way"
+msgstr "Ceva nou se pregătește"
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:41
+msgid "We’re working on this feature. Check back soon to see what’s new."
+msgstr "Lucrăm la această funcționalitate. Reveniți în curând pentru a vedea noutățile."
+
+#: src/shared/components/comingSoon/ComingSoon.tsx:45
+msgid "Go back"
+msgstr "Înapoi"
+
+#: src/app/layout.tsx:31
+#: src/app/manifest.ts:11
+msgid "A connected view of your vehicle's lifecycle."
+msgstr "Totul despre vehiculul tău, într-un singur loc."
+
+#: src/shared/components/Header/InstallAppButton.tsx:38
+msgid "Could not start installation. Use your browser menu to install AutoCrest."
+msgstr "Instalarea nu a putut fi pornită. Folosește meniul browserului pentru a instala AutoCrest."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:118
+msgid "Create your garage"
+msgstr "Creează-ți garajul"
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:19
+msgid "Even garages have bad days."
+msgstr "Chiar și garajele au zile proaste."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:22
+msgid "We couldn't load your details. Please try again later."
+msgstr "Nu am putut încărca datele tale. Încearcă din nou mai târziu."
+
+#: src/shared/components/Header/HamburgerNavigation.tsx:53
+msgid "Your garage, all in one place."
+msgstr "Tot garajul tău într-un singur loc."
+
+#: src/app/(site)/(dashboard)/profile/error.tsx:19
+msgid "Your profile hit a speed bump."
+msgstr "Profilul tău a întâmpinat un obstacol."
+
+#: src/app/(site)/(dashboard)/garrage/error.tsx:22
+msgid "Yours won't start right now. Please try again later."
+msgstr "Garajul tău nu poate fi încărcat momentan. Încearcă din nou mai târziu."

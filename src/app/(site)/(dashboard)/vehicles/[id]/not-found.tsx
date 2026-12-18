@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { Trans } from "@lingui/react/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 
-export default function NotFound() {
+export default async function NotFound() {
+    await initLingui();
     return (
         <main className="page-shell flex min-h-[60vh] items-center justify-center">
             <section aria-labelledby="vehicle-not-found-heading" className="section-card w-full max-w-md text-center">
@@ -25,14 +28,14 @@ export default function NotFound() {
                     <circle cx="154" cy="37" r="1.5" fill="currentColor" opacity="0.65" />
                 </svg>
                 <h1 id="vehicle-not-found-heading" className="section-title">
-                    Vehicle not found
+                    <Trans>Vehicle not found</Trans>
                 </h1>
                 <p className="section-description mt-2">
-                    This vehicle may have been removed, or it isn&apos;t available in your garage.
+                    <Trans>This vehicle may have been removed, or it isn&apos;t available in your garage.</Trans>
                 </p>
                 <Link href="/garrage" className="button-base button-primary mt-6 gap-2 px-5 py-3 text-sm">
                     <ArrowLeft className="size-4" aria-hidden="true" />
-                    Back to my garage
+                    <Trans>Back to my garage</Trans>
                 </Link>
             </section>
         </main>

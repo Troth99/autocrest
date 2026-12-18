@@ -1,5 +1,7 @@
 "use server";
 
+import { initLingui } from "@/shared/lib/i18n/server";
+import { msg } from "@lingui/core/macro";
 import { cache } from "react";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 import { getVehicleById } from "@/features/garage/services/vehicles.service";
@@ -8,7 +10,7 @@ import type {
   AddExpenseFormState,
   ExpenseErrors,
 } from "@/features/garage/types/add-expense.form";
-import { addExpenseSchema } from "@/features/garage/validators/add-expense-validator";
+import { createAddExpenseSchema } from "@/features/garage/validators/add-expense-validator";
 import { getFieldErrors } from "@/shared/validators/getFieldErrors";
 
 export async function addVehicleExpense(
@@ -17,7 +19,9 @@ export async function addVehicleExpense(
 ): Promise<AddExpenseFormState> {
   const { supabase } = await requireUserWithMfa();
 
-  const result = addExpenseSchema.safeParse(
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
+  const result = createAddExpenseSchema(i18n).safeParse(
     Object.fromEntries(formData.entries()),
   );
 
@@ -35,7 +39,7 @@ export async function addVehicleExpense(
 
   if (error) {
     return {
-      error: "Could not save the expense. Please try again.",
+      error: t(msg`Could not save the expense. Please try again.`),
       fieldErrors: {},
     };
   }

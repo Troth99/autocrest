@@ -1,5 +1,8 @@
 "use client";
 
+import { useLingui } from "@lingui/react/macro";
+import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";
+
 import { useEffect, useId, useRef, useState, type SubmitEvent } from "react";
 import TwoFactorStatusCard, { type TwoFactorStatus } from "@/features/profile/components/two-factor/TwoFactorStatusCard";
 import TwoFactorSetupDialog, { type TwoFactorSetupData } from "@/features/profile/components/two-factor/TwoFactorSetupUI";
@@ -11,6 +14,7 @@ import {
 } from "@/features/auth/services/mfa.service";
 
 export default function TwoFactorSetup() {
+  const { t, i18n } = useLingui();
   const inputId = useId();
   const busyRef = useRef(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -38,9 +42,8 @@ export default function TwoFactorSetup() {
         if (active) {
           setStatus("error");
           setError(
-            cause instanceof Error
-              ? cause.message
-              : "Could not load two-factor authentication. Refresh to retry.",
+            getMfaErrorMessage(cause, i18n) ??
+              t`Could not load two-factor authentication. Refresh to retry.`,
           );
         }
       }
@@ -49,7 +52,7 @@ export default function TwoFactorSetup() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [t, i18n]);
 
   //Shared function to run an async action while managing busy state and error handling.
   async function run(action: () => Promise<void>) {
@@ -61,9 +64,8 @@ export default function TwoFactorSetup() {
       await action();
     } catch (cause) {
       setError(
-        cause instanceof Error
-          ? cause.message
-          : "Something went wrong. Please try again.",
+        getMfaErrorMessage(cause, i18n) ??
+          t`Something went wrong. Please try again.`,
       );
     } finally {
       busyRef.current = false;

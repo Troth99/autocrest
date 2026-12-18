@@ -1,3 +1,5 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
@@ -13,19 +15,20 @@ export default function VehiclePurchaseFields({
   errors,
   defaultValues,
 }: Props) {
+  const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only">Purchase details</legend>
-      <h2 className="section-title">Purchase details</h2>
+      <legend className="sr-only"><Trans>Purchase details</Trans></legend>
+      <h2 className="section-title"><Trans>Purchase details</Trans></h2>
       <p className="mt-1 text-sm text-muted">
-        Optional information about when you bought your vehicle.
+        <Trans>Optional information about when you bought your vehicle.</Trans>
       </p>
       <div className="vehicle-fields-grid">
         <label
           htmlFor="purchaseDate"
           className="form-field"
         >
-          <span>Purchase date</span>
+          <span><Trans>Purchase date</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -47,7 +50,7 @@ export default function VehiclePurchaseFields({
           htmlFor="purchasePrice"
           className="form-field"
         >
-          <span>Purchase price</span>
+          <span><Trans>Purchase price</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -71,7 +74,7 @@ export default function VehiclePurchaseFields({
           htmlFor="purchaseCurrencyCode"
           className="form-field"
         >
-          <span>Currency code</span>
+          <span><Trans>Currency code</Trans></span>
           <input
             data-slot="input"
             className="native-input"
@@ -80,7 +83,7 @@ export default function VehiclePurchaseFields({
             onInput={() => onClearFieldError?.("purchaseCurrencyCode")}
             defaultValue={defaultValues?.purchaseCurrencyCode ?? ""}
             type="text"
-            placeholder="e.g. EUR"
+            placeholder={t`e.g. EUR`}
             aria-invalid={Boolean(errors.purchaseCurrencyCode)}
             aria-describedby={errors.purchaseCurrencyCode ? "purchaseCurrencyCode-error" : undefined}
           />

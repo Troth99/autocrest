@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
+import { Trans } from "@lingui/react/macro";
 import { Check, ChevronRight, Laptop, Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import {
@@ -37,18 +38,18 @@ export default function ThemeSelector() {
 
   const themeLabel = mounted
     ? selectedTheme === "light"
-      ? "Light"
+      ? <Trans>Light</Trans>
       : selectedTheme === "dark"
-        ? "Dark"
-        : "System"
-    : "System";
+        ? <Trans>Dark</Trans>
+        : <Trans>System</Trans>
+    : <Trans>System</Trans>;
 
   return (
     <>
       <DropdownMenuSeparator />
       <DropdownMenuSub>
         <DropdownMenuSubTrigger className="cursor-pointer" openOnHover={false}>
-          <span>Theme</span>
+          <span><Trans>Theme</Trans></span>
           <span className="ml-auto text-xs text-muted">{themeLabel}</span>
           <ChevronRight className="size-4 text-muted" />
         </DropdownMenuSubTrigger>
@@ -60,7 +61,7 @@ export default function ThemeSelector() {
               onClick={() => themeChangeHandler("system")}
             >
               <Laptop />
-              System
+              <Trans>System</Trans>
               {mounted && selectedTheme === "system" && (
                 <Check className="ml-auto size-4" />
               )}
@@ -71,7 +72,7 @@ export default function ThemeSelector() {
               onClick={() => themeChangeHandler("light")}
             >
               <Sun />
-              Light
+              <Trans>Light</Trans>
               {mounted && selectedTheme === "light" && (
                 <Check className="ml-auto size-4" />
               )}
@@ -82,7 +83,7 @@ export default function ThemeSelector() {
               onClick={() => themeChangeHandler("dark")}
             >
               <Moon />
-              Dark
+              <Trans>Dark</Trans>
               {mounted && selectedTheme === "dark" && (
                 <Check className="ml-auto size-4" />
               )}

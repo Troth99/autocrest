@@ -1,0 +1,590 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 17:49+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: de\n"
+
+#. placeholder {0}: bio.length
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:81
+msgid "{0} / 255 characters"
+msgstr "{0} / 255 Zeichen"
+
+#. placeholder {0}: steps.length
+#: src/features/profile/components/ProfileCompletion.tsx:54
+msgid "{completedCount} of {0} steps completed"
+msgstr "{completedCount} von {0} Schritten abgeschlossen"
+
+#: src/features/profile/ProfilePage.tsx:30
+msgid "{providerName} account"
+msgstr "{providerName}-Konto"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:170
+msgid "2FA is now disabled"
+msgstr "2FA ist jetzt deaktiviert"
+
+#: src/features/profile/components/ProfileCompletion.tsx:33
+msgid "A few details to make AutoCrest yours."
+msgstr "Mit ein paar Angaben wird AutoCrest persönlicher."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:51
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:64
+msgid "About"
+msgstr "Über mich"
+
+#: src/features/profile/ProfilePage.tsx:36
+msgid "ACCOUNT"
+msgstr "KONTO"
+
+#: src/features/profile/components/DangerZone.tsx:19
+msgid "Account deletion will be available here in a future update."
+msgstr "Das Löschen des Kontos wird hier mit einem künftigen Update möglich sein."
+
+#: src/features/profile/components/AccountSecurityCard.tsx:20
+#: src/features/profile/components/ProfileHero.tsx:67
+msgid "Account security"
+msgstr "Kontosicherheit"
+
+#: src/features/profile/components/ProfileCompletion.tsx:84
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:54
+msgid "Add protection with an authenticator app."
+msgstr "Schütze dein Konto mit einer Authenticator-App."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:71
+msgid "Authenticator app"
+msgstr "Authenticator-App"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:214
+msgid "Authenticator code"
+msgstr "Code aus der Authenticator-App"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:148
+msgid "Authenticator removed"
+msgstr "Authenticator-App entfernt"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:174
+msgid "Authenticator removed. Sign out and back in to refresh your session."
+msgstr "Authenticator-App entfernt. Melde dich ab und wieder an, um deine Sitzung zu aktualisieren."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:191
+msgid "Authenticator to remove"
+msgstr "Zu entfernende Authenticator-App"
+
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:37
+msgid "AutoCrest member"
+msgstr "AutoCrest-Mitglied"
+
+#: src/features/profile/components/ProfileCompletion.tsx:15
+msgid "Bio"
+msgstr "Kurzbeschreibung"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:117
+msgid "Can’t scan? Enter the setup key manually"
+msgstr "Scannen nicht möglich? Einrichtungsschlüssel manuell eingeben"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:165
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:29
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/features/profile/components/ProfileHero.tsx:98
+msgid "Change password"
+msgstr "Passwort ändern"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Change photo"
+msgstr "Foto ändern"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:49
+msgid "Checking status…"
+msgstr "Status wird geprüft…"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:10
+msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
+msgstr "Wähle ein JPEG-, PNG- oder WebP-Bild unter 2 MB."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
+#: src/features/profile/utils/getEditProfileMessage.ts:14
+msgid "Choose a JPG, PNG or WebP image under 2 MB."
+msgstr "Wähle ein JPG-, PNG- oder WebP-Bild unter 2 MB."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:136
+msgid "Choose photo"
+msgstr "Foto auswählen"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:122
+msgid "Choose profile photo"
+msgstr "Profilbild auswählen"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:158
+msgid "Choose the authenticator to remove and enter its current code. Other authenticators will stay enabled."
+msgstr "Wähle die zu entfernende Authenticator-App und gib ihren aktuellen Code ein. Andere Authenticator-Apps bleiben aktiviert."
+
+#: src/features/profile/components/ProfileCompletion.tsx:14
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:57
+msgid "City"
+msgstr "Stadt"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:137
+msgid "Close disable two-factor authentication"
+msgstr "Dialog zum Deaktivieren der Zwei-Faktor-Authentifizierung schließen"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:61
+msgid "Close two-factor setup"
+msgstr "Einrichtung der Zwei-Faktor-Authentifizierung schließen"
+
+#: src/features/profile/components/ProfileCompletion.tsx:81
+msgid "Complete profile field: {label}"
+msgstr "Profilfeld ausfüllen: {label}"
+
+#: src/features/profile/components/ProfileCompletion.tsx:30
+msgid "Complete your profile"
+msgstr "Vervollständige dein Profil"
+
+#: src/features/profile/components/ProfileCompletion.tsx:77
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:77
+msgid "Connect your authenticator app in two simple steps."
+msgstr "Verbinde deine Authenticator-App in zwei einfachen Schritten."
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:46
+msgid "Could not load two-factor authentication. Refresh to retry."
+msgstr "Die Zwei-Faktor-Authentifizierung konnte nicht geladen werden. Lade die Seite neu, um es erneut zu versuchen."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:68
+msgid "Could not read the photo. Please try again."
+msgstr "Das Foto konnte nicht gelesen werden. Bitte versuche es erneut."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:49
+msgid "Could not remove your authenticator. Try again."
+msgstr "Deine Authenticator-App konnte nicht entfernt werden. Versuche es erneut."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:20
+msgid "Could not verify your session. Please try again."
+msgstr "Deine Sitzung konnte nicht überprüft werden. Bitte versuche es erneut."
+
+#: src/features/profile/components/DangerZone.tsx:16
+msgid "Danger zone"
+msgstr "Gefahrenbereich"
+
+#: src/features/profile/components/DangerZone.tsx:30
+msgid "Delete account"
+msgstr "Konto löschen"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:131
+msgid "Disable 2FA"
+msgstr "2FA deaktivieren"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:150
+msgid "Disable two-factor authentication?"
+msgstr "Zwei-Faktor-Authentifizierung deaktivieren?"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:183
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:91
+msgid "Done"
+msgstr "Fertig"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:37
+msgid "Email"
+msgstr "E-Mail"
+
+#: src/features/profile/ProfilePage.tsx:29
+msgid "Email and password"
+msgstr "E-Mail und Passwort"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Enable 2FA"
+msgstr "2FA aktivieren"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:51
+msgid "Enabled · Authenticator app"
+msgstr "Aktiviert · Authenticator-App"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:132
+msgid "Enter the six-digit code"
+msgstr "Gib den sechsstelligen Code ein"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:6
+msgid "Enter the six-digit code from your authenticator app."
+msgstr "Gib den sechsstelligen Code aus deiner Authenticator-App ein."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:13
+msgid "Enter your first name, or clear your last name."
+msgstr "Gib deinen Vornamen ein oder entferne deinen Nachnamen."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:12
+msgid "Enter your last name, or clear your first name."
+msgstr "Gib deinen Nachnamen ein oder entferne deinen Vornamen."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:15
+msgid "First name"
+msgstr "Vorname"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:33
+#: src/features/profile/components/ProfileCompletion.tsx:10
+msgid "Full name"
+msgstr "Vollständiger Name"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:89
+msgid "Give your profile a personal touch."
+msgstr "Gib deinem Profil eine persönliche Note."
+
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:28
+msgid "International"
+msgstr "International"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:6
+msgid "Invalid profile details."
+msgstr "Ungültige Profilangaben."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:114
+msgid "JPG, PNG or WebP. Max 2 MB."
+msgstr "JPG, PNG oder WebP. Maximal 2 MB."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:249
+msgid "Keep 2FA enabled"
+msgstr "2FA aktiviert lassen"
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:42
+msgid "Last name"
+msgstr "Nachname"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:31
+msgid "Last sign-in"
+msgstr "Letzte Anmeldung"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:274
+msgid "Loading your authenticator..."
+msgstr "Deine Authenticator-App wird geladen..."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:45
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:52
+msgid "Location"
+msgstr "Standort"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Looking good!"
+msgstr "Sieht gut aus!"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:54
+msgid "No bio added yet."
+msgstr "Noch keine Kurzbeschreibung hinzugefügt."
+
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:43
+#: src/features/profile/ProfilePage.tsx:47
+#: src/features/profile/ProfilePage.tsx:56
+msgid "No email available"
+msgstr "Keine E-Mail-Adresse verfügbar"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:66
+msgid "No enabled authenticator was found. Refresh your profile."
+msgstr "Keine aktivierte Authenticator-App gefunden. Lade dein Profil neu."
+
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:48
+msgid "No phone added"
+msgstr "Keine Telefonnummer hinzugefügt"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:34
+#: src/features/profile/components/PersonalInformationCard.tsx:46
+#: src/features/profile/components/PhoneNumber.tsx:26
+msgid "Not added"
+msgstr "Nicht hinzugefügt"
+
+#: src/features/profile/ProfilePage.tsx:30
+#: src/features/profile/ProfilePage.tsx:68
+msgid "Not available"
+msgstr "Nicht verfügbar"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:104
+msgid "Open your authenticator app and add a new account."
+msgstr "Öffne deine Authenticator-App und füge ein neues Konto hinzu."
+
+#: src/features/profile/components/ProfileHero.tsx:61
+#: src/features/profile/edit-profile/EditProfilePage.tsx:42
+msgid "Personal information"
+msgstr "Persönliche Daten"
+
+#: src/features/profile/edit-profile/components/PhoneCountrySelect.tsx:50
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:26
+msgid "Phone country"
+msgstr "Land der Telefonnummer"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:40
+#: src/features/profile/components/ProfileCompletion.tsx:13
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:27
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:32
+#: src/features/profile/edit-profile/components/PhoneEditSelector.tsx:48
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:21
+msgid "Please complete two-factor authentication first."
+msgstr "Bitte schließe zuerst die Zwei-Faktor-Authentifizierung ab."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:11
+msgid "Please enter a valid phone number."
+msgstr "Bitte gib eine gültige Telefonnummer ein."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:19
+msgid "Please sign in again."
+msgstr "Bitte melde dich erneut an."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:259
+msgid "Please wait..."
+msgstr "Bitte warten..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Please wait…"
+msgstr "Bitte warten…"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:185
+msgid "Preparing your setup..."
+msgstr "Einrichtung wird vorbereitet..."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:66
+msgid "Preparing…"
+msgstr "Wird vorbereitet…"
+
+#: src/features/profile/ProfilePage.tsx:37
+msgid "Profile"
+msgstr "Profil"
+
+#: src/features/profile/components/ProfileCompletion.tsx:42
+msgid "Profile completion"
+msgstr "Profilfortschritt"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:28
+msgid "Profile details"
+msgstr "Profilangaben"
+
+#: src/features/profile/components/ProfileCompletion.tsx:12
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:86
+msgid "Profile photo"
+msgstr "Profilbild"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:97
+msgid "Profile photo preview"
+msgstr "Vorschau des Profilbilds"
+
+#: src/features/profile/components/ProfileHero.tsx:36
+#: src/features/profile/edit-profile/components/EditProfilePreview.tsx:28
+msgid "Profile picture of {name}"
+msgstr "Profilbild von {name}"
+
+#: src/features/profile/components/ProfileHero.tsx:56
+msgid "Profile sections"
+msgstr "Profilbereiche"
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:152
+msgid "Ready to save"
+msgstr "Bereit zum Speichern"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:21
+#~ msgid "Review how you sign in and keep your account secure."
+#~ msgstr "Prüfe deine Anmeldemethode und schütze dein Konto."
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+#: src/features/profile/edit-profile/components/ProfileFormActions.tsx:37
+msgid "Saving..."
+msgstr "Wird gespeichert..."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:101
+msgid "Scan the QR code"
+msgstr "Scanne den QR-Code"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:110
+msgid "Scan to set up AutoCrest two-factor authentication"
+msgstr "Zum Einrichten der Zwei-Faktor-Authentifizierung für AutoCrest scannen"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:90
+msgid "Select an authenticator to remove."
+msgstr "Wähle eine Authenticator-App zum Entfernen aus."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:169
+msgid "Selected authenticator removed"
+msgstr "Ausgewählte Authenticator-App entfernt"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:72
+msgid "Set up two-factor authentication"
+msgstr "Zwei-Faktor-Authentifizierung einrichten"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:83
+msgid "Setup complete"
+msgstr "Einrichtung abgeschlossen"
+
+#: src/features/profile/components/AccountSecurityCard.tsx:25
+msgid "Sign-in method"
+msgstr "Anmeldemethode"
+
+#: src/features/profile/components/two-factor/TwoFactorSetup.tsx:68
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:53
+msgid "Status unavailable"
+msgstr "Status nicht verfügbar"
+
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:70
+msgid "Tell people a little about yourself."
+msgstr "Erzähle ein wenig über dich."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:18
+msgid "The code is incorrect or has expired. Enter a new code."
+msgstr "Der Code ist falsch oder abgelaufen. Gib einen neuen Code ein."
+
+#: src/features/profile/components/PersonalInformationCard.tsx:29
+#~ msgid "The information people see on your AutoCrest account."
+#~ msgstr "Die Informationen, die andere in deinem AutoCrest-Konto sehen."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:18
+msgid "The prepared image is too large. Please choose another photo."
+msgstr "Das vorbereitete Bild ist zu groß. Bitte wähle ein anderes Foto."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:12
+msgid "This authenticator is no longer enabled. Close this window and try again."
+msgstr "Diese Authenticator-App ist nicht mehr aktiviert. Schließe dieses Fenster und versuche es erneut."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:15
+msgid "This image could not be opened. Please choose another photo."
+msgstr "Dieses Bild konnte nicht geöffnet werden. Bitte wähle ein anderes Foto."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:159
+msgid "This removes your authenticator and its extra protection. Enter its current six-digit code to confirm."
+msgstr "Dadurch werden deine Authenticator-App und ihr zusätzlicher Schutz entfernt. Gib zur Bestätigung den aktuellen sechsstelligen Code ein."
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:10
+msgid "This setup cannot be cancelled. Refresh this page to check its status."
+msgstr "Diese Einrichtung kann nicht abgebrochen werden. Lade die Seite neu, um den Status zu prüfen."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:284
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:199
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+#: src/features/profile/components/two-factor/TwoFactorStatusCard.tsx:45
+msgid "Two-factor authentication"
+msgstr "Zwei-Faktor-Authentifizierung"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:149
+msgid "Two-factor authentication disabled"
+msgstr "Zwei-Faktor-Authentifizierung deaktiviert"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:71
+msgid "Two-factor authentication enabled"
+msgstr "Zwei-Faktor-Authentifizierung aktiviert"
+
+#: src/features/profile/utils/getMfaErrorMessage.ts:8
+msgid "Two-factor authentication is already enabled. Refresh this page."
+msgstr "Die Zwei-Faktor-Authentifizierung ist bereits aktiviert. Lade diese Seite neu."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:8
+msgid "Unable to save your profile."
+msgstr "Dein Profil konnte nicht gespeichert werden."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:146
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: src/features/profile/components/ProfileHero.tsx:88
+msgid "Update profile"
+msgstr "Profil bearbeiten"
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:45
+msgid "Update the details on your AutoCrest account."
+msgstr "Bearbeite die Angaben in deinem AutoCrest-Konto."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:23
+msgid "Update the information shown on your AutoCrest account."
+msgstr "Bearbeite die Informationen, die in deinem AutoCrest-Konto angezeigt werden."
+
+#: src/features/profile/edit-profile/EditProfilePage.tsx:21
+msgid "Update your profile"
+msgstr "Bearbeite dein Profil"
+
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:39
+msgid "username"
+msgstr "Benutzername"
+
+#: src/features/profile/components/PersonalInformationCard.tsx:36
+#: src/features/profile/components/ProfileCompletion.tsx:11
+#: src/features/profile/edit-profile/components/ProfileDetailsFields.tsx:34
+msgid "Username"
+msgstr "Benutzername"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:262
+msgid "Verify and disable"
+msgstr "Bestätigen und deaktivieren"
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:173
+msgid "Verify and enable"
+msgstr "Bestätigen und aktivieren"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:261
+msgid "Verify and remove"
+msgstr "Bestätigen und entfernen"
+
+#: src/features/profile/components/ProfileHero.tsx:72
+msgid "With AutoCrest since"
+msgstr "Bei AutoCrest seit"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:5
+msgid "You can only update your own profile."
+msgstr "Du kannst nur dein eigenes Profil bearbeiten."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:9
+msgid "You can only upload your own avatar."
+msgstr "Du kannst nur für dein eigenes Konto ein Profilbild hochladen."
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:156
+msgid "Your account will no longer ask for an authenticator code at login."
+msgstr "Bei der Anmeldung wird kein Code aus der Authenticator-App mehr abgefragt."
+
+#: src/features/profile/components/two-factor/TwoFactorSetupUI.tsx:76
+msgid "Your authenticator app is connected to your AutoCrest account."
+msgstr "Deine Authenticator-App ist mit deinem AutoCrest-Konto verbunden."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:17
+msgid "Your browser could not create a WebP image."
+msgstr "Dein Browser konnte kein WebP-Bild erstellen."
+
+#: src/features/profile/utils/getEditProfileMessage.ts:16
+msgid "Your browser could not prepare the image."
+msgstr "Dein Browser konnte das Bild nicht vorbereiten."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:23
+msgid "Your first name"
+msgstr "Dein Vorname"
+
+#: src/features/profile/ProfilePage.tsx:39
+msgid "Your identity and account security in one place."
+msgstr "Deine persönlichen Daten und Kontosicherheit an einem Ort."
+
+#: src/features/profile/edit-profile/components/ProfileNameFields.tsx:50
+msgid "Your last name"
+msgstr "Dein Nachname"
+
+#: src/features/profile/components/two-factor/DisableTwoFactor.tsx:155
+msgid "Your other authenticator is still enabled."
+msgstr "Deine andere Authenticator-App bleibt aktiviert."
+
+#: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:111
+msgid "Your photo, your profile"
+msgstr "Dein Foto, dein Profil"
+
+#: src/features/profile/utils/getEditProfileMessage.ts:7
+msgid "Your profile could not be updated. Refresh the page and try again."
+msgstr "Dein Profil konnte nicht aktualisiert werden. Lade die Seite neu und versuche es erneut."
+
+#: src/features/profile/components/ProfileCompletion.tsx:92
+msgid "Your profile is complete."
+msgstr "Dein Profil ist vollständig."

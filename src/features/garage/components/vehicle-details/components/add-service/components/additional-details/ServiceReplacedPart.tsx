@@ -1,22 +1,25 @@
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { Props as VehicleAddServiceProps } from "@/features/garage/types/add-service-form";
 
 export default function ServiceReplacedPart({    errors,
 }: VehicleAddServiceProps) {
+  const { t } = useLingui();
     return (
         <fieldset className="space-y-4 service-detail-group">
             <legend className="px-2 text-sm font-semibold">
-                Replaced part
+                <Trans>Replaced part</Trans>
             </legend>
 
             <div className="grid gap-2">
                 <label htmlFor="part-name" className="text-sm">
-                    Part name
+                    <Trans>Part name</Trans>
                 </label>
                 <input data-slot="input"
                     id="part-name"
                     type="text"
-                    placeholder="e.g. Oil filter"
+                    placeholder={t`e.g. Oil filter`}
                     className="native-input"
                     name="partName"
                 />
@@ -26,12 +29,12 @@ export default function ServiceReplacedPart({    errors,
             <div className="grid gap-4 sm:grid-cols-2">
                 <div className="grid gap-2">
                     <label htmlFor="part-brand" className="text-sm">
-                        Brand
+                        <Trans>Brand</Trans>
                     </label>
                     <input data-slot="input"
                         id="part-brand" name="partBrand"
                         type="text"
-                        placeholder="Manufacturer"
+                        placeholder={t`Manufacturer`}
                         className="native-input"
                     />
                     <FieldError message={errors.partBrand} />
@@ -39,12 +42,12 @@ export default function ServiceReplacedPart({    errors,
 
                 <div className="grid gap-2">
                     <label htmlFor="part-number" className="text-sm">
-                        Part number
+                        <Trans>Part number</Trans>
                     </label>
                     <input data-slot="input"
                         id="part-number" name="partNumber"
                         type="text"
-                        placeholder="Catalogue number"
+                        placeholder={t`Catalogue number`}
                         className="native-input"
                     />
                     <FieldError message={errors.partNumber} />
@@ -53,7 +56,7 @@ export default function ServiceReplacedPart({    errors,
 
             <div className="grid gap-2">
                 <label htmlFor="part-quantity" className="text-sm">
-                    Quantity
+                    <Trans>Quantity</Trans>
                 </label>
                 <input data-slot="input"
                     id="part-quantity" name="partQuantity"

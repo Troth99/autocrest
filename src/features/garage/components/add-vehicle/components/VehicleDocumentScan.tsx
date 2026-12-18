@@ -1,9 +1,13 @@
 "use client";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { extractVehicleDocument } from "@/features/garage/services/vehicle-document.service";
 import type { VehicleDocumentDetails } from "@/features/garage/validators/vehicle-document.validator";
 import { useState } from "react";
 import type { ChangeEvent } from "react";
 import { CircleCheck, FileScan, Upload, WandSparkles } from "lucide-react";
+import { getVehicleFormMessage } from "@/features/garage/utils/getVehicleFormMessage";
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -13,6 +17,7 @@ export default function VehicleDocumentScan({
 }: {
   onExtracted: (details: VehicleDocumentDetails) => void;
 }) {
+  const { t, i18n } = useLingui();
   // The photo stays local until the user clicks Extract details.
   const [frontFile, setFrontFile] = useState<File | null>(null);
   const [frontError, setFrontError] = useState<string | null>(null);
@@ -33,14 +38,14 @@ export default function VehicleDocumentScan({
     }
 
     if (!ACCEPTED_TYPES.includes(file.type)) {
-      setFrontError("Choose a JPEG, PNG or WebP image.");
+      setFrontError(t`Choose a JPEG, PNG or WebP image.`);
       setFrontFile(null);
       event.target.value = "";
       return;
     }
 
     if (file.size > MAX_FILE_SIZE) {
-      setFrontError("The image must be 5 MB or smaller.");
+      setFrontError(t`The image must be 5 MB or smaller.`);
       setFrontFile(null);
       event.target.value = "";
       return;
@@ -72,10 +77,10 @@ export default function VehicleDocumentScan({
     } catch (error) {
       setFrontError(
         error instanceof Error && error.name === "TimeoutError"
-          ? "Scanning took too long. Please try again."
+          ? t`Scanning took too long. Please try again.`
           : error instanceof Error
             ? error.message
-            : "Could not scan the document.",
+            : t`Could not scan the document.`,
       );
     } finally {
       // Reset the loading state after either success or failure.
@@ -87,7 +92,7 @@ export default function VehicleDocumentScan({
       aria-busy={isScanning}
       className="document-scan-panel relative min-w-0 overflow-hidden rounded-2xl border p-4 sm:p-6"
     >
-      <legend className="sr-only">Scan registration document</legend>
+      <legend className="sr-only"><Trans>Scan registration document</Trans></legend>
       {isScanning && (
         <span aria-hidden="true" className="document-scan-progress" />
       )}
@@ -100,14 +105,14 @@ export default function VehicleDocumentScan({
             </span>
             <div>
               <p className="mb-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-info">
-                Quick autofill
+                <Trans>Quick autofill</Trans>
               </p>
               <h2 className="text-xl font-semibold tracking-tight text-text-primary">
-                Scan registration document
+                <Trans>Scan registration document</Trans>
               </h2>
               <p className="mt-1 text-xs text-text-secondary">
-                Select a clear photo of your registration document (Part I or
-                Part II).
+                <Trans>Select a clear photo of your registration document (Part I or
+                Part II).</Trans>
               </p>
             </div>
           </div>
@@ -136,17 +141,17 @@ export default function VehicleDocumentScan({
                   <span className="block break-all text-xs font-semibold text-text-primary">
                     {frontFile
                       ? frontFile.name
-                      : "Upload registration document photo"}
+                      : t`Upload registration document photo`}
                   </span>
                   <span
                     id="document_photo_help"
                     className="mt-1 block text-xs text-muted"
                   >
-                    JPEG, PNG or WebP. Maximum 5 MB.
+                    <Trans>JPEG, PNG or WebP. Maximum 5 MB.</Trans>
                   </span>
                 </span>
                 <span className="shrink-0 rounded-lg bg-accent px-3 py-2 text-xs font-semibold text-ink cursor-pin">
-                  {frontFile ? "Change photo" : "Choose photo"}
+                  {frontFile ? t`Change photo` : t`Choose photo`}
                 </span>
               </label>
 
@@ -156,7 +161,7 @@ export default function VehicleDocumentScan({
                   role="alert"
                   className="text-sm text-destructive"
                 >
-                  {frontError}
+                  {getVehicleFormMessage(frontError, i18n)}
                 </p>
               )}
             </div>
@@ -171,28 +176,27 @@ export default function VehicleDocumentScan({
               className="document-scan-extract"
             >
               <WandSparkles className="size-4" aria-hidden="true" />
-              {isScanning ? "Reading document..." : "Extract details"}
+              {isScanning ? t`Reading document...` : t`Extract details`}
             </button>
 
             <p role="status" className="text-sm text-text-secondary">
               {isScanning
-                ? "Scanning your document. Please wait..."
+                ? t`Scanning your document. Please wait...`
                 : extractedDetails
-                  ? "Scan complete."
-                  : "Select a photo, then extract the vehicle details."}
+                  ? t`Scan complete.`
+                  : t`Select a photo, then extract the vehicle details.`}
             </p>
           </div>
         </div>
         <aside className="border-t border-info-border pt-4 lg:border-t-0 lg:border-l lg:pl-5 lg:pt-1">
-          <h3 className="text-xs font-semibold">Before you scan</h3>
+          <h3 className="text-xs font-semibold"><Trans>Before you scan</Trans></h3>
           <ul className="mt-3 space-y-2 field-description">
-            <li>Registration document: Part I or Part II</li>
-            <li>Use a clear, well-lit photograph</li>
-            <li>Review and edit the extracted details</li>
+            <li><Trans>Registration document: Part I or Part II</Trans></li>
+            <li><Trans>Use a clear, well-lit photograph</Trans></li>
+            <li><Trans>Review and edit the extracted details</Trans></li>
           </ul>
           <p className="mt-4 field-description">
-            Scanning fills the form. Your vehicle is saved when you select Add
-            car.
+            <Trans>Scanning fills the form. Your vehicle is saved when you select Add vehicle.</Trans>
           </p>
         </aside>
       </div>
@@ -205,11 +209,11 @@ export default function VehicleDocumentScan({
             />
             <div>
               <p className="text-sm font-semibold">
-                Document scanned successfully
+                <Trans>Document scanned successfully</Trans>
               </p>
               <p className="mt-1 text-sm">
-                The readable vehicle details have been filled in. Review and
-                edit the fields below before continuing.
+                <Trans>The readable vehicle details have been filled in. Review and
+                edit the fields below before continuing.</Trans>
               </p>
             </div>
           </div>

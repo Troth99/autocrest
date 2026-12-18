@@ -24,8 +24,6 @@ export const initialValues = {
 
   serviceOutcome: "",
   invoiceNumber: "",
-  warrantyDate: "",
-  warrantyMileageKm: "",
   recommendedWork: "",
   notes: "",
 

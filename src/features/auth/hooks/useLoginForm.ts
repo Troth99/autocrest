@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
+import { useLingui } from "@lingui/react/macro";
 import { useRouter } from "next/navigation";
 import { loginUser } from "@/features/auth/services/auth.service";
 import { loginWithOAuth } from "@/features/auth/services/oauth.service";
@@ -12,6 +13,7 @@ import {
 type LoginState = { errors: Partial<Record<keyof LoginFormValues, string>> };
 
 export default function useLoginForm() {
+  const { i18n, t } = useLingui();
   const [pendingProvider, setPendingProvider] = useState<"google" | "facebook" | null>(null);
   const router = useRouter();
   const [oauthError, setOauthError] = useState<string | null>(null);
@@ -27,21 +29,22 @@ export default function useLoginForm() {
       rememberMe: formData.has("rememberMe"),
     };
 
-    const errors = validateLoginForm(values);
-
-    if (Object.keys(errors).length > 0) {
-      return { errors };
-    }
-
     try {
+      const errors = validateLoginForm(values, i18n);
+
+      if (Object.keys(errors).length > 0) {
+        return { errors };
+      }
+
       const result = await loginUser(values);
       if (Object.keys(result.errors).length > 0)
         return { errors: result.errors };
+      
     } catch (error) {
       console.error(error);
       return {
         errors: {
-          email: "Could not sign in. Please try again.",
+          email: t`Could not sign in. Please try again.`,
         },
       };
     }
@@ -60,11 +63,11 @@ export default function useLoginForm() {
     setPendingProvider(provider);
 
     try {
-      const result = await loginWithOAuth(provider);
+      const result = await loginWithOAuth(provider, i18n);
       setOauthError(result.error);
       if (result.error) setPendingProvider(null);
     } catch {
-      setOauthError("Could not start sign-in. Please try again.");
+      setOauthError(t`Could not start sign-in. Please try again.`);
       setPendingProvider(null);
     }
   }

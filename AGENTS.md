@@ -37,6 +37,16 @@ This repo is a Next.js 16 App Router app with TypeScript, Tailwind, and Supabase
 - Match the current folder pattern: feature UI in the nearest feature folder, shared primitives in `src/shared/components/ui`, and page-level concerns in the route folders.
 - When editing auth, registration, or profile work, preserve the surrounding route group structure and avoid changing URL paths unless explicitly requested.
 
+## Lingui translations and component boundaries
+
+- Preserve existing Server Components when adding translations. Do not add `"use client"` solely to translate text.
+- In Server Components, call `await initLingui()` from `@/shared/lib/i18n/server` before rendering translations. Use `Trans` for JSX and i18n._(msg`...`) for strings (import `msg` from `@lingui/core/macro`; do not use the deprecated `t(i18n)` overload), using the returned request-local `i18n` instance.
+- When server components or helpers translate multiple strings, bind `const t = i18n._.bind(i18n)` locally and use t(msg`...`) to avoid repeating `i18n._()`. Keep the binding tied to the current request or supplied instance.
+- In Client Components, use `useLingui()` from `@lingui/react/macro` to read translations from the existing `LinguiProvider`. Never import or call `initLingui()` in client code; it is server-only and reads the saved language through server utilities.
+- Keep Client Component functions synchronous. Use `async/await` inside asynchronous event handlers when needed.
+- Get `t` directly from `useLingui()` in the component that uses Lingui tagged templates. Do not pass `t` as a prop for macro calls in another component; pass translated strings or JSX when appropriate.
+- Keep client boundaries close to browser interactivity. Server-rendered content can be passed as `children` to a small client wrapper when only visibility or interaction requires client behavior.
+
 ## Expected review patterns
 
 - Keep changes minimal and close to the relevant feature.

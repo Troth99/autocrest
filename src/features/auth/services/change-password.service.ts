@@ -1,5 +1,7 @@
 "use server";
-import { changePasswordSchema } from "@/features/auth/validators/change-password.validator";
+import { createChangePasswordSchema } from "@/features/auth/validators/change-password.validator";
+import { initLingui } from "@/shared/lib/i18n/server";
+import { msg } from "@lingui/core/macro";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 
 function changePasswordError(
@@ -10,7 +12,11 @@ function changePasswordError(
 }
 
 export async function changePassword(formData: FormData): Promise<void> {
-  const { currentPassword, newPassword } = changePasswordSchema.parse(
+  const i18n = await initLingui();
+
+  const t = i18n._.bind(i18n);
+
+  const { currentPassword, newPassword } = createChangePasswordSchema(i18n).parse(
     Object.fromEntries(formData),
   );
 
@@ -18,7 +24,7 @@ export async function changePassword(formData: FormData): Promise<void> {
 
   if (!user.email) {
     throw changePasswordError(
-      "Please sign in again before changing your password.",
+      t(msg`Please sign in again before changing your password.`),
     );
   }
 

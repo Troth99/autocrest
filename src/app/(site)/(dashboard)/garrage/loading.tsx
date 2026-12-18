@@ -1,8 +1,11 @@
+import { initLingui } from "@/shared/lib/i18n/server";
+import { Trans } from "@lingui/react/macro";
 import NavigationLoading from "@/shared/components/NavigationProgress/NavigationLoading";
 
 import { LoaderCircle, Warehouse } from "lucide-react";
 
-export default function Loading() {
+export default async function Loading() {
+  await initLingui();
   return (
     <NavigationLoading>
     <main
@@ -14,9 +17,9 @@ export default function Loading() {
         <Warehouse className="size-8 stroke-[1.5]" aria-hidden="true" />
       </span>
       <h1 className="text-xl font-semibold tracking-tight text-text-primary">
-        Opening your garage...
+        <Trans>Opening your garage...</Trans>
       </h1>
-      <p className="section-description mt-2">Getting your vehicles ready.</p>
+      <p className="section-description mt-2"><Trans>Getting your vehicles ready.</Trans></p>
       <LoaderCircle
         className="mt-6 size-5 text-muted motion-safe:animate-spin"
         aria-hidden="true"

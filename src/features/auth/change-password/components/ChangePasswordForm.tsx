@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import { useId, useState } from "react";
 import { Check } from "lucide-react";
@@ -12,6 +13,7 @@ import SubmitChangePasswordButton from "./SubmitChangePasswordButton";
 
 
 export default function ChangePasswordForm() {
+  const { t, i18n } = useLingui();
   const inputId = useId();
   const [busy, setBusy] = useState(false);
   const [saveError, setSaveError] = useState("");
@@ -27,6 +29,7 @@ export default function ChangePasswordForm() {
 
     const fieldErrors = validateChangePasswordForm(
       Object.fromEntries(formdata) as ChangePasswordFormValues,
+      i18n,
     );
 
     setErrors(fieldErrors);
@@ -39,10 +42,18 @@ export default function ChangePasswordForm() {
       await changePassword(formdata);
       setSuccess(true);
     } catch (cause) {
-      const message =
-        cause instanceof Error
-          ? cause.message
-          : "Could not change your password. Please try again.";
+      let message = cause instanceof Error ? cause.message : t`Could not change your password. Please try again.`;
+      switch (message) {
+        case "Please sign in again.":
+          message = t`Please sign in again.`;
+          break;
+        case "Could not verify your session. Please try again.":
+          message = t`Could not verify your session. Please try again.`;
+          break;
+        case "Please complete two-factor authentication first.":
+          message = t`Please complete two-factor authentication first.`;
+          break;
+      }
       if (
         cause instanceof Error &&
         "field" in cause &&
@@ -62,14 +73,14 @@ export default function ChangePasswordForm() {
       <div className="grid gap-5">
         <p role="status" className="password-security-notice">
           <Check className="size-5 shrink-0" aria-hidden="true" />
-          Your password has been changed successfully.
+          <Trans>Your password has been changed successfully.</Trans>
         </p>
         <div className="flex justify-end">
           <Link
             href="/profile"
             className="button-base button-secondary px-5 py-2.5 text-sm"
           >
-            Back to profile
+            <Trans>Back to profile</Trans>
           </Link>
         </div>
       </div>
@@ -98,9 +109,9 @@ export default function ChangePasswordForm() {
       <fieldset disabled={busy} className="grid min-w-0 gap-5">
         <PasswordField
           id={`${inputId}-current`}
-          label="Current password"
+          label={t`Current password`}
           hint={null}
-          placeholder="Enter your current password"
+          placeholder={t`Enter your current password`}
           autoComplete="current-password"
           error={errors.currentPassword}
           aria-invalid={Boolean(errors.currentPassword)}
@@ -108,8 +119,8 @@ export default function ChangePasswordForm() {
         />
         <PasswordField
           id={`${inputId}-new`}
-          label="New password"
-          placeholder="Enter a new password"
+          label={t`New password`}
+          placeholder={t`Enter a new password`}
           autoComplete="new-password"
           error={errors.newPassword}
           aria-invalid={Boolean(errors.newPassword)}
@@ -117,9 +128,9 @@ export default function ChangePasswordForm() {
         />
         <PasswordField
           id={`${inputId}-confirm`}
-          label="Confirm new password"
+          label={t`Confirm new password`}
           hint={null}
-          placeholder="Re-enter your new password"
+          placeholder={t`Re-enter your new password`}
           autoComplete="new-password"
           error={errors.confirmPassword}
           aria-invalid={Boolean(errors.confirmPassword)}
@@ -138,7 +149,7 @@ export default function ChangePasswordForm() {
           aria-disabled={busy}
           tabIndex={busy ? -1 : undefined}
         >
-          Back to profile
+          <Trans>Back to profile</Trans>
         </Link>
         <SubmitChangePasswordButton />
       </div>

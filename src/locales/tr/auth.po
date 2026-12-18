@@ -1,0 +1,450 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 17:49+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: tr\n"
+
+#: src/features/auth/components/PasswordResetSent.tsx:50
+msgid "{secondsLeft, plural, one {Try again in # second} other {Try again in # seconds}}"
+msgstr "{secondsLeft, plural, other {# saniye sonra tekrar deneyin}}"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:111
+msgid "ACCOUNT RECOVERY"
+msgstr "HESAP KURTARMA"
+
+#: src/features/auth/services/auth.service.ts:82
+msgid "Account registration is currently unavailable."
+msgstr "Hesap kaydı şu anda kullanılamıyor."
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:9
+msgid "ACCOUNT SECURITY"
+msgstr "HESAP GÜVENLİĞİ"
+
+#: src/features/auth/components/RegisterForm.tsx:104
+msgid "Already have an account?"
+msgstr "Zaten hesabınız var mı?"
+
+#: src/features/auth/services/auth.service.ts:75
+#: src/features/auth/services/auth.service.ts:90
+msgid "An account with this email already exists."
+msgstr "Bu e-posta adresiyle bir hesap zaten mevcut."
+
+#: src/features/auth/components/PasswordField.tsx:20
+msgid "At least 8 characters"
+msgstr "En az 8 karakter"
+
+#: src/features/auth/components/MfaLoginForm.tsx:90
+msgid "Authenticator"
+msgstr "Kimlik doğrulama uygulaması"
+
+#: src/features/auth/components/MfaLoginForm.tsx:113
+msgid "Authenticator code"
+msgstr "Doğrulama kodu"
+
+#: src/features/auth/components/LoginForm.tsx:38
+#: src/features/auth/components/MfaLoginForm.tsx:71
+#: src/features/auth/components/RegisterForm.tsx:17
+msgid "AUTOCREST ACCOUNT"
+msgstr "AUTOCREST HESABI"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:83
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:152
+msgid "Back to profile"
+msgstr "Profile dön"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Back to sign in"
+msgstr "Giriş sayfasına dön"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:11
+msgid "Change password"
+msgstr "Şifreyi değiştir"
+
+#: src/features/auth/components/PasswordResetSent.tsx:35
+msgid "Check your email"
+msgstr "E-postanızı kontrol edin"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:131
+msgid "Confirm new password"
+msgstr "Yeni şifreyi onaylayın"
+
+#: src/features/auth/components/RegisterForm.tsx:75
+msgid "Confirm Password"
+msgstr "Parolayı doğrulayın"
+
+#: src/features/auth/validators/change-password.validator.ts:11
+msgid "Confirm your new password."
+msgstr "Yeni şifrenizi onaylayın."
+
+#: src/features/auth/components/OAuthButtons.tsx:33
+#: src/features/auth/components/OAuthButtons.tsx:54
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+#: src/features/auth/components/LoginForm.tsx:44
+#~ msgid "Continue managing your vehicles, events, and next decisions."
+#~ msgstr "Araçlarınızı, etkinliklerinizi ve sıradaki kararlarınızı yönetmeye devam edin."
+
+#: src/features/auth/components/OAuthButtons.tsx:59
+msgid "Continue with Facebook"
+msgstr "Facebook ile devam et"
+
+#: src/features/auth/components/OAuthButtons.tsx:38
+msgid "Continue with Google"
+msgstr "Google ile devam et"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:45
+msgid "Could not change your password. Please try again."
+msgstr "Şifreniz değiştirilemedi. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/MfaLoginForm.tsx:40
+msgid "Could not complete verification. Please try again."
+msgstr "Doğrulama tamamlanamadı. Lütfen tekrar dene."
+
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/services/auth.service.ts:86
+msgid "Could not create your account. Please try again."
+msgstr "Hesabınız oluşturulamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/services/auth.service.ts:120
+msgid "Could not sign in. Please try again."
+msgstr "Giriş yapılamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:40
+msgid "Could not sign out. Please try again."
+msgstr "Çıkış yapılamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/services/oauth.service.ts:16
+msgid "Could not start sign-in. Please try again."
+msgstr "Giriş işlemi başlatılamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:51
+msgid "Could not verify your session. Please try again."
+msgstr "Oturumunuz doğrulanamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/PasswordField.tsx:36
+msgid "Create a strong password"
+msgstr "Güçlü bir parola oluşturun"
+
+#: src/features/auth/components/LoginForm.tsx:131
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Create account"
+msgstr "Hesap oluştur"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+msgid "Create your <0>account</0>"
+msgstr "<0>Hesabınızı</0> oluşturun"
+
+#: src/features/auth/components/RegisterForm.tsx:19
+#~ msgid "Create your <0>workspace</0>"
+#~ msgstr "<0>Çalışma alanınızı</0> oluşturun"
+
+#: src/features/auth/components/RegisterForm.tsx:99
+msgid "Creating account..."
+msgstr "Hesap oluşturuluyor..."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:112
+msgid "Current password"
+msgstr "Mevcut şifre"
+
+#: src/features/auth/validators/change-password.validator.ts:9
+msgid "Current password is required."
+msgstr "Mevcut şifre zorunludur."
+
+#: src/features/auth/components/LoginForm.tsx:126
+msgid "Don't have an account?"
+msgstr "Hesabınız yok mu?"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:145
+#: src/features/auth/components/LoginForm.tsx:72
+#: src/features/auth/components/RegisterForm.tsx:51
+msgid "Email address"
+msgstr "E-posta adresi"
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:123
+msgid "Enter a new password"
+msgstr "Yeni bir şifre girin"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:164
+msgid "Enter a valid email address."
+msgstr "Geçerli bir e-posta adresi girin."
+
+#: src/features/auth/components/MfaLoginForm.tsx:79
+msgid "Enter the six-digit code from your authenticator app to continue."
+msgstr "Devam etmek için kimlik doğrulama uygulamandaki altı haneli kodu gir."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:114
+msgid "Enter your current password"
+msgstr "Mevcut şifrenizi girin"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:118
+msgid "Enter your email and we will send you a password reset link."
+msgstr "E-posta adresinizi girin, size şifre sıfırlama bağlantısı gönderelim."
+
+#: src/features/auth/components/LoginForm.tsx:90
+msgid "Enter your password"
+msgstr "Parolanızı girin"
+
+#: src/features/auth/components/LoginForm.tsx:96
+msgid "Forgot password?"
+msgstr "Parolanızı mı unuttunuz?"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:115
+msgid "Forgot your password?"
+msgstr "Şifrenizi mi unuttunuz?"
+
+#: src/features/auth/components/PasswordField.tsx:48
+msgid "Hide password"
+msgstr "Parolayı gizle"
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:191
+msgid "Home"
+msgstr "Ana sayfa"
+
+#: src/features/auth/components/RegisterForm.tsx:90
+msgid "I agree to the Terms and Privacy Policy."
+msgstr "Koşulları ve Gizlilik Politikasını kabul ediyorum."
+
+#: src/features/auth/components/PasswordResetSent.tsx:39
+msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
+msgstr "<0>{email}</0> adresiyle kayıtlı bir hesap varsa şifre sıfırlama bağlantısı alacaksınız. Gelen kutunuzu ve spam klasörünü kontrol edin."
+
+#: src/features/auth/services/auth.service.ts:84
+#: src/features/auth/validators/login.validator.ts:9
+#: src/features/auth/validators/register.validator.ts:10
+msgid "Invalid email address."
+msgstr "Geçersiz e-posta adresi."
+
+#: src/features/auth/services/auth.service.ts:119
+msgid "Invalid email or password."
+msgstr "Geçersiz e-posta veya parola."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+#~ msgid "Keep every vehicle, event, and next decision in one clear place."
+#~ msgstr "Tüm araçlarınızı, etkinliklerinizi ve sıradaki kararlarınızı tek bir düzenli yerde tutun."
+
+#: src/features/auth/components/LoginForm.tsx:44
+msgid "Keep track of your vehicles, service history, and upcoming maintenance."
+msgstr "Araçlarınızı, servis geçmişini ve yaklaşan bakımları takip edin."
+
+#: src/features/auth/components/RegisterForm.tsx:22
+msgid "Keep your vehicles, service history, and maintenance plans in one place."
+msgstr "Araçlarınızı, servis geçmişini ve bakım planlarını tek yerde tutun."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:122
+msgid "New password"
+msgstr "Yeni şifre"
+
+#: src/features/auth/validators/change-password.validator.ts:14
+msgid "New password must be different from your current password."
+msgstr "Yeni şifre mevcut şifrenizden farklı olmalıdır."
+
+#: src/features/auth/components/MfaLoginForm.tsx:83
+msgid "No supported authenticator was found. Sign out and contact support if this continues."
+msgstr "Desteklenen bir kimlik doğrulama uygulaması bulunamadı. Çıkış yap ve sorun devam ederse destek ekibiyle iletişime geç."
+
+#: src/features/auth/components/LoginForm.tsx:59
+msgid "or continue with email"
+msgstr "veya e-posta ile devam edin"
+
+#: src/features/auth/components/LoginForm.tsx:88
+#: src/features/auth/components/RegisterForm.tsx:67
+msgid "Password"
+msgstr "Parola"
+
+#: src/features/auth/validators/login.validator.ts:10
+msgid "Password is required."
+msgstr "Parola gereklidir."
+
+#: src/features/auth/validators/change-password.validator.ts:10
+#: src/features/auth/validators/register.validator.ts:11
+msgid "Password must have at least 8 characters."
+msgstr "Parola en az 8 karakter olmalıdır."
+
+#: src/features/auth/validators/change-password.validator.ts:18
+#: src/features/auth/validators/register.validator.ts:15
+msgid "Passwords do not match."
+msgstr "Parolalar eşleşmiyor."
+
+#: src/features/auth/services/auth.service.ts:77
+msgid "Please choose a stronger password."
+msgstr "Lütfen daha güçlü bir parola seçin."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:54
+msgid "Please complete two-factor authentication first."
+msgstr "Lütfen önce iki faktörlü kimlik doğrulamayı tamamlayın."
+
+#: src/features/auth/services/change-password.service.ts:24
+msgid "Please sign in again before changing your password."
+msgstr "Şifrenizi değiştirmeden önce lütfen tekrar giriş yapın."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:48
+msgid "Please sign in again."
+msgstr "Lütfen tekrar giriş yapın."
+
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Please wait..."
+msgstr "Lütfen bekle..."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:133
+msgid "Re-enter your new password"
+msgstr "Yeni şifrenizi tekrar girin"
+
+#: src/features/auth/components/LoginForm.tsx:112
+msgid "Remember me"
+msgstr "Beni hatırla"
+
+#: src/features/auth/components/MfaLoginForm.tsx:52
+msgid "Select an authenticator to continue."
+msgstr "Devam etmek için bir kimlik doğrulama uygulaması seç."
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Send reset link"
+msgstr "Bağlantıyı gönder"
+
+#: src/features/auth/components/SendResetLinkButton.tsx:17
+msgid "Sending link..."
+msgstr "Bağlantı gönderiliyor..."
+
+#: src/features/auth/components/PasswordField.tsx:48
+msgid "Show password"
+msgstr "Parolayı göster"
+
+#: src/features/auth/components/LoginForm.tsx:121
+#: src/features/auth/components/RegisterForm.tsx:109
+msgid "Sign in"
+msgstr "Giriş yap"
+
+#: src/features/auth/components/MfaLoginForm.tsx:160
+msgid "Sign out and use another account"
+msgstr "Çıkış yap ve başka bir hesap kullan"
+
+#: src/features/auth/components/LoginForm.tsx:121
+msgid "Signing in..."
+msgstr "Giriş yapılıyor..."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:188
+msgid "Signing out..."
+msgstr "Çıkış yapılıyor..."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:103
+msgid "Something went wrong. Please try again."
+msgstr "Bir sorun oluştu. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:124
+msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
+msgstr "Bu sıfırlama bağlantısı geçersiz veya süresi dolmuş. Yeni bir bağlantı isteyin ve isteği yaptığınız tarayıcıda açın."
+
+#: src/features/auth/services/auth.service.ts:58
+msgid "This username is already taken. Please choose another one."
+msgstr "Bu kullanıcı adı zaten alınmış. Lütfen başka bir ad seçin."
+
+#: src/features/auth/components/ForgotPasswordForm.tsx:102
+msgid "Too many requests. Please wait a moment before trying again."
+msgstr "Çok fazla istek gönderildi. Lütfen tekrar denemeden önce biraz bekleyin."
+
+#: src/features/auth/services/auth.service.ts:80
+msgid "Too many sign-up attempts. Please try again later."
+msgstr "Çok fazla kayıt denemesi yapıldı. Lütfen daha sonra tekrar deneyin."
+
+#: src/features/auth/components/PasswordResetSent.tsx:51
+msgid "Try again"
+msgstr "Tekrar dene"
+
+#: src/features/auth/services/auth.service.ts:51
+msgid "Unable to check username availability. Please try again."
+msgstr "Kullanıcı adının kullanılabilirliği kontrol edilemedi. Lütfen tekrar deneyin."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Update password"
+msgstr "Şifreyi değiştir"
+
+#: src/features/auth/change-password/ChangePasswordPage.tsx:14
+msgid "Update your password to keep your AutoCrest account secure."
+msgstr "AutoCrest hesabınızı güvende tutmak için şifrenizi güncelleyin."
+
+#: src/features/auth/change-password/components/SubmitChangePasswordButton.tsx:22
+msgid "Updating password..."
+msgstr "Şifre değiştiriliyor..."
+
+#: src/features/auth/components/RegisterForm.tsx:34
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: src/features/auth/validators/register.validator.ts:9
+msgid "Username must have at least 3 characters."
+msgstr "Kullanıcı adı en az 3 karakter olmalıdır."
+
+#: src/features/auth/components/MfaLoginForm.tsx:145
+msgid "Verify and continue"
+msgstr "Doğrula ve devam et"
+
+#: src/features/auth/components/MfaLoginForm.tsx:76
+msgid "Verify your sign-in"
+msgstr "Girişini doğrula"
+
+#: src/features/auth/components/LoginForm.tsx:41
+msgid "Welcome <0>back</0>"
+msgstr "Tekrar <0>hoş geldiniz</0>"
+
+#: src/features/auth/components/LoginForm.tsx:77
+#: src/features/auth/components/RegisterForm.tsx:56
+msgid "you@example.com"
+msgstr "ad@example.com"
+
+#: src/features/auth/services/auth.service.ts:96
+msgid "Your account was created, but you could not be signed in. Please try signing in."
+msgstr "Hesabınız oluşturuldu ancak giriş yapılamadı. Lütfen giriş yapmayı deneyin."
+
+#: src/features/auth/change-password/components/ChangePasswordForm.tsx:76
+msgid "Your password has been changed successfully."
+msgstr "Şifreniz başarıyla değiştirildi."
+
+#: src/features/auth/components/LoginForm.tsx:33
+msgid "Your password has been reset. Sign in with your new password."
+msgstr "Parolanız sıfırlandı. Yeni parolanızla giriş yapın."
+
+#: src/features/auth/components/RegisterForm.tsx:39
+msgid "yourname"
+msgstr "kullaniciadiniz"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:84
+msgid "Choose a new password"
+msgstr "Yeni bir parola seçin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:66
+msgid "Complete two-factor authentication before resetting your password."
+msgstr "Parolanızı sıfırlamadan önce iki faktörlü kimlik doğrulamayı tamamlayın."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:148
+msgid "Request a new reset link"
+msgstr "Yeni sıfırlama bağlantısı isteyin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:142
+msgid "Reset password"
+msgstr "Parolayı sıfırla"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:103
+msgid "Returning to sign in..."
+msgstr "Giriş ekranına dönülüyor..."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:104
+msgid "Sign out and continue to sign in"
+msgstr "Çıkış yapın ve giriş ekranına devam edin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:89
+msgid "Your password has been reset successfully."
+msgstr "Parolanız başarıyla sıfırlandı."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:35
+msgid "Your password has been reset, but we could not sign you out. Please try again."
+msgstr "Parolanız sıfırlandı ancak oturumunuz kapatılamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:63
+msgid "Your reset session has expired. Request a new password reset link."
+msgstr "Sıfırlama oturumunuzun süresi doldu. Yeni bir parola sıfırlama bağlantısı isteyin."

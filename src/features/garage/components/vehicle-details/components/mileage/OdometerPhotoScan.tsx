@@ -1,5 +1,9 @@
 "use client";
 
+import { getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+
 import { useRef, useState } from "react";
 import { scanOdometerPhoto } from "@/features/garage/services/odometer-scan.service";
 
@@ -12,6 +16,7 @@ export default function OdometerPhotoScan({
   disabled = false,
   onReadingDetected,
 }: Props) {
+  const { t, i18n } = useLingui();
   const inputRef = useRef<HTMLInputElement>(null);
   const [photo, setPhoto] = useState<File | null>(null);
   const [isScanning, setIsScanning] = useState(false);
@@ -27,7 +32,7 @@ export default function OdometerPhotoScan({
       const mileageKm = await scanOdometerPhoto(photo);
       onReadingDetected(mileageKm);
     } catch (error) {
-      setError(error instanceof Error ? error.message : "Scanning failed.");
+      setError(getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Scanning failed.`));
     } finally {
       setIsScanning(false);
     }
@@ -57,16 +62,16 @@ export default function OdometerPhotoScan({
         onClick={() => inputRef.current?.click()}
         className="button-base w-full cursor-pointer justify-center bg-[#67e8f9] px-4 py-3 text-sm font-semibold text-[#171329] transition-colors hover:bg-[#a5f3fc] disabled:cursor-not-allowed disabled:opacity-50"
       >
-        {photo ? "Choose another photo" : "Scan odometer photo"}
+        {photo ? t`Choose another photo` : t`Scan odometer photo`}
       </button>
       {photo && (
         <>
           <p role="status" className="break-all text-sm text-muted">
-            Selected: {photo.name}
+            <Trans>Selected: {photo.name}</Trans>
           </p>
           <p className="text-xs text-muted">
-            Scanning sends this photo to Google Gemini and may incur API usage
-            costs. Check the detected reading before saving.
+            <Trans>Scanning sends this photo to Google Gemini and may incur API usage
+            costs. Check the detected reading before saving.</Trans>
           </p>
           <button
             type="button"
@@ -74,7 +79,7 @@ export default function OdometerPhotoScan({
             onClick={scanHandler}
             className="button-base button-primary cursor-pointer px-4 py-3 text-sm disabled:cursor-not-allowed"
           >
-            {isScanning ? "Scanning..." : "Read mileage"}
+            {isScanning ? t`Scanning...` : t`Read mileage`}
           </button>
         </>
       )}

@@ -1,4 +1,8 @@
 "use client";
+
+import { Trans, useLingui } from "@lingui/react/macro";
+import { getServiceFormMessage } from "@/features/garage/utils/getServiceFormMessage";
+
 import { useState } from "react";
 import Link from "next/link";
 import ServiceAdditionalDetails from "./components/additional-details/ServiceAdditionalDetails";
@@ -17,9 +21,15 @@ type Props = {
   inModal?: boolean;
 };
 export default function AddService({ vehicleId, inModal = false }: Props) {
+  const { i18n } = useLingui();
   const Container = inModal ? "div" : "main";
   const router = useRouter();
   const [errors, setErrors] = useState<AddServiceFormState>({error: null, fieldErrors: {}, });
+  const fieldErrors = Object.fromEntries(
+    Object.entries(errors.fieldErrors).map(([field, message]) => [
+      field, getServiceFormMessage(message, i18n),
+    ]),
+  );
 
   async function addServiceHandler(
     formData: FormData,
@@ -55,13 +65,13 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
       <div className="min-w-0">
         {!inModal && (
         <header className="mb-6">
-          <p className="vehicle-heading-eyebrow">My garage / Service</p>
+          <p className="vehicle-heading-eyebrow"><Trans>My garage / Service</Trans></p>
           <h1 className="text-3xl font-semibold tracking-tight text-text-primary">
-            Add car service
+            <Trans>Add car service</Trans>
           </h1>
           <p className="mt-2 text-sm text-muted">
-            Record maintenance or a repair. Start with the service type, date
-            and mileage.
+            <Trans>Record maintenance or a repair. Start with the service type, date
+            and mileage.</Trans>
           </p>
         </header>
         )}
@@ -73,26 +83,26 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
         >
 
           <fieldset className="content-card vehicle-form-section space-y-4">
-            <legend className="sr-only">Service details</legend>
+            <legend className="sr-only"><Trans>Service details</Trans></legend>
             <ServiceDetails
-              errors={errors.fieldErrors}
+              errors={fieldErrors}
             />
           </fieldset>
 
           <fieldset className="content-card vehicle-form-section space-y-4">
-            <ServiceCost errors={errors.fieldErrors} />
+            <ServiceCost errors={fieldErrors} />
           </fieldset>
 
-          <ServiceReminder errors={errors.fieldErrors} />
+          <ServiceReminder errors={fieldErrors} />
 
           <ServiceAdditionalDetails
 
-            errors={errors.fieldErrors}
+            errors={fieldErrors}
           />
 
           {errors.error && (
             <p role="alert" className="text-sm text-red-400">
-              {errors.error}
+              {getServiceFormMessage(errors.error, i18n)}
             </p>
           )}
 
@@ -101,7 +111,7 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
               href={`/vehicles/${vehicleId}`}
               className="button-base button-secondary cursor-pointer px-5 py-2.5"
             >
-              Cancel
+              <Trans>Cancel</Trans>
             </Link>
             <AddServiceButton />
           </footer>

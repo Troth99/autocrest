@@ -1,34 +1,39 @@
+import { Trans } from "@lingui/react/macro";
+import { msg } from "@lingui/core/macro";
+import { initLingui } from "@/shared/lib/i18n/server";
 import { CircleDot, FileCheck2, ReceiptText, Wrench } from "lucide-react";
 
-const sections = [
-  {
-    title: "Service & maintenance",
-    icon: Wrench,
-    description: "Keep repairs, oil changes and your next service together.",
-    items: ["Service history", "Upcoming maintenance"],
-  },
-  {
-    title: "Tyre sets",
-    icon: CircleDot,
-    description: "Track your summer and winter sets, sizes and tyre changes.",
-    items: ["Summer · Winter · All-season", "Size, DOT & installation mileage"],
-  },
-  {
-    title: "Documents & deadlines",
-    icon: FileCheck2,
-    description:
-      "Keep insurance, inspections and vehicle documents in one place.",
-    items: ["Insurance & inspection", "Expiry reminders"],
-  },
-  {
-    title: "Invoices & expenses",
-    icon: ReceiptText,
-    description: "Organise receipts and see what each vehicle costs to run.",
-    items: ["Fuel, repairs & other expenses", "Receipts & invoices"],
-  },
-];
+export default async function GarageOverview() {
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
+  const sections = [
+    {
+      title: t(msg`Service & maintenance`),
+      icon: Wrench,
+      description: t(msg`Keep repairs, oil changes and your next service together.`),
+      items: [t(msg`Service history`), t(msg`Upcoming maintenance`)],
+    },
+    {
+      title: t(msg`Tyre sets`),
+      icon: CircleDot,
+      description: t(msg`Track your summer and winter sets, sizes and tyre changes.`),
+      items: [t(msg`Summer · Winter · All-season`), t(msg`Size, DOT & installation mileage`)],
+    },
+    {
+      title: t(msg`Documents & deadlines`),
+      icon: FileCheck2,
+      description:
+        t(msg`Keep insurance, inspections and vehicle documents in one place.`),
+      items: [t(msg`Insurance & inspection`), t(msg`Expiry reminders`)],
+    },
+    {
+      title: t(msg`Invoices & expenses`),
+      icon: ReceiptText,
+      description: t(msg`Organise receipts and see what each vehicle costs to run.`),
+      items: [t(msg`Fuel, repairs & other expenses`), t(msg`Receipts & invoices`)],
+    },
+  ];
 
-export default function GarageOverview() {
   return (
     <aside
       aria-labelledby="garage-tools-heading"
@@ -38,17 +43,17 @@ export default function GarageOverview() {
         id="garage-tools-heading"
         className="text-xl font-semibold tracking-tight"
       >
-        Garage organiser
+        <Trans>Garage organiser</Trans>
       </h2>
       <p className="mb-5 mt-2 text-sm text-muted">
-        Everything for your vehicles, in one place.
+        <Trans>Everything for your vehicles, in one place.</Trans>
       </p>
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
         {sections.map(({ title, icon: Icon, description, items }) => (
           <section
             key={title}
             className="content-card flex min-h-28 items-start gap-3 rounded-xl p-4"
-            title={items.join(" ? ")}
+            title={items.join(" · ")}
           >
             <Icon
               className="mt-1 size-7 shrink-0 stroke-[1.5] text-info"
@@ -61,7 +66,7 @@ export default function GarageOverview() {
                   {title}
                 </h3>
                 <span className="rounded-full bg-info-soft px-2 py-1 text-[9px] text-muted">
-                  Coming soon
+                  <Trans>Coming soon</Trans>
                 </span>
               </div>
               <p className="mt-2 field-description">{description}</p>

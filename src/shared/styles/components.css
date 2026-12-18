@@ -215,10 +215,11 @@
   }
 
   .header-sign-in {
-    @apply rounded-lg px-2 py-2.5 text-sm font-medium text-text-secondary sm:px-3;
-    @apply transition-colors hover:bg-panel hover:text-text-primary;
+    @apply rounded-xl border border-border-input bg-panel px-4 py-2.5 text-sm font-semibold text-text-primary shadow-sm;
+    @apply transition-colors hover:border-accent hover:text-accent-text;
     @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none;
   }
+
 }
 
 @utility native-input {

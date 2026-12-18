@@ -1,5 +1,7 @@
 "use client";
 
+import { Trans } from "@lingui/react/macro";
+
 import { getInitials } from "@/features/profile/utils/getInitials";
 import useEditProfileForm from "@/features/profile/hooks/useEditProfileForm";
 import ProfileAvatarSelector from "@/features/profile/edit-profile/components/ProfileAvatarSelector";
@@ -16,9 +18,9 @@ export default function EditProfilePage() {
   return (
     <main className="mx-auto w-full max-w-7xl px-5 py-8 sm:px-8 sm:py-10">
       <div>
-        <h1 className="page-title">Update your profile</h1>
+        <h1 className="page-title"><Trans>Update your profile</Trans></h1>
         <p className="mt-2 section-description sm:text-base">
-          Update the information shown on your AutoCrest account.
+          <Trans>Update the information shown on your AutoCrest account.</Trans>
         </p>
       </div>
 
@@ -37,10 +39,10 @@ export default function EditProfilePage() {
         >
           <div>
             <h2 className="text-xl font-semibold tracking-tight">
-              Personal information
+              <Trans>Personal information</Trans>
             </h2>
             <p className="mt-2 text-sm text-muted">
-              Update the details on your AutoCrest account.
+              <Trans>Update the details on your AutoCrest account.</Trans>
             </p>
           </div>
           <ProfileAvatarSelector

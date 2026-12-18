@@ -1,0 +1,377 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-13 11:54+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: fr\n"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:25
+msgid "1. Add your vehicle"
+msgstr "1. Ajoutez votre véhicule"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:42
+msgid "2. Record maintenance"
+msgstr "2. Consignez l’entretien"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:59
+msgid "3. Check what is due"
+msgstr "3. Consultez les prochaines échéances"
+
+#: src/features/marketing/components/ModulesSection.tsx:36
+msgid "A clear, chronological record of every service, repair and update."
+msgstr "Un historique clair et chronologique de chaque entretien, réparation et modification."
+
+#: src/features/marketing/components/ModulesSection.tsx:27
+msgid "A clearer picture of every vehicle."
+msgstr "Une vision plus claire de chaque véhicule."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:73
+msgid "A personal garage"
+msgstr "Votre garage personnel"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:43
+msgid "A service date on a receipt. A mileage reading in a photo. Important details you meant to write down. Over time, keeping track of a vehicle can become harder than it needs to be."
+msgstr "Une date d'entretien sur un reçu. Un kilométrage sur une photo. Des détails importants que vous comptiez noter. Au fil du temps, suivre un véhicule peut devenir plus compliqué que nécessaire."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:12
+#: src/shared/components/Footer/SiteFooter.tsx:46
+msgid "About AutoCrest"
+msgstr "À propos d’AutoCrest"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:11
+msgid "Add services, repairs and costs as they happen."
+msgstr "Ajoutez les entretiens, réparations et frais au fur et à mesure."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:6
+msgid "Add your vehicle"
+msgstr "Ajoutez votre véhicule"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:18
+msgid "Add your vehicle, record the work done and check when the next service is recommended."
+msgstr "Ajoutez votre véhicule, consignez les travaux effectués et consultez la prochaine échéance d’entretien recommandée."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:46
+msgid "After a service or repair, add the date, mileage and work performed. Include replaced parts, workshop details and parts and labour costs so you have a record of the visit."
+msgstr "Après un entretien ou une réparation, ajoutez la date, le kilométrage et les travaux effectués. Incluez les pièces remplacées, les coordonnées du garage et les coûts des pièces et de la main-d’œuvre pour garder une trace de la visite."
+
+#: src/features/marketing/components/ModulesSection.tsx:9
+msgid "Annual inspection"
+msgstr "Contrôle annuel"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:8
+msgid "ATV"
+msgstr "Quad"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:48
+msgid "AutoCrest brings those details together, so you can look back at completed work and see the next recommended service without piecing everything together from memory."
+msgstr "AutoCrest rassemble ces informations pour vous permettre de consulter les travaux effectués et le prochain entretien recommandé, sans devoir tout reconstituer de mémoire."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:27
+msgid "AutoCrest is a personal vehicle management platform. We help owners keep vehicle information, mileage, photos and service records organised in one digital garage."
+msgstr "AutoCrest est une plateforme de gestion de vos véhicules. Nous aidons les propriétaires à organiser les informations, le kilométrage, les photos et l'historique d'entretien dans un seul garage numérique."
+
+#: src/features/marketing/components/ModulesSection.tsx:8
+msgid "Brake service"
+msgstr "Entretien des freins"
+
+#: src/features/marketing/components/OwnershipSection.tsx:36
+msgid "Built around your ownership."
+msgstr "Conçu pour vous et vos véhicules."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:11
+msgid "Camper"
+msgstr "Camping-car"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:6
+msgid "Car"
+msgstr "Voiture"
+
+#: src/features/marketing/components/OwnershipSection.tsx:9
+msgid "Cars, motorcycles, ATVs, vans, trucks, campers, trailers, and more - all in one garage."
+msgstr "Voitures, motos, quads, fourgons, camions, camping-cars, remorques et plus encore dans un seul garage."
+
+#: src/shared/components/Footer/SiteFooter.tsx:56
+msgid "Cookie Information"
+msgstr "Informations sur les cookies"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:7
+msgid "Create a home for each vehicle with the key details."
+msgstr "Créez un espace pour chaque véhicule avec ses informations essentielles."
+
+#: src/features/marketing/components/OwnershipSection.tsx:18
+msgid "Downloadable reports"
+msgstr "Rapports téléchargeables"
+
+#: src/features/marketing/components/ModulesSection.tsx:91
+msgid "Due in 4,800 km"
+msgstr "Dans 4 800 km"
+
+#: src/features/marketing/components/HeroSection.tsx:37
+msgid "Every journey.<0/><1>One garage.</1>"
+msgstr "Chaque trajet.<0/><1>Un seul garage.</1>"
+
+#: src/features/marketing/components/OwnershipSection.tsx:19
+msgid "Export service history, costs, and key details in a clear PDF."
+msgstr "Exportez l’historique d’entretien, les frais et les informations essentielles dans un PDF clair."
+
+#: src/shared/components/Footer/SiteFooter.tsx:37
+msgid "Features"
+msgstr "Fonctionnalités"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:24
+msgid "From scattered records to a story."
+msgstr "Des notes éparses à une histoire complète."
+
+#: src/shared/components/Footer/SiteFooter.tsx:47
+msgid "Help Center"
+msgstr "Centre d’aide"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:12
+#: src/shared/components/Footer/SiteFooter.tsx:38
+msgid "How it works"
+msgstr "Comment ça marche"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:34
+msgid "If you manage more than one vehicle, choose a primary vehicle and find the others by make, model, nickname or registration plate."
+msgstr "Si vous gérez plusieurs véhicules, choisissez un véhicule principal et retrouvez les autres par marque, modèle, surnom ou plaque d’immatriculation."
+
+#: src/features/marketing/components/OwnershipSection.tsx:14
+msgid "Keep photos of your vehicle, work, and important details in one place."
+msgstr "Conservez les photos du véhicule, des travaux et des détails importants au même endroit."
+
+#: src/features/marketing/components/ModulesSection.tsx:64
+msgid "Keep the key information for each vehicle in one place."
+msgstr "Conservez les informations essentielles de chaque véhicule au même endroit."
+
+#: src/features/marketing/components/HowItWorksSection.tsx:15
+msgid "Keep track of upcoming service and stay in control."
+msgstr "Suivez les prochains entretiens et gardez le contrôle."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:15
+msgid "Keep track of your vehicle, one update at a time."
+msgstr "Suivez votre véhicule, une mise à jour à la fois."
+
+#: src/features/marketing/components/HeroSection.tsx:40
+msgid "Keep your vehicle details, service history and next steps together."
+msgstr "Rassemblez les informations du véhicule, son historique d’entretien et les prochaines étapes."
+
+#: src/features/marketing/components/StartGarageSection.tsx:27
+msgid "Keep your vehicles, their history and next steps together in one simple garage."
+msgstr "Rassemblez vos véhicules, leur historique et les prochaines étapes dans un garage simple."
+
+#: src/shared/components/Footer/SiteFooter.tsx:52
+msgid "Legal"
+msgstr "Informations légales"
+
+#: src/shared/components/Footer/SiteFooter.tsx:51
+msgid "Legal footer links"
+msgstr "Liens juridiques du pied de page"
+
+#: src/features/marketing/components/ModulesSection.tsx:13
+msgid "Make"
+msgstr "Marque"
+
+#: src/features/marketing/components/ModulesSection.tsx:14
+msgid "Model"
+msgstr "Modèle"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:7
+msgid "Motorcycle"
+msgstr "Moto"
+
+#: src/features/marketing/components/OwnershipSection.tsx:8
+msgid "Multiple vehicle types"
+msgstr "Différents types de véhicules"
+
+#: src/features/marketing/components/ModulesSection.tsx:82
+msgid "Next service"
+msgstr "Prochain entretien"
+
+#: src/features/marketing/components/ModulesSection.tsx:92
+msgid "Next service: Oil & filter change"
+msgstr "Prochain entretien : vidange et changement de filtre"
+
+#: src/features/marketing/components/ModulesSection.tsx:7
+msgid "Oil & filter change"
+msgstr "Vidange et changement de filtre"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:18
+msgid "One place for your vehicles, the work they need and the history you want to keep."
+msgstr "Un seul endroit pour vos véhicules, les travaux à prévoir et l'historique que vous souhaitez conserver."
+
+#: src/shared/components/Footer/SiteFooter.tsx:30
+msgid "One place for your vehicles, their history and whatever comes next."
+msgstr "Un seul endroit pour vos véhicules, leur historique et tout ce qui suit."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:77
+msgid "Open your garage"
+msgstr "Ouvrez votre garage"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:13
+msgid "Other"
+msgstr "Autre"
+
+#: src/shared/components/Footer/SiteFooter.tsx:55
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+#: src/features/marketing/components/OwnershipSection.tsx:13
+msgid "Private photos"
+msgstr "Photos privées"
+
+#: src/shared/components/Footer/SiteFooter.tsx:35
+msgid "Product"
+msgstr "Produit"
+
+#: src/shared/components/Footer/SiteFooter.tsx:34
+msgid "Product footer links"
+msgstr "Liens produit du pied de page"
+
+#: src/features/marketing/components/StartGarageSection.tsx:24
+msgid "Ready for the<0/>road ahead?"
+msgstr "Prêt pour la<0/>route à venir ?"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:75
+msgid "Ready to add your first vehicle?"
+msgstr "Prêt à ajouter votre premier véhicule ?"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:10
+msgid "Record the work"
+msgstr "Consignez les interventions"
+
+#: src/shared/components/Footer/SiteFooter.tsx:44
+msgid "Resources"
+msgstr "Ressources"
+
+#: src/shared/components/Footer/SiteFooter.tsx:43
+msgid "Resources footer links"
+msgstr "Liens de ressources du pied de page"
+
+#: src/shared/components/Footer/SiteFooter.tsx:39
+msgid "Roadmap"
+msgstr "Feuille de route"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:61
+msgid "Save the details that help later: what was done, when it happened, the mileage and the cost."
+msgstr "Conservez les détails utiles pour plus tard : les travaux effectués, leur date, le kilométrage et le coût."
+
+#: src/features/marketing/components/HowItWorksPage.tsx:29
+msgid "Save your vehicle details and add a photo. You can enter the information yourself or scan a registration document to help fill in the form. Review the scanned details before saving."
+msgstr "Enregistrez les données de votre véhicule et ajoutez une photo. Vous pouvez saisir les informations vous-même ou scanner un certificat d’immatriculation pour remplir le formulaire plus facilement. Vérifiez les données scannées avant de les enregistrer."
+
+#: src/features/marketing/components/HeroSection.tsx:47
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:95
+msgid "See how it works"
+msgstr "Découvrez comment ça marche"
+
+#: src/features/marketing/components/HowItWorksSection.tsx:14
+msgid "See what comes next"
+msgstr "Découvrez la suite"
+
+#: src/features/marketing/components/ModulesSection.tsx:84
+msgid "See what's due next and plan ahead with confidence."
+msgstr "Consultez les prochaines échéances et planifiez en toute confiance."
+
+#: src/features/marketing/components/ModulesSection.tsx:34
+msgid "Service history timeline"
+msgstr "Chronologie des entretiens"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:66
+msgid "Simple everyday use"
+msgstr "Simple au quotidien"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:68
+msgid "Start with the essentials and add more over time. Your garage should fit into ownership, without becoming another chore."
+msgstr "Commencez par l'essentiel et ajoutez des informations au fil du temps. Votre garage doit faciliter la gestion de vos véhicules sans devenir une corvée supplémentaire."
+
+#: src/features/marketing/components/HeroSection.tsx:44
+#: src/features/marketing/components/StartGarageSection.tsx:33
+msgid "Start your garage"
+msgstr "Créez votre garage"
+
+#: src/shared/components/Footer/SiteFooter.tsx:54
+msgid "Terms of Service"
+msgstr "Conditions d’utilisation"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:12
+msgid "Trailer"
+msgstr "Remorque"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:10
+msgid "Truck"
+msgstr "Camion"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:59
+msgid "Useful records"
+msgstr "Des informations utiles"
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:9
+msgid "Van"
+msgstr "Fourgon"
+
+#: src/features/marketing/components/ModulesSection.tsx:62
+msgid "Vehicle details"
+msgstr "Informations du véhicule"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:15
+msgid "Vehicle ownership, better organised."
+msgstr "Vos véhicules, mieux organisés."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:75
+msgid "Vehicle records belong to your account. Photos are stored privately, and optional two-factor authentication adds an extra sign-in check."
+msgstr "Les données des véhicules sont associées à votre compte. Les photos sont stockées de manière privée et l'authentification à deux facteurs, facultative, ajoute une vérification à la connexion."
+
+#: src/shared/components/VehicleTypes/VehicleTypes.tsx:19
+msgid "Vehicle types"
+msgstr "Types de véhicules"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:86
+msgid "We are building on vehicle details and service history, with plans for dedicated expense tracking, document storage and more reminders. The goal stays the same: make everyday ownership easier to manage."
+msgstr "Nous enrichissons les informations des véhicules et l'historique d'entretien, avec des projets de suivi dédié des dépenses, de stockage de documents et de rappels supplémentaires. L'objectif reste le même : simplifier la gestion quotidienne de vos véhicules."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:56
+msgid "What matters to us"
+msgstr "Ce qui compte pour nous"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:63
+msgid "When adding a service record, include the next recommended service date or mileage. Those details appear on the vehicle page for you to refer to later."
+msgstr "Lorsque vous ajoutez une intervention, indiquez la date ou le kilométrage recommandé pour le prochain entretien. Ces informations apparaissent sur la page du véhicule pour les consulter plus tard."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:84
+msgid "Where we are heading"
+msgstr "Nos prochaines étapes"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:32
+msgid "Whether you are checking your last service or updating a vehicle after a workshop visit, the information should be easy to find and simple to maintain."
+msgstr "Que vous consultiez le dernier entretien ou mettiez à jour les données après un passage à l'atelier, les informations doivent être faciles à trouver et à tenir à jour."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:24
+msgid "Who we are"
+msgstr "Qui sommes-nous"
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:40
+msgid "Why we built it"
+msgstr "Pourquoi nous avons créé AutoCrest"
+
+#: src/features/marketing/components/ModulesSection.tsx:15
+msgid "Year"
+msgstr "Année"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:51
+msgid "You can also update the vehicle mileage between services to keep the reading current."
+msgstr "Vous pouvez aussi mettre à jour le kilométrage entre les entretiens pour le maintenir à jour."
+
+#: src/features/marketing/components/HeroSection.tsx:31
+msgid "YOUR PERSONAL VEHICLE SPACE"
+msgstr "VOTRE ESPACE PERSONNEL POUR VOS VÉHICULES"
+
+#: src/features/marketing/components/HowItWorksPage.tsx:68
+msgid "Your saved records stay together in the garage. You can look back at previous work or download a PDF summary of your vehicle details."
+msgstr "Vos enregistrements restent regroupés dans le garage. Vous pouvez consulter les travaux précédents ou télécharger un récapitulatif PDF des données de votre véhicule."
+
+#: src/features/marketing/components/WhyAutoCrestPage.tsx:93
+#: src/shared/components/Footer/SiteFooter.tsx:62
+msgid "Your vehicles. Your records. One garage."
+msgstr "Vos véhicules. Vos données. Un seul garage."
