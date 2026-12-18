@@ -4,7 +4,7 @@ import {
 } from "@/features/garage/services/vehicle-expensses.service";
 import ExpenseTable from "./ExpenseTable";
 import { Plural } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 
 export default async function FilteredExpenseTable({
@@ -15,6 +15,7 @@ export default async function FilteredExpenseTable({
   category: string;
 }) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const expenses = category
     ? await getVehicleExpensesByVehicleIdAndCategory(vehicleId, category)
     : await getAllVehicleExpenses(vehicleId);
@@ -26,7 +27,7 @@ export default async function FilteredExpenseTable({
       </p>
       <ExpenseTable
         expenses={expenses}
-        emptyMessage={category ? t(i18n)`No expenses in this category.` : t(i18n)`No expenses recorded yet.`}
+        emptyMessage={category ? t(msg`No expenses in this category.`) : t(msg`No expenses recorded yet.`)}
       />
     </>
   );

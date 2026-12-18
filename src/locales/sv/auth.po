@@ -412,3 +412,39 @@ msgstr "Ditt lösenord har återställts. Logga in med ditt nya lösenord."
 #: src/features/auth/components/RegisterForm.tsx:39
 msgid "yourname"
 msgstr "dittnamn"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:84
+msgid "Choose a new password"
+msgstr "Välj ett nytt lösenord"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:66
+msgid "Complete two-factor authentication before resetting your password."
+msgstr "Slutför tvåfaktorsautentiseringen innan du återställer ditt lösenord."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:148
+msgid "Request a new reset link"
+msgstr "Begär en ny återställningslänk"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:142
+msgid "Reset password"
+msgstr "Återställ lösenord"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:103
+msgid "Returning to sign in..."
+msgstr "Återgår till inloggningen..."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:104
+msgid "Sign out and continue to sign in"
+msgstr "Logga ut och fortsätt till inloggningen"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:89
+msgid "Your password has been reset successfully."
+msgstr "Ditt lösenord har återställts."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:35
+msgid "Your password has been reset, but we could not sign you out. Please try again."
+msgstr "Ditt lösenord har återställts, men det gick inte att logga ut dig. Försök igen."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:63
+msgid "Your reset session has expired. Request a new password reset link."
+msgstr "Din återställningssession har gått ut. Begär en ny länk för att återställa lösenordet."

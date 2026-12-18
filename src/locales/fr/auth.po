@@ -412,3 +412,39 @@ msgstr "Ton mot de passe a été réinitialisé. Connecte-toi avec ton nouveau m
 #: src/features/auth/components/RegisterForm.tsx:39
 msgid "yourname"
 msgstr "tonnom"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:84
+msgid "Choose a new password"
+msgstr "Choisissez un nouveau mot de passe"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:66
+msgid "Complete two-factor authentication before resetting your password."
+msgstr "Terminez l’authentification à deux facteurs avant de réinitialiser votre mot de passe."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:148
+msgid "Request a new reset link"
+msgstr "Demander un nouveau lien de réinitialisation"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:142
+msgid "Reset password"
+msgstr "Réinitialiser le mot de passe"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:103
+msgid "Returning to sign in..."
+msgstr "Retour à la connexion..."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:104
+msgid "Sign out and continue to sign in"
+msgstr "Se déconnecter et accéder à la connexion"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:89
+msgid "Your password has been reset successfully."
+msgstr "Votre mot de passe a été réinitialisé avec succès."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:35
+msgid "Your password has been reset, but we could not sign you out. Please try again."
+msgstr "Votre mot de passe a été réinitialisé, mais nous n’avons pas pu vous déconnecter. Veuillez réessayer."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:63
+msgid "Your reset session has expired. Request a new password reset link."
+msgstr "Votre session de réinitialisation a expiré. Demandez un nouveau lien de réinitialisation du mot de passe."

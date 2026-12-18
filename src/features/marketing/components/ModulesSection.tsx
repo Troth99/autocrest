@@ -17,6 +17,7 @@ const vehicleDetails = [
 
 export default async function ModulesSection() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <section
       id="modules"
@@ -39,14 +40,14 @@ export default async function ModulesSection() {
           </div>
           <ol className="mt-4">
             {serviceHistory.map(({ title, dateTime }, index) => (
-              <li key={i18n._(title)} className="relative grid grid-cols-[0.75rem_minmax(0,1fr)_auto] items-center gap-3 py-2.5">
+              <li key={t(title)} className="relative grid grid-cols-[0.75rem_minmax(0,1fr)_auto] items-center gap-3 py-2.5">
                 {index < serviceHistory.length - 1 && (
                   <span className="absolute bottom-[-50%] left-[0.34375rem] top-1/2 w-px bg-border-input" aria-hidden="true" />
                 )}
                 <span className="relative flex items-center justify-center" aria-hidden="true">
                   <span className={`size-2.5 rounded-full border border-info ${index === 0 ? "bg-info" : "bg-panel"}`} />
                 </span>
-                <span className="text-sm font-medium">{i18n._(title)}</span>
+                <span className="text-sm font-medium">{t(title)}</span>
                 <time dateTime={dateTime} className="whitespace-nowrap text-xs text-muted">
                   {i18n.date(new Date(`${dateTime}T00:00:00Z`), { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}
                 </time>
@@ -67,8 +68,8 @@ export default async function ModulesSection() {
           </div>
           <dl className="mt-4 divide-y divide-line">
             {vehicleDetails.map(({ label, value }) => (
-              <div key={i18n._(label)} className="flex items-center justify-between gap-4 py-2.5 text-sm">
-                <dt className="text-muted">{i18n._(label)}</dt>
+              <div key={t(label)} className="flex items-center justify-between gap-4 py-2.5 text-sm">
+                <dt className="text-muted">{t(label)}</dt>
                 <dd className="text-right font-medium">{value}</dd>
               </div>
             ))}

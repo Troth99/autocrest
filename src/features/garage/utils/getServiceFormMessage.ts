@@ -25,6 +25,7 @@ const messages: Record<string, MessageDescriptor> = {
 };
 
 export function getServiceFormMessage(message: string, i18n: I18n): string {
+  const t = i18n._.bind(i18n);
   const descriptor = messages[message];
-  return descriptor ? i18n._(descriptor) : getVehicleFormMessage(message, i18n);
+  return descriptor ? t(descriptor) : getVehicleFormMessage(message, i18n);
 }

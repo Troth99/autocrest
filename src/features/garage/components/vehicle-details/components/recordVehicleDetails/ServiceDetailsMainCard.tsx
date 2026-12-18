@@ -1,5 +1,5 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import type { VehicleServiceRecordDetails } from "@/features/garage/types/vehicle-service-record";
@@ -15,8 +15,9 @@ export default async function ServiceDetailsMainCard({
 }) {
 
     const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
     return (
-          <section className="section-card" aria-label={t(i18n)`Service details`}>
+          <section className="section-card" aria-label={t(msg`Service details`)}>
                     <h2 className="maintenance-section-title"><span className="maintenance-section-icon"><Wrench className="size-4" aria-hidden="true" /></span><Trans>Service details</Trans></h2>
 
              
@@ -41,16 +42,16 @@ export default async function ServiceDetailsMainCard({
             </div>
             <div>
                 <dt className="detail-label"><Trans>Mileage</Trans></dt>
-                <dd className="detail-value">{formatVehicleValue(vehicleReportById.mileageKm != null ? `${vehicleReportById.mileageKm.toLocaleString(i18n.locale)} km` : null, t(i18n)`Not provided`)}</dd>
+                <dd className="detail-value">{formatVehicleValue(vehicleReportById.mileageKm != null ? `${vehicleReportById.mileageKm.toLocaleString(i18n.locale)} km` : null, t(msg`Not provided`))}</dd>
             </div>
             <div className="sm:col-span-2">
                 <dt className="detail-label"><Trans>Workshop / mechanic</Trans></dt>
-                <dd className="detail-value">{formatVehicleValue(vehicleReportById.provider, t(i18n)`Not provided`)}</dd>
+                <dd className="detail-value">{formatVehicleValue(vehicleReportById.provider, t(msg`Not provided`))}</dd>
             </div>
             <div className="sm:col-span-2">
                 <dt className="detail-label"><Trans>Work performed</Trans></dt>
                 <dd className="detail-value">
-                    {formatVehicleValue(vehicleReportById.workPerformed, t(i18n)`Not provided`)}
+                    {formatVehicleValue(vehicleReportById.workPerformed, t(msg`Not provided`))}
                 </dd>
             </div>
         </dl>

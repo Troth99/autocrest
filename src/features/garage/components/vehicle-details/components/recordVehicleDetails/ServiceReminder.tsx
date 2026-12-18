@@ -1,5 +1,5 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { VehicleServiceRecordDetails } from "@/features/garage/types/vehicle-service-record";
 import { formatDate } from "@/shared/utils/formatDate";
@@ -14,6 +14,7 @@ export default async function ServiceReminder(
         }) {
 
     const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
     return (
         <section className="section-card border-info-border bg-info-soft">
             <h2 className="maintenance-section-title"><span className="maintenance-section-icon">
@@ -28,7 +29,7 @@ export default async function ServiceReminder(
                                 {formatDate(vehicleReportById.nextServiceDate, i18n.locale)}
                             </time>
                         ) : (
-                            t(i18n)`Not provided`
+                            t(msg`Not provided`)
                         )}
                     </dd>
                 </div>
@@ -37,7 +38,7 @@ export default async function ServiceReminder(
                     <dd className="detail-value">
                         {vehicleReportById.nextServiceMileageKm != null
                             ? `${vehicleReportById.nextServiceMileageKm.toLocaleString(i18n.locale)} km`
-                            : t(i18n)`Not provided`}
+                            : t(msg`Not provided`)}
                     </dd>
                 </div>
             </dl>

@@ -1,6 +1,6 @@
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { ReceiptText } from "lucide-react";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
@@ -20,12 +20,13 @@ export default async function ExpenseTable({
   emptyMessage,
 }: Props) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const currencyFormatter = new Intl.NumberFormat(i18n.locale, { style: "currency", currency: "EUR" });
   return (
     <div className={!compact ? styles.transactions : "mt-5 overflow-x-auto"}>
       <table className="w-full min-w-[32rem] text-left text-sm">
         <caption className="sr-only">
-          {!compact ? t(i18n)`All vehicle expenses` : t(i18n)`Three most recent vehicle expenses`}
+          {!compact ? t(msg`All vehicle expenses`) : t(msg`Three most recent vehicle expenses`)}
         </caption>
         <thead className="border-b border-line text-text-secondary">
           <tr>
@@ -39,7 +40,7 @@ export default async function ExpenseTable({
           {expenses.length === 0 && (
             <tr>
               <td colSpan={4} className="py-4 text-text-secondary">
-                {emptyMessage ?? t(i18n)`No expenses recorded yet.`}
+                {emptyMessage ?? t(msg`No expenses recorded yet.`)}
               </td>
             </tr>
           )}

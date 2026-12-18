@@ -15,12 +15,13 @@ const labels = {
 
 export default async function VehicleTypes() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
-    <ul className="vehicle-types" aria-label={i18n._(msg`Vehicle types`)}>
+    <ul className="vehicle-types" aria-label={t(msg`Vehicle types`)}>
       {vehicleTypes.map(({ value, icon: Icon }) => (
         <li key={value} className="vehicle-types-item">
           <Icon className="h-7 w-9 text-accent" strokeWidth={1.5} aria-hidden="true" />
-          <span className="text-xs font-semibold tracking-wide">{i18n._(labels[value])}</span>
+          <span className="text-xs font-semibold tracking-wide">{t(labels[value])}</span>
         </li>
       ))}
     </ul>

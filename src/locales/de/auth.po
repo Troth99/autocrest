@@ -412,3 +412,39 @@ msgstr "Dein Passwort wurde zurückgesetzt. Melde dich mit deinem neuen Passwort
 #: src/features/auth/components/RegisterForm.tsx:39
 msgid "yourname"
 msgstr "deinname"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:84
+msgid "Choose a new password"
+msgstr "Wählen Sie ein neues Passwort"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:66
+msgid "Complete two-factor authentication before resetting your password."
+msgstr "Schließen Sie die Zwei-Faktor-Authentifizierung ab, bevor Sie Ihr Passwort zurücksetzen."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:148
+msgid "Request a new reset link"
+msgstr "Neuen Link zum Zurücksetzen anfordern"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:142
+msgid "Reset password"
+msgstr "Passwort zurücksetzen"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:103
+msgid "Returning to sign in..."
+msgstr "Zurück zur Anmeldung..."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:104
+msgid "Sign out and continue to sign in"
+msgstr "Abmelden und zur Anmeldung fortfahren"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:89
+msgid "Your password has been reset successfully."
+msgstr "Ihr Passwort wurde erfolgreich zurückgesetzt."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:35
+msgid "Your password has been reset, but we could not sign you out. Please try again."
+msgstr "Ihr Passwort wurde zurückgesetzt, aber Sie konnten nicht abgemeldet werden. Bitte versuchen Sie es erneut."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:63
+msgid "Your reset session has expired. Request a new password reset link."
+msgstr "Ihre Sitzung zum Zurücksetzen ist abgelaufen. Fordern Sie einen neuen Link zum Zurücksetzen des Passworts an."

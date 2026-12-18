@@ -1,7 +1,8 @@
+import type { I18n } from "@lingui/core";
 import { createClient } from "@/lib/supabase/client";
 import {
   forgotPasswordSchema,
-  resetPasswordSchema,
+  createResetPasswordSchema,
   type ResetPasswordValues,
 } from "@/features/auth/validators/password-recovery.validator";
 
@@ -17,8 +18,8 @@ export async function requestPasswordReset(email: string) {
   if (error) throw error;
 }
 
-export async function resetPassword(input: ResetPasswordValues) {
-  const values = resetPasswordSchema.parse(input);
+export async function resetPassword(input: ResetPasswordValues, i18n: I18n) {
+  const values = createResetPasswordSchema(i18n).parse(input);
   const supabase = createClient();
   const { data: { user }, error: userError } = await supabase.auth.getUser();
   if (userError || !user) {

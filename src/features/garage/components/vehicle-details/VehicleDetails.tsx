@@ -1,5 +1,5 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import VehicleInformationDialog from "./components/information/VehicleInformationDialog";
 import VehicleHeading from "./components/overview/VehicleHeading";
@@ -31,6 +31,7 @@ export default async function VehicleDetails({
   vehicleServices,
 }: Props) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <div className="space-y-4">
       <Link
@@ -40,7 +41,7 @@ export default async function VehicleDetails({
         <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to My Garage</Trans>
       </Link>
       <section
-        aria-label={t(i18n)`Vehicle overview`}
+        aria-label={t(msg`Vehicle overview`)}
         className="overflow-hidden rounded-xl border border-line bg-panel shadow-sm"
       >
         <VehicleHeading

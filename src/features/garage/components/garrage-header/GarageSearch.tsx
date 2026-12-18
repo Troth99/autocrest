@@ -1,10 +1,11 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { Search } from "lucide-react";
 import { initLingui } from "@/shared/lib/i18n/server";
 
 export async function GarageSearch() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <form
       action="/garrage"
@@ -24,12 +25,12 @@ export async function GarageSearch() {
           name="q"
           type="search"
           maxLength={100}
-          placeholder={t(i18n)`Search your garage…`}
+          placeholder={t(msg`Search your garage…`)}
           className="form-input py-2.5 pl-12 pr-14"
         />
         <button
           type="submit"
-          aria-label={t(i18n)`Search garage`}
+          aria-label={t(msg`Search garage`)}
           className="garage-search-submit"
         >
           <Search className="size-4" aria-hidden="true" />

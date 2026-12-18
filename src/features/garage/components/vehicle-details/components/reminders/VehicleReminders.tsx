@@ -1,6 +1,6 @@
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import type { VehicleServiceRecord } from "@/features/garage/types/vehicle-service-record";
 import { vehicleServiceLabels } from "@/features/garage/constants/vehicle-service-labels";
@@ -13,6 +13,7 @@ export default async function VehicleReminders({
   vehicleServices: VehicleServiceRecord[];
 }) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const scheduledServices = vehicleServices
     .filter(
       (service) =>
@@ -49,7 +50,7 @@ export default async function VehicleReminders({
   }
 
   return (
-    <section aria-label={t(i18n)`Upcoming service`} className={scheduledServices.length > 0
+    <section aria-label={t(msg`Upcoming service`)} className={scheduledServices.length > 0
       ? "rounded-lg border border-amber-500/50 bg-amber-500/15 px-4 py-3 text-text-primary shadow-[0_0_18px_rgba(245,158,11,0.12)]"
       : "rounded-lg border border-line bg-panel px-4 py-3 text-text-primary"}>
       {scheduledServices.length > 0 ? (

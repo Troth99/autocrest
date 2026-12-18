@@ -1,6 +1,6 @@
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import Link from "next/link";
 import {
@@ -22,6 +22,7 @@ type Props = {
 
 export default async function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Props) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const name = `${vehicle.make} ${vehicle.model}`;
   const details = [
     vehicle.manufactureYear,
@@ -108,8 +109,8 @@ export default async function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Pr
               <dt className="detail-label"><Trans>Power</Trans></dt>
               <dd className="vehicle-card-stat-value">
                 {vehicle.powerHp !== null
-                  ? t(i18n)`${vehicle.powerHp} hp`
-                  : t(i18n)`Not provided`}
+                  ? t(msg`${vehicle.powerHp} hp`)
+                  : t(msg`Not provided`)}
               </dd>
             </div>
           </div>
@@ -119,8 +120,8 @@ export default async function VehicleCard({ vehicle, photoUrl, photoSrcSet }: Pr
               <dt className="detail-label"><Trans>Engine</Trans></dt>
               <dd className="vehicle-card-stat-value">
                 {vehicle.engineCc !== null
-                  ? t(i18n)`${vehicle.engineCc.toLocaleString(i18n.locale)} cc`
-                  : t(i18n)`Not provided`}
+                  ? t(msg`${vehicle.engineCc.toLocaleString(i18n.locale)} cc`)
+                  : t(msg`Not provided`)}
               </dd>
             </div>
           </div>

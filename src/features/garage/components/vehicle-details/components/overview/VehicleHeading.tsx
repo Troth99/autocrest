@@ -1,6 +1,6 @@
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -25,6 +25,7 @@ export default async function VehicleHeading({
   vehicleInformation,
 }: Props) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const name = `${vehicle.make} ${vehicle.model}`;
 
   const subtitle = [
@@ -74,7 +75,7 @@ export default async function VehicleHeading({
         <dl className="mt-3 flex flex-wrap gap-y-3 text-sm text-text-secondary">
           <div className="flex items-center gap-2 pr-4">
             <dt><span className="sr-only"><Trans>Year</Trans></span><CalendarDays className="size-4" aria-hidden="true" /></dt>
-            <dd>{vehicle.manufactureYear ?? t(i18n)`Not provided`}</dd>
+            <dd>{vehicle.manufactureYear ?? t(msg`Not provided`)}</dd>
           </div>
           <div className="flex items-center gap-2 border-l border-line px-4">
             <dt><span className="sr-only"><Trans>Fuel</Trans></span><Fuel className="size-4" aria-hidden="true" /></dt>
@@ -99,7 +100,7 @@ export default async function VehicleHeading({
             </p>
             {vehicle.mileageAdjustment && (
               <p className="mt-1 text-sm text-text-secondary" title={vehicle.mileageAdjustment.reason}>
-                {vehicle.mileageAdjustment.kind === "replacement" ? t(i18n)`Odometer replaced` : t(i18n)`Mileage corrected`}
+                {vehicle.mileageAdjustment.kind === "replacement" ? t(msg`Odometer replaced`) : t(msg`Mileage corrected`)}
               </p>
             )}
           </div>
@@ -119,7 +120,7 @@ export default async function VehicleHeading({
             </Link>
           </div>
         </div>
-        <div className="vehicle-heading-actions mt-4" role="group" aria-label={t(i18n)`Vehicle actions`}>
+        <div className="vehicle-heading-actions mt-4" role="group" aria-label={t(msg`Vehicle actions`)}>
           {vehicleInformation}
           <VehicleActionsMenu vehicleId={vehicle.id} isPrimary={vehicle.isPrimary} />
         </div>

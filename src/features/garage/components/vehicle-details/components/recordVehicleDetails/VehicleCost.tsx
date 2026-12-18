@@ -1,5 +1,5 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { VehicleServiceRecordDetails } from "@/features/garage/types/vehicle-service-record";
 import { Receipt } from "lucide-react";
@@ -11,6 +11,7 @@ export default async function VehicleCost({
     { vehicleReportById: VehicleServiceRecordDetails }) {
 
     const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
     const currencyFormatter = new Intl.NumberFormat(i18n.locale, { style: "currency", currency: "EUR" });
 
     function totalCost() {
@@ -29,11 +30,11 @@ export default async function VehicleCost({
             <dl className="mt-4 grid gap-5 sm:grid-cols-2">
                 <div>
                     <dt className="detail-label"><Trans>Parts</Trans></dt>
-                    <dd className="detail-value">{vehicleReportById.partsCost != null ? currencyFormatter.format(vehicleReportById.partsCost) : t(i18n)`Not provided`}</dd>
+                    <dd className="detail-value">{vehicleReportById.partsCost != null ? currencyFormatter.format(vehicleReportById.partsCost) : t(msg`Not provided`)}</dd>
                 </div>
                 <div>
                     <dt className="detail-label"><Trans>Labor</Trans></dt>
-                    <dd className="detail-value">{vehicleReportById.laborCost != null ? currencyFormatter.format(vehicleReportById.laborCost) : t(i18n)`Not provided`}</dd>
+                    <dd className="detail-value">{vehicleReportById.laborCost != null ? currencyFormatter.format(vehicleReportById.laborCost) : t(msg`Not provided`)}</dd>
                 </div>
             </dl>
 

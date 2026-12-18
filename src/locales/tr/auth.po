@@ -412,3 +412,39 @@ msgstr "Parolanız sıfırlandı. Yeni parolanızla giriş yapın."
 #: src/features/auth/components/RegisterForm.tsx:39
 msgid "yourname"
 msgstr "kullaniciadiniz"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:84
+msgid "Choose a new password"
+msgstr "Yeni bir parola seçin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:66
+msgid "Complete two-factor authentication before resetting your password."
+msgstr "Parolanızı sıfırlamadan önce iki faktörlü kimlik doğrulamayı tamamlayın."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:148
+msgid "Request a new reset link"
+msgstr "Yeni sıfırlama bağlantısı isteyin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:142
+msgid "Reset password"
+msgstr "Parolayı sıfırla"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:103
+msgid "Returning to sign in..."
+msgstr "Giriş ekranına dönülüyor..."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:104
+msgid "Sign out and continue to sign in"
+msgstr "Çıkış yapın ve giriş ekranına devam edin"
+
+#: src/features/auth/components/ResetPasswordForm.tsx:89
+msgid "Your password has been reset successfully."
+msgstr "Parolanız başarıyla sıfırlandı."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:35
+msgid "Your password has been reset, but we could not sign you out. Please try again."
+msgstr "Parolanız sıfırlandı ancak oturumunuz kapatılamadı. Lütfen tekrar deneyin."
+
+#: src/features/auth/components/ResetPasswordForm.tsx:63
+msgid "Your reset session has expired. Request a new password reset link."
+msgstr "Sıfırlama oturumunuzun süresi doldu. Yeni bir parola sıfırlama bağlantısı isteyin."

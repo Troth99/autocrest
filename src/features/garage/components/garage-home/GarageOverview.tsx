@@ -1,35 +1,36 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { CircleDot, FileCheck2, ReceiptText, Wrench } from "lucide-react";
 
 export default async function GarageOverview() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const sections = [
     {
-      title: t(i18n)`Service & maintenance`,
+      title: t(msg`Service & maintenance`),
       icon: Wrench,
-      description: t(i18n)`Keep repairs, oil changes and your next service together.`,
-      items: [t(i18n)`Service history`, t(i18n)`Upcoming maintenance`],
+      description: t(msg`Keep repairs, oil changes and your next service together.`),
+      items: [t(msg`Service history`), t(msg`Upcoming maintenance`)],
     },
     {
-      title: t(i18n)`Tyre sets`,
+      title: t(msg`Tyre sets`),
       icon: CircleDot,
-      description: t(i18n)`Track your summer and winter sets, sizes and tyre changes.`,
-      items: [t(i18n)`Summer · Winter · All-season`, t(i18n)`Size, DOT & installation mileage`],
+      description: t(msg`Track your summer and winter sets, sizes and tyre changes.`),
+      items: [t(msg`Summer · Winter · All-season`), t(msg`Size, DOT & installation mileage`)],
     },
     {
-      title: t(i18n)`Documents & deadlines`,
+      title: t(msg`Documents & deadlines`),
       icon: FileCheck2,
       description:
-        t(i18n)`Keep insurance, inspections and vehicle documents in one place.`,
-      items: [t(i18n)`Insurance & inspection`, t(i18n)`Expiry reminders`],
+        t(msg`Keep insurance, inspections and vehicle documents in one place.`),
+      items: [t(msg`Insurance & inspection`), t(msg`Expiry reminders`)],
     },
     {
-      title: t(i18n)`Invoices & expenses`,
+      title: t(msg`Invoices & expenses`),
       icon: ReceiptText,
-      description: t(i18n)`Organise receipts and see what each vehicle costs to run.`,
-      items: [t(i18n)`Fuel, repairs & other expenses`, t(i18n)`Receipts & invoices`],
+      description: t(msg`Organise receipts and see what each vehicle costs to run.`),
+      items: [t(msg`Fuel, repairs & other expenses`), t(msg`Receipts & invoices`)],
     },
   ];
 

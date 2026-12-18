@@ -12,11 +12,12 @@ export default async function SiteHeader() {
   const language = await getPreferredLanguage();
   // Initialize translations before rendering this server component.
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
 
   return (
     <header className="site-header">
       <nav
-        aria-label={i18n._(msg`Main navigation`)}
+        aria-label={t(msg`Main navigation`)}
         className="header-nav"
       >
         <Link href="/" className="flex shrink-0 items-center gap-2 rounded-lg outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus">

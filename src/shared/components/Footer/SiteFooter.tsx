@@ -1,5 +1,5 @@
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import FooterVisibility from "./FooterVisibility";
 
@@ -7,6 +7,7 @@ import Link from "next/link";
 
 export default async function SiteFooter() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
 
   return (
     <FooterVisibility>
@@ -31,7 +32,7 @@ export default async function SiteFooter() {
               </p>
             </div>
 
-            <nav aria-label={t(i18n)`Product footer links`}>
+            <nav aria-label={t(msg`Product footer links`)}>
               <h2 className="text-sm font-semibold text-text-primary"><Trans>Product</Trans></h2>
               <ul className="mt-3 space-y-1">
                 <li><Link href="/#modules" className="footer-link"><Trans>Features</Trans></Link></li>
@@ -40,7 +41,7 @@ export default async function SiteFooter() {
               </ul>
             </nav>
 
-            <nav aria-label={t(i18n)`Resources footer links`}>
+            <nav aria-label={t(msg`Resources footer links`)}>
               <h2 className="text-sm font-semibold text-text-primary"><Trans>Resources</Trans></h2>
               <ul className="mt-3 space-y-1">
                 <li><span className="inline-block py-1 text-sm text-muted"><Trans>About AutoCrest</Trans></span></li>
@@ -48,7 +49,7 @@ export default async function SiteFooter() {
               </ul>
             </nav>
 
-            <nav aria-label={t(i18n)`Legal footer links`}>
+            <nav aria-label={t(msg`Legal footer links`)}>
               <h2 className="text-sm font-semibold text-text-primary"><Trans>Legal</Trans></h2>
               <ul className="mt-3 space-y-1">
                 <li><span className="inline-block py-1 text-sm text-muted"><Trans>Terms of Service</Trans></span></li>

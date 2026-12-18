@@ -71,12 +71,13 @@ const messages: Record<string, MessageDescriptor> = {
 
 // Only translate application labels; names, notes and custom service titles stay as entered.
 export function getVehicleDetailsMessage(value: string, i18n: I18n): string {
+  const t = i18n._.bind(i18n);
   const descriptor = messages[value];
-  if (descriptor) return i18n._(descriptor);
+  if (descriptor) return t(descriptor);
   const lowerMileage = value.match(/^Mileage cannot be lower than (.+) km\.$/);
   if (lowerMileage) {
     const mileage = Number(lowerMileage[1].replace(/\D/g, "")).toLocaleString(i18n.locale);
-    return i18n._(msg`Mileage cannot be lower than ${mileage} km.`);
+    return t(msg`Mileage cannot be lower than ${mileage} km.`);
   }
   return getVehicleFormMessage(value, i18n);
 }

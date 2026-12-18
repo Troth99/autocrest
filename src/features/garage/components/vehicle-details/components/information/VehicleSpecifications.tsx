@@ -1,6 +1,6 @@
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { Trans } from "@lingui/react/macro";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { Cog } from "lucide-react";
 import type { Vehicle } from "@/features/garage/types/vehicle";
@@ -11,25 +11,26 @@ export default async function VehicleSpecifications({
   vehicle: Vehicle;
 }) {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const specs = [
-    [t(i18n)`Make`, vehicle.make],
-    [t(i18n)`Model`, vehicle.model],
-    [t(i18n)`Year`, vehicle.manufactureYear],
-    [t(i18n)`Variant`, vehicle.trim],
-    [t(i18n)`Nickname`, vehicle.nickname],
-    [t(i18n)`Fuel type`, vehicle.fuelType ? getVehicleDetailsMessage(vehicle.fuelType, i18n) : null],
-    [t(i18n)`Transmission`, vehicle.transmission ? getVehicleDetailsMessage(vehicle.transmission, i18n) : null],
-    [t(i18n)`Drivetrain`, vehicle.drivetrain?.toUpperCase()],
+    [t(msg`Make`), vehicle.make],
+    [t(msg`Model`), vehicle.model],
+    [t(msg`Year`), vehicle.manufactureYear],
+    [t(msg`Variant`), vehicle.trim],
+    [t(msg`Nickname`), vehicle.nickname],
+    [t(msg`Fuel type`), vehicle.fuelType ? getVehicleDetailsMessage(vehicle.fuelType, i18n) : null],
+    [t(msg`Transmission`), vehicle.transmission ? getVehicleDetailsMessage(vehicle.transmission, i18n) : null],
+    [t(msg`Drivetrain`), vehicle.drivetrain?.toUpperCase()],
     [
-      t(i18n)`Engine capacity`,
+      t(msg`Engine capacity`),
       vehicle.engineCc != null
         ? `${vehicle.engineCc.toLocaleString(i18n.locale)} cc`
         : null,
     ],
-    [t(i18n)`Power`, vehicle.powerHp != null ? `${vehicle.powerHp} hp` : null],
-    [t(i18n)`Emissions standard`, vehicle.euroStandard ? getVehicleDetailsMessage(vehicle.euroStandard, i18n) : null],
-    [t(i18n)`Colour`, vehicle.colour],
-    [t(i18n)`Seats`, vehicle.seats],
+    [t(msg`Power`), vehicle.powerHp != null ? `${vehicle.powerHp} hp` : null],
+    [t(msg`Emissions standard`), vehicle.euroStandard ? getVehicleDetailsMessage(vehicle.euroStandard, i18n) : null],
+    [t(msg`Colour`), vehicle.colour],
+    [t(msg`Seats`), vehicle.seats],
   ] as const;
   return (
     <section className="section-card">
@@ -44,7 +45,7 @@ export default async function VehicleSpecifications({
           >
             <dt className="text-muted">{label}</dt>
             <dd className="wrap-break-word font-medium capitalize">
-              {value == null || value === "" ? t(i18n)`Not provided` : String(value)}
+              {value == null || value === "" ? t(msg`Not provided`) : String(value)}
             </dd>
           </div>
         ))}

@@ -23,6 +23,7 @@ const messages: Record<string, MessageDescriptor> = {
 
 // Localize form and service errors without changing the validation or save flow.
 export function getEditProfileMessage(message: string, i18n: I18n) {
+  const t = i18n._.bind(i18n);
   const descriptor = Object.hasOwn(messages, message) ? messages[message] : undefined;
-  return descriptor ? i18n._(descriptor) : message;
+  return descriptor ? t(descriptor) : message;
 }

@@ -20,6 +20,7 @@ const vehicleOptions: { value: VehicleType; label: MessageDescriptor }[] = [
 
 export default async function VehicleTypeSelection() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-10">
       <Link
@@ -47,14 +48,14 @@ export default async function VehicleTypeSelection() {
               href={`/vehicles/add-vehicle?type=${value}`}
               className="content-card rounded-2xl p-5 font-medium text-text-primary hover:bg-info-soft"
             >
-              {i18n._(label)}
+              {t(label)}
             </Link>
           ) : (
             <div
               key={value}
               className="content-card flex items-center justify-between rounded-2xl p-5 text-muted"
             >
-              <span>{i18n._(label)}</span>
+              <span>{t(label)}</span>
               <span className="text-xs"><Trans>Coming soon</Trans></span>
             </div>
           ),

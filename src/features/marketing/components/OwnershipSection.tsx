@@ -23,6 +23,7 @@ const benefits = [
 
 export default async function OwnershipSection() {
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   return (
     <section
       id="timeline"
@@ -37,14 +38,14 @@ export default async function OwnershipSection() {
       </h2>
       <div className="mt-4 grid gap-4 md:grid-cols-3">
         {benefits.map(({ title, description, icon: Icon }) => (
-          <article key={i18n._(title)} className="section-card h-full">
+          <article key={t(title)} className="section-card h-full">
             <Icon
               className="size-7 text-accent-text"
               strokeWidth={1.5}
               aria-hidden="true"
             />
-            <h3 className="mt-3 text-lg font-semibold text-text-primary">{i18n._(title)}</h3>
-            <p className="marketing-copy mt-1">{i18n._(description)}</p>
+            <h3 className="mt-3 text-lg font-semibold text-text-primary">{t(title)}</h3>
+            <p className="marketing-copy mt-1">{t(description)}</p>
           </article>
         ))}
       </div>

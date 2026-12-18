@@ -1,13 +1,14 @@
 import { z } from "zod";
 import type { I18n } from "@lingui/core";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { toErrors } from "./zod-helpers";
 
 // Build messages using the active client or request language, not a global instance.
 export function createLoginSchema(i18n: I18n) {
+  const t = i18n._.bind(i18n);
   return z.object({
-    email: z.email(t(i18n)`Invalid email address.`),
-    password: z.string().min(1, t(i18n)`Password is required.`),
+    email: z.email(t(msg`Invalid email address.`)),
+    password: z.string().min(1, t(msg`Password is required.`)),
     rememberMe: z.boolean(),
   });
 }

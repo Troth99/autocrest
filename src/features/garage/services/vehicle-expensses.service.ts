@@ -1,7 +1,7 @@
 "use server";
 
 import { initLingui } from "@/shared/lib/i18n/server";
-import { t } from "@lingui/core/macro";
+import { msg } from "@lingui/core/macro";
 import { cache } from "react";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 import { getVehicleById } from "@/features/garage/services/vehicles.service";
@@ -20,6 +20,7 @@ export async function addVehicleExpense(
   const { supabase } = await requireUserWithMfa();
 
   const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
   const result = createAddExpenseSchema(i18n).safeParse(
     Object.fromEntries(formData.entries()),
   );
@@ -38,7 +39,7 @@ export async function addVehicleExpense(
 
   if (error) {
     return {
-      error: t(i18n)`Could not save the expense. Please try again.`,
+      error: t(msg`Could not save the expense. Please try again.`),
       fieldErrors: {},
     };
   }

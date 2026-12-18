@@ -13,10 +13,11 @@ const messages: Record<string, MessageDescriptor> = {
 };
 
 export function getMfaErrorMessage(cause: unknown, i18n: I18n) {
+  const t = i18n._.bind(i18n);
   if (!(cause instanceof Error)) return null;
   if ("code" in cause && cause.code === "mfa_verification_failed") {
-    return i18n._(msg`The code is incorrect or has expired. Enter a new code.`);
+    return t(msg`The code is incorrect or has expired. Enter a new code.`);
   }
   const message = messages[cause.message];
-  return message ? i18n._(message) : cause.message;
+  return message ? t(message) : cause.message;
 }
