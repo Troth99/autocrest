@@ -109,7 +109,7 @@ export default function useVehicleDocumentAutofill(initialMakes: VehicleMake[]) 
   // A make change invalidates the previous model and any queued model match.
   function handleMakeChange(makeId: string) {
     pendingModel.current = null;
-    if (makeId === selectedMake) return;
+    if (makeId === selectedMake && !catalog.modelsError) return;
     catalog.handleMakeChange(makeId);
     setSelectedModel("");
     handleFieldChange("customModel", "");

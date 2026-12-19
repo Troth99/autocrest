@@ -72,6 +72,7 @@ export default function AddVehicleForm({
             onModelChange={autofill.handleModelChange}
             isLoadingModels={autofill.isLoadingModels}
             modelsError={autofill.modelsError}
+            onRetryModels={autofill.retryModels}
           />
           <VehicleRegistrationFields
             errors={submission.fieldErrors}

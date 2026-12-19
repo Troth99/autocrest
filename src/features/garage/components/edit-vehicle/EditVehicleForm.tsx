@@ -44,7 +44,7 @@ export function EditVehicleForm({
 
   function handleMakeChange(makeId: string) {
 
-    if (makeId === catalog.selectedMake) return;
+    if (makeId === catalog.selectedMake && !catalog.modelsError) return;
 
     catalog.handleMakeChange(makeId);
     setManualNames((current) => ({ ...current, customModel: "" }));
@@ -106,6 +106,7 @@ export function EditVehicleForm({
               onModelChange={catalog.handleModelChange}
               isLoadingModels={catalog.isLoadingModels}
               modelsError={catalog.modelsError}
+              onRetryModels={catalog.retryModels}
             />
 
             <VehicleRegistrationFields

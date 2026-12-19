@@ -17,7 +17,7 @@ export default function useVehicleCatalog(
   const [models, setModels] = useState(initialModels);
   const [isLoadingModels, setIsLoadingModels] = useState(false);
   const [modelsError, setModelsError] = useState<string | null>(null);
-  const currentMake = useRef(initialMake);
+  const currentMake = useRef<string | null>(initialMake);
   const requestId = useRef(0);
 
   async function handleMakeChange(makeId: string) {
@@ -39,11 +39,16 @@ export default function useVehicleCatalog(
       onModelsReady(data);
     } catch {
       if (id !== requestId.current) return;
+      currentMake.current = null;
       setModelsError("Could not load models.");
       onModelsReady([]);
     } finally {
       if (id === requestId.current) setIsLoadingModels(false);
     }
+  }
+
+  async function retryModels() {
+    await handleMakeChange(selectedMake);
   }
 
   return {
@@ -53,5 +58,6 @@ export default function useVehicleCatalog(
     isLoadingModels,
     modelsError,
     handleMakeChange,
+    retryModels,
   };
 }

@@ -33,7 +33,7 @@ export default function useEditVehicleCatalog(
   );
 
   function handleMakeChange(makeId: string) {
-    if (makeId === catalog.selectedMake) return;
+    if (makeId === catalog.selectedMake && !catalog.modelsError) return;
     void catalog.handleMakeChange(makeId);
     setSelectedModel("");
   }

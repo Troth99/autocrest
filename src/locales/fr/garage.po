@@ -2295,3 +2295,7 @@ msgstr "ch"
 #: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:175
 msgid "km"
 msgstr "km"
+
+#: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:180
+msgid "Retry loading models"
+msgstr "R?essayer de charger les mod?les"

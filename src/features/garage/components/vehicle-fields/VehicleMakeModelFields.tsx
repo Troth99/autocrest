@@ -18,6 +18,7 @@ export type VehicleMakeModelProps = VehicleDocumentFieldProps & {
   onModelChange: (modelId: string) => void;
   isLoadingModels: boolean;
   modelsError: string | null;
+  onRetryModels: () => Promise<void>;
 };
 
 export default function VehicleMakeModelFields({
@@ -33,6 +34,7 @@ export default function VehicleMakeModelFields({
   onModelChange,
   isLoadingModels,
   modelsError,
+  onRetryModels,
 }: VehicleMakeModelProps) {
   const { t, i18n } = useLingui();
 
@@ -165,7 +167,17 @@ export default function VehicleMakeModelFields({
           id="model-catalog-error"
           role="alert"
           className="text-xs text-destructive"
-        >{getVehicleFormMessage(modelsError, i18n)}</div>}
+        >
+          <p>{getVehicleFormMessage(modelsError, i18n)}</p>
+          <button
+            type="button"
+            onClick={onRetryModels}
+            disabled={isLoadingModels}
+            className="button-base button-secondary mt-2 px-3 py-1.5"
+          >
+            <Trans>Retry loading models</Trans>
+          </button>
+        </div>}
       </div>
     </>
   );
