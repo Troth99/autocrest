@@ -14,31 +14,27 @@ export const createClient = cache(async () => {
   // The Supabase client is created with the server-side cookies to ensure that the session is correctly managed.
   const { url, key } = getSupabaseConfig();
 
-  return createServerClient(
-    url,
-    key,
-    {
-      cookies: {
-        getAll() {
-          return cookieStore.getAll();
-        },
-        setAll(cookiesToSet) {
-          try {
-            const rememberMe =
-              cookieStore.get(REMEMBER_ME_COOKIE)?.value === "true";
+  return createServerClient(url, key, {
+    cookies: {
+      getAll() {
+        return cookieStore.getAll();
+      },
+      setAll(cookiesToSet) {
+        try {
+          const rememberMe =
+            cookieStore.get(REMEMBER_ME_COOKIE)?.value === "true";
 
-            cookiesToSet.forEach(({ name, value, options }) => {
-              cookieStore.set(
-                name,
-                value,
-                getSessionCookieOptions(options, rememberMe),
-              );
-            });
-          } catch {
-            // Server Components cannot write cookies; Proxy handles refresh.
-          }
-        },
+          cookiesToSet.forEach(({ name, value, options }) => {
+            cookieStore.set(
+              name,
+              value,
+              getSessionCookieOptions(options, rememberMe),
+            );
+          });
+        } catch {
+          // Server Components cannot write cookies; Proxy handles refresh.
+        }
       },
     },
-  );
+  });
 });

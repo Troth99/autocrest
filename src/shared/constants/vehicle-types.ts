@@ -1,4 +1,12 @@
-import { CarFront, Caravan, Ellipsis, Motorbike, Tractor, Truck, Van } from "lucide-react";
+import {
+  CarFront,
+  Caravan,
+  Ellipsis,
+  Motorbike,
+  Tractor,
+  Truck,
+  Van,
+} from "lucide-react";
 import type { VehicleType } from "@/features/garage/types/vehicle";
 
 export const vehicleTypes = [

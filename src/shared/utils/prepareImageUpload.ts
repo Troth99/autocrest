@@ -25,10 +25,7 @@ export async function prepareImageUpload(
   try {
     // Fit the width within maxWidth, preserving proportions.
     // Capping the scale at 1 prevents enlarging smaller images.
-    const scale = Math.min(
-      1,
-      maxWidth / image.width,
-    );
+    const scale = Math.min(1, maxWidth / image.width);
     // Draw the resized image onto an offscreen canvas; nothing is added to the page.
     const canvas = document.createElement("canvas");
     canvas.width = Math.max(1, Math.round(image.width * scale));

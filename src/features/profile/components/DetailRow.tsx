@@ -13,9 +13,7 @@ export default function DetailRow({
     <div className="profile-detail-row">
       <span className="profile-detail-icon">{icon}</span>
       <dt className="profile-detail-label">{label}</dt>
-      <dd className="profile-detail-value">
-        {value}
-      </dd>
+      <dd className="profile-detail-value">{value}</dd>
     </div>
   );
 }

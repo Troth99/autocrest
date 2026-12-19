@@ -7,12 +7,18 @@ import { ChevronRight, Wrench } from "lucide-react";
 import { formatDate } from "@/shared/utils/formatDate";
 import Link from "next/link";
 
-export default async function VehicleActivity({ vehicleServices }: { vehicleServices: VehicleServiceRecord[] }) {
+export default async function VehicleActivity({
+  vehicleServices,
+}: {
+  vehicleServices: VehicleServiceRecord[];
+}) {
   const i18n = await initLingui();
   if (vehicleServices.length === 0) {
     return (
       <p className="py-5 text-sm leading-6 text-text-secondary">
-        <Trans>No service records yet. Add a service to start your vehicle history.</Trans>
+        <Trans>
+          No service records yet. Add a service to start your vehicle history.
+        </Trans>
       </p>
     );
   }
@@ -30,15 +36,24 @@ export default async function VehicleActivity({ vehicleServices }: { vehicleServ
             </span>
             <div className="min-w-0 flex-1">
               <h3 className="wrap-break-word text-base font-semibold group-hover:text-accent sm:text-lg">
-                {service.customServiceType || getVehicleDetailsMessage(vehicleServiceLabels[service.serviceType], i18n)}
+                {service.customServiceType ||
+                  getVehicleDetailsMessage(
+                    vehicleServiceLabels[service.serviceType],
+                    i18n,
+                  )}
               </h3>
               <p className="mt-1 flex flex-wrap gap-x-2 text-xs leading-5 text-text-secondary">
-                <time dateTime={service.serviceDate}>{formatDate(service.serviceDate, i18n.locale)}</time>
+                <time dateTime={service.serviceDate}>
+                  {formatDate(service.serviceDate, i18n.locale)}
+                </time>
                 <span aria-hidden="true">/</span>
                 <span>{service.mileageKm.toLocaleString(i18n.locale)} km</span>
               </p>
             </div>
-            <ChevronRight className="size-4 shrink-0 text-muted group-hover:text-accent" aria-hidden="true" />
+            <ChevronRight
+              className="size-4 shrink-0 text-muted group-hover:text-accent"
+              aria-hidden="true"
+            />
           </Link>
         </li>
       ))}

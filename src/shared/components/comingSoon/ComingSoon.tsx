@@ -34,11 +34,18 @@ export default async function ComingSoon({
           <Clock3 className="size-5" aria-hidden="true" />
         </span>
       </div>
-      <span className="eyebrow"><Trans>Coming soon</Trans></span>
+      <span className="eyebrow">
+        <Trans>Coming soon</Trans>
+      </span>
       <h1 className="mt-5 text-3xl font-semibold tracking-tight text-text-primary sm:text-4xl">
         {title ?? t(msg`Something new is on the way`)}
       </h1>
-      <p className="section-description mx-auto mt-4 max-w-sm">{description ?? t(msg`We’re working on this feature. Check back soon to see what’s new.`)}</p>
+      <p className="section-description mx-auto mt-4 max-w-sm">
+        {description ??
+          t(
+            msg`We’re working on this feature. Check back soon to see what’s new.`,
+          )}
+      </p>
       {backHref && (
         <Link href={backHref} className="coming-soon-action">
           <ArrowLeft className="size-4" aria-hidden="true" />

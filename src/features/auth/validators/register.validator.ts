@@ -7,9 +7,14 @@ export function createRegisterSchema(i18n: I18n) {
   const t = i18n._.bind(i18n);
   return z
     .object({
-      username: z.string().trim().min(3, t(msg`Username must have at least 3 characters.`)),
+      username: z
+        .string()
+        .trim()
+        .min(3, t(msg`Username must have at least 3 characters.`)),
       email: z.email(t(msg`Invalid email address.`)),
-      password: z.string().min(8, t(msg`Password must have at least 8 characters.`)),
+      password: z
+        .string()
+        .min(8, t(msg`Password must have at least 8 characters.`)),
       confirmPassword: z.string(),
     })
     .refine((values) => values.password === values.confirmPassword, {
@@ -19,5 +24,6 @@ export function createRegisterSchema(i18n: I18n) {
 }
 
 // Type for the register form values derived from the schema automatically generated.
-export type RegisterFormValues = z.infer<ReturnType<typeof createRegisterSchema>>;
-
+export type RegisterFormValues = z.infer<
+  ReturnType<typeof createRegisterSchema>
+>;

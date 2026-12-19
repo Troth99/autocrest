@@ -18,17 +18,20 @@ export default function VehicleMileageFields({
   const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only"><Trans>Mileage</Trans></legend>
-      <h2 className="section-title"><Trans>Mileage</Trans></h2>
+      <legend className="sr-only">
+        <Trans>Mileage</Trans>
+      </legend>
+      <h2 className="section-title">
+        <Trans>Mileage</Trans>
+      </h2>
       <p className="mt-1 text-sm text-muted">
         <Trans>Your current odometer reading, in kilometres.</Trans>
       </p>
       <div className="vehicle-fields-grid">
-        <label
-          htmlFor="mileageKm"
-          className="form-field"
-        >
-          <span><Trans>Current mileage (km) *</Trans></span>
+        <label htmlFor="mileageKm" className="form-field">
+          <span>
+            <Trans>Current mileage (km) *</Trans>
+          </span>
           <input
             data-slot="input"
             className="native-input"
@@ -42,17 +45,13 @@ export default function VehicleMileageFields({
             aria-invalid={Boolean(errors.mileageKm)}
             aria-describedby={errors.mileageKm ? "mileageKm-error" : undefined}
           />
-          <VehicleFieldError
-            field="mileageKm"
-            message={errors.mileageKm}
-          />
+          <VehicleFieldError field="mileageKm" message={errors.mileageKm} />
         </label>
 
-        <label
-          htmlFor="mileageRecordedAt"
-          className="form-field"
-        >
-          <span><Trans>Mileage recorded on</Trans></span>
+        <label htmlFor="mileageRecordedAt" className="form-field">
+          <span>
+            <Trans>Mileage recorded on</Trans>
+          </span>
           <input
             data-slot="input"
             className="native-input"
@@ -62,7 +61,9 @@ export default function VehicleMileageFields({
             defaultValue={defaultValues?.mileageRecordedAt ?? ""}
             type="date"
             aria-invalid={Boolean(errors.mileageRecordedAt)}
-            aria-describedby={errors.mileageRecordedAt ? "mileageRecordedAt-error" : undefined}
+            aria-describedby={
+              errors.mileageRecordedAt ? "mileageRecordedAt-error" : undefined
+            }
           />
           <VehicleFieldError
             field="mileageRecordedAt"

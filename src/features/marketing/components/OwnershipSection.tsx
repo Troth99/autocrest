@@ -30,10 +30,7 @@ export default async function OwnershipSection() {
       aria-labelledby="ownership-title"
       className="marketing-section"
     >
-      <h2
-        id="ownership-title"
-        className="marketing-section-title"
-      >
+      <h2 id="ownership-title" className="marketing-section-title">
         <Trans>Built around your ownership.</Trans>
       </h2>
       <div className="mt-4 grid gap-4 md:grid-cols-3">
@@ -44,7 +41,9 @@ export default async function OwnershipSection() {
               strokeWidth={1.5}
               aria-hidden="true"
             />
-            <h3 className="mt-3 text-lg font-semibold text-text-primary">{t(title)}</h3>
+            <h3 className="mt-3 text-lg font-semibold text-text-primary">
+              {t(title)}
+            </h3>
             <p className="marketing-copy mt-1">{t(description)}</p>
           </article>
         ))}

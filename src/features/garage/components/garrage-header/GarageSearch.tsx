@@ -7,11 +7,7 @@ export async function GarageSearch() {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
   return (
-    <form
-      action="/garrage"
-      role="search"
-      className="w-full"
-    >
+    <form action="/garrage" role="search" className="w-full">
       <label htmlFor="garage-search" className="sr-only">
         <Trans>Search your garage by vehicle name or plate</Trans>
       </label>

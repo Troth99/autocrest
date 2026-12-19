@@ -11,7 +11,8 @@ export default async function PhoneNumber({ value }: { value: string | null }) {
   const country = phoneNumber?.country;
   const Flag = country ? flags[country] : undefined;
   const countryName = country
-    ? new Intl.DisplayNames([i18n.locale], { type: "region" }).of(country) ?? country
+    ? (new Intl.DisplayNames([i18n.locale], { type: "region" }).of(country) ??
+      country)
     : "";
 
   return (

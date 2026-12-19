@@ -17,10 +17,16 @@ export default async function VehicleSwitcher({ vehicle }: Props) {
     <div className="@container w-full" data-vehicle-card>
       {photos.error && (
         <p role="alert" className="mb-4 text-sm text-muted">
-          <Trans>Vehicle photos could not be loaded. Refresh to try again.</Trans>
+          <Trans>
+            Vehicle photos could not be loaded. Refresh to try again.
+          </Trans>
         </p>
       )}
-      <VehicleCard vehicle={vehicle} photoUrl={photoUrl} photoSrcSet={photos.srcSets[vehicle.id]} />
+      <VehicleCard
+        vehicle={vehicle}
+        photoUrl={photoUrl}
+        photoSrcSet={photos.srcSets[vehicle.id]}
+      />
     </div>
   );
 }

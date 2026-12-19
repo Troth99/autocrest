@@ -21,19 +21,32 @@ export default async function ExpenseTable({
 }: Props) {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
-  const currencyFormatter = new Intl.NumberFormat(i18n.locale, { style: "currency", currency: "EUR" });
+  const currencyFormatter = new Intl.NumberFormat(i18n.locale, {
+    style: "currency",
+    currency: "EUR",
+  });
   return (
     <div className={!compact ? styles.transactions : "mt-5 overflow-x-auto"}>
       <table className="w-full min-w-[32rem] text-left text-sm">
         <caption className="sr-only">
-          {!compact ? t(msg`All vehicle expenses`) : t(msg`Three most recent vehicle expenses`)}
+          {!compact
+            ? t(msg`All vehicle expenses`)
+            : t(msg`Three most recent vehicle expenses`)}
         </caption>
         <thead className="border-b border-line text-text-secondary">
           <tr>
-            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Expense</Trans></th>
-            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Category</Trans></th>
-            <th scope="col" className="py-3 pr-4 font-medium"><Trans>Date</Trans></th>
-            <th scope="col" className="py-3 text-right font-medium"><Trans>Amount</Trans></th>
+            <th scope="col" className="py-3 pr-4 font-medium">
+              <Trans>Expense</Trans>
+            </th>
+            <th scope="col" className="py-3 pr-4 font-medium">
+              <Trans>Category</Trans>
+            </th>
+            <th scope="col" className="py-3 pr-4 font-medium">
+              <Trans>Date</Trans>
+            </th>
+            <th scope="col" className="py-3 text-right font-medium">
+              <Trans>Amount</Trans>
+            </th>
           </tr>
         </thead>
         <tbody className="divide-y divide-line border-b border-line">
@@ -60,11 +73,16 @@ export default async function ExpenseTable({
               </th>
               <td className="py-4 pr-4 text-text-secondary">
                 <span className={!compact ? styles.category : undefined}>
-                  {getVehicleDetailsMessage(expenseCategoryLabels[expense.category] ?? expense.category, i18n)}
+                  {getVehicleDetailsMessage(
+                    expenseCategoryLabels[expense.category] ?? expense.category,
+                    i18n,
+                  )}
                 </span>
               </td>
               <td className="whitespace-nowrap py-4 pr-4 text-text-secondary">
-                <time dateTime={expense.date}>{formatDate(expense.date, i18n.locale)}</time>
+                <time dateTime={expense.date}>
+                  {formatDate(expense.date, i18n.locale)}
+                </time>
               </td>
               <td className="py-4 text-right font-semibold tabular-nums">
                 {currencyFormatter.format(Number(expense.amount))}
@@ -74,6 +92,5 @@ export default async function ExpenseTable({
         </tbody>
       </table>
     </div>
-
   );
 }

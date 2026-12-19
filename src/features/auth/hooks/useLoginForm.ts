@@ -14,7 +14,9 @@ type LoginState = { errors: Partial<Record<keyof LoginFormValues, string>> };
 
 export default function useLoginForm() {
   const { i18n, t } = useLingui();
-  const [pendingProvider, setPendingProvider] = useState<"google" | "facebook" | null>(null);
+  const [pendingProvider, setPendingProvider] = useState<
+    "google" | "facebook" | null
+  >(null);
   const router = useRouter();
   const [oauthError, setOauthError] = useState<string | null>(null);
 
@@ -22,7 +24,6 @@ export default function useLoginForm() {
     _previousState: LoginState,
     formData: FormData,
   ): Promise<LoginState> {
-    
     const values: LoginFormValues = {
       email: String(formData.get("email") ?? ""),
       password: String(formData.get("password") ?? ""),
@@ -39,7 +40,6 @@ export default function useLoginForm() {
       const result = await loginUser(values);
       if (Object.keys(result.errors).length > 0)
         return { errors: result.errors };
-      
     } catch (error) {
       console.error(error);
       return {

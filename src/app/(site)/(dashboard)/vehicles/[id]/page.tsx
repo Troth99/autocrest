@@ -14,7 +14,6 @@ export default async function VehiclePage({
   await initLingui();
   const { id } = await params;
 
-
   const vehicle = await getVehicleById(id);
 
   if (!vehicle) {
@@ -30,7 +29,9 @@ export default async function VehiclePage({
     <main className="page-shell">
       {photos.error && (
         <p role="alert" className="mb-4 text-sm text-muted">
-          <Trans>Vehicle photos could not be loaded. Refresh to try again.</Trans>
+          <Trans>
+            Vehicle photos could not be loaded. Refresh to try again.
+          </Trans>
         </p>
       )}
       <VehicleDetails

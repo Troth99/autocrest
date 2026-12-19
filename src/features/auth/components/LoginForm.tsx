@@ -30,7 +30,9 @@ export default function LoginForm({
           role="status"
           className="mb-6 rounded-xl border border-accent/25 bg-accent/5 p-4 text-sm text-accent-text"
         >
-          <Trans>Your password has been reset. Sign in with your new password.</Trans>
+          <Trans>
+            Your password has been reset. Sign in with your new password.
+          </Trans>
         </p>
       )}
       <div className="mb-7">
@@ -38,10 +40,15 @@ export default function LoginForm({
           <Trans>AUTOCREST ACCOUNT</Trans>
         </span>
         <h1 id="login-title" className="auth-form-title">
-          <Trans>Welcome <span className="text-accent-text">back</span></Trans>
+          <Trans>
+            Welcome <span className="text-accent-text">back</span>
+          </Trans>
         </h1>
         <p className="mt-3.5 text-[0.9375rem] leading-[1.55] text-muted">
-          <Trans>Keep track of your vehicles, service history, and upcoming maintenance.</Trans>
+          <Trans>
+            Keep track of your vehicles, service history, and upcoming
+            maintenance.
+          </Trans>
         </p>
       </div>
 
@@ -51,7 +58,11 @@ export default function LoginForm({
         oauthLoginHandler={oauthLoginHandler}
       />
 
-      {oauthError && <div role="alert"><FieldError message={oauthError} /></div>}
+      {oauthError && (
+        <div role="alert">
+          <FieldError message={oauthError} />
+        </div>
+      )}
 
       <div className="my-5 flex items-center gap-3" aria-hidden="true">
         <span className="h-px flex-1 bg-line" />
@@ -109,7 +120,9 @@ export default function LoginForm({
             aria-labelledby="remember-me-label"
             disabled={isSubmitting}
           />
-          <span id="remember-me-label"><Trans>Remember me</Trans></span>
+          <span id="remember-me-label">
+            <Trans>Remember me</Trans>
+          </span>
         </div>
 
         <Button
@@ -118,7 +131,11 @@ export default function LoginForm({
           size="lg"
           disabled={isSubmitting}
         >
-          {isEmailPending ? <Trans>Signing in...</Trans> : <Trans>Sign in</Trans>}
+          {isEmailPending ? (
+            <Trans>Signing in...</Trans>
+          ) : (
+            <Trans>Sign in</Trans>
+          )}
         </Button>
       </form>
 

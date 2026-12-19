@@ -4,8 +4,12 @@ import { useLingui } from "@lingui/react/macro";
 import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";
 
 import { useEffect, useId, useRef, useState, type SubmitEvent } from "react";
-import TwoFactorStatusCard, { type TwoFactorStatus } from "@/features/profile/components/two-factor/TwoFactorStatusCard";
-import TwoFactorSetupDialog, { type TwoFactorSetupData } from "@/features/profile/components/two-factor/TwoFactorSetupUI";
+import TwoFactorStatusCard, {
+  type TwoFactorStatus,
+} from "@/features/profile/components/two-factor/TwoFactorStatusCard";
+import TwoFactorSetupDialog, {
+  type TwoFactorSetupData,
+} from "@/features/profile/components/two-factor/TwoFactorSetupUI";
 import {
   cancelMfaSetup,
   listMfaFactors,
@@ -118,7 +122,9 @@ export default function TwoFactorSetup() {
       inputId={inputId}
       triggerRef={triggerRef}
       onEnable={openSetup}
-      onRemoved={(stillEnabled) => setStatus(stillEnabled ? "enabled" : "disabled")}
+      onRemoved={(stillEnabled) =>
+        setStatus(stillEnabled ? "enabled" : "disabled")
+      }
     >
       <TwoFactorSetupDialog
         open={open}

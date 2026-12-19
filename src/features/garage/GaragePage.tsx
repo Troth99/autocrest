@@ -18,7 +18,11 @@ type Props = {
   selectedVehicleId?: string;
 };
 
-export default async function GaragePage({ vehicles, query = "", selectedVehicleId }: Props) {
+export default async function GaragePage({
+  vehicles,
+  query = "",
+  selectedVehicleId,
+}: Props) {
   await initLingui();
   const { matchingVehicles, orderedVehicles, selectedVehicle } =
     getGarageVehicleSelection(vehicles, query, selectedVehicleId);
@@ -39,7 +43,17 @@ export default async function GaragePage({ vehicles, query = "", selectedVehicle
             {query && (
               <div className="garage-search-summary">
                 <p className="text-muted">
-                  <Trans><Plural value={matchingVehicles.length} one="# result" other="# results" /> for <span className="font-medium text-text-primary">“{query}”</span></Trans>
+                  <Trans>
+                    <Plural
+                      value={matchingVehicles.length}
+                      one="# result"
+                      other="# results"
+                    />{" "}
+                    for{" "}
+                    <span className="font-medium text-text-primary">
+                      “{query}”
+                    </span>
+                  </Trans>
                 </p>
                 <Link
                   href="/garrage"
@@ -54,7 +68,11 @@ export default async function GaragePage({ vehicles, query = "", selectedVehicle
                 <Trans>Your vehicles</Trans>
               </h2>
               <span className="rounded-full border border-line px-3 py-1 text-xs text-muted">
-                <Plural value={vehicles.length} one="# vehicle" other="# vehicles" />
+                <Plural
+                  value={vehicles.length}
+                  one="# vehicle"
+                  other="# vehicles"
+                />
               </span>
             </div>
 
@@ -68,7 +86,10 @@ export default async function GaragePage({ vehicles, query = "", selectedVehicle
                   <Trans>Your garage is empty</Trans>
                 </h3>
                 <p className="mt-2 section-description">
-                  <Trans>Add your first vehicle to keep its details and history together.</Trans>
+                  <Trans>
+                    Add your first vehicle to keep its details and history
+                    together.
+                  </Trans>
                 </p>
                 <div className="mt-6">
                   <AddVehicleButton />
@@ -80,7 +101,9 @@ export default async function GaragePage({ vehicles, query = "", selectedVehicle
                   <Trans>No matching vehicles</Trans>
                 </h3>
                 <p className="mt-2 section-description">
-                  <Trans>Try a different vehicle name or registration plate.</Trans>
+                  <Trans>
+                    Try a different vehicle name or registration plate.
+                  </Trans>
                 </p>
                 <Link
                   href="/garrage"

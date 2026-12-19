@@ -4,15 +4,15 @@ import { getVehicleFormMessage } from "./getVehicleFormMessage";
 
 const messages: Record<string, MessageDescriptor> = {
   "Scheduled maintenance": msg`Scheduled maintenance`,
-  "Repair": msg`Repair`,
-  "Diagnostics": msg`Diagnostics`,
+  Repair: msg`Repair`,
+  Diagnostics: msg`Diagnostics`,
   "Manufacturer recall": msg`Manufacturer recall`,
   "Engine oil": msg`Engine oil`,
   "Transmission oil": msg`Transmission oil`,
   "Gear / differential oil": msg`Gear / differential oil`,
   "Power steering fluid": msg`Power steering fluid`,
   "Brake fluid": msg`Brake fluid`,
-  "Coolant": msg`Coolant`,
+  Coolant: msg`Coolant`,
   "Completed — no further work needed": msg`Completed — no further work needed`,
   "Partially resolved": msg`Partially resolved`,
   "Follow-up visit needed": msg`Follow-up visit needed`,
@@ -31,9 +31,9 @@ const messages: Record<string, MessageDescriptor> = {
   business: msg`Business`,
   mixed: msg`Mixed`,
   "Oil & filters": msg`Oil & filters`,
-  "Brakes": msg`Brakes`,
+  Brakes: msg`Brakes`,
   "Tires & wheels": msg`Tyres & wheels`,
-  "Battery": msg`Battery`,
+  Battery: msg`Battery`,
   "Engine timing belt / chain": msg`Timing belt / chain`,
   "Transmission & clutch": msg`Transmission & clutch`,
   "Drivetrain & differential": msg`Drivetrain & differential`,
@@ -45,14 +45,14 @@ const messages: Record<string, MessageDescriptor> = {
   "Exhaust system": msg`Exhaust system`,
   "Bodywork & accessories": msg`Bodywork & accessories`,
   "Other service": msg`Other service`,
-  "Fuel": msg`Fuel`,
-  "Charging": msg`Charging`,
-  "Insurance": msg`Insurance`,
+  Fuel: msg`Fuel`,
+  Charging: msg`Charging`,
+  Insurance: msg`Insurance`,
   "Tax & registration": msg`Tax & registration`,
   "Parking & tolls": msg`Parking & tolls`,
-  "Cleaning": msg`Cleaning`,
-  "Accessories": msg`Accessories`,
-  "Other": msg`Other`,
+  Cleaning: msg`Cleaning`,
+  Accessories: msg`Accessories`,
+  Other: msg`Other`,
   "Not provided": msg`Not provided`,
   "Recorded date cannot be in the future.": msg`Recorded date cannot be in the future.`,
   "Recorded date cannot be earlier than the last mileage update.": msg`Recorded date cannot be earlier than the last mileage update.`,
@@ -76,15 +76,23 @@ export function getVehicleDetailsMessage(value: string, i18n: I18n): string {
   if (descriptor) return t(descriptor);
   const lowerMileage = value.match(/^Mileage cannot be lower than (.+) km\.$/);
   if (lowerMileage) {
-    const mileage = Number(lowerMileage[1].replace(/\D/g, "")).toLocaleString(i18n.locale);
+    const mileage = Number(lowerMileage[1].replace(/\D/g, "")).toLocaleString(
+      i18n.locale,
+    );
     return t(msg`Mileage cannot be lower than ${mileage} km.`);
   }
   return getVehicleFormMessage(value, i18n);
 }
 
-export function getVehicleDetailsError(value: string, i18n: I18n, fallback: string): string {
+export function getVehicleDetailsError(
+  value: string,
+  i18n: I18n,
+  fallback: string,
+): string {
   if (!value) return fallback;
   const translated = getVehicleDetailsMessage(value, i18n);
   // Unknown provider errors may be untranslated technical text; show the operation's message.
-  return i18n.locale !== "en" && translated === value && !messages[value] ? fallback : translated;
+  return i18n.locale !== "en" && translated === value && !messages[value]
+    ? fallback
+    : translated;
 }

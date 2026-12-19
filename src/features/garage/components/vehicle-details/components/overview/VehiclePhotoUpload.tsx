@@ -18,10 +18,7 @@ type Props = {
   hasPhoto: boolean;
 };
 
-export default function VehiclePhotoUpload({
-  vehicleId,
-  hasPhoto,
-}: Props) {
+export default function VehiclePhotoUpload({ vehicleId, hasPhoto }: Props) {
   const { t, i18n } = useLingui();
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -46,7 +43,13 @@ export default function VehiclePhotoUpload({
       if (result.error !== null) throw new Error(result.error);
       router.refresh();
     } catch (error) {
-      setError(getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Photo upload failed.`));
+      setError(
+        getVehicleDetailsError(
+          error instanceof Error ? error.message : "",
+          i18n,
+          t`Photo upload failed.`,
+        ),
+      );
     } finally {
       uploadInProgress.current = false;
       setIsUploading(false);
@@ -65,7 +68,11 @@ export default function VehiclePhotoUpload({
       router.refresh();
     } catch (error) {
       setError(
-        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not remove photo.`),
+        getVehicleDetailsError(
+          error instanceof Error ? error.message : "",
+          i18n,
+          t`Could not remove photo.`,
+        ),
       );
     } finally {
       uploadInProgress.current = false;
@@ -124,7 +131,9 @@ export default function VehiclePhotoUpload({
             type="button"
             onClick={handleRemove}
             disabled={isUploading || isRemoving}
-            aria-label={isRemoving ? t`Removing all photos` : t`Remove all vehicle photos`}
+            aria-label={
+              isRemoving ? t`Removing all photos` : t`Remove all vehicle photos`
+            }
             title={t`Remove all vehicle photos`}
             className="vehicle-detail-action enabled:cursor-pointer enabled:hover:border-destructive enabled:hover:bg-destructive/10 enabled:hover:text-destructive focus-visible:outline-2 focus-visible:outline-destructive"
           >

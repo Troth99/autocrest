@@ -17,7 +17,11 @@ type ExtractionOptions = {
 };
 
 export async function extractPhotoWithGemini({
-  photo, apiKey, instructions, prompt, responseSchema,
+  photo,
+  apiKey,
+  instructions,
+  prompt,
+  responseSchema,
 }: ExtractionOptions) {
   // Read the photo as bytes, then encode it as Base64 for the Gemini request below.
   const imageBuffer = Buffer.from(await photo.arrayBuffer());

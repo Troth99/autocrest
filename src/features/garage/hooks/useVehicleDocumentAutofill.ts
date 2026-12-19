@@ -2,7 +2,10 @@
 
 import { useRef, useState } from "react";
 import useVehicleCatalog from "@/features/garage/hooks/useVehicleCatalog";
-import type { VehicleMake, VehicleModel } from "@/features/garage/types/vehicle-catalog";
+import type {
+  VehicleMake,
+  VehicleModel,
+} from "@/features/garage/types/vehicle-catalog";
 import type { VehicleDocumentDetails } from "@/features/garage/validators/vehicle-document.validator";
 import type { VehicleDocumentFormValues } from "@/features/garage/types/vehicle-document-form";
 import {
@@ -13,7 +16,9 @@ import {
 } from "@/features/garage/utils/vehicle-document-form";
 
 /** Manages editable document fields and matches scanned makes/models to the catalog. */
-export default function useVehicleDocumentAutofill(initialMakes: VehicleMake[]) {
+export default function useVehicleDocumentAutofill(
+  initialMakes: VehicleMake[],
+) {
   const [selectedModel, setSelectedModel] = useState("");
 
   // Keep input values as strings so scanned details can also be edited manually.

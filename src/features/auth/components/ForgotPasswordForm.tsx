@@ -45,8 +45,15 @@ export default function ForgotPasswordForm({
   useEffect(() => {
     try {
       // Restore the confirmation screen and retry deadline after a page refresh.
-      const saved = JSON.parse(sessionStorage.getItem(resetRequestKey) ?? "null");
-      if (!saved || typeof saved.email !== "string" || !Number.isFinite(saved.retryAt)) return;
+      const saved = JSON.parse(
+        sessionStorage.getItem(resetRequestKey) ?? "null",
+      );
+      if (
+        !saved ||
+        typeof saved.email !== "string" ||
+        !Number.isFinite(saved.retryAt)
+      )
+        return;
 
       // Mark these UI updates as non-urgent so user interactions can take priority.
       startTransition(() => {
@@ -70,7 +77,6 @@ export default function ForgotPasswordForm({
   }
 
   async function resetPasswordHandler(formData: FormData) {
-
     const email = String(formData.get("email") ?? "");
     const fieldErrors = validateForgotPassword({ email });
     setErrors(fieldErrors);
@@ -97,8 +103,10 @@ export default function ForgotPasswordForm({
       setSuccess(true);
     } catch (cause) {
       setError(
-        cause instanceof Error && "code" in cause &&
-          (cause.code === "over_email_send_rate_limit" || cause.code === "over_request_rate_limit")
+        cause instanceof Error &&
+          "code" in cause &&
+          (cause.code === "over_email_send_rate_limit" ||
+            cause.code === "over_request_rate_limit")
           ? t`Too many requests. Please wait a moment before trying again.`
           : t`Something went wrong. Please try again.`,
       );
@@ -108,21 +116,27 @@ export default function ForgotPasswordForm({
   }
   return (
     <section aria-labelledby={`${inputId}-title`}>
-      <span className="eyebrow"><Trans>ACCOUNT RECOVERY</Trans></span>
+      <span className="eyebrow">
+        <Trans>ACCOUNT RECOVERY</Trans>
+      </span>
       {!success && (
         <>
           <h1 id={`${inputId}-title`} className="auth-form-title mt-4">
             <Trans>Forgot your password?</Trans>
           </h1>
           <p className="mt-3 section-description">
-            <Trans>Enter your email and we will send you a password reset link.</Trans>
+            <Trans>
+              Enter your email and we will send you a password reset link.
+            </Trans>
           </p>
         </>
       )}
       {invalidLink && !success && (
         <p role="alert" className="mt-5 text-sm text-destructive">
-          <Trans>This reset link is invalid or has expired. Request a new link and open
-          it in the browser where you requested it.</Trans>
+          <Trans>
+            This reset link is invalid or has expired. Request a new link and
+            open it in the browser where you requested it.
+          </Trans>
         </p>
       )}
       {success ? (
@@ -187,7 +201,10 @@ export default function ForgotPasswordForm({
         >
           {isSigningOut ? t`Signing out...` : t`Back to sign in`}
         </button>
-        <Link href="/" className="button-base button-secondary px-4 py-2 text-sm">
+        <Link
+          href="/"
+          className="button-base button-secondary px-4 py-2 text-sm"
+        >
           <Trans>Home</Trans>
         </Link>
       </div>

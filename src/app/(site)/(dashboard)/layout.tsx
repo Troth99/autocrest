@@ -6,12 +6,13 @@ export default async function IsDashboardLayout({
 }: {
   children: React.ReactNode;
 }) {
-
   await requireVerifiedSession();
   return (
     <div className="flex w-full flex-1 flex-col lg:flex-row">
       <AccountNavigation />
-      <div className="min-h-[calc(100dvh-4rem)] min-w-0 flex-1 pb-24">{children}</div>
+      <div className="min-h-[calc(100dvh-4rem)] min-w-0 flex-1 pb-24">
+        {children}
+      </div>
     </div>
   );
 }

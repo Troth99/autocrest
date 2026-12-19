@@ -16,7 +16,11 @@ export default function VehicleFormHeader() {
           <Trans>Add your vehicle</Trans>
         </h1>
         <p className="mt-2 section-description">
-          <Trans>Keep your vehicle&apos;s details together. Fields marked * are required.</Trans></p>
+          <Trans>
+            Keep your vehicle&apos;s details together. Fields marked * are
+            required.
+          </Trans>
+        </p>
       </header>
     </>
   );

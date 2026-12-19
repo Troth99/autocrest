@@ -1,6 +1,9 @@
 "use client";
 
-import { getVehicleDetailsMessage, getVehicleDetailsError } from "@/features/garage/utils/getVehicleDetailsMessage";
+import {
+  getVehicleDetailsMessage,
+  getVehicleDetailsError,
+} from "@/features/garage/utils/getVehicleDetailsMessage";
 
 import { Trans, useLingui } from "@lingui/react/macro";
 
@@ -60,7 +63,9 @@ export default function UpdateMileageForm({
     "reading",
   );
   const [error, setError] = useState<string | null>(null);
-  const [fieldErrors, setFieldErrors] = useState<Partial<Record<keyof MileageFields, string>>>({});
+  const [fieldErrors, setFieldErrors] = useState<
+    Partial<Record<keyof MileageFields, string>>
+  >({});
   const errorId = useId();
 
   async function handleSubmit(event: React.SubmitEvent<HTMLFormElement>) {
@@ -89,7 +94,13 @@ export default function UpdateMileageForm({
       const result = await updateVehicleMileage(vehicleId, values);
       if (result.error !== null) {
         setFieldErrors(result.fieldErrors ?? {});
-        setError(getVehicleDetailsError(result.error, i18n, t`Could not update mileage.`));
+        setError(
+          getVehicleDetailsError(
+            result.error,
+            i18n,
+            t`Could not update mileage.`,
+          ),
+        );
         return;
       }
 
@@ -97,14 +108,21 @@ export default function UpdateMileageForm({
       router.refresh();
     } catch (error) {
       setError(
-        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not update mileage.`),
+        getVehicleDetailsError(
+          error instanceof Error ? error.message : "",
+          i18n,
+          t`Could not update mileage.`,
+        ),
       );
     } finally {
       onSavingChange(false);
     }
   }
 
-  function handleFieldChange<K extends keyof MileageFields>(field: K, value: MileageFields[K]) {
+  function handleFieldChange<K extends keyof MileageFields>(
+    field: K,
+    value: MileageFields[K],
+  ) {
     setFields((current) => ({ ...current, [field]: value }));
     setFieldErrors((current) => ({ ...current, [field]: undefined }));
     if (field !== "confirmed") setError(null);
@@ -118,7 +136,11 @@ export default function UpdateMileageForm({
   }
 
   function handleReadingDetected(mileageKm: number) {
-    setFields((current) => ({ ...current, mileageKm: String(mileageKm), mileageRecordedAt: today() }));
+    setFields((current) => ({
+      ...current,
+      mileageKm: String(mileageKm),
+      mileageRecordedAt: today(),
+    }));
     setFieldErrors((current) => ({ ...current, mileageKm: undefined }));
     setError(null);
   }
@@ -126,7 +148,11 @@ export default function UpdateMileageForm({
   function renderFieldError(field: keyof MileageFields) {
     const message = fieldErrors[field];
     return message ? (
-      <span id={`${errorId}-${field}`} role="alert" className="text-sm text-destructive">
+      <span
+        id={`${errorId}-${field}`}
+        role="alert"
+        className="text-sm text-destructive"
+      >
         {getVehicleDetailsMessage(message, i18n)}
       </span>
     ) : null;
@@ -139,7 +165,9 @@ export default function UpdateMileageForm({
       className="vehicle-form mt-5 grid gap-4"
     >
       <p className="text-sm text-muted">
-        <Trans>Current mileage: {currentMileage.toLocaleString(i18n.locale)} km</Trans>
+        <Trans>
+          Current mileage: {currentMileage.toLocaleString(i18n.locale)} km
+        </Trans>
       </p>
       <OdometerPhotoScan
         disabled={isSaving}
@@ -153,9 +181,15 @@ export default function UpdateMileageForm({
           disabled={isSaving}
           onChange={handleModeChange}
         >
-          <option value="reading"><Trans>New reading</Trans></option>
-          <option value="correction"><Trans>Correct an entry</Trans></option>
-          <option value="replacement"><Trans>Odometer replaced</Trans></option>
+          <option value="reading">
+            <Trans>New reading</Trans>
+          </option>
+          <option value="correction">
+            <Trans>Correct an entry</Trans>
+          </option>
+          <option value="replacement">
+            <Trans>Odometer replaced</Trans>
+          </option>
         </select>
       </label>
       {mode !== "reading" && (
@@ -182,7 +216,9 @@ export default function UpdateMileageForm({
           aria-describedby={
             fieldErrors.mileageKm ? `${errorId}-mileageKm` : undefined
           }
-          onChange={(event) => handleFieldChange("mileageKm", event.target.value)}
+          onChange={(event) =>
+            handleFieldChange("mileageKm", event.target.value)
+          }
         />
         {renderFieldError("mileageKm")}
       </label>
@@ -198,9 +234,13 @@ export default function UpdateMileageForm({
           disabled={isSaving}
           aria-invalid={Boolean(fieldErrors.mileageRecordedAt)}
           aria-describedby={
-            fieldErrors.mileageRecordedAt ? `${errorId}-mileageRecordedAt` : undefined
+            fieldErrors.mileageRecordedAt
+              ? `${errorId}-mileageRecordedAt`
+              : undefined
           }
-          onChange={(event) => handleFieldChange("mileageRecordedAt", event.target.value)}
+          onChange={(event) =>
+            handleFieldChange("mileageRecordedAt", event.target.value)
+          }
         />
         {renderFieldError("mileageRecordedAt")}
       </label>
@@ -219,7 +259,9 @@ export default function UpdateMileageForm({
               aria-describedby={
                 fieldErrors.reason ? `${errorId}-reason` : undefined
               }
-              onChange={(event) => handleFieldChange("reason", event.target.value)}
+              onChange={(event) =>
+                handleFieldChange("reason", event.target.value)
+              }
             />
             {renderFieldError("reason")}
           </label>
@@ -233,10 +275,14 @@ export default function UpdateMileageForm({
               aria-describedby={
                 fieldErrors.confirmed ? `${errorId}-confirmed` : undefined
               }
-              onChange={(event) => handleFieldChange("confirmed", event.target.checked)}
+              onChange={(event) =>
+                handleFieldChange("confirmed", event.target.checked)
+              }
             />
-            <Trans>I confirm this adjustment replaces the current mileage reading and
-              date.</Trans>
+            <Trans>
+              I confirm this adjustment replaces the current mileage reading and
+              date.
+            </Trans>
           </label>
           {renderFieldError("confirmed")}
         </>
@@ -248,7 +294,6 @@ export default function UpdateMileageForm({
         </p>
       )}
       <UpdateMileageButtons onCancel={onCancel} />
-
     </form>
   );
 }

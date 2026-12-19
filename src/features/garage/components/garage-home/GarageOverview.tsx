@@ -10,27 +10,40 @@ export default async function GarageOverview() {
     {
       title: t(msg`Service & maintenance`),
       icon: Wrench,
-      description: t(msg`Keep repairs, oil changes and your next service together.`),
+      description: t(
+        msg`Keep repairs, oil changes and your next service together.`,
+      ),
       items: [t(msg`Service history`), t(msg`Upcoming maintenance`)],
     },
     {
       title: t(msg`Tyre sets`),
       icon: CircleDot,
-      description: t(msg`Track your summer and winter sets, sizes and tyre changes.`),
-      items: [t(msg`Summer · Winter · All-season`), t(msg`Size, DOT & installation mileage`)],
+      description: t(
+        msg`Track your summer and winter sets, sizes and tyre changes.`,
+      ),
+      items: [
+        t(msg`Summer · Winter · All-season`),
+        t(msg`Size, DOT & installation mileage`),
+      ],
     },
     {
       title: t(msg`Documents & deadlines`),
       icon: FileCheck2,
-      description:
-        t(msg`Keep insurance, inspections and vehicle documents in one place.`),
+      description: t(
+        msg`Keep insurance, inspections and vehicle documents in one place.`,
+      ),
       items: [t(msg`Insurance & inspection`), t(msg`Expiry reminders`)],
     },
     {
       title: t(msg`Invoices & expenses`),
       icon: ReceiptText,
-      description: t(msg`Organise receipts and see what each vehicle costs to run.`),
-      items: [t(msg`Fuel, repairs & other expenses`), t(msg`Receipts & invoices`)],
+      description: t(
+        msg`Organise receipts and see what each vehicle costs to run.`,
+      ),
+      items: [
+        t(msg`Fuel, repairs & other expenses`),
+        t(msg`Receipts & invoices`),
+      ],
     },
   ];
 

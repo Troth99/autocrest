@@ -13,7 +13,11 @@ type Props = {
   currentRecordedAt: string | null;
 };
 
-export default function UpdateMileage({ vehicleId, currentMileage, currentRecordedAt }: Props) {
+export default function UpdateMileage({
+  vehicleId,
+  currentMileage,
+  currentRecordedAt,
+}: Props) {
   const { t } = useLingui();
   const [isOpen, setIsOpen] = useState(false);
   const [isSaving, setIsSaving] = useState(false);

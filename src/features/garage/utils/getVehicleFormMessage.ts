@@ -72,10 +72,18 @@ export function getVehicleFormMessage(message: string, i18n: I18n) {
   const t = i18n._.bind(i18n);
   const descriptor = messages[message];
   if (descriptor) return t(descriptor);
-  if (message.startsWith("Invalid ISO date")) return t(messages["Enter a valid date."]);
-  if (message.startsWith("Invalid option") || message.startsWith("Invalid input")) return t(messages["Choose a valid option."]);
-  if (message.startsWith("Too big") || message.startsWith("Too small")) return t(messages["Enter a valid number within the allowed range."]);
-  const saveError = message.match(/^Could not save the vehicle \((.+)\)\. Please try again\.$/);
+  if (message.startsWith("Invalid ISO date"))
+    return t(messages["Enter a valid date."]);
+  if (
+    message.startsWith("Invalid option") ||
+    message.startsWith("Invalid input")
+  )
+    return t(messages["Choose a valid option."]);
+  if (message.startsWith("Too big") || message.startsWith("Too small"))
+    return t(messages["Enter a valid number within the allowed range."]);
+  const saveError = message.match(
+    /^Could not save the vehicle \((.+)\)\. Please try again\.$/,
+  );
   if (saveError) {
     const code = saveError[1];
     return t(msg`Could not save the vehicle (${code}). Please try again.`);

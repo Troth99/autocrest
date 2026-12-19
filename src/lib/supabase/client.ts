@@ -26,7 +26,6 @@ function isRememberMeEnabled() {
 }
 
 export function createClient() {
-
   const { url, key } = getSupabaseConfig();
 
   return createBrowserClient(url, key, {

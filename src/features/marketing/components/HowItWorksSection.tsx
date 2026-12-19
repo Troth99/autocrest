@@ -20,7 +20,11 @@ export default async function HowItWorksSection() {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
   return (
-    <section id="how-it-works" aria-labelledby="how-it-works-title" className="marketing-section">
+    <section
+      id="how-it-works"
+      aria-labelledby="how-it-works-title"
+      className="marketing-section"
+    >
       <h2 id="how-it-works-title" className="marketing-section-title">
         <Trans>From scattered records to a story.</Trans>
       </h2>
@@ -39,8 +43,12 @@ export default async function HowItWorksSection() {
             >
               {index + 1}
             </span>
-            <h3 className="mt-3 text-lg font-semibold text-text-primary">{t(title)}</h3>
-            <p className="marketing-copy mx-auto mt-1 max-w-xs">{t(description)}</p>
+            <h3 className="mt-3 text-lg font-semibold text-text-primary">
+              {t(title)}
+            </h3>
+            <p className="marketing-copy mx-auto mt-1 max-w-xs">
+              {t(description)}
+            </p>
           </li>
         ))}
       </ol>

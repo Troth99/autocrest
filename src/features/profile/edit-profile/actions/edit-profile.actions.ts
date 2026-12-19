@@ -14,7 +14,6 @@ export type ProfileFormValues = {
 
 export async function updateProfile(userId: string, values: ProfileFormValues) {
   try {
-
     const { supabase, user } = await requireUserWithMfa();
 
     if (user.id !== userId) {

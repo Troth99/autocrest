@@ -22,12 +22,7 @@ export type Transmission = "manual" | "automatic" | "semi_automatic";
 export type Drivetrain = "fwd" | "rwd" | "awd" | "4wd";
 export type VehicleUse = "personal" | "business" | "mixed";
 export type EuroStandard =
-  | "euro_1"
-  | "euro_2"
-  | "euro_3"
-  | "euro_4"
-  | "euro_5"
-  | "euro_6";
+  "euro_1" | "euro_2" | "euro_3" | "euro_4" | "euro_5" | "euro_6";
 
 // Dates use YYYY-MM-DD; timestamps use ISO 8601 strings.
 // Nullable fields represent details the owner has not supplied.

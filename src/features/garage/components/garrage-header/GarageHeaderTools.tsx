@@ -71,7 +71,9 @@ export default function GarageHeaderTools() {
             >
               <Icon className="size-5" />
               {label}
-              <span className="ml-auto text-[10px]"><Trans>Coming soon</Trans></span>
+              <span className="ml-auto text-[10px]">
+                <Trans>Coming soon</Trans>
+              </span>
             </DropdownMenuItem>
           ))}
         </DropdownMenuContent>
@@ -94,7 +96,9 @@ export default function GarageHeaderTools() {
             </DropdownMenuLabel>
           </DropdownMenuGroup>
           <p className="mt-2 section-description">
-            <Trans>Maintenance, insurance, and inspection reminders are coming soon.</Trans>
+            <Trans>
+              Maintenance, insurance, and inspection reminders are coming soon.
+            </Trans>
           </p>
         </DropdownMenuContent>
       </DropdownMenu>

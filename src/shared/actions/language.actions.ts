@@ -8,7 +8,6 @@ const languageCookie = "autocrest-language";
 const languageSchema = z.enum(languages.map(({ code }) => code));
 
 export async function getPreferredLanguage(): Promise<LanguageCode> {
-
   const cookieStore = await cookies();
   const result = languageSchema.safeParse(
     cookieStore.get(languageCookie)?.value,
@@ -19,7 +18,6 @@ export async function getPreferredLanguage(): Promise<LanguageCode> {
 export async function savePreferredLanguage(
   language: LanguageCode,
 ): Promise<void> {
-
   const selectedLanguage = languageSchema.parse(language);
 
   const cookieStore = await cookies();

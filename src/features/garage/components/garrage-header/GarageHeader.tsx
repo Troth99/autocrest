@@ -10,13 +10,19 @@ type Props = {
   query: string;
 };
 
-export default async function GarageHeader({ vehicles, selectedVehicle, query }: Props) {
+export default async function GarageHeader({
+  vehicles,
+  selectedVehicle,
+  query,
+}: Props) {
   await initLingui();
   return (
     <header className="mb-6">
       <div className="flex flex-col items-start gap-4 md:flex-row md:flex-wrap md:items-center md:justify-between">
         <div className="flex min-w-0 max-w-full flex-col items-start gap-4 md:flex-row md:flex-wrap md:items-center">
-          <h1 className="page-title"><Trans>My Garage</Trans></h1>
+          <h1 className="page-title">
+            <Trans>My Garage</Trans>
+          </h1>
           {selectedVehicle && (
             <VehicleSelect
               vehicles={vehicles}

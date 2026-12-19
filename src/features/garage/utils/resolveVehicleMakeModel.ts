@@ -1,4 +1,7 @@
-import type { VehicleMake, VehicleModel } from "@/features/garage/types/vehicle-catalog";
+import type {
+  VehicleMake,
+  VehicleModel,
+} from "@/features/garage/types/vehicle-catalog";
 
 type Selection = {
   selectedMake: string;
@@ -13,11 +16,13 @@ export function resolveVehicleMakeModel(
   { selectedMake, selectedModel, makes, models }: Selection,
 ) {
   return {
-    make: selectedMake === "other"
-      ? values.customMake
-      : (makes.find((item) => item.id === selectedMake)?.name ?? ""),
-    model: selectedMake === "other" || selectedModel === "other"
-      ? values.customModel
-      : (models.find((item) => item.id === selectedModel)?.name ?? ""),
+    make:
+      selectedMake === "other"
+        ? values.customMake
+        : (makes.find((item) => item.id === selectedMake)?.name ?? ""),
+    model:
+      selectedMake === "other" || selectedModel === "other"
+        ? values.customModel
+        : (models.find((item) => item.id === selectedModel)?.name ?? ""),
   };
 }

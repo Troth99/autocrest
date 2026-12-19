@@ -2,18 +2,23 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export default function HeaderNavLinks({ href, children }: { href: string, children: React.ReactNode }) {
-    const path = usePathname()
+export default function HeaderNavLinks({
+  href,
+  children,
+}: {
+  href: string;
+  children: React.ReactNode;
+}) {
+  const path = usePathname();
 
-    return (
-
-        <Link
-            href={href}
-            className={`header-nav-link ${path.startsWith(href) ? "text-accent" : ""
-                }`}
-        >
-            {children}
-        </Link>
-
-    );
+  return (
+    <Link
+      href={href}
+      className={`header-nav-link ${
+        path.startsWith(href) ? "text-accent" : ""
+      }`}
+    >
+      {children}
+    </Link>
+  );
 }

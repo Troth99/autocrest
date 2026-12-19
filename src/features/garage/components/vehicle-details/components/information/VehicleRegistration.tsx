@@ -6,16 +6,30 @@ import { initLingui } from "@/shared/lib/i18n/server";
 import { FileText } from "lucide-react";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 
-export default async function VehicleRegistration({ vehicle }: { vehicle: Vehicle }) {
+export default async function VehicleRegistration({
+  vehicle,
+}: {
+  vehicle: Vehicle;
+}) {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
   const fields = [
     [t(msg`Registration plate`), vehicle.plate],
     [t(msg`Country`), vehicle.registrationCountryCode],
-    [t(msg`First registration`), vehicle.firstRegistrationDate ? formatDate(vehicle.firstRegistrationDate, i18n.locale) : null],
+    [
+      t(msg`First registration`),
+      vehicle.firstRegistrationDate
+        ? formatDate(vehicle.firstRegistrationDate, i18n.locale)
+        : null,
+    ],
     [t(msg`VIN`), vehicle.vin],
     [t(msg`Certificate number`), vehicle.registrationCertificateNumber],
-    [t(msg`Vehicle use`), vehicle.vehicleUse ? getVehicleDetailsMessage(vehicle.vehicleUse, i18n) : null],
+    [
+      t(msg`Vehicle use`),
+      vehicle.vehicleUse
+        ? getVehicleDetailsMessage(vehicle.vehicleUse, i18n)
+        : null,
+    ],
   ] as const;
   return (
     <section className="section-card">
@@ -28,7 +42,9 @@ export default async function VehicleRegistration({ vehicle }: { vehicle: Vehicl
           <div key={label} className="grid grid-cols-2 gap-4 py-2.5 text-sm">
             <dt className="text-muted">{label}</dt>
             <dd className="wrap-break-word font-medium">
-              {value == null || value === "" ? t(msg`Not provided`) : String(value)}
+              {value == null || value === ""
+                ? t(msg`Not provided`)
+                : String(value)}
             </dd>
           </div>
         ))}

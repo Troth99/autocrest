@@ -50,7 +50,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
-          <CurrentUserProvider initialUser={user} initialProfileError={profileError}>
+          <CurrentUserProvider
+            initialUser={user}
+            initialProfileError={profileError}
+          >
             <LinguiProvider locale={language} messages={i18n.messages}>
               <div className="flex min-h-dvh flex-1 flex-col">{children}</div>
               <SiteFooter />

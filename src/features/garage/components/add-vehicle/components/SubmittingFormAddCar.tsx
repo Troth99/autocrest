@@ -11,7 +11,10 @@ type Props = {
   hasPhoto: boolean;
 };
 
-export default function SubmittingFormAddCar({ savedVehicleId, hasPhoto }: Props) {
+export default function SubmittingFormAddCar({
+  savedVehicleId,
+  hasPhoto,
+}: Props) {
   const { t } = useLingui();
   const { pending } = useFormStatus();
   const label = pending

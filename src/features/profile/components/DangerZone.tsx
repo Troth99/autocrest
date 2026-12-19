@@ -18,7 +18,9 @@ export default async function DangerZone() {
               <Trans>Danger zone</Trans>
             </h2>
             <p className="mt-1 section-description">
-              <Trans>Account deletion will be available here in a future update.</Trans>
+              <Trans>
+                Account deletion will be available here in a future update.
+              </Trans>
             </p>
           </div>
         </div>

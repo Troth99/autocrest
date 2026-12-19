@@ -6,7 +6,10 @@ import { extractionSchema } from "./schemas";
 
 export { getGeminiError } from "@/features/garage/services/gemini-extraction.service";
 
-export async function extractDocumentWithGemini(document: File, apiKey: string) {
+export async function extractDocumentWithGemini(
+  document: File,
+  apiKey: string,
+) {
   return await extractPhotoWithGemini({
     photo: document,
     apiKey,
@@ -15,4 +18,3 @@ export async function extractDocumentWithGemini(document: File, apiKey: string) 
     responseSchema: extractionSchema,
   });
 }
-

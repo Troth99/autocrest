@@ -29,7 +29,8 @@ export default async function VehicleServiceHistory({
           prefetch={true}
           className="button-base button-primary gap-2 rounded-md px-3 py-2 text-sm"
         >
-          <Trans>Add service record</Trans> <ChevronRight className="size-3.5" aria-hidden="true" />
+          <Trans>Add service record</Trans>{" "}
+          <ChevronRight className="size-3.5" aria-hidden="true" />
         </Link>
       </div>
       <VehicleActivity vehicleServices={vehicleServices.slice(0, 2)} />

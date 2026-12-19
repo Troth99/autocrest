@@ -17,10 +17,7 @@ export default async function AccountSecurityCard({
   const t = i18n._.bind(i18n);
   return (
     <section id="account-security" className="panel-card p-6 sm:p-7">
-      <SectionHeading
-        icon={<ShieldCheck />}
-        title={t(msg`Account security`)}
-      />
+      <SectionHeading icon={<ShieldCheck />} title={t(msg`Account security`)} />
       <div className="mt-6 grid gap-4 md:grid-cols-3 [&>div]:min-h-48 [&>div]:p-5">
         <StatusRow
           icon={<KeyRound />}

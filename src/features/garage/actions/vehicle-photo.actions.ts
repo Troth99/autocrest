@@ -32,18 +32,32 @@ export async function uploadVehiclePhoto(
       throw new Error("Invalid vehicle ID format.");
     }
     if (
-      !Array.isArray(versions) || versions.length < 1 || versions.length > 2 ||
-      versions.some((version) =>
-        !(version.file instanceof File) || version.file.type !== "image/webp" ||
-        version.file.size === 0 || version.file.size > 2 * 1024 * 1024 ||
-        !Number.isInteger(version.width) || version.width < 1 || version.width > 1280
-      ) || new Set(versions.map((version) => version.width)).size !== versions.length
+      !Array.isArray(versions) ||
+      versions.length < 1 ||
+      versions.length > 2 ||
+      versions.some(
+        (version) =>
+          !(version.file instanceof File) ||
+          version.file.type !== "image/webp" ||
+          version.file.size === 0 ||
+          version.file.size > 2 * 1024 * 1024 ||
+          !Number.isInteger(version.width) ||
+          version.width < 1 ||
+          version.width > 1280,
+      ) ||
+      new Set(versions.map((version) => version.width)).size !== versions.length
     ) {
-      throw new Error("Choose another photo. The prepared image versions are invalid.");
+      throw new Error(
+        "Choose another photo. The prepared image versions are invalid.",
+      );
     }
     const { data: vehicle, error: vehicleError } = await supabase
-      .from("vehicles").select("id").eq("id", vehicleId)
-      .eq("userId", user.id).is("archivedAt", null).single();
+      .from("vehicles")
+      .select("id")
+      .eq("id", vehicleId)
+      .eq("userId", user.id)
+      .is("archivedAt", null)
+      .single();
     if (vehicleError || !vehicle) {
       throw new Error("This vehicle is not available for photo upload.");
     }
@@ -55,9 +69,14 @@ export async function uploadVehiclePhoto(
     const uploadedPaths: string[] = [];
     try {
       for (const version of ordered) {
-        const path = [user.id, vehicleId, uploadId + "-w" + version.width + ".webp"].join("/");
+        const path = [
+          user.id,
+          vehicleId,
+          uploadId + "-w" + version.width + ".webp",
+        ].join("/");
         const { error } = await storage.upload(path, version.file, {
-          contentType: "image/webp", upsert: false,
+          contentType: "image/webp",
+          upsert: false,
         });
         if (error) throw new Error("Photo upload failed. Please try again.");
         uploadedPaths.push(path);
@@ -65,7 +84,10 @@ export async function uploadVehiclePhoto(
       // Insert both records together only after all files have uploaded successfully.
       const { error } = await supabase.from("vehicle_photos").insert(
         uploadedPaths.map((path, index) => ({
-          vehicleId, storagePath: path, isPrimary: index === 0, sortOrder: index,
+          vehicleId,
+          storagePath: path,
+          isPrimary: index === 0,
+          sortOrder: index,
         })),
       );
       if (error) throw new Error("Could not attach the photo to the vehicle.");
@@ -74,7 +96,9 @@ export async function uploadVehiclePhoto(
       if (uploadedPaths.length) {
         const { error: cleanupError } = await storage.remove(uploadedPaths);
         if (cleanupError) {
-          throw new Error("Photo upload failed and its uploaded files could not be cleaned up.");
+          throw new Error(
+            "Photo upload failed and its uploaded files could not be cleaned up.",
+          );
         }
       }
       throw error;
@@ -93,21 +117,27 @@ export async function getVehiclePhotoUrls(vehicleIds: string[]) {
   const srcSets: Record<string, string> = {};
   if (!vehicleIds.length) return { urls, srcSets, error: null };
 
-  const { data, error } = await supabase.from("vehicle_photos")
+  const { data, error } = await supabase
+    .from("vehicle_photos")
     .select("vehicleId, storagePath, isPrimary, sortOrder, createdAt")
     .in("vehicleId", vehicleIds)
     .order("isPrimary", { ascending: false })
     .order("sortOrder", { ascending: true })
     .order("createdAt", { ascending: false })
-    .overrideTypes<Pick<VehiclePhoto,
-      "vehicleId" | "storagePath" | "isPrimary" | "sortOrder" | "createdAt"
-    >[]>();
-  if (error) return { urls, srcSets, error: "Vehicle photos could not be loaded." };
+    .overrideTypes<
+      Pick<
+        VehiclePhoto,
+        "vehicleId" | "storagePath" | "isPrimary" | "sortOrder" | "createdAt"
+      >[]
+    >();
+  if (error)
+    return { urls, srcSets, error: "Vehicle photos could not be loaded." };
 
   // Select the newest primary photo and locate its sibling sizes by upload ID.
   const primary = new Map<string, string>();
   for (const photo of data ?? []) {
-    if (!primary.has(photo.vehicleId)) primary.set(photo.vehicleId, photo.storagePath);
+    if (!primary.has(photo.vehicleId))
+      primary.set(photo.vehicleId, photo.storagePath);
   }
   if (!primary.size) return { urls, srcSets, error: null };
   const selectedPaths = new Set(primary.values());
@@ -123,10 +153,15 @@ export async function getVehiclePhotoUrls(vehicleIds: string[]) {
 
   // Sign private files for one hour; no public bucket or transformation API is needed.
   const { data: signed, error: signedError } = await supabase.storage
-    .from(VEHICLE_PHOTO_BUCKET).createSignedUrls([...selectedPaths], 3600);
-  if (signedError) return { urls, srcSets, error: "Vehicle photos could not be loaded." };
-  const byPath = new Map((signed ?? [])
-    .filter((item) => item.signedUrl).map((item) => [item.path, item.signedUrl]));
+    .from(VEHICLE_PHOTO_BUCKET)
+    .createSignedUrls([...selectedPaths], 3600);
+  if (signedError)
+    return { urls, srcSets, error: "Vehicle photos could not be loaded." };
+  const byPath = new Map(
+    (signed ?? [])
+      .filter((item) => item.signedUrl)
+      .map((item) => [item.path, item.signedUrl]),
+  );
   for (const [vehicleId, path] of primary) {
     const url = byPath.get(path);
     if (url) urls[vehicleId] = url;
@@ -139,11 +174,18 @@ export async function getVehiclePhotoUrls(vehicleIds: string[]) {
       const signedUrl = byPath.get(candidate);
       if (signedUrl && width) candidates.push({ url: signedUrl, width });
     }
-    srcSets[vehicleId] = candidates.sort((a,b) => a.width - b.width)
-      .map((candidate) => candidate.url + " " + candidate.width + "w").join(", ");
+    srcSets[vehicleId] = candidates
+      .sort((a, b) => a.width - b.width)
+      .map((candidate) => candidate.url + " " + candidate.width + "w")
+      .join(", ");
   }
-  return { urls, srcSets, error: (signed ?? []).some((item) => item.error)
-    ? "Some vehicle photos could not be loaded." : null };
+  return {
+    urls,
+    srcSets,
+    error: (signed ?? []).some((item) => item.error)
+      ? "Some vehicle photos could not be loaded."
+      : null,
+  };
 }
 
 export async function removeVehiclePhotos(vehicleId: string) {

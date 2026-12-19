@@ -1,4 +1,7 @@
-import type { VehicleServiceRecord, VehicleServiceType } from "@/features/garage/types/vehicle-service-record";
+import type {
+  VehicleServiceRecord,
+  VehicleServiceType,
+} from "@/features/garage/types/vehicle-service-record";
 
 export const vehicleServiceLabels: Record<VehicleServiceType, string> = {
   oil: "Oil & filters",
@@ -18,7 +21,10 @@ export const vehicleServiceLabels: Record<VehicleServiceType, string> = {
   other: "Other service",
 };
 
-export const fluidTypeLabels: Record<NonNullable<VehicleServiceRecord["fluidType"]>, string> = {
+export const fluidTypeLabels: Record<
+  NonNullable<VehicleServiceRecord["fluidType"]>,
+  string
+> = {
   "engine-oil": "Engine oil",
   "transmission-oil": "Transmission oil",
   "gear-oil": "Gear / differential oil",
@@ -28,9 +34,11 @@ export const fluidTypeLabels: Record<NonNullable<VehicleServiceRecord["fluidType
   other: "Other",
 };
 
-export const serviceOutcomeLabels: Record<NonNullable<VehicleServiceRecord["serviceOutcome"]>, string> = {
+export const serviceOutcomeLabels: Record<
+  NonNullable<VehicleServiceRecord["serviceOutcome"]>,
+  string
+> = {
   completed: "Completed — no further work needed",
   partial: "Partially resolved",
   "follow-up": "Follow-up visit needed",
 };
-

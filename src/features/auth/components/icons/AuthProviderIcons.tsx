@@ -32,7 +32,4 @@ function FacebookIcon() {
   );
 }
 
-export  {
-  FacebookIcon,
-  GoogleIcon,
-};
+export { FacebookIcon, GoogleIcon };

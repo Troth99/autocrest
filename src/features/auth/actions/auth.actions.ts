@@ -34,7 +34,6 @@ async function saveEmailProvider() {
 }
 
 export async function registerUser(input: unknown) {
-
   // initialize i18n and bind the translation function
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
@@ -52,14 +51,18 @@ export async function registerUser(input: unknown) {
   if (availabilityError || typeof taken !== "boolean") {
     return {
       errors: {
-        username: t(msg`Unable to check username availability. Please try again.`),
+        username: t(
+          msg`Unable to check username availability. Please try again.`,
+        ),
       },
     };
   }
   if (taken) {
     return {
       errors: {
-        username: t(msg`This username is already taken. Please choose another one.`),
+        username: t(
+          msg`This username is already taken. Please choose another one.`,
+        ),
       },
     };
   }
@@ -76,28 +79,47 @@ export async function registerUser(input: unknown) {
     switch (error.code) {
       case "user_already_exists":
       case "email_exists":
-        return { errors: { email: t(msg`An account with this email already exists.`) } };
+        return {
+          errors: { email: t(msg`An account with this email already exists.`) },
+        };
       case "weak_password":
-        return { errors: { password: t(msg`Please choose a stronger password.`) } };
+        return {
+          errors: { password: t(msg`Please choose a stronger password.`) },
+        };
       case "over_email_send_rate_limit":
       case "over_request_rate_limit":
-        return { errors: { email: t(msg`Too many sign-up attempts. Please try again later.`) } };
+        return {
+          errors: {
+            email: t(msg`Too many sign-up attempts. Please try again later.`),
+          },
+        };
       case "signup_disabled":
-        return { errors: { email: t(msg`Account registration is currently unavailable.`) } };
+        return {
+          errors: {
+            email: t(msg`Account registration is currently unavailable.`),
+          },
+        };
       case "email_address_invalid":
         return { errors: { email: t(msg`Invalid email address.`) } };
       default:
-        return { errors: { email: t(msg`Could not create your account. Please try again.`) } };
+        return {
+          errors: {
+            email: t(msg`Could not create your account. Please try again.`),
+          },
+        };
     }
   }
   if (data.user && data.user.identities?.length === 0) {
-    return { errors: { email: t(msg`An account with this email already exists.`) } };
+    return {
+      errors: { email: t(msg`An account with this email already exists.`) },
+    };
   }
   if (!data.session) {
     return {
       errors: {
-        email:
-          t(msg`Your account was created, but you could not be signed in. Please try signing in.`),
+        email: t(
+          msg`Your account was created, but you could not be signed in. Please try signing in.`,
+        ),
       },
     };
   }
@@ -137,8 +159,6 @@ export async function logoutUser(): Promise<void> {
   cookieStore.delete("autocrest-login-provider");
 }
 
-
 export async function deleteUserAccount() {
-
   // initialize i18n and bind the translation function
 }

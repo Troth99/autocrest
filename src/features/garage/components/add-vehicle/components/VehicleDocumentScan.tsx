@@ -92,7 +92,9 @@ export default function VehicleDocumentScan({
       aria-busy={isScanning}
       className="document-scan-panel relative min-w-0 overflow-hidden rounded-2xl border p-4 sm:p-6"
     >
-      <legend className="sr-only"><Trans>Scan registration document</Trans></legend>
+      <legend className="sr-only">
+        <Trans>Scan registration document</Trans>
+      </legend>
       {isScanning && (
         <span aria-hidden="true" className="document-scan-progress" />
       )}
@@ -111,8 +113,10 @@ export default function VehicleDocumentScan({
                 <Trans>Scan registration document</Trans>
               </h2>
               <p className="mt-1 text-xs text-text-secondary">
-                <Trans>Select a clear photo of your registration document (Part I or
-                Part II).</Trans>
+                <Trans>
+                  Select a clear photo of your registration document (Part I or
+                  Part II).
+                </Trans>
               </p>
             </div>
           </div>
@@ -189,14 +193,25 @@ export default function VehicleDocumentScan({
           </div>
         </div>
         <aside className="border-t border-info-border pt-4 lg:border-t-0 lg:border-l lg:pl-5 lg:pt-1">
-          <h3 className="text-xs font-semibold"><Trans>Before you scan</Trans></h3>
+          <h3 className="text-xs font-semibold">
+            <Trans>Before you scan</Trans>
+          </h3>
           <ul className="mt-3 space-y-2 field-description">
-            <li><Trans>Registration document: Part I or Part II</Trans></li>
-            <li><Trans>Use a clear, well-lit photograph</Trans></li>
-            <li><Trans>Review and edit the extracted details</Trans></li>
+            <li>
+              <Trans>Registration document: Part I or Part II</Trans>
+            </li>
+            <li>
+              <Trans>Use a clear, well-lit photograph</Trans>
+            </li>
+            <li>
+              <Trans>Review and edit the extracted details</Trans>
+            </li>
           </ul>
           <p className="mt-4 field-description">
-            <Trans>Scanning fills the form. Your vehicle is saved when you select Add vehicle.</Trans>
+            <Trans>
+              Scanning fills the form. Your vehicle is saved when you select Add
+              vehicle.
+            </Trans>
           </p>
         </aside>
       </div>
@@ -212,8 +227,10 @@ export default function VehicleDocumentScan({
                 <Trans>Document scanned successfully</Trans>
               </p>
               <p className="mt-1 text-sm">
-                <Trans>The readable vehicle details have been filled in. Review and
-                edit the fields below before continuing.</Trans>
+                <Trans>
+                  The readable vehicle details have been filled in. Review and
+                  edit the fields below before continuing.
+                </Trans>
               </p>
             </div>
           </div>

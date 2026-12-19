@@ -32,7 +32,13 @@ export default function OdometerPhotoScan({
       const mileageKm = await scanOdometerPhoto(photo);
       onReadingDetected(mileageKm);
     } catch (error) {
-      setError(getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Scanning failed.`));
+      setError(
+        getVehicleDetailsError(
+          error instanceof Error ? error.message : "",
+          i18n,
+          t`Scanning failed.`,
+        ),
+      );
     } finally {
       setIsScanning(false);
     }
@@ -70,8 +76,10 @@ export default function OdometerPhotoScan({
             <Trans>Selected: {photo.name}</Trans>
           </p>
           <p className="text-xs text-muted">
-            <Trans>Scanning sends this photo to Google Gemini and may incur API usage
-            costs. Check the detected reading before saving.</Trans>
+            <Trans>
+              Scanning sends this photo to Google Gemini and may incur API usage
+              costs. Check the detected reading before saving.
+            </Trans>
           </p>
           <button
             type="button"

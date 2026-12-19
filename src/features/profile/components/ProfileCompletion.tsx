@@ -6,7 +6,9 @@ import type { ProfileCompletionProps } from "@/features/profile/types/ProfileCom
 import Link from "next/link";
 import { ArrowRight, Check, Circle } from "lucide-react";
 
-export default async function ProfileCompletion({ user }: ProfileCompletionProps) {
+export default async function ProfileCompletion({
+  user,
+}: ProfileCompletionProps) {
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
   const fields = [
@@ -54,7 +56,9 @@ export default async function ProfileCompletion({ user }: ProfileCompletionProps
         />
       </div>
       <p className="mt-2 text-xs text-muted">
-        <Trans>{completedCount} of {steps.length} steps completed</Trans>
+        <Trans>
+          {completedCount} of {steps.length} steps completed
+        </Trans>
       </p>
       <ul className="mt-5 divide-y divide-line">
         {steps.map(({ label, complete, href }) => (
@@ -77,14 +81,17 @@ export default async function ProfileCompletion({ user }: ProfileCompletionProps
               {label}
             </span>
             {complete ? (
-              <span className="sr-only"><Trans>Completed</Trans></span>
+              <span className="sr-only">
+                <Trans>Completed</Trans>
+              </span>
             ) : (
               <Link
                 href={href}
                 aria-label={t(msg`Complete profile field: ${label}`)}
                 className="profile-completion-link"
               >
-                <Trans>Add</Trans> <ArrowRight className="size-3" aria-hidden="true" />
+                <Trans>Add</Trans>{" "}
+                <ArrowRight className="size-3" aria-hidden="true" />
               </Link>
             )}
           </li>

@@ -27,7 +27,11 @@ export default async function FilteredExpenseTable({
       </p>
       <ExpenseTable
         expenses={expenses}
-        emptyMessage={category ? t(msg`No expenses in this category.`) : t(msg`No expenses recorded yet.`)}
+        emptyMessage={
+          category
+            ? t(msg`No expenses in this category.`)
+            : t(msg`No expenses recorded yet.`)
+        }
       />
     </>
   );

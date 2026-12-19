@@ -20,22 +20,31 @@ export default async function ProfilePage() {
   }
   if (!user) return null;
 
-  const { location, memberSince, lastSignIn } =
-    getProfileDisplayDetails(user, i18n.locale);
+  const { location, memberSince, lastSignIn } = getProfileDisplayDetails(
+    user,
+    i18n.locale,
+  );
   const provider = user.signInProvider;
   const providerName = provider
     ? `${provider.charAt(0).toUpperCase()}${provider.slice(1)}`
     : "";
-  const signInMethod = provider === "email"
-    ? t(msg`Email and password`)
-    : provider ? t(msg`${providerName} account`) : t(msg`Not available`);
+  const signInMethod =
+    provider === "email"
+      ? t(msg`Email and password`)
+      : provider
+        ? t(msg`${providerName} account`)
+        : t(msg`Not available`);
 
   return (
     <main className="mx-auto w-full max-w-310 flex-1 px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
       <div className="mb-8">
         <div>
-          <span className="eyebrow"><Trans>ACCOUNT</Trans></span>
-          <h1 className="page-title mt-4"><Trans>Profile</Trans></h1>
+          <span className="eyebrow">
+            <Trans>ACCOUNT</Trans>
+          </span>
+          <h1 className="page-title mt-4">
+            <Trans>Profile</Trans>
+          </h1>
           <p className="mt-2 max-w-xl section-description sm:text-base">
             <Trans>Your identity and account security in one place.</Trans>
           </p>

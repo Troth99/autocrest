@@ -38,7 +38,8 @@ export default async function VehicleDetails({
         href="/garrage"
         className="inline-flex items-center gap-2 rounded text-sm font-medium text-text-secondary outline-offset-4 hover:text-accent focus-visible:outline-2 focus-visible:outline-focus"
       >
-        <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to My Garage</Trans>
+        <ArrowLeft className="size-4" aria-hidden="true" />{" "}
+        <Trans>Back to My Garage</Trans>
       </Link>
       <section
         aria-label={t(msg`Vehicle overview`)}

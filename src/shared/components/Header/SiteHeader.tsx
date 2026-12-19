@@ -7,7 +7,6 @@ import LanguageSwitcher from "@/shared/components/LanguageSwitcher/LanguageSwitc
 import { getPreferredLanguage } from "@/shared/actions/language.actions";
 import { initLingui } from "@/shared/lib/i18n/server";
 
-
 export default async function SiteHeader() {
   const language = await getPreferredLanguage();
   // Initialize translations before rendering this server component.
@@ -16,11 +15,11 @@ export default async function SiteHeader() {
 
   return (
     <header className="site-header">
-      <nav
-        aria-label={t(msg`Main navigation`)}
-        className="header-nav"
-      >
-        <Link href="/" className="flex shrink-0 items-center gap-2 rounded-lg outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus">
+      <nav aria-label={t(msg`Main navigation`)} className="header-nav">
+        <Link
+          href="/"
+          className="flex shrink-0 items-center gap-2 rounded-lg outline-offset-4 focus-visible:outline-2 focus-visible:outline-focus"
+        >
           <svg
             viewBox="0 0 36 32"
             className="h-7 w-8 shrink-0 text-accent"

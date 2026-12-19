@@ -9,7 +9,7 @@ import { notFound } from "next/navigation";
 export default async function EditVehiclePage({
   params,
 }: {
-  params: Promise<{ id: string; }>;
+  params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
   const vehicle = await getVehicleById(id);
@@ -19,8 +19,9 @@ export default async function EditVehiclePage({
   }
 
   const makes = await getVehicleMakes(vehicle.vehicleType);
-  const savedMake = makes.find((make) =>
-    make.name.trim().toLowerCase() === vehicle.make.trim().toLowerCase(),
+  const savedMake = makes.find(
+    (make) =>
+      make.name.trim().toLowerCase() === vehicle.make.trim().toLowerCase(),
   );
   const models = savedMake ? await getVehicleModels(savedMake.id) : [];
 
@@ -30,7 +31,6 @@ export default async function EditVehiclePage({
       makes={makes}
       models={models}
       vehicle={vehicle}
-
     />
   );
 }

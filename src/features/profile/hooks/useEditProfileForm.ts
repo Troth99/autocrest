@@ -57,7 +57,10 @@ export default function useEditProfileForm() {
 
     try {
       const avatarUrl = avatarFile
-        ? await uploadAvatar(user.id, (await prepareImageUpload(avatarFile, 256)).file)
+        ? await uploadAvatar(
+            user.id,
+            (await prepareImageUpload(avatarFile, 256)).file,
+          )
         : (user.avatarUrl ?? "");
 
       const result = await updateProfile(user.id, {

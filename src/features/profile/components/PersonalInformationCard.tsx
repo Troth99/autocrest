@@ -26,17 +26,18 @@ export default async function PersonalInformationCard({
   const t = i18n._.bind(i18n);
   return (
     <section id="personal-information" className="panel-card p-6 sm:p-7">
-      <SectionHeading
-        icon={<UserRound />}
-        title={t(msg`Profile details`)}
-      />
+      <SectionHeading icon={<UserRound />} title={t(msg`Profile details`)} />
       <dl className="mt-6 divide-y divide-line border-y border-line">
         <DetailRow
           icon={<UserRound />}
           label={t(msg`Full name`)}
           value={fullName?.trim() || t(msg`Not added`)}
         />
-        <DetailRow icon={<AtSign />} label={t(msg`Username`)} value={`@${username}`} />
+        <DetailRow
+          icon={<AtSign />}
+          label={t(msg`Username`)}
+          value={`@${username}`}
+        />
         <DetailRow icon={<Mail />} label={t(msg`Email`)} value={email} />
         <DetailRow
           icon={<Phone />}

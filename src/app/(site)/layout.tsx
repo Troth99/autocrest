@@ -1,14 +1,14 @@
 import SiteHeader from "@/shared/components/Header/SiteHeader";
 
 export default function SiteLayout({
-    children,
+  children,
 }: {
-    children: React.ReactNode;
+  children: React.ReactNode;
 }) {
-    return (
-        <>
-            <SiteHeader />
-            {children}
-        </>
-    );
+  return (
+    <>
+      <SiteHeader />
+      {children}
+    </>
+  );
 }
