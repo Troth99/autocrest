@@ -15,12 +15,15 @@ export default async function ExpensesTablePage({
 
   const selectedCategory =
     typeof category === "string" &&
-      Object.keys(expenseCategoryLabels).includes(category)
+    Object.keys(expenseCategoryLabels).includes(category)
       ? category
       : "";
 
   return (
-    <Suspense key={`${id}:${selectedCategory}`} fallback={<ExpensesTableLoading />}>
+    <Suspense
+      key={`${id}:${selectedCategory}`}
+      fallback={<ExpensesTableLoading />}
+    >
       <FilteredExpenseTable vehicleId={id} category={selectedCategory} />
     </Suspense>
   );

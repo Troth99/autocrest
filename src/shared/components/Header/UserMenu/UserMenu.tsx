@@ -19,7 +19,7 @@ import {
   AvatarFallback,
   AvatarImage,
 } from "@/shared/components/ui/avatar";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 import ThemeSelector from "@/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector";
 
 type UserMenuProps = {
@@ -59,7 +59,13 @@ export default function UserMenu({
         className="cursor-pointer rounded-full outline-none ring-1 ring-line transition-shadow hover:ring-border-input focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
       >
         <Avatar>
-          {avatarUrl && <AvatarImage src={avatarUrl} alt={username} referrerPolicy="no-referrer" />}
+          {avatarUrl && (
+            <AvatarImage
+              src={avatarUrl}
+              alt={username}
+              referrerPolicy="no-referrer"
+            />
+          )}
           <AvatarFallback className="bg-info-soft text-info">
             <UserIcon className="size-4" />
           </AvatarFallback>
@@ -102,7 +108,11 @@ export default function UserMenu({
           onClick={logOutHandler}
         >
           <LogOut />
-          {isLoggingOut ? <Trans>Logging out...</Trans> : <Trans>Log out</Trans>}
+          {isLoggingOut ? (
+            <Trans>Logging out...</Trans>
+          ) : (
+            <Trans>Log out</Trans>
+          )}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

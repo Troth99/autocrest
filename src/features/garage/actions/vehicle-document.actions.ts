@@ -12,8 +12,7 @@ import { responseSchema } from "@/features/garage/services/vehicle-document/sche
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 
 type ScanResult =
-  | { data: VehicleDocumentDetails; error: null }
-  | { data: null; error: string };
+  { data: VehicleDocumentDetails; error: null } | { data: null; error: string };
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp"];

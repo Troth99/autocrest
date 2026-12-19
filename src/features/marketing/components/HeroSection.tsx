@@ -30,20 +30,30 @@ export default async function HeroSection() {
           <p className="text-xs font-semibold tracking-[0.18em] text-accent-text">
             <Trans>YOUR PERSONAL VEHICLE SPACE</Trans>
           </p>
-          <h1
-            id="hero-title"
-            className="marketing-hero-title mt-3"
-          >
-            <Trans>Every journey.<br /><span className="text-accent-text">One garage.</span></Trans>
+          <h1 id="hero-title" className="marketing-hero-title mt-3">
+            <Trans>
+              Every journey.
+              <br />
+              <span className="text-accent-text">One garage.</span>
+            </Trans>
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base leading-6 text-text-secondary">
-            <Trans>Keep your vehicle details, service history and next steps together.</Trans>
+            <Trans>
+              Keep your vehicle details, service history and next steps
+              together.
+            </Trans>
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
-            <Link href="/garrage" className="button-primary button-base px-6 py-3 text-sm shadow-none">
+            <Link
+              href="/garrage"
+              className="button-primary button-base px-6 py-3 text-sm shadow-none"
+            >
               <Trans>Start your garage</Trans>
             </Link>
-            <a href="#how-it-works" className="button-secondary button-base px-6 py-3 text-sm">
+            <a
+              href="#how-it-works"
+              className="button-secondary button-base px-6 py-3 text-sm"
+            >
               <Trans>See how it works</Trans>
             </a>
           </div>

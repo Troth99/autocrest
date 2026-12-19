@@ -3,7 +3,6 @@
 import requireUserWithMfa from "@/shared/services/auth-session.service";
 
 export async function uploadAvatar(userId: string, file: File) {
-
   const { supabase, user } = await requireUserWithMfa();
 
   if (user.id !== userId) {

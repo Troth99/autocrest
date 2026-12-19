@@ -5,7 +5,10 @@ import VehicleCatalogSelect from "@/features/garage/components/add-vehicle/compo
 import VehicleFieldError from "@/features/garage/components/add-vehicle/components/VehicleFieldError";
 import type { VehicleFormErrors } from "@/features/garage/types/add-vehicle-form";
 import type { VehicleDocumentFieldProps } from "@/features/garage/types/vehicle-document-form";
-import type { VehicleMake, VehicleModel } from "@/features/garage/types/vehicle-catalog";
+import type {
+  VehicleMake,
+  VehicleModel,
+} from "@/features/garage/types/vehicle-catalog";
 import { getVehicleFormMessage } from "@/features/garage/utils/getVehicleFormMessage";
 
 export type VehicleMakeModelProps = VehicleDocumentFieldProps & {
@@ -18,6 +21,7 @@ export type VehicleMakeModelProps = VehicleDocumentFieldProps & {
   onModelChange: (modelId: string) => void;
   isLoadingModels: boolean;
   modelsError: string | null;
+  onRetryModels: () => Promise<void>;
 };
 
 export default function VehicleMakeModelFields({
@@ -33,6 +37,7 @@ export default function VehicleMakeModelFields({
   onModelChange,
   isLoadingModels,
   modelsError,
+  onRetryModels,
 }: VehicleMakeModelProps) {
   const { t, i18n } = useLingui();
 
@@ -58,13 +63,12 @@ export default function VehicleMakeModelFields({
             onClearFieldError?.("make");
           }}
           placeholder={t`Choose a make`}
-          errorId={errors.make && selectedMake !== "other" ? "make-error" : undefined}
+          errorId={
+            errors.make && selectedMake !== "other" ? "make-error" : undefined
+          }
         />
         {selectedMake === "other" ? (
-          <label
-            htmlFor="custom-make"
-            className="form-field"
-          >
+          <label htmlFor="custom-make" className="form-field">
             <Trans>Make name *</Trans>
             <input
               data-slot="input"
@@ -79,22 +83,15 @@ export default function VehicleMakeModelFields({
               aria-invalid={Boolean(errors.make)}
               aria-describedby={errors.make ? "custom-make-error" : undefined}
             />
-            <VehicleFieldError
-              field="custom-make"
-              message={errors.make}
-            />
+            <VehicleFieldError field="custom-make" message={errors.make} />
           </label>
-        ) : <VehicleFieldError
-          field="make"
-          message={errors.make}
-        />}
+        ) : (
+          <VehicleFieldError field="make" message={errors.make} />
+        )}
       </div>
       <div className="grid gap-2">
         {selectedMake === "other" ? (
-          <label
-            htmlFor="custom-model"
-            className="form-field"
-          >
+          <label htmlFor="custom-model" className="form-field">
             <Trans>Model *</Trans>
             <input
               data-slot="input"
@@ -109,10 +106,7 @@ export default function VehicleMakeModelFields({
               aria-invalid={Boolean(errors.model)}
               aria-describedby={errors.model ? "custom-model-error" : undefined}
             />
-            <VehicleFieldError
-              field="custom-model"
-              message={errors.model}
-            />
+            <VehicleFieldError field="custom-model" message={errors.model} />
           </label>
         ) : (
           <>
@@ -128,14 +122,23 @@ export default function VehicleMakeModelFields({
                 onClearFieldError?.("model");
               }}
               disabled={!selectedMake || isLoadingModels}
-              placeholder={!selectedMake ? t`Choose a make first` : isLoadingModels ? t`Loading models...` : t`Choose a model`}
-              errorId={modelsError ? "model-catalog-error" : errors.model && selectedModel !== "other" ? "model-error" : undefined}
+              placeholder={
+                !selectedMake
+                  ? t`Choose a make first`
+                  : isLoadingModels
+                    ? t`Loading models...`
+                    : t`Choose a model`
+              }
+              errorId={
+                modelsError
+                  ? "model-catalog-error"
+                  : errors.model && selectedModel !== "other"
+                    ? "model-error"
+                    : undefined
+              }
             />
             {selectedModel === "other" ? (
-              <label
-                htmlFor="custom-model"
-                className="form-field"
-              >
+              <label htmlFor="custom-model" className="form-field">
                 <Trans>Model name *</Trans>
                 <input
                   data-slot="input"
@@ -148,24 +151,37 @@ export default function VehicleMakeModelFields({
                   placeholder={t`Enter your vehicle model`}
                   aria-required="true"
                   aria-invalid={Boolean(errors.model)}
-                  aria-describedby={errors.model ? "custom-model-error" : undefined}
+                  aria-describedby={
+                    errors.model ? "custom-model-error" : undefined
+                  }
                 />
                 <VehicleFieldError
                   field="custom-model"
                   message={errors.model}
                 />
               </label>
-            ) : <VehicleFieldError
-              field="model"
-              message={errors.model}
-            />}
+            ) : (
+              <VehicleFieldError field="model" message={errors.model} />
+            )}
           </>
         )}
-        {modelsError && <div
-          id="model-catalog-error"
-          role="alert"
-          className="text-xs text-destructive"
-        >{getVehicleFormMessage(modelsError, i18n)}</div>}
+        {modelsError && (
+          <div
+            id="model-catalog-error"
+            role="alert"
+            className="text-xs text-destructive"
+          >
+            <p>{getVehicleFormMessage(modelsError, i18n)}</p>
+            <button
+              type="button"
+              onClick={onRetryModels}
+              disabled={isLoadingModels}
+              className="button-base button-secondary mt-2 px-3 py-1.5"
+            >
+              <Trans>Retry loading models</Trans>
+            </button>
+          </div>
+        )}
       </div>
     </>
   );

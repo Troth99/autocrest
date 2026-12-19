@@ -27,11 +27,11 @@ export async function GET(request: Request) {
           await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
 
         // Fall back to the verification route if the check cannot be completed.
-        destination = assuranceError ||
+        destination =
+          assuranceError ||
           (assurance.nextLevel === "aal2" && assurance.currentLevel !== "aal2")
-          ? "/verify-2fa"
-          : "/";
-
+            ? "/verify-2fa"
+            : "/";
       }
 
       const response = NextResponse.redirect(

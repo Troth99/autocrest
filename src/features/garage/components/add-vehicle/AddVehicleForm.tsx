@@ -25,7 +25,8 @@ export default function AddVehicleForm({
   makes: VehicleMake[];
 }) {
   const { t, i18n } = useLingui();
-  const { autofill, submission, handleRegistrationChange } = useAddVehicleController(initialMakes);
+  const { autofill, submission, handleRegistrationChange } =
+    useAddVehicleController(initialMakes);
 
   return (
     <main className="page-shell">
@@ -41,7 +42,9 @@ export default function AddVehicleForm({
         <input type="hidden" name="vehicleType" value="car" />
 
         <fieldset
-          disabled={submission.isSubmitting || Boolean(submission.state.savedVehicleId)}
+          disabled={
+            submission.isSubmitting || Boolean(submission.state.savedVehicleId)
+          }
           className="contents"
         >
           <VehicleDocumentScan onExtracted={autofill.handleDocumentExtracted} />
@@ -56,7 +59,9 @@ export default function AddVehicleForm({
           />
         </fieldset>
         <fieldset
-          disabled={submission.isSubmitting || Boolean(submission.state.savedVehicleId)}
+          disabled={
+            submission.isSubmitting || Boolean(submission.state.savedVehicleId)
+          }
           className="grid min-w-0 gap-5 border-0 p-0 xl:grid-cols-2"
         >
           <VehicleBasicFields
@@ -72,6 +77,7 @@ export default function AddVehicleForm({
             onModelChange={autofill.handleModelChange}
             isLoadingModels={autofill.isLoadingModels}
             modelsError={autofill.modelsError}
+            onRetryModels={autofill.retryModels}
           />
           <VehicleRegistrationFields
             errors={submission.fieldErrors}
@@ -98,17 +104,17 @@ export default function AddVehicleForm({
           <VehicleAdditionalDetails
             errors={submission.fieldErrors}
             onClearFieldError={submission.clearFieldError}
-
           />
         </fieldset>
 
         {submission.state.error &&
-          (submission.state.error !== "Please correct the highlighted fields." ||
+          (submission.state.error !==
+            "Please correct the highlighted fields." ||
             Object.values(submission.fieldErrors).some(Boolean)) && (
-          <p role="alert" className="text-sm text-destructive">
-            {getVehicleFormMessage(submission.state.error, i18n)}
-          </p>
-        )}
+            <p role="alert" className="text-sm text-destructive">
+              {getVehicleFormMessage(submission.state.error, i18n)}
+            </p>
+          )}
         <div className="flex flex-wrap items-center justify-end gap-3">
           <Link
             href="/garrage"
@@ -118,7 +124,9 @@ export default function AddVehicleForm({
             })}
           >
             <X className="size-5" aria-hidden="true" />
-            {submission.state.savedVehicleId ? t`Continue to garage` : t`Cancel`}
+            {submission.state.savedVehicleId
+              ? t`Continue to garage`
+              : t`Cancel`}
           </Link>
           <SubmittingFormAddCar
             savedVehicleId={submission.state.savedVehicleId}

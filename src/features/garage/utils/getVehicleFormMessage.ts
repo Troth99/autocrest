@@ -1,5 +1,6 @@
 import type { I18n, MessageDescriptor } from "@lingui/core";
 import { msg } from "@lingui/core/macro";
+import { getSharedFormMessage } from "@/shared/utils/getSharedFormMessage";
 
 const messages: Record<string, MessageDescriptor> = {
   "A primary vehicle is already set. Uncheck 'Set as my primary vehicle' to add another vehicle.": msg`A primary vehicle is already set. Uncheck 'Set as my primary vehicle' to add another vehicle.`,
@@ -49,17 +50,9 @@ const messages: Record<string, MessageDescriptor> = {
   "Photo upload failed. Please try again.": msg`Photo upload failed. Please try again.`,
   "Could not attach the photo to the vehicle.": msg`Could not attach the photo to the vehicle.`,
   "Photo upload failed and its uploaded files could not be cleaned up.": msg`Photo upload failed and its uploaded files could not be cleaned up.`,
-  "Choose a JPG, PNG or WebP image under 2 MB.": msg`Choose a JPG, PNG or WebP image under 2 MB.`,
   "Could not save the vehicle. Please try again.": msg`Could not save the vehicle. Please try again.`,
   "Your vehicle is saved, but its photo could not be uploaded. Retry below or continue to the garage.": msg`Your vehicle is saved, but its photo could not be uploaded. Retry below or continue to the garage.`,
   "Could not load models.": msg`Could not load models.`,
-  "This image could not be opened. Please choose another photo.": msg`This image could not be opened. Please choose another photo.`,
-  "Your browser could not prepare the image.": msg`Your browser could not prepare the image.`,
-  "Your browser could not create a WebP image.": msg`Your browser could not create a WebP image.`,
-  "The prepared image is too large. Please choose another photo.": msg`The prepared image is too large. Please choose another photo.`,
-  "Please sign in again.": msg`Please sign in again.`,
-  "Could not verify your session. Please try again.": msg`Could not verify your session. Please try again.`,
-  "Please complete two-factor authentication first.": msg`Please complete two-factor authentication first.`,
   "Enter a 2-letter code, such as BG.": msg`Enter a 2-letter code, such as BG.`,
   "Enter a 3-letter code, such as EUR.": msg`Enter a 3-letter code, such as EUR.`,
   "Enter a valid date.": msg`Enter a valid date.`,
@@ -72,13 +65,21 @@ export function getVehicleFormMessage(message: string, i18n: I18n) {
   const t = i18n._.bind(i18n);
   const descriptor = messages[message];
   if (descriptor) return t(descriptor);
-  if (message.startsWith("Invalid ISO date")) return t(messages["Enter a valid date."]);
-  if (message.startsWith("Invalid option") || message.startsWith("Invalid input")) return t(messages["Choose a valid option."]);
-  if (message.startsWith("Too big") || message.startsWith("Too small")) return t(messages["Enter a valid number within the allowed range."]);
-  const saveError = message.match(/^Could not save the vehicle \((.+)\)\. Please try again\.$/);
+  if (message.startsWith("Invalid ISO date"))
+    return t(messages["Enter a valid date."]);
+  if (
+    message.startsWith("Invalid option") ||
+    message.startsWith("Invalid input")
+  )
+    return t(messages["Choose a valid option."]);
+  if (message.startsWith("Too big") || message.startsWith("Too small"))
+    return t(messages["Enter a valid number within the allowed range."]);
+  const saveError = message.match(
+    /^Could not save the vehicle \((.+)\)\. Please try again\.$/,
+  );
   if (saveError) {
     const code = saveError[1];
     return t(msg`Could not save the vehicle (${code}). Please try again.`);
   }
-  return message;
+  return getSharedFormMessage(message, i18n);
 }

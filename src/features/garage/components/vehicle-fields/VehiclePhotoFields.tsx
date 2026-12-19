@@ -61,8 +61,12 @@ export default function VehiclePhotoFields({
 
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only"><Trans>Vehicle photo</Trans></legend>
-      <h2 className="section-title"><Trans>Vehicle photo</Trans></h2>
+      <legend className="sr-only">
+        <Trans>Vehicle photo</Trans>
+      </legend>
+      <h2 className="section-title">
+        <Trans>Vehicle photo</Trans>
+      </h2>
       <p id="vehicle-photo-help" className="mt-1 text-sm text-muted">
         <Trans>Choose a JPG, PNG or WebP image. Maximum 2 MB.</Trans>
       </p>
@@ -125,8 +129,13 @@ export default function VehiclePhotoFields({
 
         {photoFile && (
           <p role="status" className="truncate text-xs text-muted">
-            {photoFile.name} · {i18n.number(photoFile.size / (1024 * 1024), { maximumFractionDigits: 2 })} MB
-            {" · "}<Trans>Ready to save</Trans>
+            {photoFile.name} ·{" "}
+            {i18n.number(photoFile.size / (1024 * 1024), {
+              maximumFractionDigits: 2,
+            })}{" "}
+            MB
+            {" · "}
+            <Trans>Ready to save</Trans>
           </p>
         )}
 

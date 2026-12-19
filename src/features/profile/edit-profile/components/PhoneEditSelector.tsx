@@ -1,7 +1,5 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 
-
-
 import PhoneInput, { getCountries } from "react-phone-number-input";
 import phoneLabels from "react-phone-number-input/locale/en.json";
 import "react-phone-number-input/style.css";
@@ -15,21 +13,31 @@ type Props = {
   error: string | null;
 };
 
-export default function PhoneEditSelector({ value, onChange, error, disabled }: Props) {
+export default function PhoneEditSelector({
+  value,
+  onChange,
+  error,
+  disabled,
+}: Props) {
   const { t, i18n } = useLingui();
   const countryNames = new Intl.DisplayNames([i18n.locale], { type: "region" });
   const labels = {
     ...phoneLabels,
-    ...Object.fromEntries(getCountries().map((country) => [
-      country, countryNames.of(country) ?? country,
-    ])),
+    ...Object.fromEntries(
+      getCountries().map((country) => [
+        country,
+        countryNames.of(country) ?? country,
+      ]),
+    ),
     country: t`Phone country`,
     phone: t`Phone number`,
     ZZ: t`International`,
   };
   return (
     <div className="form-field">
-      <label htmlFor="phone"><Trans>Phone number</Trans></label>
+      <label htmlFor="phone">
+        <Trans>Phone number</Trans>
+      </label>
 
       <PhoneInput
         labels={labels}

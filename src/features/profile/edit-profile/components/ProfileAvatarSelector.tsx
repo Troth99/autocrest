@@ -51,7 +51,7 @@ export default function ProfileAvatarSelector({
 
     setAvatarError(null);
     readerRef.current?.abort();
-    
+
     const fileReader = new FileReader();
     readerRef.current = fileReader;
 
@@ -142,7 +142,9 @@ export default function ProfileAvatarSelector({
           </div>
           {avatarFile && (
             <p role="status" className="truncate text-xs text-muted">
-              {avatarFile.name}{" · "}<Trans>Ready to save</Trans>
+              {avatarFile.name}
+              {" · "}
+              <Trans>Ready to save</Trans>
             </p>
           )}
           {avatarError && (

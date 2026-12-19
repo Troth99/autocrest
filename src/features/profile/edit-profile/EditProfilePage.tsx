@@ -10,7 +10,6 @@ import ProfileDetailsFields from "@/features/profile/edit-profile/components/Pro
 import ProfileFormActions from "@/features/profile/edit-profile/components/ProfileFormActions";
 
 export default function EditProfilePage() {
-  
   const form = useEditProfileForm();
 
   if (!form.user) return null;
@@ -18,7 +17,9 @@ export default function EditProfilePage() {
   return (
     <main className="mx-auto w-full max-w-7xl px-5 py-8 sm:px-8 sm:py-10">
       <div>
-        <h1 className="page-title"><Trans>Update your profile</Trans></h1>
+        <h1 className="page-title">
+          <Trans>Update your profile</Trans>
+        </h1>
         <p className="mt-2 section-description sm:text-base">
           <Trans>Update the information shown on your AutoCrest account.</Trans>
         </p>
@@ -49,7 +50,10 @@ export default function EditProfilePage() {
             avatarPreview={form.avatarPreview}
             avatarFile={form.avatarFile}
             avatarUrl={form.user.avatarUrl ?? ""}
-            initials={getInitials(form.user.fullName ?? "", form.user.email ?? "")}
+            initials={getInitials(
+              form.user.fullName ?? "",
+              form.user.email ?? "",
+            )}
             isSaving={form.isSaving}
             avatarError={form.avatarError}
             setAvatarFile={form.setAvatarFile}

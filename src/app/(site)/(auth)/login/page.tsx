@@ -1,6 +1,8 @@
 import LoginForm from "@/features/auth/components/LoginForm";
 
-export default async function LoginPage({ searchParams }: {
+export default async function LoginPage({
+  searchParams,
+}: {
   searchParams: Promise<{ password_reset?: string }>;
 }) {
   const { password_reset } = await searchParams;

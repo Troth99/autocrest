@@ -14,12 +14,19 @@ export default function RegisterForm() {
   return (
     <section className="auth-form-card" aria-labelledby="register-title">
       <div className="mb-7">
-        <span className="eyebrow"><Trans>AUTOCREST ACCOUNT</Trans></span>
+        <span className="eyebrow">
+          <Trans>AUTOCREST ACCOUNT</Trans>
+        </span>
         <h1 id="register-title" className="auth-form-title">
-          <Trans>Create your <span className="text-accent-text">account</span></Trans>
+          <Trans>
+            Create your <span className="text-accent-text">account</span>
+          </Trans>
         </h1>
         <p className="mt-3.5 text-[0.9375rem] leading-[1.55] text-muted">
-          <Trans>Keep your vehicles, service history, and maintenance plans in one place.</Trans>
+          <Trans>
+            Keep your vehicles, service history, and maintenance plans in one
+            place.
+          </Trans>
         </p>
       </div>
 
@@ -68,7 +75,7 @@ export default function RegisterForm() {
           autoComplete="new-password"
           error={errors.password}
           name="password"
-            disabled={isSubmitting}
+          disabled={isSubmitting}
         />
         <PasswordField
           id="confirm-password"
@@ -76,7 +83,7 @@ export default function RegisterForm() {
           autoComplete="new-password"
           error={errors.confirmPassword}
           name="confirmPassword"
-            disabled={isSubmitting}
+          disabled={isSubmitting}
         />
 
         <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-[1.45] text-muted">
@@ -87,7 +94,9 @@ export default function RegisterForm() {
             type="checkbox"
             required
           />
-          <span><Trans>I agree to the Terms and Privacy Policy.</Trans></span>
+          <span>
+            <Trans>I agree to the Terms and Privacy Policy.</Trans>
+          </span>
         </label>
 
         <Button
@@ -96,7 +105,11 @@ export default function RegisterForm() {
           size="lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? <Trans>Creating account...</Trans> : <Trans>Create account</Trans>}
+          {isSubmitting ? (
+            <Trans>Creating account...</Trans>
+          ) : (
+            <Trans>Create account</Trans>
+          )}
         </Button>
       </form>
 

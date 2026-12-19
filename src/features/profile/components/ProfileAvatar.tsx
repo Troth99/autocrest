@@ -22,17 +22,28 @@ export default function ProfileAvatar({
   priority?: boolean;
 }) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
-  const [failedOptimizedSrc, setFailedOptimizedSrc] = useState<string | null>(null);
+  const [failedOptimizedSrc, setFailedOptimizedSrc] = useState<string | null>(
+    null,
+  );
   const optimizeImage = Boolean(
-    src?.startsWith("https://lh3.googleusercontent.com/a/") && src !== failedOptimizedSrc,
+    src?.startsWith("https://lh3.googleusercontent.com/a/") &&
+    src !== failedOptimizedSrc,
   );
   const showImage = Boolean(src && src !== failedSrc);
 
   return (
-    <span className={cn("relative inline-flex shrink-0 overflow-hidden rounded-full", className)}>
+    <span
+      className={cn(
+        "relative inline-flex shrink-0 overflow-hidden rounded-full",
+        className,
+      )}
+    >
       <span
         aria-hidden={showImage}
-        className={cn("flex size-full items-center justify-center", fallbackClassName)}
+        className={cn(
+          "flex size-full items-center justify-center",
+          fallbackClassName,
+        )}
       >
         {initials}
       </span>

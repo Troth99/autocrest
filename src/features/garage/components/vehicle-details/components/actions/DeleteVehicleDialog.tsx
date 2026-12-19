@@ -8,7 +8,7 @@ import { Dialog } from "@base-ui/react/dialog";
 import Modal from "@/shared/components/Modal/Modal";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { deleteVehicle } from "@/features/garage/services/vehicles.service";
+import { deleteVehicle } from "@/features/garage/actions/vehicles.actions";
 
 type Props = {
   open: boolean;
@@ -39,7 +39,11 @@ export default function DeleteVehicleDialog({
       router.refresh();
     } catch (error) {
       setError(
-        getVehicleDetailsError(error instanceof Error ? error.message : "", i18n, t`Could not delete the vehicle. Please try again.`),
+        getVehicleDetailsError(
+          error instanceof Error ? error.message : "",
+          i18n,
+          t`Could not delete the vehicle. Please try again.`,
+        ),
       );
       setIsDeleting(false);
     }
@@ -66,8 +70,10 @@ export default function DeleteVehicleDialog({
       </Dialog.Title>
 
       <Dialog.Description className="mt-3 text-sm text-muted">
-        <Trans>This vehicle and its photos will be permanently deleted. This action
-        cannot be undone.</Trans>
+        <Trans>
+          This vehicle and its photos will be permanently deleted. This action
+          cannot be undone.
+        </Trans>
       </Dialog.Description>
 
       {error && (

@@ -4,13 +4,12 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import { Check } from "lucide-react";
 import { PasswordField } from "@/features/auth/components/PasswordField";
-import { changePassword } from "@/features/auth/services/change-password.service";
+import { changePassword } from "@/features/auth/actions/change-password.actions";
 import {
   validateChangePasswordForm,
   type ChangePasswordFormValues,
 } from "@/features/auth/validators/change-password.validator";
 import SubmitChangePasswordButton from "./SubmitChangePasswordButton";
-
 
 export default function ChangePasswordForm() {
   const { t, i18n } = useLingui();
@@ -42,7 +41,10 @@ export default function ChangePasswordForm() {
       await changePassword(formdata);
       setSuccess(true);
     } catch (cause) {
-      let message = cause instanceof Error ? cause.message : t`Could not change your password. Please try again.`;
+      let message =
+        cause instanceof Error
+          ? cause.message
+          : t`Could not change your password. Please try again.`;
       switch (message) {
         case "Please sign in again.":
           message = t`Please sign in again.`;
@@ -68,22 +70,21 @@ export default function ChangePasswordForm() {
     }
   }
 
-
   return success ? (
-      <div className="grid gap-5">
-        <p role="status" className="password-security-notice">
-          <Check className="size-5 shrink-0" aria-hidden="true" />
-          <Trans>Your password has been changed successfully.</Trans>
-        </p>
-        <div className="flex justify-end">
-          <Link
-            href="/profile"
-            className="button-base button-secondary px-5 py-2.5 text-sm"
-          >
-            <Trans>Back to profile</Trans>
-          </Link>
-        </div>
+    <div className="grid gap-5">
+      <p role="status" className="password-security-notice">
+        <Check className="size-5 shrink-0" aria-hidden="true" />
+        <Trans>Your password has been changed successfully.</Trans>
+      </p>
+      <div className="flex justify-end">
+        <Link
+          href="/profile"
+          className="button-base button-secondary px-5 py-2.5 text-sm"
+        >
+          <Trans>Back to profile</Trans>
+        </Link>
       </div>
+    </div>
   ) : (
     <form
       className="grid gap-5"

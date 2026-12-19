@@ -55,7 +55,6 @@ export async function getVehicles(): Promise<Vehicle[]> {
 
 export async function addVehicle(input: unknown) {
   return await runVehicleMutation(async () => {
-
     const { supabase, user } = await requireUserWithMfa();
     const values = addVehicleSchema.parse(input);
 
@@ -157,7 +156,6 @@ export async function updateVehicle(
   formData: FormData,
 ): Promise<VehicleFormState> {
   const result = await runVehicleMutation(async () => {
-
     const { supabase, user } = await requireUserWithMfa();
 
     const vehicle = await findOwnedVehicle(supabase, user.id, vehicleId);
@@ -207,7 +205,6 @@ export async function updateVehicle(
 
 export async function updateVehicleMileage(vehicleId: string, input: unknown) {
   return await runVehicleMutation(async () => {
-
     const { supabase, user } = await requireUserWithMfa();
 
     const vehicle = await findOwnedVehicle(supabase, user.id, vehicleId);
@@ -237,16 +234,16 @@ export async function updateVehicleMileage(vehicleId: string, input: unknown) {
         mileageRecordedAt: recordedAt,
         ...(values.mode !== "reading"
           ? {
-            mileageAdjustment: {
-              kind: values.mode,
-              reason: values.reason,
-              previousMileageKm: vehicle.mileageKm,
-              previousRecordedAt: vehicle.mileageRecordedAt,
-              mileageKm: values.mileageKm,
-              recordedAt: recordedAt,
-              adjustedAt: new Date().toISOString(),
-            },
-          }
+              mileageAdjustment: {
+                kind: values.mode,
+                reason: values.reason,
+                previousMileageKm: vehicle.mileageKm,
+                previousRecordedAt: vehicle.mileageRecordedAt,
+                mileageKm: values.mileageKm,
+                recordedAt: recordedAt,
+                adjustedAt: new Date().toISOString(),
+              },
+            }
           : {}),
       })
       .eq("id", vehicleId)
@@ -273,7 +270,6 @@ export async function updateVehicleMileage(vehicleId: string, input: unknown) {
 
 export async function setPrimaryVehicle(vehicleId: string) {
   return await runVehicleMutation(async () => {
-
     const { supabase } = await requireUserWithMfa();
 
     if (!z.uuid().safeParse(vehicleId).success) {
@@ -293,7 +289,6 @@ export async function setPrimaryVehicle(vehicleId: string) {
 
 export async function deleteVehicle(vehicleId: string) {
   return await runVehicleMutation(async () => {
-
     const { supabase, user } = await requireUserWithMfa();
 
     // Verify ownership before deleting any files.

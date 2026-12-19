@@ -3,8 +3,8 @@
 import { resolveVehicleMakeModel } from "@/features/garage/utils/resolveVehicleMakeModel";
 import { useRouter } from "next/navigation";
 import { useActionState, useState } from "react";
-import { addVehicle } from "@/features/garage/services/vehicles.service";
-import { uploadVehiclePhoto } from "@/features/garage/services/vehicle-photo.service";
+import { addVehicle } from "@/features/garage/actions/vehicles.actions";
+import { uploadVehiclePhoto } from "@/features/garage/actions/vehicle-photo.actions";
 import { prepareVehiclePhotoUpload } from "@/shared/utils/prepareImageUpload";
 import type {
   VehicleFormErrors,

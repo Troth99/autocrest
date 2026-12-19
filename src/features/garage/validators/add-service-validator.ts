@@ -13,7 +13,7 @@ function optionalNumber(
 ) {
   return trimmedText
     .refine((value) => value === "" || isValid(value), message)
-    .transform((value) => value === "" ? null : Number(value))
+    .transform((value) => (value === "" ? null : Number(value)))
     .pipe(numberSchema.nullable());
 }
 
@@ -43,56 +43,117 @@ const optionalFluidQuantity = optionalNumber(
   z.number().positive().max(9999999999.99, "Quantity is too large."),
 );
 
-export const addServiceSchema = z.object({
-  serviceType: trimmedText.min(1, "Select a service.").pipe(z.enum([
-    "oil", "brakes", "tires", "battery", "timing", "transmission", "drivetrain",
-    "suspension", "air-conditioning", "cooling", "electrical", "engine", "exhaust", "bodywork", "other",
-  ], { error: "Select a valid service." })),
-  customServiceType: trimmedText,
-  visitReason: z.enum(["", "scheduled", "repair", "diagnostics", "recall", "other"],
-    { error: "Select a valid reason." }).transform((value) => value || null),
-  customVisitReason: trimmedText,
-  serviceDate: z.string().min(1, "Service date is required.")
-    .pipe(z.iso.date("Enter a valid date.")),
-  mileageKm: trimmedText.min(1, "Mileage is required.")
-    .regex(/^\d+$/, "Enter a whole number, zero or greater.")
-    .transform(Number)
-    .pipe(z.number().int().min(0).max(2147483647, "Mileage is too large.")),
-  provider: optionalText,
-  workPerformed: optionalText,
-  partsCost: optionalCost,
-  laborCost: optionalCost,
-  symptoms: optionalText,
-  partName: optionalText,
-  partBrand: optionalText,
-  partNumber: optionalText,
-  partQuantity: optionalPartQuantity,
-  fluidType: z.enum(["", "engine-oil", "transmission-oil", "gear-oil", "power-steering-fluid", "brake-fluid", "coolant", "other"],
-    { error: "Select a valid fluid." }).transform((value) => value || null),
-  customFluidType: trimmedText,
-  fluidSpecification: optionalText,
-  fluidQuantity: optionalFluidQuantity,
-  serviceOutcome: z.enum(["", "completed", "partial", "follow-up"],
-    { error: "Select a valid service outcome." }).transform((value) => value || null),
-  invoiceNumber: optionalText,
-  recommendedWork: optionalText,
-  notes: optionalText,
-  nextServiceDate: optionalDate,
-  nextServiceMileageKm: optionalMileage,
-})
-  .refine((values) => values.serviceType !== "other" || values.customServiceType.length > 0, {
-    message: "Specify the service.", path: ["customServiceType"],
+export const addServiceSchema = z
+  .object({
+    serviceType: trimmedText
+      .min(1, "Select a service.")
+      .pipe(
+        z.enum(
+          [
+            "oil",
+            "brakes",
+            "tires",
+            "battery",
+            "timing",
+            "transmission",
+            "drivetrain",
+            "suspension",
+            "air-conditioning",
+            "cooling",
+            "electrical",
+            "engine",
+            "exhaust",
+            "bodywork",
+            "other",
+          ],
+          { error: "Select a valid service." },
+        ),
+      ),
+    customServiceType: trimmedText,
+    visitReason: z
+      .enum(["", "scheduled", "repair", "diagnostics", "recall", "other"], {
+        error: "Select a valid reason.",
+      })
+      .transform((value) => value || null),
+    customVisitReason: trimmedText,
+    serviceDate: z
+      .string()
+      .min(1, "Service date is required.")
+      .pipe(z.iso.date("Enter a valid date.")),
+    mileageKm: trimmedText
+      .min(1, "Mileage is required.")
+      .regex(/^\d+$/, "Enter a whole number, zero or greater.")
+      .transform(Number)
+      .pipe(z.number().int().min(0).max(2147483647, "Mileage is too large.")),
+    provider: optionalText,
+    workPerformed: optionalText,
+    partsCost: optionalCost,
+    laborCost: optionalCost,
+    symptoms: optionalText,
+    partName: optionalText,
+    partBrand: optionalText,
+    partNumber: optionalText,
+    partQuantity: optionalPartQuantity,
+    fluidType: z
+      .enum(
+        [
+          "",
+          "engine-oil",
+          "transmission-oil",
+          "gear-oil",
+          "power-steering-fluid",
+          "brake-fluid",
+          "coolant",
+          "other",
+        ],
+        { error: "Select a valid fluid." },
+      )
+      .transform((value) => value || null),
+    customFluidType: trimmedText,
+    fluidSpecification: optionalText,
+    fluidQuantity: optionalFluidQuantity,
+    serviceOutcome: z
+      .enum(["", "completed", "partial", "follow-up"], {
+        error: "Select a valid service outcome.",
+      })
+      .transform((value) => value || null),
+    invoiceNumber: optionalText,
+    recommendedWork: optionalText,
+    notes: optionalText,
+    nextServiceDate: optionalDate,
+    nextServiceMileageKm: optionalMileage,
   })
-  .refine((values) => values.visitReason !== "other" || values.customVisitReason.length > 0, {
-    message: "Specify the reason for your visit.", path: ["customVisitReason"],
-  })
-  .refine((values) => values.fluidType !== "other" || values.customFluidType.length > 0, {
-    message: "Specify the fluid.", path: ["customFluidType"],
-  })
+  .refine(
+    (values) =>
+      values.serviceType !== "other" || values.customServiceType.length > 0,
+    {
+      message: "Specify the service.",
+      path: ["customServiceType"],
+    },
+  )
+  .refine(
+    (values) =>
+      values.visitReason !== "other" || values.customVisitReason.length > 0,
+    {
+      message: "Specify the reason for your visit.",
+      path: ["customVisitReason"],
+    },
+  )
+  .refine(
+    (values) =>
+      values.fluidType !== "other" || values.customFluidType.length > 0,
+    {
+      message: "Specify the fluid.",
+      path: ["customFluidType"],
+    },
+  )
   // Discard descriptions for hidden Other fields before inserting the validated values.
   .transform((values) => ({
     ...values,
-    customServiceType: values.serviceType === "other" ? values.customServiceType : null,
-    customVisitReason: values.visitReason === "other" ? values.customVisitReason : null,
-    customFluidType: values.fluidType === "other" ? values.customFluidType : null,
+    customServiceType:
+      values.serviceType === "other" ? values.customServiceType : null,
+    customVisitReason:
+      values.visitReason === "other" ? values.customVisitReason : null,
+    customFluidType:
+      values.fluidType === "other" ? values.customFluidType : null,
   }));

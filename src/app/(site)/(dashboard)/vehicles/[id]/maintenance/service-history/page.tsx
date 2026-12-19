@@ -1,22 +1,24 @@
 import ViewAllServicesHistory from "@/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory";
 
 import notFound from "../../not-found";
-import { getVehicleReports } from "@/features/garage/services/vehicle-record.service";
+import { getVehicleReports } from "@/features/garage/actions/vehicle-record.actions";
 import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
+export default async function VehicleServiceHistory({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const vehicleReports = await getVehicleReports(id);
 
-export default async function VehicleServiceHistory({ params, }: { params: Promise<{ id: string }> }) {
-
-    const { id } = await params;
-    const vehicleReports = await getVehicleReports(id)
-
- if (!vehicleReports) {
+  if (!vehicleReports) {
     notFound();
   }
-    return (
-        <>
-            <ScrollReset />
-            <ViewAllServicesHistory vehicleId={id} vehicleReports={vehicleReports} />
-        </>
-    )
+  return (
+    <>
+      <ScrollReset />
+      <ViewAllServicesHistory vehicleId={id} vehicleReports={vehicleReports} />
+    </>
+  );
 }

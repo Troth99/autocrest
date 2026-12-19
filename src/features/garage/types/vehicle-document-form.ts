@@ -20,5 +20,8 @@ export type VehicleDocumentFieldProps = {
   onClearFieldError?: (field: keyof VehicleFormErrors) => void;
   values?: Partial<VehicleDocumentFormValues>;
   defaultValues?: Vehicle;
-  onFieldChange?: (field: keyof VehicleDocumentFormValues, value: string) => void;
+  onFieldChange?: (
+    field: keyof VehicleDocumentFormValues,
+    value: string,
+  ) => void;
 };

@@ -9,10 +9,9 @@ import { PasswordField } from "@/features/auth/components/PasswordField";
 import { resetPassword } from "@/features/auth/services/password-recovery.service";
 import { validateResetPassword } from "@/features/auth/validators/password-recovery.validator";
 import type { ResetPasswordValues } from "@/features/auth/validators/password-recovery.validator";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 
 export default function ResetPasswordForm() {
-
   const { t, i18n } = useLingui();
   const inputId = useId();
 
@@ -70,8 +69,10 @@ export default function ResetPasswordForm() {
             break;
         }
         if ("code" in cause) {
-          if (cause.code === "same_password") message = t`New password must be different from your current password.`;
-          if (cause.code === "weak_password") message = t`Please choose a stronger password.`;
+          if (cause.code === "same_password")
+            message = t`New password must be different from your current password.`;
+          if (cause.code === "weak_password")
+            message = t`Please choose a stronger password.`;
         }
       }
       setError(message);
@@ -82,7 +83,9 @@ export default function ResetPasswordForm() {
 
   return (
     <section aria-labelledby={`${inputId}-title`}>
-      <span className="eyebrow"><Trans>ACCOUNT RECOVERY</Trans></span>
+      <span className="eyebrow">
+        <Trans>ACCOUNT RECOVERY</Trans>
+      </span>
       <h1 id={`${inputId}-title`} className="auth-form-title mt-4">
         <Trans>Choose a new password</Trans>
       </h1>
@@ -121,7 +124,9 @@ export default function ResetPasswordForm() {
               label={t`New password`}
               error={errors.newPassword}
               name="newPassword"
-              onChange={() => setErrors((current) => ({ ...current, newPassword: undefined }))}
+              onChange={() =>
+                setErrors((current) => ({ ...current, newPassword: undefined }))
+              }
             />
             <PasswordField
               id={`${inputId}-confirm`}
@@ -129,7 +134,12 @@ export default function ResetPasswordForm() {
               hint={null}
               error={errors.confirmPassword}
               name="confirmPassword"
-              onChange={() => setErrors((current) => ({ ...current, confirmPassword: undefined }))}
+              onChange={() =>
+                setErrors((current) => ({
+                  ...current,
+                  confirmPassword: undefined,
+                }))
+              }
             />
           </fieldset>
           {error && (

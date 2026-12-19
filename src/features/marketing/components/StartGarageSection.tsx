@@ -21,10 +21,17 @@ export default async function StartGarageSection() {
             id="start-garage-title"
             className="max-w-md text-3xl font-semibold leading-[1.06] tracking-tight text-white sm:text-4xl lg:text-5xl"
           >
-            <Trans>Ready for the<br />road ahead?</Trans>
+            <Trans>
+              Ready for the
+              <br />
+              road ahead?
+            </Trans>
           </h2>
           <p className="mt-3 max-w-sm text-sm leading-6 text-white/90 sm:text-base">
-            <Trans>Keep your vehicles, their history and next steps together in one simple garage.</Trans>
+            <Trans>
+              Keep your vehicles, their history and next steps together in one
+              simple garage.
+            </Trans>
           </p>
           <Link
             href="/register"

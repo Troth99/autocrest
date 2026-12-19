@@ -18,12 +18,13 @@ export default function VehiclAdditionalDetails({
   const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only"><Trans>Additional details</Trans></legend>
-      <h2 className="section-title"><Trans>Additional details</Trans></h2>
-      <label
-        htmlFor="description"
-        className="mt-4 form-field"
-      >
+      <legend className="sr-only">
+        <Trans>Additional details</Trans>
+      </legend>
+      <h2 className="section-title">
+        <Trans>Additional details</Trans>
+      </h2>
+      <label htmlFor="description" className="mt-4 form-field">
         <Trans>Description</Trans>
         <textarea
           id="description"
@@ -31,15 +32,14 @@ export default function VehiclAdditionalDetails({
           onInput={() => onClearFieldError?.("description")}
           defaultValue={defaultValues?.description ?? ""}
           aria-invalid={Boolean(errors.description)}
-          aria-describedby={errors.description ? "description-error" : undefined}
+          aria-describedby={
+            errors.description ? "description-error" : undefined
+          }
           rows={4}
           placeholder={t`Notes about your vehicle, modifications, or anything else you want to remember.`}
           className="form-textarea"
         />
-        <VehicleFieldError
-          field="description"
-          message={errors.description}
-        />
+        <VehicleFieldError field="description" message={errors.description} />
       </label>
 
       <label
@@ -60,10 +60,7 @@ export default function VehiclAdditionalDetails({
             <Trans>The vehicle you use most often.</Trans>
           </span>
         </span>
-        <VehicleFieldError
-          field="isPrimary"
-          message={errors.isPrimary}
-        />
+        <VehicleFieldError field="isPrimary" message={errors.isPrimary} />
       </label>
     </fieldset>
   );

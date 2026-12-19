@@ -3,9 +3,7 @@ import { Trans } from "@lingui/react/macro";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import type { Props as VehicleAddServiceProps } from "@/features/garage/types/add-service-form";
 
-export default function ServiceReminder({
-  errors,
-}: VehicleAddServiceProps) {
+export default function ServiceReminder({ errors }: VehicleAddServiceProps) {
   return (
     <section
       aria-labelledby="next-service-reminder-heading"

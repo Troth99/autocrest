@@ -318,7 +318,7 @@ msgstr "Velg et JPEG-, PNG- eller WebP-bilde."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:36
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:35
-#: src/features/garage/utils/getVehicleFormMessage.ts:52
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Velg et JPG-, PNG- eller WebP-bilde under 2 MB."
 
@@ -506,7 +506,7 @@ msgid "Could not remove photo."
 msgstr "Kunne ikke fjerne bildet."
 
 #: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:36
-#: src/features/garage/services/vehicle-expensses.service.ts:41
+#: src/features/garage/actions/vehicle-expenses.actions.ts:41
 msgid "Could not save the expense. Please try again."
 msgstr "Utgiften kunne ikke lagres. Prøv igjen."
 
@@ -551,7 +551,7 @@ msgstr "Kunne ikke validere de hentede opplysningene."
 msgid "Could not verify your session."
 msgstr "Kunne ikke bekrefte økten din."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:61
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Kunne ikke bekrefte økten din. Prøv igjen."
 
@@ -1460,7 +1460,7 @@ msgstr "Kunne ikke laste opp bildet."
 msgid "Photo upload failed. Please try again."
 msgstr "Opplasting av bildet mislyktes. Prøv igjen."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:62
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Fullfør tofaktorautentisering først."
 
@@ -1472,7 +1472,7 @@ msgstr "Rett opp de markerte feltene."
 msgid "Please select a document image."
 msgstr "Velg et bilde av dokumentet."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:60
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Logg inn på nytt."
 
@@ -1952,7 +1952,7 @@ msgstr "Gemini-prosjektet har nådd kvoten eller grensen for forespørsler. Sjek
 msgid "The image must be 5 MB or smaller."
 msgstr "Bildet må være på 5 MB eller mindre."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:59
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Det klargjorte bildet er for stort. Velg et annet bilde."
 
@@ -1992,7 +1992,7 @@ msgstr "Kjøretøyet du bruker oftest."
 msgid "This cost will also appear in your vehicle expenses."
 msgstr "Denne kostnaden vises også i kjøretøyutgiftene dine."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:56
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Kunne ikke åpne dette bildet. Velg et annet bilde."
 
@@ -2215,11 +2215,11 @@ msgstr "År"
 msgid "Your account is not allowed to save this vehicle. Check the vehicles access policies."
 msgstr "Kontoen din har ikke tillatelse til å lagre dette kjøretøyet. Sjekk tilgangsreglene for kjøretøy."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:58
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Nettleseren din kunne ikke lage et WebP-bilde."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:57
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Nettleseren din kunne ikke klargjøre bildet."
 
@@ -2295,3 +2295,7 @@ msgstr "hk"
 #: src/features/garage/components/vehicle-report/VehicleReportPdf.tsx:175
 msgid "km"
 msgstr "km"
+
+#: src/features/garage/components/vehicle-fields/VehicleMakeModelFields.tsx:180
+msgid "Retry loading models"
+msgstr "Pr?v ? laste modellene p? nytt"

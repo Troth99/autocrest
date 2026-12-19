@@ -1,16 +1,23 @@
 "use server";
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 
 import { addServiceSchema } from "@/features/garage/validators/add-service-validator";
 import { initialValues } from "@/features/garage/constants/add-service-form";
-import type { AddServiceFormValues, AddServiceFormState } from "@/features/garage/types/add-service-form";
+import type {
+  AddServiceFormValues,
+  AddServiceFormState,
+} from "@/features/garage/types/add-service-form";
 import type {
   VehicleServiceRecord,
   VehicleServiceRecordDetails,
 } from "@/features/garage/types/vehicle-service-record";
-import { fluidTypeLabels, serviceOutcomeLabels, vehicleServiceLabels } from "@/features/garage/constants/vehicle-service-labels";
+import {
+  fluidTypeLabels,
+  serviceOutcomeLabels,
+  vehicleServiceLabels,
+} from "@/features/garage/constants/vehicle-service-labels";
 import { visitReasonLabels } from "@/features/garage/constants/visit-reason-labels";
 import { formatVehicleValue } from "@/features/garage/utils/formatVehicleValue";
 import { getFieldErrors } from "@/shared/validators/getFieldErrors";
@@ -109,7 +116,9 @@ export async function getVehicleReportById(
     fluidTypeLabel: formatVehicleValue(
       data.fluidType === "other"
         ? data.customFluidType
-        : data.fluidType ? fluidTypeLabels[data.fluidType] : null,
+        : data.fluidType
+          ? fluidTypeLabels[data.fluidType]
+          : null,
     ),
     serviceOutcomeLabel: formatVehicleValue(
       data.serviceOutcome ? serviceOutcomeLabels[data.serviceOutcome] : null,

@@ -27,15 +27,16 @@ export default function useEditVehicleCatalog(
   );
   const catalog = useVehicleCatalog(
     makes,
-    () => { },
+    () => {},
     savedMake?.id ?? "other",
     initialModels,
   );
 
   function handleMakeChange(makeId: string) {
-    if (makeId === catalog.selectedMake) return;
+    if (makeId === catalog.selectedMake && !catalog.modelsError) return false;
     void catalog.handleMakeChange(makeId);
     setSelectedModel("");
+    return true;
   }
 
   return {

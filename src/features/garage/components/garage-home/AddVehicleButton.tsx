@@ -21,7 +21,8 @@ export default function AddVehicleButton() {
         // Prepare the selected vehicle type before navigation.
         onPointerEnter={() => router.prefetch("/vehicles/add-vehicle?type=car")}
         onFocus={() => router.prefetch("/vehicles/add-vehicle?type=car")}
-        className="action-button cursor-pointer">
+        className="action-button cursor-pointer"
+      >
         <Plus className="size-4" aria-hidden="true" />
         <Trans>Add vehicle</Trans>
         <ChevronDown className="size-4" aria-hidden="true" />
@@ -37,37 +38,51 @@ export default function AddVehicleButton() {
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Motorcycle</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>ATV</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Van</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Truck</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Camper</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Trailer</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
         <DropdownMenuSeparator className="my-1" />
         <DropdownMenuItem disabled className="cursor-pointer px-4 py-2.5">
           <Trans>Other</Trans>
-          <span className="ml-auto text-xs text-muted"><Trans>Coming soon</Trans></span>
+          <span className="ml-auto text-xs text-muted">
+            <Trans>Coming soon</Trans>
+          </span>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

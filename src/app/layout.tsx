@@ -8,7 +8,7 @@ import { CurrentUserProvider } from "@/shared/context/CurrentUserContext";
 import getCurrentUser from "@/shared/services/current-user.service";
 import LinguiProvider from "@/shared/components/LinguiProvider/LinguiProvider";
 import { initLingui } from "@/shared/lib/i18n/server";
-import { getPreferredLanguage } from "@/shared/services/language.service";
+import { getPreferredLanguage } from "@/shared/actions/language.actions";
 
 // Google Fonts configuration
 const geistSans = Geist({
@@ -50,7 +50,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
-          <CurrentUserProvider initialUser={user} initialProfileError={profileError}>
+          <CurrentUserProvider
+            initialUser={user}
+            initialProfileError={profileError}
+          >
             <LinguiProvider locale={language} messages={i18n.messages}>
               <div className="flex min-h-dvh flex-1 flex-col">{children}</div>
               <SiteFooter />

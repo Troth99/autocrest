@@ -52,7 +52,11 @@ export function PasswordField({
           {showPassword ? <EyeOff /> : <Eye />}
         </Button>
       </div>
-      {error && <div id={`${id}-error`} role="alert"><FieldError message={error} /></div>}
+      {error && (
+        <div id={`${id}-error`} role="alert">
+          <FieldError message={error} />
+        </div>
+      )}
     </div>
   );
 }

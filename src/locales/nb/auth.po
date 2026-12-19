@@ -15,7 +15,7 @@ msgstr "{secondsLeft, plural, one {Prøv igjen om # sekund} other {Prøv igjen o
 msgid "ACCOUNT RECOVERY"
 msgstr "KONTOGJENOPPRETTING"
 
-#: src/features/auth/services/auth.service.ts:82
+#: src/features/auth/actions/auth.actions.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "Kontoregistrering er ikke tilgjengelig akkurat nå."
 
@@ -27,8 +27,8 @@ msgstr "KONTOSIKKERHET"
 msgid "Already have an account?"
 msgstr "Har du allerede en konto?"
 
-#: src/features/auth/services/auth.service.ts:75
-#: src/features/auth/services/auth.service.ts:90
+#: src/features/auth/actions/auth.actions.ts:75
+#: src/features/auth/actions/auth.actions.ts:90
 msgid "An account with this email already exists."
 msgstr "Det finnes allerede en konto med denne e-postadressen."
 
@@ -105,12 +105,12 @@ msgid "Could not complete verification. Please try again."
 msgstr "Bekreftelsen kunne ikke fullføres. Prøv igjen."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
-#: src/features/auth/services/auth.service.ts:86
+#: src/features/auth/actions/auth.actions.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Kunne ikke opprette kontoen din. Prøv igjen."
 
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:120
+#: src/features/auth/actions/auth.actions.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Kunne ikke logge inn. Prøv igjen."
 
@@ -214,13 +214,13 @@ msgstr "Jeg godtar vilkårene og personvernerklæringen."
 msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
 msgstr "Hvis det finnes en konto for <0>{email}</0>, vil du motta en lenke for å tilbakestille passordet. Sjekk innboksen og søppelpostmappen."
 
-#: src/features/auth/services/auth.service.ts:84
+#: src/features/auth/actions/auth.actions.ts:84
 #: src/features/auth/validators/login.validator.ts:9
 #: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Ugyldig e-postadresse."
 
-#: src/features/auth/services/auth.service.ts:119
+#: src/features/auth/actions/auth.actions.ts:119
 msgid "Invalid email or password."
 msgstr "Feil e-postadresse eller passord."
 
@@ -271,7 +271,7 @@ msgstr "Passordet må inneholde minst 8 tegn."
 msgid "Passwords do not match."
 msgstr "Passordene samsvarer ikke."
 
-#: src/features/auth/services/auth.service.ts:77
+#: src/features/auth/actions/auth.actions.ts:77
 msgid "Please choose a stronger password."
 msgstr "Velg et sterkere passord."
 
@@ -279,7 +279,7 @@ msgstr "Velg et sterkere passord."
 msgid "Please complete two-factor authentication first."
 msgstr "Fullfør tofaktorautentisering først."
 
-#: src/features/auth/services/change-password.service.ts:24
+#: src/features/auth/actions/change-password.actions.ts:24
 msgid "Please sign in again before changing your password."
 msgstr "Logg inn på nytt før du endrer passordet ditt."
 
@@ -340,7 +340,7 @@ msgstr "Noe gikk galt. Prøv igjen."
 msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
 msgstr "Denne tilbakestillingslenken er ugyldig eller utløpt. Be om en ny lenke, og åpne den i nettleseren du brukte til å be om den."
 
-#: src/features/auth/services/auth.service.ts:58
+#: src/features/auth/actions/auth.actions.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Dette brukernavnet er allerede i bruk. Velg et annet."
 
@@ -348,7 +348,7 @@ msgstr "Dette brukernavnet er allerede i bruk. Velg et annet."
 msgid "Too many requests. Please wait a moment before trying again."
 msgstr "For mange forespørsler. Vent litt før du prøver igjen."
 
-#: src/features/auth/services/auth.service.ts:80
+#: src/features/auth/actions/auth.actions.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "For mange registreringsforsøk. Prøv igjen senere."
 
@@ -356,7 +356,7 @@ msgstr "For mange registreringsforsøk. Prøv igjen senere."
 msgid "Try again"
 msgstr "Prøv igjen"
 
-#: src/features/auth/services/auth.service.ts:51
+#: src/features/auth/actions/auth.actions.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Kunne ikke sjekke om brukernavnet er ledig. Prøv igjen."
 
@@ -397,7 +397,7 @@ msgstr "Velkommen <0>tilbake</0>"
 msgid "you@example.com"
 msgstr "navn@example.com"
 
-#: src/features/auth/services/auth.service.ts:96
+#: src/features/auth/actions/auth.actions.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "Kontoen din er opprettet, men du ble ikke logget inn. Prøv å logge inn."
 

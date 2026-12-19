@@ -16,9 +16,9 @@ export async function changePassword(formData: FormData): Promise<void> {
 
   const t = i18n._.bind(i18n);
 
-  const { currentPassword, newPassword } = createChangePasswordSchema(i18n).parse(
-    Object.fromEntries(formData),
-  );
+  const { currentPassword, newPassword } = createChangePasswordSchema(
+    i18n,
+  ).parse(Object.fromEntries(formData));
 
   const { supabase, user } = await requireUserWithMfa();
 

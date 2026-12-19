@@ -6,9 +6,5 @@ export default async function AuthLayout({
   children: React.ReactNode;
 }) {
   await redirectAuthenticatedUser();
-  return (
-    <>
-      {children}
-    </>
-  );
+  return <>{children}</>;
 }

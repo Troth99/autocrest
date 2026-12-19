@@ -109,7 +109,7 @@ msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
 msgstr "Изберете изображение във формат JPEG, PNG или WebP с размер под 2 MB."
 
 #: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
-#: src/features/profile/utils/getEditProfileMessage.ts:14
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Изберете изображение във формат JPG, PNG или WebP с размер под 2 MB."
 
@@ -166,7 +166,7 @@ msgstr "Снимката не може да бъде прочетена. Мол�
 msgid "Could not remove your authenticator. Try again."
 msgstr "Приложението за удостоверяване не може да бъде премахнато. Опитайте отново."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:20
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Сесията ви не може да бъде проверена. Моля, опитайте отново."
 
@@ -324,7 +324,7 @@ msgstr "Държава за телефонния номер"
 msgid "Phone number"
 msgstr "Телефонен номер"
 
-#: src/features/profile/utils/getEditProfileMessage.ts:21
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Моля, първо завършете двуфакторното удостоверяване."
 
@@ -332,7 +332,7 @@ msgstr "Моля, първо завършете двуфакторното уд�
 msgid "Please enter a valid phone number."
 msgstr "Моля, въведете валиден телефонен номер."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:19
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Моля, влезте отново."
 
@@ -446,7 +446,7 @@ msgstr "Кодът е неправилен или е изтекъл. Въвед�
 #~ msgid "The information people see on your AutoCrest account."
 #~ msgstr "Информацията, която другите виждат в акаунта ви в AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:18
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Подготвеното изображение е твърде голямо. Моля, изберете друга снимка."
 
@@ -454,7 +454,7 @@ msgstr "Подготвеното изображение е твърде голя
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Това приложение за удостоверяване вече не е активно. Затворете този прозорец и опитайте отново."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:15
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Това изображение не може да бъде отворено. Моля, изберете друга снимка."
 
@@ -553,11 +553,11 @@ msgstr "При влизане в акаунта ви вече няма да се
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Приложението ви за удостоверяване е свързано с акаунта ви в AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:17
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Браузърът ви не може да създаде изображение във формат WebP."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:16
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Браузърът ви не може да подготви изображението."
 

@@ -1,13 +1,14 @@
 ﻿"use client";
 import { useCurrentUser } from "@/shared/context/CurrentUserContext";
-import { updateProfile } from "@/features/profile/edit-profile/services/edit-profile.service";
+import { updateProfile } from "@/features/profile/edit-profile/actions/edit-profile.actions";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { normalizePhoneNumber } from "@/features/profile/utils/normalizePhoneNumber";
 import { isValidPhoneNumber } from "libphonenumber-js";
-import { uploadAvatar } from "@/features/profile/edit-profile/services/upload-avatar.service";
+import { uploadAvatar } from "@/features/profile/edit-profile/actions/upload-avatar.actions";
 import { profileNameSchema } from "@/features/profile/validators/profile-name.validator";
 import { prepareImageUpload } from "@/shared/utils/prepareImageUpload";
+import { getFieldErrors } from "@/shared/validators/getFieldErrors";
 
 export default function useEditProfileForm() {
   const router = useRouter();
@@ -36,15 +37,11 @@ export default function useEditProfileForm() {
     const values = Object.fromEntries(formData.entries());
 
     const parsed = profileNameSchema.safeParse(values);
-    const fieldErrors: Partial<Record<"firstName" | "lastName", string>> = {};
-    if (!parsed.success) {
-      for (const issue of parsed.error.issues) {
-        const field = issue.path[0];
-        if (field === "firstName" || field === "lastName")
-          fieldErrors[field] = issue.message;
-      }
-    }
-    setErrors(fieldErrors);
+    setErrors(
+      parsed.success
+        ? {}
+        : getFieldErrors<"firstName" | "lastName">(parsed.error),
+    );
     setSaveError(null);
     setPhoneError(null);
     if (!parsed.success) return;
@@ -57,7 +54,10 @@ export default function useEditProfileForm() {
 
     try {
       const avatarUrl = avatarFile
-        ? await uploadAvatar(user.id, (await prepareImageUpload(avatarFile, 256)).file)
+        ? await uploadAvatar(
+            user.id,
+            (await prepareImageUpload(avatarFile, 256)).file,
+          )
         : (user.avatarUrl ?? "");
 
       const result = await updateProfile(user.id, {

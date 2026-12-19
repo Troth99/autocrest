@@ -31,7 +31,9 @@ export default async function VehicleTypeSelection() {
       </Link>
 
       <header className="my-6">
-        <span className="eyebrow"><Trans>ADD A VEHICLE</Trans></span>
+        <span className="eyebrow">
+          <Trans>ADD A VEHICLE</Trans>
+        </span>
         <h1 className="mt-3 text-3xl font-semibold text-text-primary">
           <Trans>What vehicle are you adding?</Trans>
         </h1>
@@ -56,7 +58,9 @@ export default async function VehicleTypeSelection() {
               className="content-card flex items-center justify-between rounded-2xl p-5 text-muted"
             >
               <span>{t(label)}</span>
-              <span className="text-xs"><Trans>Coming soon</Trans></span>
+              <span className="text-xs">
+                <Trans>Coming soon</Trans>
+              </span>
             </div>
           ),
         )}

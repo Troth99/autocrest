@@ -19,26 +19,37 @@ function subscribeToDisplayMode(onChange: () => void) {
 
 function isStandalone() {
   // Safari on iOS uses navigator.standalone instead of the display-mode query.
-  return globalThis.matchMedia("(display-mode: standalone)").matches ||
-    (navigator as Navigator & { standalone?: boolean }).standalone === true;
+  return (
+    globalThis.matchMedia("(display-mode: standalone)").matches ||
+    (navigator as Navigator & { standalone?: boolean }).standalone === true
+  );
 }
 
 export default function InstallAppButton() {
   const { t } = useLingui();
-  const [installPrompt, setInstallPrompt] = useState<InstallPromptEvent | null>(null);
+  const [installPrompt, setInstallPrompt] = useState<InstallPromptEvent | null>(
+    null,
+  );
   const [isInstalled, setIsInstalled] = useState(false);
   const [isInstalling, setIsInstalling] = useState(false);
   // Store the instruction type so visible instructions follow language changes.
-  const [instructionType, setInstructionType] = useState<"apple" | "browser" | "error" | null>(null);
-  const instructions = instructionType === "apple"
-    ? t`Open this site in Safari, tap Share, then Add to Home Screen.`
-    : instructionType === "browser"
-      ? t`Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon.`
-      : instructionType === "error"
-        ? t`Could not start installation. Use your browser menu to install AutoCrest.`
-        : "";
+  const [instructionType, setInstructionType] = useState<
+    "apple" | "browser" | "error" | null
+  >(null);
+  const instructions =
+    instructionType === "apple"
+      ? t`Open this site in Safari, tap Share, then Add to Home Screen.`
+      : instructionType === "browser"
+        ? t`Open your browser menu and choose Install app or Add to Home screen. If AutoCrest is already installed, open it from its icon.`
+        : instructionType === "error"
+          ? t`Could not start installation. Use your browser menu to install AutoCrest.`
+          : "";
   // Hide the button during server rendering; check the real mode in the browser.
-  const standalone = useSyncExternalStore(subscribeToDisplayMode, isStandalone, () => true);
+  const standalone = useSyncExternalStore(
+    subscribeToDisplayMode,
+    isStandalone,
+    () => true,
+  );
 
   useEffect(() => {
     function handleInstallPrompt(event: Event) {
@@ -57,7 +68,10 @@ export default function InstallAppButton() {
     globalThis.addEventListener("appinstalled", handleInstalled);
     return () => {
       // Remove listeners when the component unmounts.
-      globalThis.removeEventListener("beforeinstallprompt", handleInstallPrompt);
+      globalThis.removeEventListener(
+        "beforeinstallprompt",
+        handleInstallPrompt,
+      );
       globalThis.removeEventListener("appinstalled", handleInstalled);
     };
   }, []);
@@ -65,7 +79,8 @@ export default function InstallAppButton() {
   async function handleInstall() {
     if (!installPrompt) {
       // Browsers without an available native prompt need manual instructions.
-      const isAppleDevice = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      const isAppleDevice =
+        /iPad|iPhone|iPod/.test(navigator.userAgent) ||
         (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
       setInstructionType(isAppleDevice ? "apple" : "browser");
       return;
@@ -108,7 +123,11 @@ export default function InstallAppButton() {
         />
         <span className="min-w-0 flex-1">
           <span className="block text-sm font-semibold">
-            {isInstalling ? <Trans>Installing…</Trans> : <Trans>Install AutoCrest</Trans>}
+            {isInstalling ? (
+              <Trans>Installing…</Trans>
+            ) : (
+              <Trans>Install AutoCrest</Trans>
+            )}
           </span>
           <span className="mt-0.5 block text-xs text-blue-100">
             <Trans>Your garage, one tap away</Trans>
@@ -119,7 +138,11 @@ export default function InstallAppButton() {
         </span>
       </button>
       {instructions && (
-        <p id="install-app-instructions" role="status" className="mt-2 text-sm text-muted">
+        <p
+          id="install-app-instructions"
+          role="status"
+          className="mt-2 text-sm text-muted"
+        >
           {instructions}
         </p>
       )}

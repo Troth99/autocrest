@@ -4,7 +4,7 @@ import { useId, useRef, useState, type SubmitEvent } from "react";
 import { useRouter } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 import { verifyMfaCode } from "@/features/auth/services/mfa.service";
 import { Trans, useLingui } from "@lingui/react/macro";
 import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";
@@ -35,7 +35,10 @@ export default function MfaLoginForm({
     } catch (cause) {
       const message = getMfaErrorMessage(cause, i18n);
       setError(
-        message && (i18n.locale === "en" || !(cause instanceof Error) || message !== cause.message)
+        message &&
+          (i18n.locale === "en" ||
+            !(cause instanceof Error) ||
+            message !== cause.message)
           ? message
           : t`Could not complete verification. Please try again.`,
       );
@@ -68,7 +71,9 @@ export default function MfaLoginForm({
       <span className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent/10 text-accent-text">
         <ShieldCheck className="size-6" />
       </span>
-      <span className="eyebrow"><Trans>AUTOCREST ACCOUNT</Trans></span>
+      <span className="eyebrow">
+        <Trans>AUTOCREST ACCOUNT</Trans>
+      </span>
       <h1
         id={`${inputId}-title`}
         className="mt-4 text-3xl font-semibold tracking-tight text-text-primary"
@@ -76,11 +81,16 @@ export default function MfaLoginForm({
         <Trans>Verify your sign-in</Trans>
       </h1>
       <p className="mt-3 section-description">
-        <Trans>Enter the six-digit code from your authenticator app to continue.</Trans>
+        <Trans>
+          Enter the six-digit code from your authenticator app to continue.
+        </Trans>
       </p>
       {factors.length === 0 && (
         <p role="alert" className="mt-4 text-sm text-destructive">
-          <Trans>No supported authenticator was found. Sign out and contact support if this continues.</Trans>
+          <Trans>
+            No supported authenticator was found. Sign out and contact support
+            if this continues.
+          </Trans>
         </p>
       )}
       <form className="mt-6 grid gap-4" onSubmit={verify}>

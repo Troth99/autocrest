@@ -5,10 +5,11 @@ import type { AppUser } from "@/shared/types/currentUser";
 
 // Undefined means no provider is present; null means no user is signed in.
 const CurrentUserContext = createContext<
-  {
-    user: AppUser | null;
-    profileError: string | null;
-  } | undefined
+  | {
+      user: AppUser | null;
+      profileError: string | null;
+    }
+  | undefined
 >(undefined);
 
 // Receives data loaded by RootLayout and shares it with descendant components.

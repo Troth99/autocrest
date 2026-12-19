@@ -18,17 +18,20 @@ export default function VehiclePurchaseFields({
   const { t } = useLingui();
   return (
     <fieldset className="content-card vehicle-form-section">
-      <legend className="sr-only"><Trans>Purchase details</Trans></legend>
-      <h2 className="section-title"><Trans>Purchase details</Trans></h2>
+      <legend className="sr-only">
+        <Trans>Purchase details</Trans>
+      </legend>
+      <h2 className="section-title">
+        <Trans>Purchase details</Trans>
+      </h2>
       <p className="mt-1 text-sm text-muted">
         <Trans>Optional information about when you bought your vehicle.</Trans>
       </p>
       <div className="vehicle-fields-grid">
-        <label
-          htmlFor="purchaseDate"
-          className="form-field"
-        >
-          <span><Trans>Purchase date</Trans></span>
+        <label htmlFor="purchaseDate" className="form-field">
+          <span>
+            <Trans>Purchase date</Trans>
+          </span>
           <input
             data-slot="input"
             className="native-input"
@@ -38,7 +41,9 @@ export default function VehiclePurchaseFields({
             defaultValue={defaultValues?.purchaseDate ?? ""}
             type="date"
             aria-invalid={Boolean(errors.purchaseDate)}
-            aria-describedby={errors.purchaseDate ? "purchaseDate-error" : undefined}
+            aria-describedby={
+              errors.purchaseDate ? "purchaseDate-error" : undefined
+            }
           />
           <VehicleFieldError
             field="purchaseDate"
@@ -46,11 +51,10 @@ export default function VehiclePurchaseFields({
           />
         </label>
 
-        <label
-          htmlFor="purchasePrice"
-          className="form-field"
-        >
-          <span><Trans>Purchase price</Trans></span>
+        <label htmlFor="purchasePrice" className="form-field">
+          <span>
+            <Trans>Purchase price</Trans>
+          </span>
           <input
             data-slot="input"
             className="native-input"
@@ -62,7 +66,9 @@ export default function VehiclePurchaseFields({
             min={0}
             step="0.01"
             aria-invalid={Boolean(errors.purchasePrice)}
-            aria-describedby={errors.purchasePrice ? "purchasePrice-error" : undefined}
+            aria-describedby={
+              errors.purchasePrice ? "purchasePrice-error" : undefined
+            }
           />
           <VehicleFieldError
             field="purchasePrice"
@@ -70,11 +76,10 @@ export default function VehiclePurchaseFields({
           />
         </label>
 
-        <label
-          htmlFor="purchaseCurrencyCode"
-          className="form-field"
-        >
-          <span><Trans>Currency code</Trans></span>
+        <label htmlFor="purchaseCurrencyCode" className="form-field">
+          <span>
+            <Trans>Currency code</Trans>
+          </span>
           <input
             data-slot="input"
             className="native-input"
@@ -85,7 +90,11 @@ export default function VehiclePurchaseFields({
             type="text"
             placeholder={t`e.g. EUR`}
             aria-invalid={Boolean(errors.purchaseCurrencyCode)}
-            aria-describedby={errors.purchaseCurrencyCode ? "purchaseCurrencyCode-error" : undefined}
+            aria-describedby={
+              errors.purchaseCurrencyCode
+                ? "purchaseCurrencyCode-error"
+                : undefined
+            }
           />
           <VehicleFieldError
             field="purchaseCurrencyCode"

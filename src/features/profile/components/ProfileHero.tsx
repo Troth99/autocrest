@@ -43,7 +43,10 @@ export default async function ProfileHero({
           </div>
         </div>
         <p className="break-all text-xs text-muted">{email}</p>
-        <nav aria-label={t(msg`Profile sections`)} className="grid gap-2 text-sm">
+        <nav
+          aria-label={t(msg`Profile sections`)}
+          className="grid gap-2 text-sm"
+        >
           <a
             href="#personal-information"
             className="rounded-lg bg-info-soft px-3 py-2 text-info"
@@ -87,7 +90,6 @@ export default async function ProfileHero({
             <KeyRound />
             <Trans>Change password</Trans>
           </Link>
-          
         </div>
       </div>
     </section>

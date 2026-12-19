@@ -11,18 +11,21 @@ export function createResetPasswordSchema(i18n: I18n) {
   const t = i18n._.bind(i18n);
   return z
     .object({
-      newPassword: z.string().min(8, t(msg`Password must have at least 8 characters.`)),
+      newPassword: z
+        .string()
+        .min(8, t(msg`Password must have at least 8 characters.`)),
       confirmPassword: z.string().min(1, t(msg`Confirm your new password.`)),
     })
     .refine((values) => values.newPassword === values.confirmPassword, {
       message: t(msg`Passwords do not match.`),
       path: ["confirmPassword"],
     });
-
 }
 
 export type ForgotPasswordValues = z.infer<typeof forgotPasswordSchema>;
-export type ResetPasswordValues = z.infer<ReturnType<typeof createResetPasswordSchema>>;
+export type ResetPasswordValues = z.infer<
+  ReturnType<typeof createResetPasswordSchema>
+>;
 
 export function validateForgotPassword(values: ForgotPasswordValues) {
   return toErrors(forgotPasswordSchema.safeParse(values));

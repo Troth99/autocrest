@@ -29,7 +29,10 @@ export default function OAuthButtons({
       >
         {pendingProvider === "google" ? (
           <>
-            <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" aria-hidden="true" />
+            <LoaderCircle
+              className="size-4 animate-spin motion-reduce:animate-none"
+              aria-hidden="true"
+            />
             <Trans>Connecting…</Trans>
           </>
         ) : (
@@ -50,7 +53,10 @@ export default function OAuthButtons({
       >
         {pendingProvider === "facebook" ? (
           <>
-            <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" aria-hidden="true" />
+            <LoaderCircle
+              className="size-4 animate-spin motion-reduce:animate-none"
+              aria-hidden="true"
+            />
             <Trans>Connecting…</Trans>
           </>
         ) : (

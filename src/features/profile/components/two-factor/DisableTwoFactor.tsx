@@ -171,7 +171,10 @@ export default function DisableTwoFactor({
           </p>
           {result.warning && (
             <p role="alert" className="mt-3 text-sm text-muted">
-              <Trans>Authenticator removed. Sign out and back in to refresh your session.</Trans>
+              <Trans>
+                Authenticator removed. Sign out and back in to refresh your
+                session.
+              </Trans>
             </p>
           )}
           <Button

@@ -7,7 +7,9 @@ export default async function ExpensesLoading() {
   return (
     <main className="page-shell" role="status" aria-busy="true">
       <ScrollReset />
-      <span className="sr-only"><Trans>Loading expenses...</Trans></span>
+      <span className="sr-only">
+        <Trans>Loading expenses...</Trans>
+      </span>
       <div aria-hidden="true" className="space-y-6 motion-safe:animate-pulse">
         <div className="h-4 w-32 rounded bg-info-soft" />
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -34,7 +36,10 @@ export default async function ExpensesLoading() {
         </div>
         <div className="space-y-3 pt-6">
           {[0, 1, 2].map((item) => (
-            <div key={item} className="flex items-center gap-4 rounded-xl border border-line bg-panel p-5">
+            <div
+              key={item}
+              className="flex items-center gap-4 rounded-xl border border-line bg-panel p-5"
+            >
               <div className="size-10 shrink-0 rounded-lg bg-info-soft" />
               <div className="h-4 w-40 max-w-full rounded bg-info-soft" />
               <div className="ml-auto hidden h-6 w-20 rounded-full bg-info-soft sm:block" />

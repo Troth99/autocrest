@@ -36,20 +36,26 @@ export default function ThemeSelector() {
     setTheme(nextTheme);
   }
 
-  const themeLabel = mounted
-    ? selectedTheme === "light"
-      ? <Trans>Light</Trans>
-      : selectedTheme === "dark"
-        ? <Trans>Dark</Trans>
-        : <Trans>System</Trans>
-    : <Trans>System</Trans>;
+  const themeLabel = mounted ? (
+    selectedTheme === "light" ? (
+      <Trans>Light</Trans>
+    ) : selectedTheme === "dark" ? (
+      <Trans>Dark</Trans>
+    ) : (
+      <Trans>System</Trans>
+    )
+  ) : (
+    <Trans>System</Trans>
+  );
 
   return (
     <>
       <DropdownMenuSeparator />
       <DropdownMenuSub>
         <DropdownMenuSubTrigger className="cursor-pointer" openOnHover={false}>
-          <span><Trans>Theme</Trans></span>
+          <span>
+            <Trans>Theme</Trans>
+          </span>
           <span className="ml-auto text-xs text-muted">{themeLabel}</span>
           <ChevronRight className="size-4 text-muted" />
         </DropdownMenuSubTrigger>

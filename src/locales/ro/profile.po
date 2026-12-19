@@ -109,7 +109,7 @@ msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
 msgstr "Alege o imagine JPEG, PNG sau WebP mai mică de 2 MB."
 
 #: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
-#: src/features/profile/utils/getEditProfileMessage.ts:14
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Alege o imagine JPG, PNG sau WebP mai mică de 2 MB."
 
@@ -166,7 +166,7 @@ msgstr "Fotografia nu a putut fi citită. Încearcă din nou."
 msgid "Could not remove your authenticator. Try again."
 msgstr "Aplicația de autentificare nu a putut fi eliminată. Încearcă din nou."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:20
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Sesiunea nu a putut fi verificată. Încearcă din nou."
 
@@ -324,7 +324,7 @@ msgstr "Țara numărului de telefon"
 msgid "Phone number"
 msgstr "Număr de telefon"
 
-#: src/features/profile/utils/getEditProfileMessage.ts:21
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Finalizează mai întâi autentificarea cu doi factori."
 
@@ -332,7 +332,7 @@ msgstr "Finalizează mai întâi autentificarea cu doi factori."
 msgid "Please enter a valid phone number."
 msgstr "Introdu un număr de telefon valid."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:19
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Conectează-te din nou."
 
@@ -446,7 +446,7 @@ msgstr "Codul este incorect sau a expirat. Introdu un cod nou."
 #~ msgid "The information people see on your AutoCrest account."
 #~ msgstr "Informațiile pe care ceilalți le văd în contul tău AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:18
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Imaginea pregătită este prea mare. Alege altă fotografie."
 
@@ -454,7 +454,7 @@ msgstr "Imaginea pregătită este prea mare. Alege altă fotografie."
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Această aplicație de autentificare nu mai este activă. Închide această fereastră și încearcă din nou."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:15
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Imaginea nu a putut fi deschisă. Alege altă fotografie."
 
@@ -553,11 +553,11 @@ msgstr "Contul tău nu va mai solicita un cod din aplicația de autentificare la
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Aplicația de autentificare este conectată la contul tău AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:17
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Browserul nu a putut crea o imagine WebP."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:16
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Browserul nu a putut pregăti imaginea."
 

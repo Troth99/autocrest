@@ -19,7 +19,9 @@ export default function Error() {
           <Trans>Your profile hit a speed bump.</Trans>
         </h1>
         <p className="section-description mt-2">
-          <Trans>We couldn&apos;t load your details. Please try again later.</Trans>
+          <Trans>
+            We couldn&apos;t load your details. Please try again later.
+          </Trans>
         </p>
       </section>
     </main>

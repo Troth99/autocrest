@@ -15,7 +15,7 @@ msgstr "{secondsLeft, plural, one {Încearcă din nou peste # secundă} few {În
 msgid "ACCOUNT RECOVERY"
 msgstr "RECUPERAREA CONTULUI"
 
-#: src/features/auth/services/auth.service.ts:82
+#: src/features/auth/actions/auth.actions.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "Înregistrarea conturilor nu este disponibilă momentan."
 
@@ -27,8 +27,8 @@ msgstr "SECURITATEA CONTULUI"
 msgid "Already have an account?"
 msgstr "Ai deja un cont?"
 
-#: src/features/auth/services/auth.service.ts:75
-#: src/features/auth/services/auth.service.ts:90
+#: src/features/auth/actions/auth.actions.ts:75
+#: src/features/auth/actions/auth.actions.ts:90
 msgid "An account with this email already exists."
 msgstr "Există deja un cont cu această adresă de e-mail."
 
@@ -105,12 +105,12 @@ msgid "Could not complete verification. Please try again."
 msgstr "Verificarea nu a putut fi finalizată. Încearcă din nou."
 
 #: src/features/auth/hooks/useRegisterForm.ts:33
-#: src/features/auth/services/auth.service.ts:86
+#: src/features/auth/actions/auth.actions.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Contul nu a putut fi creat. Încearcă din nou."
 
 #: src/features/auth/hooks/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:120
+#: src/features/auth/actions/auth.actions.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Autentificarea nu a reușit. Încearcă din nou."
 
@@ -214,13 +214,13 @@ msgstr "Sunt de acord cu Termenii și Politica de confidențialitate."
 msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
 msgstr "Dacă există un cont pentru <0>{email}</0>, vei primi un link pentru resetarea parolei. Verifică mesajele primite și folderul de spam."
 
-#: src/features/auth/services/auth.service.ts:84
+#: src/features/auth/actions/auth.actions.ts:84
 #: src/features/auth/validators/login.validator.ts:9
 #: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Adresă de e-mail nevalidă."
 
-#: src/features/auth/services/auth.service.ts:119
+#: src/features/auth/actions/auth.actions.ts:119
 msgid "Invalid email or password."
 msgstr "E-mail sau parolă incorectă."
 
@@ -271,7 +271,7 @@ msgstr "Parola trebuie să aibă cel puțin 8 caractere."
 msgid "Passwords do not match."
 msgstr "Parolele nu coincid."
 
-#: src/features/auth/services/auth.service.ts:77
+#: src/features/auth/actions/auth.actions.ts:77
 msgid "Please choose a stronger password."
 msgstr "Alege o parolă mai puternică."
 
@@ -279,7 +279,7 @@ msgstr "Alege o parolă mai puternică."
 msgid "Please complete two-factor authentication first."
 msgstr "Finalizează mai întâi autentificarea cu doi factori."
 
-#: src/features/auth/services/change-password.service.ts:24
+#: src/features/auth/actions/change-password.actions.ts:24
 msgid "Please sign in again before changing your password."
 msgstr "Conectează-te din nou înainte de a schimba parola."
 
@@ -340,7 +340,7 @@ msgstr "Ceva nu a funcționat. Încearcă din nou."
 msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
 msgstr "Acest link de resetare este invalid sau a expirat. Solicită un link nou și deschide-l în browserul din care l-ai solicitat."
 
-#: src/features/auth/services/auth.service.ts:58
+#: src/features/auth/actions/auth.actions.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Acest nume de utilizator este deja folosit. Alege altul."
 
@@ -348,7 +348,7 @@ msgstr "Acest nume de utilizator este deja folosit. Alege altul."
 msgid "Too many requests. Please wait a moment before trying again."
 msgstr "Prea multe solicitări. Așteaptă puțin înainte de a încerca din nou."
 
-#: src/features/auth/services/auth.service.ts:80
+#: src/features/auth/actions/auth.actions.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "Prea multe încercări de înregistrare. Încearcă din nou mai târziu."
 
@@ -356,7 +356,7 @@ msgstr "Prea multe încercări de înregistrare. Încearcă din nou mai târziu.
 msgid "Try again"
 msgstr "Încearcă din nou"
 
-#: src/features/auth/services/auth.service.ts:51
+#: src/features/auth/actions/auth.actions.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Disponibilitatea numelui de utilizator nu a putut fi verificată. Încearcă din nou."
 
@@ -397,7 +397,7 @@ msgstr "Bine ai <0>revenit</0>"
 msgid "you@example.com"
 msgstr "nume@example.com"
 
-#: src/features/auth/services/auth.service.ts:96
+#: src/features/auth/actions/auth.actions.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "Contul a fost creat, dar autentificarea nu a reușit. Încearcă să te autentifici."
 

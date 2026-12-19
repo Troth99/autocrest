@@ -5,9 +5,7 @@ import ServiceReplacedPart from "./ServiceReplacedPart";
 import ServiceFluids from "./ServiceFluids";
 import type { Props } from "@/features/garage/types/add-service-form";
 
-export default function ServiceAdditionalDetails({
-  errors,
-}: Props) {
+export default function ServiceAdditionalDetails({ errors }: Props) {
   const { t } = useLingui();
   return (
     <details className="content-card vehicle-form-section">
@@ -47,12 +45,18 @@ export default function ServiceAdditionalDetails({
             className="form-select"
             name="serviceOutcome"
           >
-            <option value=""><Trans>Select outcome</Trans></option>
+            <option value="">
+              <Trans>Select outcome</Trans>
+            </option>
             <option value="completed">
               <Trans>Completed — no further work needed</Trans>
             </option>
-            <option value="partial"><Trans>Partially resolved</Trans></option>
-            <option value="follow-up"><Trans>Follow-up visit needed</Trans></option>
+            <option value="partial">
+              <Trans>Partially resolved</Trans>
+            </option>
+            <option value="follow-up">
+              <Trans>Follow-up visit needed</Trans>
+            </option>
           </select>
           <FieldError message={errors.serviceOutcome} />
         </div>
@@ -71,7 +75,6 @@ export default function ServiceAdditionalDetails({
           />
           <FieldError message={errors.invoiceNumber} />
         </div>
-
 
         <div className="grid gap-2">
           <label htmlFor="recommended-work" className="form-field-label">

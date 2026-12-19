@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import useEditVehicleCatalog from "@/features/garage/hooks/useEditVehicleCatalog";
-import { updateVehicle } from "@/features/garage/services/vehicles.service";
+import { updateVehicle } from "@/features/garage/actions/vehicles.actions";
 import { resolveVehicleMakeModel } from "@/features/garage/utils/resolveVehicleMakeModel";
 import { ArrowLeft, X } from "lucide-react";
 import { Trans, useLingui } from "@lingui/react/macro";
@@ -16,7 +16,10 @@ import VehicleRegistrationFields from "@/features/garage/components/vehicle-fiel
 import VehicleTechnicalFields from "@/features/garage/components/vehicle-fields/VehicleTechnicalFields";
 import VehiclePurchaseFields from "@/features/garage/components/vehicle-fields/VehiclePurchaseFields";
 import VehicleAdditionalDetails from "@/features/garage/components/vehicle-fields/VehicleAdditionalDetails";
-import type { VehicleMake, VehicleModel } from "@/features/garage/types/vehicle-catalog";
+import type {
+  VehicleMake,
+  VehicleModel,
+} from "@/features/garage/types/vehicle-catalog";
 import SubmitEditVehicleButton from "./SubmittingEditVehicleButton";
 
 type Props = {
@@ -43,14 +46,15 @@ export function EditVehicleForm({
   });
 
   function handleMakeChange(makeId: string) {
+    if (!catalog.handleMakeChange(makeId)) return;
 
-    if (makeId === catalog.selectedMake) return;
-
-    catalog.handleMakeChange(makeId);
     setManualNames((current) => ({ ...current, customModel: "" }));
   }
 
-  function handleFieldChange(field: keyof VehicleDocumentFormValues, value: string) {
+  function handleFieldChange(
+    field: keyof VehicleDocumentFormValues,
+    value: string,
+  ) {
     if (field === "customMake" || field === "customModel") {
       setManualNames((current) => ({ ...current, [field]: value }));
     }
@@ -58,14 +62,17 @@ export function EditVehicleForm({
 
   const names = resolveVehicleMakeModel(manualNames, catalog);
 
-  async function saveVehicle(previousState: VehicleFormState, formData: FormData) {
+  async function saveVehicle(
+    previousState: VehicleFormState,
+    formData: FormData,
+  ) {
     return await updateVehicle(vehicle.id, previousState, formData);
   }
 
-  const [state, formAction, pending] = useActionState(
-    saveVehicle,
-    { error: null, fieldErrors: {} },
-  );
+  const [state, formAction, pending] = useActionState(saveVehicle, {
+    error: null,
+    fieldErrors: {},
+  });
 
   return (
     <main className="page-shell">
@@ -73,11 +80,16 @@ export function EditVehicleForm({
         href={detailsUrl}
         className="mb-6 inline-flex items-center gap-2 text-sm text-muted hover:text-info"
       >
-        <ArrowLeft className="size-4" aria-hidden="true" /> <Trans>Back to vehicle details</Trans>
+        <ArrowLeft className="size-4" aria-hidden="true" />{" "}
+        <Trans>Back to vehicle details</Trans>
       </Link>
       <header className="mb-6">
-        <p className="vehicle-heading-eyebrow"><Trans>My garage / Edit vehicle</Trans></p>
-        <h1 className="vehicle-heading-title"><Trans>Edit {name}</Trans></h1>
+        <p className="vehicle-heading-eyebrow">
+          <Trans>My garage / Edit vehicle</Trans>
+        </p>
+        <h1 className="vehicle-heading-title">
+          <Trans>Edit {name}</Trans>
+        </h1>
         <p className="mt-2 text-sm text-muted">
           <Trans>Keep your vehicle details up to date.</Trans>
         </p>
@@ -106,6 +118,7 @@ export function EditVehicleForm({
               onModelChange={catalog.handleModelChange}
               isLoadingModels={catalog.isLoadingModels}
               modelsError={catalog.modelsError}
+              onRetryModels={catalog.retryModels}
             />
 
             <VehicleRegistrationFields
@@ -119,7 +132,10 @@ export function EditVehicleForm({
             />
 
             <div className="grid content-start gap-5">
-              <VehiclePurchaseFields defaultValues={vehicle} errors={state.fieldErrors} />
+              <VehiclePurchaseFields
+                defaultValues={vehicle}
+                errors={state.fieldErrors}
+              />
             </div>
 
             <VehicleAdditionalDetails

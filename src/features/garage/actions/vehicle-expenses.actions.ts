@@ -4,7 +4,7 @@ import { initLingui } from "@/shared/lib/i18n/server";
 import { msg } from "@lingui/core/macro";
 import { cache } from "react";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import type {
   AddExpenseFormState,
