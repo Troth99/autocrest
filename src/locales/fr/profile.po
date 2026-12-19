@@ -109,7 +109,7 @@ msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
 msgstr "Choisissez une image JPEG, PNG ou WebP de moins de 2 Mo."
 
 #: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
-#: src/features/profile/utils/getEditProfileMessage.ts:14
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Choisissez une image JPG, PNG ou WebP de moins de 2 Mo."
 
@@ -166,7 +166,7 @@ msgstr "Impossible de lire la photo. Veuillez réessayer."
 msgid "Could not remove your authenticator. Try again."
 msgstr "Impossible de supprimer votre application d'authentification. Réessayez."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:20
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Impossible de vérifier votre session. Veuillez réessayer."
 
@@ -324,7 +324,7 @@ msgstr "Pays du numéro de téléphone"
 msgid "Phone number"
 msgstr "Numéro de téléphone"
 
-#: src/features/profile/utils/getEditProfileMessage.ts:21
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Veuillez d'abord terminer l'authentification à deux facteurs."
 
@@ -332,7 +332,7 @@ msgstr "Veuillez d'abord terminer l'authentification à deux facteurs."
 msgid "Please enter a valid phone number."
 msgstr "Veuillez saisir un numéro de téléphone valide."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:19
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Veuillez vous reconnecter."
 
@@ -446,7 +446,7 @@ msgstr "Le code est incorrect ou a expiré. Saisissez un nouveau code."
 #~ msgid "The information people see on your AutoCrest account."
 #~ msgstr "Les informations que les autres voient sur votre compte AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:18
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "L'image préparée est trop volumineuse. Veuillez choisir une autre photo."
 
@@ -454,7 +454,7 @@ msgstr "L'image préparée est trop volumineuse. Veuillez choisir une autre phot
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Cette application d'authentification n'est plus active. Fermez cette fenêtre et réessayez."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:15
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Impossible d'ouvrir cette image. Veuillez choisir une autre photo."
 
@@ -553,11 +553,11 @@ msgstr "Votre compte ne demandera plus de code d'authentification à la connexio
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Votre application d'authentification est connectée à votre compte AutoCrest."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:17
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Votre navigateur n'a pas pu créer d'image WebP."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:16
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Votre navigateur n'a pas pu préparer l'image."
 

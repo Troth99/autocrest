@@ -318,7 +318,7 @@ msgstr "Wähle ein Bild im Format JPEG, PNG oder WebP."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:36
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:35
-#: src/features/garage/utils/getVehicleFormMessage.ts:52
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Wähle ein JPG-, PNG- oder WebP-Bild unter 2 MB."
 
@@ -551,7 +551,7 @@ msgstr "Die ausgelesenen Daten konnten nicht validiert werden."
 msgid "Could not verify your session."
 msgstr "Deine Sitzung konnte nicht überprüft werden."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:61
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Deine Sitzung konnte nicht überprüft werden. Bitte versuche es erneut."
 
@@ -1460,7 +1460,7 @@ msgstr "Das Foto konnte nicht hochgeladen werden."
 msgid "Photo upload failed. Please try again."
 msgstr "Das Hochladen des Fotos ist fehlgeschlagen. Bitte versuche es erneut."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:62
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Bitte schließe zuerst die Zwei-Faktor-Authentifizierung ab."
 
@@ -1472,7 +1472,7 @@ msgstr "Bitte korrigiere die markierten Felder."
 msgid "Please select a document image."
 msgstr "Bitte wähle ein Bild des Dokuments aus."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:60
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Bitte melde dich erneut an."
 
@@ -1952,7 +1952,7 @@ msgstr "Das Gemini-Projekt hat sein Kontingent oder Anfragelimit erreicht. Prüf
 msgid "The image must be 5 MB or smaller."
 msgstr "Das Bild darf höchstens 5 MB groß sein."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:59
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Das vorbereitete Bild ist zu groß. Bitte wähle ein anderes Foto."
 
@@ -1992,7 +1992,7 @@ msgstr "Das Fahrzeug, das du am häufigsten nutzt."
 msgid "This cost will also appear in your vehicle expenses."
 msgstr "Diese Kosten erscheinen auch in deinen Fahrzeugausgaben."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:56
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Dieses Bild konnte nicht geöffnet werden. Bitte wähle ein anderes Foto."
 
@@ -2215,11 +2215,11 @@ msgstr "Baujahr"
 msgid "Your account is not allowed to save this vehicle. Check the vehicles access policies."
 msgstr "Dein Konto darf dieses Fahrzeug nicht speichern. Prüfe die Zugriffsrichtlinien für Fahrzeuge."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:58
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Dein Browser konnte kein WebP-Bild erstellen."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:57
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Dein Browser konnte das Bild nicht vorbereiten."
 

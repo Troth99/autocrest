@@ -45,6 +45,7 @@ export default defineConfig({
       path: "<rootDir>/src/locales/{locale}/garage",
       include: [
         "<rootDir>/src/features/garage",
+        "<rootDir>/src/shared/utils/getSharedFormMessage.ts",
         "<rootDir>/src/app/**/vehicles/**/page.tsx",
         "<rootDir>/src/app/**/vehicles/**/not-found.tsx",
         "<rootDir>/src/app/**/@modal/**/add-record/page.tsx",
@@ -59,7 +60,10 @@ export default defineConfig({
     },
     {
       path: "<rootDir>/src/locales/{locale}/profile",
-      include: ["<rootDir>/src/features/profile"],
+      include: [
+        "<rootDir>/src/features/profile",
+        "<rootDir>/src/shared/utils/getSharedFormMessage.ts",
+      ],
     },
   ],
 });

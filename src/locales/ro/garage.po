@@ -318,7 +318,7 @@ msgstr "Alege o imagine JPEG, PNG sau WebP."
 
 #: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:36
 #: src/features/garage/components/vehicle-fields/VehiclePhotoFields.tsx:35
-#: src/features/garage/utils/getVehicleFormMessage.ts:52
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "Alege o imagine JPG, PNG sau WebP mai mică de 2 MB."
 
@@ -551,7 +551,7 @@ msgstr "Datele extrase nu au putut fi validate."
 msgid "Could not verify your session."
 msgstr "Sesiunea nu a putut fi verificată."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:61
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Sesiunea nu a putut fi verificată. Încearcă din nou."
 
@@ -1460,7 +1460,7 @@ msgstr "Încărcarea fotografiei a eșuat."
 msgid "Photo upload failed. Please try again."
 msgstr "Încărcarea fotografiei a eșuat. Încearcă din nou."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:62
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Finalizează mai întâi autentificarea cu doi factori."
 
@@ -1472,7 +1472,7 @@ msgstr "Corectează câmpurile evidențiate."
 msgid "Please select a document image."
 msgstr "Selectează o imagine a documentului."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:60
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Conectează-te din nou."
 
@@ -1952,7 +1952,7 @@ msgstr "Proiectul Gemini a atins cota sau limita de solicitări. Verifică utili
 msgid "The image must be 5 MB or smaller."
 msgstr "Imaginea trebuie să aibă cel mult 5 MB."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:59
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Imaginea pregătită este prea mare. Alege altă fotografie."
 
@@ -1992,7 +1992,7 @@ msgstr "Vehiculul pe care îl folosești cel mai des."
 msgid "This cost will also appear in your vehicle expenses."
 msgstr "Acest cost va apărea și în cheltuielile vehiculului."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:56
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Imaginea nu a putut fi deschisă. Alege altă fotografie."
 
@@ -2215,11 +2215,11 @@ msgstr "An"
 msgid "Your account is not allowed to save this vehicle. Check the vehicles access policies."
 msgstr "Contul tău nu are permisiunea de a salva acest vehicul. Verifică politicile de acces la vehicule."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:58
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Browserul nu a putut crea o imagine WebP."
 
-#: src/features/garage/utils/getVehicleFormMessage.ts:57
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Browserul nu a putut pregăti imaginea."
 

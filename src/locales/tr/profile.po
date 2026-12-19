@@ -109,7 +109,7 @@ msgid "Choose a JPEG, PNG, or WebP image under 2 MB."
 msgstr "2 MB'tan küçük bir JPEG, PNG veya WebP görseli seçin."
 
 #: src/features/profile/edit-profile/components/ProfileAvatarSelector.tsx:52
-#: src/features/profile/utils/getEditProfileMessage.ts:14
+#: src/shared/utils/getSharedFormMessage.ts:5
 msgid "Choose a JPG, PNG or WebP image under 2 MB."
 msgstr "2 MB'tan küçük bir JPG, PNG veya WebP görseli seçin."
 
@@ -166,7 +166,7 @@ msgstr "Fotoğraf okunamadı. Lütfen tekrar deneyin."
 msgid "Could not remove your authenticator. Try again."
 msgstr "Kimlik doğrulama uygulamanız kaldırılamadı. Tekrar deneyin."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:20
+#: src/shared/utils/getSharedFormMessage.ts:11
 msgid "Could not verify your session. Please try again."
 msgstr "Oturumunuz doğrulanamadı. Lütfen tekrar deneyin."
 
@@ -324,7 +324,7 @@ msgstr "Telefon numarasının ülkesi"
 msgid "Phone number"
 msgstr "Telefon numarası"
 
-#: src/features/profile/utils/getEditProfileMessage.ts:21
+#: src/shared/utils/getSharedFormMessage.ts:12
 msgid "Please complete two-factor authentication first."
 msgstr "Lütfen önce iki faktörlü kimlik doğrulamayı tamamlayın."
 
@@ -332,7 +332,7 @@ msgstr "Lütfen önce iki faktörlü kimlik doğrulamayı tamamlayın."
 msgid "Please enter a valid phone number."
 msgstr "Lütfen geçerli bir telefon numarası girin."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:19
+#: src/shared/utils/getSharedFormMessage.ts:10
 msgid "Please sign in again."
 msgstr "Lütfen tekrar giriş yapın."
 
@@ -446,7 +446,7 @@ msgstr "Kod yanlış veya süresi dolmuş. Yeni bir kod girin."
 #~ msgid "The information people see on your AutoCrest account."
 #~ msgstr "Başkalarının AutoCrest hesabınızda gördüğü bilgiler."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:18
+#: src/shared/utils/getSharedFormMessage.ts:9
 msgid "The prepared image is too large. Please choose another photo."
 msgstr "Hazırlanan görsel çok büyük. Lütfen başka bir fotoğraf seçin."
 
@@ -454,7 +454,7 @@ msgstr "Hazırlanan görsel çok büyük. Lütfen başka bir fotoğraf seçin."
 msgid "This authenticator is no longer enabled. Close this window and try again."
 msgstr "Bu kimlik doğrulama uygulaması artık etkin değil. Bu pencereyi kapatıp tekrar deneyin."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:15
+#: src/shared/utils/getSharedFormMessage.ts:6
 msgid "This image could not be opened. Please choose another photo."
 msgstr "Bu görsel açılamadı. Lütfen başka bir fotoğraf seçin."
 
@@ -553,11 +553,11 @@ msgstr "Hesabınıza giriş yaparken artık kimlik doğrulama uygulamasından ko
 msgid "Your authenticator app is connected to your AutoCrest account."
 msgstr "Kimlik doğrulama uygulamanız AutoCrest hesabınıza bağlandı."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:17
+#: src/shared/utils/getSharedFormMessage.ts:8
 msgid "Your browser could not create a WebP image."
 msgstr "Tarayıcınız WebP görseli oluşturamadı."
 
-#: src/features/profile/utils/getEditProfileMessage.ts:16
+#: src/shared/utils/getSharedFormMessage.ts:7
 msgid "Your browser could not prepare the image."
 msgstr "Tarayıcınız görseli hazırlayamadı."
 
