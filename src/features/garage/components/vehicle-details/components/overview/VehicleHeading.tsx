@@ -11,11 +11,10 @@ import {
   Gauge,
   Plus,
   Settings2,
-  Star,
 } from "lucide-react";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import VehiclePlate from "./VehiclePlate";
-import VehicleActionsMenu from "../actions/VehicleActionsMenu";
+import VehicleHeadingDetails from "./VehicleHeadingDetails";
 import VehiclePhotoUpload from "./VehiclePhotoUpload";
 import UpdateMileage from "../mileage/UpdateMileage";
 
@@ -75,16 +74,13 @@ export default async function VehicleHeading({
           />
         </div>
       </div>
-      <div className="flex min-w-0 flex-col justify-center p-5 sm:p-6">
-        <div className="flex flex-wrap items-center gap-3">
-          <h1 className="vehicle-heading-title">{name}</h1>
-          {vehicle.isPrimary && (
-            <span className="vehicle-heading-primary">
-              <Star className="size-3.5" aria-hidden="true" />{" "}
-              <Trans>Primary</Trans>
-            </span>
-          )}
-        </div>
+      <VehicleHeadingDetails
+        key={vehicle.id}
+        vehicleId={vehicle.id}
+        name={name}
+        isPrimary={vehicle.isPrimary}
+        vehicleInformation={vehicleInformation}
+      >
         {subtitle && (
           <p className="mt-2 text-base text-text-secondary">{subtitle}</p>
         )}
@@ -171,18 +167,7 @@ export default async function VehicleHeading({
             </Link>
           </div>
         </div>
-        <div
-          className="vehicle-heading-actions mt-4"
-          role="group"
-          aria-label={t(msg`Vehicle actions`)}
-        >
-          {vehicleInformation}
-          <VehicleActionsMenu
-            vehicleId={vehicle.id}
-            isPrimary={vehicle.isPrimary}
-          />
-        </div>
-      </div>
+      </VehicleHeadingDetails>
     </div>
   );
 }

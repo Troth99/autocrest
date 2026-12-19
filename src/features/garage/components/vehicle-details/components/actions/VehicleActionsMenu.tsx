@@ -13,44 +13,44 @@ import {
   DropdownMenuTrigger,
 } from "@/shared/components/ui/dropdown-menu";
 import { useRouter } from "next/navigation";
-import { setPrimaryVehicle } from "@/features/garage/actions/vehicles.actions";
-import { useState } from "react";
+import { useState, useTransition } from "react";
 import DeleteVehicleDialog from "@/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog";
 
 export default function VehicleActionsMenu({
   vehicleId,
   isPrimary,
+  setPrimaryAction,
 }: {
   vehicleId: string;
   isPrimary: boolean;
+  setPrimaryAction: () => Promise<{ error: string | null }>;
 }) {
   const { t, i18n } = useLingui();
   const router = useRouter();
-  const [isSaving, setIsSaving] = useState(false);
-  const [exportError, setExportError] = useState<string | null>(null);
+  const [isSaving, startTransition] = useTransition();
+  const [primaryError, setPrimaryError] = useState<string | null>(null);
   const [isDeleteOpen, setIsDeleteOpen] = useState(false);
 
-  async function setPrimaryHandler() {
+  function setPrimaryHandler() {
     if (isPrimary || isSaving) return;
 
-    setIsSaving(true);
-    setExportError(null);
+    setPrimaryError(null);
 
-    try {
-      const result = await setPrimaryVehicle(vehicleId);
-      if (result.error !== null) throw new Error(result.error);
-      router.refresh();
-    } catch (error) {
-      setExportError(
-        getVehicleDetailsError(
-          error instanceof Error ? error.message : "",
-          i18n,
-          t`Could not set the primary vehicle.`,
-        ),
-      );
-    } finally {
-      setIsSaving(false);
-    }
+    startTransition(async () => {
+      try {
+        const result = await setPrimaryAction();
+        if (result.error !== null) throw new Error(result.error);
+        router.refresh();
+      } catch (error) {
+        setPrimaryError(
+          getVehicleDetailsError(
+            error instanceof Error ? error.message : "",
+            i18n,
+            t`Could not set the primary vehicle.`,
+          ),
+        );
+      }
+    });
   }
 
   function handleOpenDelete() {
@@ -74,7 +74,7 @@ export default function VehicleActionsMenu({
           >
             <Star className="size-4" aria-hidden="true" />
             {isSaving ? t`Saving...` : t`Set as primary`}
-            {isPrimary && (
+            {isPrimary && !isSaving && (
               <span className="ml-auto text-[10px]">
                 <Trans>Already primary</Trans>
               </span>
@@ -83,6 +83,7 @@ export default function VehicleActionsMenu({
 
           <DropdownMenuSeparator />
           <DropdownMenuItem
+            disabled={isSaving}
             onClick={handleOpenDelete}
             variant="destructive"
             className="cursor-pointer gap-2 px-3 py-2.5"
@@ -93,9 +94,9 @@ export default function VehicleActionsMenu({
         </DropdownMenuContent>
       </DropdownMenu>
 
-      {exportError && (
+      {primaryError && (
         <p role="alert" className="text-sm text-destructive">
-          {exportError}
+          {primaryError}
         </p>
       )}
 

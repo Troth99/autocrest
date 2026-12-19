@@ -1502,7 +1502,7 @@ msgstr "Price is too large."
 #: src/features/garage/components/garage-home/VehicleCard.tsx:61
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:44
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:88
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeadingDetails.tsx:39
 msgid "Primary"
 msgstr "Primary"
 
@@ -2127,7 +2127,7 @@ msgstr "Van"
 msgid "Variant"
 msgstr "Variant"
 
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:122
+#: src/features/garage/components/vehicle-details/components/overview/VehicleHeadingDetails.tsx:47
 msgid "Vehicle actions"
 msgstr "Vehicle actions"
 
