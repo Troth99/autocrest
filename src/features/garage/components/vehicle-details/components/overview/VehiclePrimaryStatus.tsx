@@ -14,7 +14,7 @@ type Props = {
   children: ReactNode;
 };
 
-export default function VehicleHeadingDetails({
+export default function VehiclePrimaryStatus({
   vehicleId,
   name,
   isPrimary,

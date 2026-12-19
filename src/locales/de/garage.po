@@ -1306,7 +1306,7 @@ msgid "No notes added yet."
 msgstr "Noch keine Notizen hinzugefügt."
 
 #: src/features/garage/components/garage-home/VehicleCard.tsx:56
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:56
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:148
 msgid "No photo added"
 msgstr "Kein Foto hinzugefügt"
 
@@ -1502,7 +1502,7 @@ msgstr "Der Preis ist zu hoch."
 #: src/features/garage/components/garage-home/VehicleCard.tsx:61
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:44
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:88
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeadingDetails.tsx:39
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePrimaryStatus.tsx:39
 msgid "Primary"
 msgstr "Hauptfahrzeug"
 
@@ -2127,7 +2127,7 @@ msgstr "Transporter"
 msgid "Variant"
 msgstr "Variante"
 
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeadingDetails.tsx:47
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePrimaryStatus.tsx:47
 msgid "Vehicle actions"
 msgstr "Fahrzeugaktionen"
 
