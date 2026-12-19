@@ -1,7 +1,7 @@
 "use server";
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 
 import { addServiceSchema } from "@/features/garage/validators/add-service-validator";
 import { initialValues } from "@/features/garage/constants/add-service-form";

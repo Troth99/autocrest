@@ -8,7 +8,7 @@ import { CurrentUserProvider } from "@/shared/context/CurrentUserContext";
 import getCurrentUser from "@/shared/services/current-user.service";
 import LinguiProvider from "@/shared/components/LinguiProvider/LinguiProvider";
 import { initLingui } from "@/shared/lib/i18n/server";
-import { getPreferredLanguage } from "@/shared/services/language.service";
+import { getPreferredLanguage } from "@/shared/actions/language.actions";
 
 // Google Fonts configuration
 const geistSans = Geist({

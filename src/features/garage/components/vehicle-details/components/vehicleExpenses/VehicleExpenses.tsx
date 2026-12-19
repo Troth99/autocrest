@@ -2,7 +2,7 @@ import { Trans } from "@lingui/react/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { Plus } from "lucide-react";
 import Link from "next/link";
-import { getAllVehicleExpenses } from "@/features/garage/services/vehicle-expensses.service";
+import { getAllVehicleExpenses } from "@/features/garage/actions/vehicle-expenses.actions";
 import ExpenseTable from "./ExpenseTable";
 import ExpensesLink from "../add-expense/components/ViewAllExpensesButton";
 

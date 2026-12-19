@@ -6,7 +6,7 @@ import { useState } from "react";
 import type { AddExpenseFormState } from "@/features/garage/types/add-expense.form";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { useRouter } from "next/navigation";
-import { addVehicleExpense } from "@/features/garage/services/vehicle-expensses.service";
+import { addVehicleExpense } from "@/features/garage/actions/vehicle-expenses.actions";
 
 type Props = {
   vehicleId: string;

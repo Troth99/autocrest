@@ -1,7 +1,7 @@
 import ViewAllServicesHistory from "@/features/garage/components/vehicle-details/components/vehicleHistory/ViewAllServicesHistory";
 
 import notFound from "../../not-found";
-import { getVehicleReports } from "@/features/garage/services/vehicle-record.service";
+import { getVehicleReports } from "@/features/garage/actions/vehicle-record.actions";
 import ScrollReset from "@/shared/components/ScrollReset/ScrollReset";
 
 

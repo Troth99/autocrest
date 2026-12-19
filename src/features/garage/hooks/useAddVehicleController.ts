@@ -2,8 +2,8 @@
 
 import type { ChangeEvent } from "react";
 import type { VehicleDocumentFormValues } from "@/features/garage/types/vehicle-document-form";
-import useAddVehicle from "@/features/garage/actions/useAddVehicle";
-import useVehicleDocumentAutofill from "@/features/garage/actions/useVehicleDocumentAutofill";
+import useAddVehicle from "@/features/garage/hooks/useAddVehicle";
+import useVehicleDocumentAutofill from "@/features/garage/hooks/useVehicleDocumentAutofill";
 import type { VehicleMake } from "@/features/garage/types/vehicle-catalog";
 
 export default function useAddVehicleController(makes: VehicleMake[]) {

@@ -3,7 +3,7 @@
 import { useActionState, useState } from "react";
 import { useLingui } from "@lingui/react/macro";
 import { useRouter } from "next/navigation";
-import { loginUser } from "@/features/auth/services/auth.service";
+import { loginUser } from "@/features/auth/actions/auth.actions";
 import { loginWithOAuth } from "@/features/auth/services/oauth.service";
 import {
   validateLoginForm,

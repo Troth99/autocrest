@@ -8,7 +8,7 @@ import { Dialog } from "@base-ui/react/dialog";
 import Modal from "@/shared/components/Modal/Modal";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { deleteVehicle } from "@/features/garage/services/vehicles.service";
+import { deleteVehicle } from "@/features/garage/actions/vehicles.actions";
 
 type Props = {
   open: boolean;

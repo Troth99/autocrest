@@ -1,6 +1,6 @@
 import { Trans } from "@lingui/react/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import { notFound } from "next/navigation";
 import AddExpense from "@/features/garage/components/vehicle-details/components/add-expense/AddExpense";
 

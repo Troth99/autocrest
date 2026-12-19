@@ -1,5 +1,5 @@
 import AddService from "@/features/garage/components/vehicle-details/components/add-service/AddServices";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import { notFound } from "next/navigation";
 
 

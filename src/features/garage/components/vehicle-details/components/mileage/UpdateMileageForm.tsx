@@ -6,7 +6,7 @@ import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useId, useState, type ChangeEvent } from "react";
 import { useRouter } from "next/navigation";
-import { updateVehicleMileage } from "@/features/garage/services/vehicles.service";
+import { updateVehicleMileage } from "@/features/garage/actions/vehicles.actions";
 import { createUpdateMileageSchema } from "@/features/garage/validators/update-mileage-validator";
 import OdometerPhotoScan from "./OdometerPhotoScan";
 import UpdateMileageButtons from "./UpdateMileageButtons";

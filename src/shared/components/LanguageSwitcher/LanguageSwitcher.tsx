@@ -13,7 +13,7 @@ import {
   DropdownMenuTrigger,
 } from "@/shared/components/ui/dropdown-menu";
 import { languages, type LanguageCode } from "@/shared/lib/i18n/languages";
-import { savePreferredLanguage } from "@/shared/services/language.service";
+import { savePreferredLanguage } from "@/shared/actions/language.actions";
 
 export default function LanguageSwitcher({ initialLanguage }: { initialLanguage: LanguageCode }) {
   const { t } = useLingui();

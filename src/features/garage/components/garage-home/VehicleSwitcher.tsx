@@ -1,7 +1,7 @@
 import { Trans } from "@lingui/react/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import VehicleCard from "@/features/garage/components/garage-home/VehicleCard";
-import { getVehiclePhotoUrls } from "@/features/garage/services/vehicle-photo.service";
+import { getVehiclePhotoUrls } from "@/features/garage/actions/vehicle-photo.actions";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 
 type Props = {

@@ -15,7 +15,7 @@ msgstr "{secondsLeft, plural, one {Réessayez dans # seconde} other {Réessayez 
 msgid "ACCOUNT RECOVERY"
 msgstr "RÉCUPÉRATION DU COMPTE"
 
-#: src/features/auth/services/auth.service.ts:82
+#: src/features/auth/actions/auth.actions.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "La création de comptes est actuellement indisponible."
 
@@ -27,8 +27,8 @@ msgstr "SÉCURITÉ DU COMPTE"
 msgid "Already have an account?"
 msgstr "Tu as déjà un compte ?"
 
-#: src/features/auth/services/auth.service.ts:75
-#: src/features/auth/services/auth.service.ts:90
+#: src/features/auth/actions/auth.actions.ts:75
+#: src/features/auth/actions/auth.actions.ts:90
 msgid "An account with this email already exists."
 msgstr "Un compte avec cette adresse e-mail existe déjà."
 
@@ -104,13 +104,13 @@ msgstr "Impossible de modifier votre mot de passe. Veuillez réessayer."
 msgid "Could not complete verification. Please try again."
 msgstr "Impossible de terminer la vérification. Veuillez réessayer."
 
-#: src/features/auth/actions/useRegisterForm.ts:33
-#: src/features/auth/services/auth.service.ts:86
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/auth.actions.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Impossible de créer ton compte. Réessaie."
 
-#: src/features/auth/actions/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:120
+#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/auth.actions.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Impossible de se connecter. Réessaie."
 
@@ -118,7 +118,7 @@ msgstr "Impossible de se connecter. Réessaie."
 msgid "Could not sign out. Please try again."
 msgstr "Impossible de vous déconnecter. Veuillez réessayer."
 
-#: src/features/auth/actions/useLoginForm.ts:70
+#: src/features/auth/hooks/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Impossible de lancer la connexion. Réessaie."
@@ -214,13 +214,13 @@ msgstr "J'accepte les Conditions d'utilisation et la Politique de confidentialit
 msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
 msgstr "Si un compte est associé à <0>{email}</0>, vous recevrez un lien pour réinitialiser votre mot de passe. Consultez votre boîte de réception et vos courriers indésirables."
 
-#: src/features/auth/services/auth.service.ts:84
+#: src/features/auth/actions/auth.actions.ts:84
 #: src/features/auth/validators/login.validator.ts:9
 #: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Adresse e-mail invalide."
 
-#: src/features/auth/services/auth.service.ts:119
+#: src/features/auth/actions/auth.actions.ts:119
 msgid "Invalid email or password."
 msgstr "Adresse e-mail ou mot de passe incorrect."
 
@@ -271,7 +271,7 @@ msgstr "Le mot de passe doit contenir au moins 8 caractères."
 msgid "Passwords do not match."
 msgstr "Les mots de passe ne correspondent pas."
 
-#: src/features/auth/services/auth.service.ts:77
+#: src/features/auth/actions/auth.actions.ts:77
 msgid "Please choose a stronger password."
 msgstr "Choisis un mot de passe plus sûr."
 
@@ -279,7 +279,7 @@ msgstr "Choisis un mot de passe plus sûr."
 msgid "Please complete two-factor authentication first."
 msgstr "Veuillez d'abord terminer l'authentification à deux facteurs."
 
-#: src/features/auth/services/change-password.service.ts:24
+#: src/features/auth/actions/change-password.actions.ts:24
 msgid "Please sign in again before changing your password."
 msgstr "Veuillez vous reconnecter avant de modifier votre mot de passe."
 
@@ -340,7 +340,7 @@ msgstr "Une erreur s'est produite. Veuillez réessayer."
 msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
 msgstr "Ce lien de réinitialisation est invalide ou a expiré. Demandez un nouveau lien et ouvrez-le dans le navigateur utilisé pour le demander."
 
-#: src/features/auth/services/auth.service.ts:58
+#: src/features/auth/actions/auth.actions.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Ce nom d'utilisateur est déjà pris. Choisis-en un autre."
 
@@ -348,7 +348,7 @@ msgstr "Ce nom d'utilisateur est déjà pris. Choisis-en un autre."
 msgid "Too many requests. Please wait a moment before trying again."
 msgstr "Trop de demandes. Veuillez patienter un instant avant de réessayer."
 
-#: src/features/auth/services/auth.service.ts:80
+#: src/features/auth/actions/auth.actions.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "Trop de tentatives d'inscription. Réessaie plus tard."
 
@@ -356,7 +356,7 @@ msgstr "Trop de tentatives d'inscription. Réessaie plus tard."
 msgid "Try again"
 msgstr "Réessayer"
 
-#: src/features/auth/services/auth.service.ts:51
+#: src/features/auth/actions/auth.actions.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Impossible de vérifier la disponibilité du nom d'utilisateur. Réessaie."
 
@@ -397,7 +397,7 @@ msgstr "Heureux de te <0>revoir</0>"
 msgid "you@example.com"
 msgstr "nom@example.com"
 
-#: src/features/auth/services/auth.service.ts:96
+#: src/features/auth/actions/auth.actions.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "Ton compte a été créé, mais la connexion a échoué. Essaie de te connecter."
 

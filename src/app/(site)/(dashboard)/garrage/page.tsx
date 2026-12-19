@@ -1,5 +1,5 @@
 import GaragePage from "@/features/garage/GaragePage";
-import { getVehicles } from "@/features/garage/services/vehicles.service";
+import { getVehicles } from "@/features/garage/actions/vehicles.actions";
 
 export default async function GarageRoute({
   searchParams,

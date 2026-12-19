@@ -2,7 +2,7 @@
 
 import { Trans, useLingui } from "@lingui/react/macro";
 
-import { extractVehicleDocument } from "@/features/garage/services/vehicle-document.service";
+import { extractVehicleDocument } from "@/features/garage/actions/vehicle-document.actions";
 import type { VehicleDocumentDetails } from "@/features/garage/validators/vehicle-document.validator";
 import { useState } from "react";
 import type { ChangeEvent } from "react";

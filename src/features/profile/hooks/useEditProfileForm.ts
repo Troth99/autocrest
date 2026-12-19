@@ -1,11 +1,11 @@
 ﻿"use client";
 import { useCurrentUser } from "@/shared/context/CurrentUserContext";
-import { updateProfile } from "@/features/profile/edit-profile/services/edit-profile.service";
+import { updateProfile } from "@/features/profile/edit-profile/actions/edit-profile.actions";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { normalizePhoneNumber } from "@/features/profile/utils/normalizePhoneNumber";
 import { isValidPhoneNumber } from "libphonenumber-js";
-import { uploadAvatar } from "@/features/profile/edit-profile/services/upload-avatar.service";
+import { uploadAvatar } from "@/features/profile/edit-profile/actions/upload-avatar.actions";
 import { profileNameSchema } from "@/features/profile/validators/profile-name.validator";
 import { prepareImageUpload } from "@/shared/utils/prepareImageUpload";
 

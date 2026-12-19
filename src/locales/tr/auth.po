@@ -15,7 +15,7 @@ msgstr "{secondsLeft, plural, other {# saniye sonra tekrar deneyin}}"
 msgid "ACCOUNT RECOVERY"
 msgstr "HESAP KURTARMA"
 
-#: src/features/auth/services/auth.service.ts:82
+#: src/features/auth/actions/auth.actions.ts:82
 msgid "Account registration is currently unavailable."
 msgstr "Hesap kaydı şu anda kullanılamıyor."
 
@@ -27,8 +27,8 @@ msgstr "HESAP GÜVENLİĞİ"
 msgid "Already have an account?"
 msgstr "Zaten hesabınız var mı?"
 
-#: src/features/auth/services/auth.service.ts:75
-#: src/features/auth/services/auth.service.ts:90
+#: src/features/auth/actions/auth.actions.ts:75
+#: src/features/auth/actions/auth.actions.ts:90
 msgid "An account with this email already exists."
 msgstr "Bu e-posta adresiyle bir hesap zaten mevcut."
 
@@ -104,13 +104,13 @@ msgstr "Şifreniz değiştirilemedi. Lütfen tekrar deneyin."
 msgid "Could not complete verification. Please try again."
 msgstr "Doğrulama tamamlanamadı. Lütfen tekrar dene."
 
-#: src/features/auth/actions/useRegisterForm.ts:33
-#: src/features/auth/services/auth.service.ts:86
+#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/auth.actions.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Hesabınız oluşturulamadı. Lütfen tekrar deneyin."
 
-#: src/features/auth/actions/useLoginForm.ts:47
-#: src/features/auth/services/auth.service.ts:120
+#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/auth.actions.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Giriş yapılamadı. Lütfen tekrar deneyin."
 
@@ -118,7 +118,7 @@ msgstr "Giriş yapılamadı. Lütfen tekrar deneyin."
 msgid "Could not sign out. Please try again."
 msgstr "Çıkış yapılamadı. Lütfen tekrar deneyin."
 
-#: src/features/auth/actions/useLoginForm.ts:70
+#: src/features/auth/hooks/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Giriş işlemi başlatılamadı. Lütfen tekrar deneyin."
@@ -214,13 +214,13 @@ msgstr "Koşulları ve Gizlilik Politikasını kabul ediyorum."
 msgid "If an account exists for <0>{email}</0>, you will receive a password reset link. Please check your inbox and spam folder."
 msgstr "<0>{email}</0> adresiyle kayıtlı bir hesap varsa şifre sıfırlama bağlantısı alacaksınız. Gelen kutunuzu ve spam klasörünü kontrol edin."
 
-#: src/features/auth/services/auth.service.ts:84
+#: src/features/auth/actions/auth.actions.ts:84
 #: src/features/auth/validators/login.validator.ts:9
 #: src/features/auth/validators/register.validator.ts:10
 msgid "Invalid email address."
 msgstr "Geçersiz e-posta adresi."
 
-#: src/features/auth/services/auth.service.ts:119
+#: src/features/auth/actions/auth.actions.ts:119
 msgid "Invalid email or password."
 msgstr "Geçersiz e-posta veya parola."
 
@@ -271,7 +271,7 @@ msgstr "Parola en az 8 karakter olmalıdır."
 msgid "Passwords do not match."
 msgstr "Parolalar eşleşmiyor."
 
-#: src/features/auth/services/auth.service.ts:77
+#: src/features/auth/actions/auth.actions.ts:77
 msgid "Please choose a stronger password."
 msgstr "Lütfen daha güçlü bir parola seçin."
 
@@ -279,7 +279,7 @@ msgstr "Lütfen daha güçlü bir parola seçin."
 msgid "Please complete two-factor authentication first."
 msgstr "Lütfen önce iki faktörlü kimlik doğrulamayı tamamlayın."
 
-#: src/features/auth/services/change-password.service.ts:24
+#: src/features/auth/actions/change-password.actions.ts:24
 msgid "Please sign in again before changing your password."
 msgstr "Şifrenizi değiştirmeden önce lütfen tekrar giriş yapın."
 
@@ -340,7 +340,7 @@ msgstr "Bir sorun oluştu. Lütfen tekrar deneyin."
 msgid "This reset link is invalid or has expired. Request a new link and open it in the browser where you requested it."
 msgstr "Bu sıfırlama bağlantısı geçersiz veya süresi dolmuş. Yeni bir bağlantı isteyin ve isteği yaptığınız tarayıcıda açın."
 
-#: src/features/auth/services/auth.service.ts:58
+#: src/features/auth/actions/auth.actions.ts:58
 msgid "This username is already taken. Please choose another one."
 msgstr "Bu kullanıcı adı zaten alınmış. Lütfen başka bir ad seçin."
 
@@ -348,7 +348,7 @@ msgstr "Bu kullanıcı adı zaten alınmış. Lütfen başka bir ad seçin."
 msgid "Too many requests. Please wait a moment before trying again."
 msgstr "Çok fazla istek gönderildi. Lütfen tekrar denemeden önce biraz bekleyin."
 
-#: src/features/auth/services/auth.service.ts:80
+#: src/features/auth/actions/auth.actions.ts:80
 msgid "Too many sign-up attempts. Please try again later."
 msgstr "Çok fazla kayıt denemesi yapıldı. Lütfen daha sonra tekrar deneyin."
 
@@ -356,7 +356,7 @@ msgstr "Çok fazla kayıt denemesi yapıldı. Lütfen daha sonra tekrar deneyin.
 msgid "Try again"
 msgstr "Tekrar dene"
 
-#: src/features/auth/services/auth.service.ts:51
+#: src/features/auth/actions/auth.actions.ts:51
 msgid "Unable to check username availability. Please try again."
 msgstr "Kullanıcı adının kullanılabilirliği kontrol edilemedi. Lütfen tekrar deneyin."
 
@@ -397,7 +397,7 @@ msgstr "Tekrar <0>hoş geldiniz</0>"
 msgid "you@example.com"
 msgstr "ad@example.com"
 
-#: src/features/auth/services/auth.service.ts:96
+#: src/features/auth/actions/auth.actions.ts:96
 msgid "Your account was created, but you could not be signed in. Please try signing in."
 msgstr "Hesabınız oluşturuldu ancak giriş yapılamadı. Lütfen giriş yapmayı deneyin."
 

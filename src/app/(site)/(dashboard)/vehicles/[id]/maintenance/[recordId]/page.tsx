@@ -1,5 +1,5 @@
 import RecordVehicleDetails from "@/features/garage/components/vehicle-details/components/recordVehicleDetails/RecordVehicleDetails";
-import { getVehicleReportById } from "@/features/garage/services/vehicle-record.service";
+import { getVehicleReportById } from "@/features/garage/actions/vehicle-record.actions";
 import { notFound } from "next/navigation";
 
 

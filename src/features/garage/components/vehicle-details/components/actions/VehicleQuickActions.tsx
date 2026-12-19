@@ -5,7 +5,7 @@ import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import { useState } from "react";
 import { ChevronRight, Download, FileUp, LoaderCircle, Pencil } from "lucide-react";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
 
 export default function VehicleQuickActions({ vehicleId }: { vehicleId: string }) {

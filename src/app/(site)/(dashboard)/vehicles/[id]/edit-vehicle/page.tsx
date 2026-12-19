@@ -1,5 +1,5 @@
 import { EditVehicleForm } from "@/features/garage/components/edit-vehicle/EditVehicleForm";
-import { getVehicleById } from "@/features/garage/services/vehicles.service";
+import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import {
   getVehicleMakes,
   getVehicleModels,

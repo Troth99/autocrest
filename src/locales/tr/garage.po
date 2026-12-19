@@ -506,7 +506,7 @@ msgid "Could not remove photo."
 msgstr "Fotoğraf kaldırılamadı."
 
 #: src/features/garage/components/vehicle-details/components/add-expense/AddExpense.tsx:36
-#: src/features/garage/services/vehicle-expensses.service.ts:41
+#: src/features/garage/actions/vehicle-expenses.actions.ts:41
 msgid "Could not save the expense. Please try again."
 msgstr "Gider kaydedilemedi. Lütfen tekrar dene."
 

@@ -1,7 +1,7 @@
 import {
   getAllVehicleExpenses,
   getVehicleExpensesByVehicleIdAndCategory,
-} from "@/features/garage/services/vehicle-expensses.service";
+} from "@/features/garage/actions/vehicle-expenses.actions";
 import ExpenseTable from "./ExpenseTable";
 import { Plural } from "@lingui/react/macro";
 import { msg } from "@lingui/core/macro";

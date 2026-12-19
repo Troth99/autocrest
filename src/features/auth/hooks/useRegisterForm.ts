@@ -2,7 +2,7 @@
 import { useActionState } from "react";
 import { useLingui } from "@lingui/react/macro";
 import { useRouter } from "next/navigation";
-import { registerUser } from "@/features/auth/services/auth.service";
+import { registerUser } from "@/features/auth/actions/auth.actions";
 import { type RegisterFormValues } from "@/features/auth/validators/register.validator";
 
 type RegisterState = {

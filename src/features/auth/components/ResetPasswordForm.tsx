@@ -9,7 +9,7 @@ import { PasswordField } from "@/features/auth/components/PasswordField";
 import { resetPassword } from "@/features/auth/services/password-recovery.service";
 import { validateResetPassword } from "@/features/auth/validators/password-recovery.validator";
 import type { ResetPasswordValues } from "@/features/auth/validators/password-recovery.validator";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 
 export default function ResetPasswordForm() {
 

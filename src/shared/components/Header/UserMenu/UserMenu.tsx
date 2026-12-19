@@ -19,7 +19,7 @@ import {
   AvatarFallback,
   AvatarImage,
 } from "@/shared/components/ui/avatar";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 import ThemeSelector from "@/shared/components/Header/UserMenu/ThemeSelector/ThemeSelector";
 
 type UserMenuProps = {

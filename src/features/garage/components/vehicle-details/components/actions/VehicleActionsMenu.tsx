@@ -19,7 +19,7 @@ import {
 import { useRouter } from "next/navigation";
 import {
   setPrimaryVehicle,
-} from "@/features/garage/services/vehicles.service";
+} from "@/features/garage/actions/vehicles.actions";
 import { useState } from "react";
 import DeleteVehicleDialog from "@/features/garage/components/vehicle-details/components/actions/DeleteVehicleDialog";
 

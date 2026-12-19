@@ -4,7 +4,7 @@ import "server-only";
 import { cache } from "react";
 import { setupI18n, type Messages } from "@lingui/core";
 import { setI18n } from "@lingui/react/server";
-import { getPreferredLanguage } from "@/shared/services/language.service";
+import { getPreferredLanguage } from "@/shared/actions/language.actions";
 
 // Reuse one Lingui instance within the current server render request.
 // Separate requests do not share the selected language or instance.

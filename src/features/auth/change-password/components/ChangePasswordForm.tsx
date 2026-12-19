@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import { Check } from "lucide-react";
 import { PasswordField } from "@/features/auth/components/PasswordField";
-import { changePassword } from "@/features/auth/services/change-password.service";
+import { changePassword } from "@/features/auth/actions/change-password.actions";
 import {
   validateChangePasswordForm,
   type ChangePasswordFormValues,

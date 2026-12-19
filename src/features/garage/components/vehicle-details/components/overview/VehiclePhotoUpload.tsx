@@ -11,7 +11,7 @@ import { prepareVehiclePhotoUpload } from "@/shared/utils/prepareImageUpload";
 import {
   uploadVehiclePhoto,
   removeVehiclePhotos,
-} from "@/features/garage/services/vehicle-photo.service";
+} from "@/features/garage/actions/vehicle-photo.actions";
 
 type Props = {
   vehicleId: string;

@@ -4,7 +4,7 @@ import { msg } from "@lingui/core/macro";
 import HeaderNavigation from "@/shared/components/Header/HeaderNavigation";
 import HeaderNavLinks from "@/shared/components/Header/headerNavLinks";
 import LanguageSwitcher from "@/shared/components/LanguageSwitcher/LanguageSwitcher";
-import { getPreferredLanguage } from "@/shared/services/language.service";
+import { getPreferredLanguage } from "@/shared/actions/language.actions";
 import { initLingui } from "@/shared/lib/i18n/server";
 
 

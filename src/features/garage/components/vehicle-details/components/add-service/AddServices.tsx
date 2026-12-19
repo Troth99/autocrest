@@ -9,7 +9,7 @@ import ServiceAdditionalDetails from "./components/additional-details/ServiceAdd
 import ServiceCost from "./components/ServiceCost";
 import ServiceDetails from "./components/ServiceDetails";
 import ServiceReminder from "./components/ServiceReminder";
-import { addVehicleService } from "@/features/garage/services/vehicle-record.service";
+import { addVehicleService } from "@/features/garage/actions/vehicle-record.actions";
 import type {
   AddServiceFormState,
 } from "@/features/garage/types/add-service-form";

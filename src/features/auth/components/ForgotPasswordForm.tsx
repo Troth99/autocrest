@@ -8,7 +8,7 @@ import SendResetLinkButton from "@/features/auth/components/SendResetLinkButton"
 import PasswordResetSent from "@/features/auth/components/PasswordResetSent";
 import { requestPasswordReset } from "@/features/auth/services/password-recovery.service";
 import { validateForgotPassword } from "@/features/auth/validators/password-recovery.validator";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 
 const resetRequestKey = "autocrest-password-reset";
 

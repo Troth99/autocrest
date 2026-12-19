@@ -4,7 +4,7 @@ import { useId, useRef, useState, type SubmitEvent } from "react";
 import { useRouter } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
-import { logoutUser } from "@/features/auth/services/auth.service";
+import { logoutUser } from "@/features/auth/actions/auth.actions";
 import { verifyMfaCode } from "@/features/auth/services/mfa.service";
 import { Trans, useLingui } from "@lingui/react/macro";
 import { getMfaErrorMessage } from "@/features/profile/utils/getMfaErrorMessage";

@@ -3,7 +3,7 @@
 import { Trans } from "@lingui/react/macro";
 
 import { getInitials } from "@/features/profile/utils/getInitials";
-import useEditProfileForm from "@/features/profile/actions/useEditProfileForm";
+import useEditProfileForm from "@/features/profile/hooks/useEditProfileForm";
 import ProfileAvatarSelector from "@/features/profile/edit-profile/components/ProfileAvatarSelector";
 import EditProfilePreview from "@/features/profile/edit-profile/components/EditProfilePreview";
 import ProfileDetailsFields from "@/features/profile/edit-profile/components/ProfileDetailsFields";
