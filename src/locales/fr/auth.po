@@ -104,12 +104,12 @@ msgstr "Impossible de modifier votre mot de passe. Veuillez réessayer."
 msgid "Could not complete verification. Please try again."
 msgstr "Impossible de terminer la vérification. Veuillez réessayer."
 
-#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Impossible de créer ton compte. Réessaie."
 
-#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/useLoginForm.ts:47
 #: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Impossible de se connecter. Réessaie."
@@ -118,7 +118,7 @@ msgstr "Impossible de se connecter. Réessaie."
 msgid "Could not sign out. Please try again."
 msgstr "Impossible de vous déconnecter. Veuillez réessayer."
 
-#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/actions/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Impossible de lancer la connexion. Réessaie."

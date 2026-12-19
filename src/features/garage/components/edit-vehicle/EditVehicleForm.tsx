@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useActionState, useState } from "react";
-import useEditVehicleCatalog from "@/features/garage/hooks/useEditVehicleCatalog";
+import useEditVehicleCatalog from "@/features/garage/actions/useEditVehicleCatalog";
 import { updateVehicle } from "@/features/garage/services/vehicles.service";
 import { resolveVehicleMakeModel } from "@/features/garage/utils/resolveVehicleMakeModel";
 import { ArrowLeft, X } from "lucide-react";

@@ -104,12 +104,12 @@ msgstr "Could not change your password. Please try again."
 msgid "Could not complete verification. Please try again."
 msgstr "Could not complete verification. Please try again."
 
-#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Could not create your account. Please try again."
 
-#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/useLoginForm.ts:47
 #: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Could not sign in. Please try again."
@@ -118,7 +118,7 @@ msgstr "Could not sign in. Please try again."
 msgid "Could not sign out. Please try again."
 msgstr "Could not sign out. Please try again."
 
-#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/actions/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Could not start sign-in. Please try again."

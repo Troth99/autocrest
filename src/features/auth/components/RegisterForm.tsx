@@ -5,7 +5,7 @@ import { Trans, useLingui } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { PasswordField } from "./PasswordField";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
-import useRegisterForm from "@/features/auth/hooks/useRegisterForm";
+import useRegisterForm from "@/features/auth/actions/useRegisterForm";
 
 export default function RegisterForm() {
   const { t } = useLingui();

@@ -4,7 +4,7 @@ import { Trans, useLingui } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { PasswordField } from "./PasswordField";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
-import useLoginForm from "@/features/auth/hooks/useLoginForm";
+import useLoginForm from "@/features/auth/actions/useLoginForm";
 import OAuthButtons from "./OAuthButtons";
 
 export default function LoginForm({

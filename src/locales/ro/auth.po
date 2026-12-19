@@ -104,12 +104,12 @@ msgstr "Parola nu a putut fi schimbată. Încearcă din nou."
 msgid "Could not complete verification. Please try again."
 msgstr "Verificarea nu a putut fi finalizată. Încearcă din nou."
 
-#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Contul nu a putut fi creat. Încearcă din nou."
 
-#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/useLoginForm.ts:47
 #: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Autentificarea nu a reușit. Încearcă din nou."
@@ -118,7 +118,7 @@ msgstr "Autentificarea nu a reușit. Încearcă din nou."
 msgid "Could not sign out. Please try again."
 msgstr "Deconectarea nu a reușit. Încearcă din nou."
 
-#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/actions/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Autentificarea nu a putut fi inițiată. Încearcă din nou."

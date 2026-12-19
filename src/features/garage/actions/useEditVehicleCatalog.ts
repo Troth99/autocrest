@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import useVehicleCatalog from "@/features/garage/hooks/useVehicleCatalog";
+import useVehicleCatalog from "@/features/garage/actions/useVehicleCatalog";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import type {
   VehicleMake,

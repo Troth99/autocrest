@@ -5,7 +5,7 @@ import { useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import { X } from "lucide-react";
 import { buttonVariants } from "@/shared/components/ui/button";
-import useAddVehicleController from "@/features/garage/hooks/useAddVehicleController";
+import useAddVehicleController from "@/features/garage/actions/useAddVehicleController";
 import SubmittingFormAddCar from "./components/SubmittingFormAddCar";
 import VehicleFormHeader from "./components/VehicleFormHeader";
 import VehicleDocumentScan from "./components/VehicleDocumentScan";

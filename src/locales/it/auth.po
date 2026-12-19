@@ -104,12 +104,12 @@ msgstr "Impossibile cambiare la password. Riprova."
 msgid "Could not complete verification. Please try again."
 msgstr "Impossibile completare la verifica. Riprova."
 
-#: src/features/auth/hooks/useRegisterForm.ts:33
+#: src/features/auth/actions/useRegisterForm.ts:33
 #: src/features/auth/services/auth.service.ts:86
 msgid "Could not create your account. Please try again."
 msgstr "Impossibile creare l'account. Riprova."
 
-#: src/features/auth/hooks/useLoginForm.ts:47
+#: src/features/auth/actions/useLoginForm.ts:47
 #: src/features/auth/services/auth.service.ts:120
 msgid "Could not sign in. Please try again."
 msgstr "Accesso non riuscito. Riprova."
@@ -118,7 +118,7 @@ msgstr "Accesso non riuscito. Riprova."
 msgid "Could not sign out. Please try again."
 msgstr "Impossibile uscire dall'account. Riprova."
 
-#: src/features/auth/hooks/useLoginForm.ts:70
+#: src/features/auth/actions/useLoginForm.ts:70
 #: src/features/auth/services/oauth.service.ts:16
 msgid "Could not start sign-in. Please try again."
 msgstr "Impossibile avviare l'accesso. Riprova."
