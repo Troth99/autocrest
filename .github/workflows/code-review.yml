@@ -29,6 +29,24 @@ jobs:
           fi
       - name: Request an English review from the Codex connector
         uses: actions/github-script@v8
+        env:
+          REVIEW_REQUEST: |-
+            @codex review this PR in English. Trace changed behavior through callers, data flows and tests.
+            Compare with the base branch and focus on issues introduced by the diff.
+
+            Check relevant areas:
+            - Correctness and TypeScript safety, including nulls, retries, concurrent updates and failure paths.
+            - Supabase auth, vehicle ownership, RLS, storage policies and migration integrity.
+            - Next.js 16 server/client boundaries, Server Action validation, cache invalidation and user data isolation.
+            - React state, effects, unnecessary renders, repeated queries and bundle costs.
+            - Keyboard access, responsive layouts, translations and loading or error states.
+            - Architecture, duplicated logic and reuse of existing project patterns.
+            - For CI changes, check event filters, permissions, secret handling and duplicate runs.
+
+            Prioritize actionable findings by severity. Anchor each to a changed line and explain
+            the trigger, impact, smallest fix and a regression test. Include a short example when useful.
+            Separately suggest up to three concrete non-blocking improvements, even if no major bugs
+            are found. Explain the benefit of each. Skip speculative issues and style-only advice.
         with:
           github-token: ${{ secrets.CODEX_REVIEW_TOKEN }}
           script: |
@@ -45,5 +63,5 @@ jobs:
             }
             await github.rest.issues.createComment({
               ...issue,
-              body: `@codex review in English.\n\n${marker}`
+              body: `${process.env.REVIEW_REQUEST}\n\n${marker}`
             });
