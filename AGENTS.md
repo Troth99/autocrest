@@ -49,10 +49,23 @@ This repo is a Next.js 16 App Router app with TypeScript, Tailwind, and Supabase
 
 ## Review guidelines
 
-Write in English and follow the Review guidelines in AGENTS.md. Include every actionable suggestion, even small nits, separately from defects.
+Review the pull request in English in two passes. Compare with the base branch.
+Trace changes through callers, shared helpers and tests before commenting.
 
-Trace changed behavior through callers, data flows and tests.
-Compare with the base branch and focus on issues introduced by the diff.
+1. Check for regressions. For each defect, give the triggering input or action,
+   observed consequence, smallest fix and a regression test.
+2. Always check for non-blocking improvements, including when pass one finds no bugs.
+   Leave a P3 inline comment for each distinct, actionable improvement on a changed line.
+   Explain the benefit and give a concrete edit or a GitHub suggestion block when safe.
+   Group repeated instances. Keep severity proportional and skip speculative findings.
+
+For the second pass, compare new logic with the nearest existing implementation.
+- When a change repeats validation rules, limits or type lists, cite the matching
+  file and suggest a shared constant or helper. Preserve server-side validation.
+- Check whether pending, error and accessible states cover every related operation.
+- Flag misleading names, redundant state, repeated work and missing boundary tests
+  when a specific change would improve clarity, reliability or performance.
+- Include small documentation, translation and consistency fixes with a clear benefit.
 
 Check relevant areas:
 - Correctness and TypeScript safety, including nulls, retries, concurrent updates and failure paths.
@@ -63,15 +76,8 @@ Check relevant areas:
 - Architecture, duplicated logic and reuse of existing project patterns.
 - For CI changes, check event filters, permissions, secret handling and duplicate runs.
 
-Report supported findings from P0 through P3, highest priority first. Include lower-priority
-issues when they have a concrete impact. For each finding, identify the changed line,
-the trigger, the impact, the smallest fix and a regression test.
-
-Include all distinct, actionable improvements in a separate non-blocking section,
-even when there are no bugs. Check naming, readability, consistency, documentation,
-test gaps, maintainability, unnecessary complexity and duplicated code. For each nit,
-cite the changed line, explain the benefit and show a small edit when useful.
-Group repeated instances and avoid speculation. Never invent findings.
+Report supported findings from P0 through P3, highest priority first. Keep minor
+suggestions separate from defects. Never invent issues or inflate severity.
 
 ## Expected review patterns
 
