@@ -61,10 +61,15 @@ Check relevant areas:
 - Architecture, duplicated logic and reuse of existing project patterns.
 - For CI changes, check event filters, permissions, secret handling and duplicate runs.
 
-Prioritize actionable findings by severity. Anchor each to a changed line and explain
-the trigger, impact, smallest fix and a regression test. Include a short example when useful.
-Separately suggest up to three concrete non-blocking improvements, even if no major bugs
-are found. Explain the benefit of each. Skip speculative issues and style-only advice.
+Report supported findings from P0 through P3, highest priority first. Include lower-priority
+issues when they have a concrete impact. For each finding, identify the changed line,
+the trigger, the impact, the smallest fix and a regression test.
+
+Even when there are no critical bugs, suggest up to three actionable improvements in a
+separate section when justified. Look for maintainability and architecture issues,
+unnecessary complexity and duplicated code. Show a short refactoring example where
+useful and explain its benefit. Skip style-only preferences and speculative issues.
+Never invent findings to fill a quota.
 
 ## Expected review patterns
 
