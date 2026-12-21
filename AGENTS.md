@@ -49,7 +49,9 @@ This repo is a Next.js 16 App Router app with TypeScript, Tailwind, and Supabase
 
 ## Review guidelines
 
-Review pull requests in English. Trace changed behavior through callers, data flows and tests.
+Write in English and follow the Review guidelines in AGENTS.md. Include every actionable suggestion, even small nits, separately from defects.
+
+Trace changed behavior through callers, data flows and tests.
 Compare with the base branch and focus on issues introduced by the diff.
 
 Check relevant areas:
@@ -65,11 +67,11 @@ Report supported findings from P0 through P3, highest priority first. Include lo
 issues when they have a concrete impact. For each finding, identify the changed line,
 the trigger, the impact, the smallest fix and a regression test.
 
-Even when there are no critical bugs, suggest up to three actionable improvements in a
-separate section when justified. Look for maintainability and architecture issues,
-unnecessary complexity and duplicated code. Show a short refactoring example where
-useful and explain its benefit. Skip style-only preferences and speculative issues.
-Never invent findings to fill a quota.
+Include all distinct, actionable improvements in a separate non-blocking section,
+even when there are no bugs. Check naming, readability, consistency, documentation,
+test gaps, maintainability, unnecessary complexity and duplicated code. For each nit,
+cite the changed line, explain the benefit and show a small edit when useful.
+Group repeated instances and avoid speculation. Never invent findings.
 
 ## Expected review patterns
 
