@@ -1306,7 +1306,7 @@ msgid "No notes added yet."
 msgstr "Todavía no hay notas."
 
 #: src/features/garage/components/garage-home/VehicleCard.tsx:56
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:56
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePhotoUpload.tsx:148
 msgid "No photo added"
 msgstr "No se ha añadido ninguna foto"
 
@@ -1502,7 +1502,7 @@ msgstr "El precio es demasiado alto."
 #: src/features/garage/components/garage-home/VehicleCard.tsx:61
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:44
 #: src/features/garage/components/garage-home/VehicleSelect.tsx:88
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:69
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePrimaryStatus.tsx:39
 msgid "Primary"
 msgstr "Principal"
 
@@ -2127,7 +2127,7 @@ msgstr "Furgoneta"
 msgid "Variant"
 msgstr "Versión"
 
-#: src/features/garage/components/vehicle-details/components/overview/VehicleHeading.tsx:122
+#: src/features/garage/components/vehicle-details/components/overview/VehiclePrimaryStatus.tsx:47
 msgid "Vehicle actions"
 msgstr "Acciones del vehículo"
 

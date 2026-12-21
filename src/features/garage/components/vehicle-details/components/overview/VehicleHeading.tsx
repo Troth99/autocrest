@@ -4,18 +4,10 @@ import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import {
-  CalendarDays,
-  CarFront,
-  Fuel,
-  Gauge,
-  Plus,
-  Settings2,
-  Star,
-} from "lucide-react";
+import { CalendarDays, Fuel, Gauge, Plus, Settings2 } from "lucide-react";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import VehiclePlate from "./VehiclePlate";
-import VehicleActionsMenu from "../actions/VehicleActionsMenu";
+import VehiclePrimaryStatus from "./VehiclePrimaryStatus";
 import VehiclePhotoUpload from "./VehiclePhotoUpload";
 import UpdateMileage from "../mileage/UpdateMileage";
 
@@ -41,50 +33,22 @@ export default async function VehicleHeading({
     .join(" / ");
 
   return (
-    <div className="grid items-stretch lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
-      <div className="w-full min-w-0 border-b border-line lg:border-r lg:border-b-0">
-        <div className="vehicle-heading-photo">
-          {photoUrl ? (
-            // Sizes are generated during upload, bypassing runtime image optimisation.
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={photoUrl}
-              alt={name}
-              srcSet={photoSrcSet}
-              sizes="(min-width: 1280px) 593px, (min-width: 1024px) 46vw, calc(100vw - 32px)"
-              loading="eager"
-              fetchPriority="high"
-              className="absolute inset-0 size-full object-cover"
-            />
-          ) : (
-            <>
-              <CarFront
-                className="size-20 stroke-[1.25] text-info"
-                aria-hidden="true"
-              />
-              <span className="text-xs text-muted">
-                <Trans>No photo added</Trans>
-              </span>
-            </>
-          )}
-        </div>
-        <div className="border-t border-line p-3">
-          <VehiclePhotoUpload
-            vehicleId={vehicle.id}
-            hasPhoto={Boolean(photoUrl)}
-          />
-        </div>
-      </div>
-      <div className="flex min-w-0 flex-col justify-center p-5 sm:p-6">
-        <div className="flex flex-wrap items-center gap-3">
-          <h1 className="vehicle-heading-title">{name}</h1>
-          {vehicle.isPrimary && (
-            <span className="vehicle-heading-primary">
-              <Star className="size-3.5" aria-hidden="true" />{" "}
-              <Trans>Primary</Trans>
-            </span>
-          )}
-        </div>
+    <div
+      key={vehicle.id}
+      className="grid items-stretch lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]"
+    >
+      <VehiclePhotoUpload
+        vehicleId={vehicle.id}
+        name={name}
+        photoUrl={photoUrl}
+        photoSrcSet={photoSrcSet}
+      />
+      <VehiclePrimaryStatus
+        vehicleId={vehicle.id}
+        name={name}
+        isPrimary={vehicle.isPrimary}
+        vehicleInformation={vehicleInformation}
+      >
         {subtitle && (
           <p className="mt-2 text-base text-text-secondary">{subtitle}</p>
         )}
@@ -171,18 +135,7 @@ export default async function VehicleHeading({
             </Link>
           </div>
         </div>
-        <div
-          className="vehicle-heading-actions mt-4"
-          role="group"
-          aria-label={t(msg`Vehicle actions`)}
-        >
-          {vehicleInformation}
-          <VehicleActionsMenu
-            vehicleId={vehicle.id}
-            isPrimary={vehicle.isPrimary}
-          />
-        </div>
-      </div>
+      </VehiclePrimaryStatus>
     </div>
   );
 }
