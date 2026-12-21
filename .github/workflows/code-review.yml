@@ -9,7 +9,7 @@ permissions: {}
 
 concurrency:
   group: codex-review-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   request-review:
@@ -29,39 +29,57 @@ jobs:
           fi
       - name: Request an English review from the Codex connector
         uses: actions/github-script@v8
-        env:
-          REVIEW_REQUEST: |-
-            @codex review this PR in English. Trace changed behavior through callers, data flows and tests.
-            Compare with the base branch and focus on issues introduced by the diff.
-
-            Check relevant areas:
-            - Correctness and TypeScript safety, including nulls, retries, concurrent updates and failure paths.
-            - Supabase auth, vehicle ownership, RLS, storage policies and migration integrity.
-            - Next.js 16 server/client boundaries, Server Action validation, cache invalidation and user data isolation.
-            - React state, effects, unnecessary renders, repeated queries and bundle costs.
-            - Keyboard access, responsive layouts, translations and loading or error states.
-            - Architecture, duplicated logic and reuse of existing project patterns.
-            - For CI changes, check event filters, permissions, secret handling and duplicate runs.
-
-            Prioritize actionable findings by severity. Anchor each to a changed line and explain
-            the trigger, impact, smallest fix and a regression test. Include a short example when useful.
-            Separately suggest up to three concrete non-blocking improvements, even if no major bugs
-            are found. Explain the benefit of each. Skip speculative issues and style-only advice.
         with:
           github-token: ${{ secrets.CODEX_REVIEW_TOKEN }}
           script: |
             const pr = context.payload.pull_request;
             const issue = { ...context.repo, issue_number: pr.number };
-            const marker = `<!-- codex-request:${pr.head.sha} -->`;
-            for await (const { data } of github.paginate.iterator(
-              github.rest.issues.listComments, { ...issue, per_page: 100 }
-            )) {
-              if (data.some(c => c.body?.includes(marker))) {
-                core.info('Review already requested for this commit.');
-                return;
+            const sha = pr.head.sha;
+            const body = `@codex review\n\n<!-- codex-request:${sha} -->`;
+            const { data: user } = await github.rest.users.getAuthenticated();
+
+            // The connector updates a single summary across commits.
+            function confirmed(comment) {
+              if (comment.user.login !== 'chatgpt-codex-connector[bot]') return false;
+              const match = comment.body.match(/<!-- codex-review-state:v1 (.+?) -->/);
+              if (!match) return false;
+              try {
+                const review = JSON.parse(match[1]).code_review;
+                return review?.commit_sha === sha && ['running', 'completed'].includes(review.status);
+              } catch {
+                return false;
               }
             }
-            await github.rest.issues.createComment({
-              ...issue,
-              body: `${process.env.REVIEW_REQUEST}\n\n${marker}`
-            });
+
+            const comments = await github.paginate(github.rest.issues.listComments,
+              { ...issue, per_page: 100 });
+            const summary = comments.find(c => c.user.login === 'chatgpt-codex-connector[bot]' &&
+              c.body.includes('<!-- codex-pull-request-review-summary -->'));
+            let request = comments.find(c => c.user.id === user.id && c.body === body);
+            let accepted = comments.some(confirmed);
+            if (!request) {
+              if (accepted) return;
+              const { data: current } = await github.rest.pulls.get({
+                ...context.repo, pull_number: pr.number
+              });
+              if (current.head.sha !== sha || current.state !== 'open' || current.draft) return;
+              request = (await github.rest.issues.createComment({ ...issue, body })).data;
+            }
+
+            const getComment = async id => (await github.rest.issues.getComment({
+              ...context.repo, comment_id: id
+            })).data;
+            for (let i = 0; !accepted && i < 24; i++) {
+              await new Promise(resolve => setTimeout(resolve, 5000));
+              accepted = summary ? confirmed(await getComment(summary.id)) :
+                (await github.paginate(github.rest.issues.listComments,
+                  { ...issue, since: request.created_at, per_page: 100 })).some(confirmed);
+            }
+            if (!accepted) {
+              core.setFailed('No matching Codex confirmation within two minutes. Request retained.');
+              return;
+            }
+            const latest = await getComment(request.id);
+            if (latest.user.id === user.id && latest.body === body) {
+              await github.rest.issues.deleteComment({ ...context.repo, comment_id: request.id });
+            }
