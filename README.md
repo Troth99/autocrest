@@ -49,7 +49,7 @@ on a phone or desktop.
 
 | Layer | Tools |
 | --- | --- |
-| App and backend | Next.js 16 App Router, React 19, TypeScript, Server Actions |
+| App and backend | Next.js 16 (App Router), React 19, TypeScript, Server Actions |
 | UI | Tailwind CSS 4, Base UI, Lucide |
 | Data and accounts | Supabase Auth, PostgreSQL, Supabase Storage |
 | Validation | Zod |
