@@ -1,0 +1,49 @@
+name: Request Codex PR review
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: codex-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  request-review:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft &&
+      github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for a linked GitHub user token
+        env:
+          HAS_TOKEN: ${{ secrets.CODEX_REVIEW_TOKEN != '' }}
+        run: |
+          if [ "$HAS_TOKEN" != "true" ]; then
+            echo "::error::Set CODEX_REVIEW_TOKEN to a fine-grained GitHub token with Pull requests write access for this repository."
+            exit 1
+          fi
+      - name: Request an English review from the Codex connector
+        uses: actions/github-script@v8
+        with:
+          github-token: ${{ secrets.CODEX_REVIEW_TOKEN }}
+          script: |
+            const pr = context.payload.pull_request;
+            const issue = { ...context.repo, issue_number: pr.number };
+            const marker = `<!-- codex-request:${pr.head.sha} -->`;
+            for await (const { data } of github.paginate.iterator(
+              github.rest.issues.listComments, { ...issue, per_page: 100 }
+            )) {
+              if (data.some(c => c.body?.includes(marker))) {
+                core.info('Review already requested for this commit.');
+                return;
+              }
+            }
+            await github.rest.issues.createComment({
+              ...issue,
+              body: `@codex review in English.\n\n${marker}`
+            });
