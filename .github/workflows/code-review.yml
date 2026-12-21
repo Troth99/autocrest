@@ -5,7 +5,8 @@ on:
     branches: [main]
     types: [opened, reopened, synchronize, ready_for_review]
 
-permissions: {}
+permissions:
+  contents: read
 
 concurrency:
   group: codex-review-${{ github.event.pull_request.number }}
@@ -27,15 +28,32 @@ jobs:
             echo "::error::Set CODEX_REVIEW_TOKEN to a fine-grained GitHub token with Pull requests write access for this repository."
             exit 1
           fi
+      - name: Read the review request from the base branch
+        id: guidance
+        uses: actions/github-script@v8
+        with:
+          result-encoding: string
+          script: |
+            const { data } = await github.rest.repos.getContent({
+              ...context.repo, path: 'AGENTS.md', ref: context.payload.pull_request.base.sha
+            });
+            const guide = Buffer.from(data.content, 'base64').toString('utf8');
+            // Only the opening paragraph is posted. Keep the checklist in AGENTS.md.
+            const section = guide.split(/^## Review guidelines[ \t]*\r?$/m)[1]?.split(/^## /m)[0];
+            const request = section?.trim().split(/\r?\n\s*\r?\n/)[0];
+            if (!request) throw new Error('Missing Review guidelines in base AGENTS.md');
+            return request.replace(/\s+/g, ' ');
       - name: Request an English review from the Codex connector
         uses: actions/github-script@v8
+        env:
+          REVIEW_REQUEST: ${{ steps.guidance.outputs.result }}
         with:
           github-token: ${{ secrets.CODEX_REVIEW_TOKEN }}
           script: |
             const pr = context.payload.pull_request;
             const issue = { ...context.repo, issue_number: pr.number };
             const sha = pr.head.sha;
-            const body = `@codex review\n\n<!-- codex-request:${sha} -->`;
+            const body = `@codex review\n${process.env.REVIEW_REQUEST}\n\n<!-- codex-request:${sha} -->`;
             const { data: user } = await github.rest.users.getAuthenticated();
 
             // The connector updates a single summary across commits.
