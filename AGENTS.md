@@ -47,6 +47,38 @@ This repo is a Next.js 16 App Router app with TypeScript, Tailwind, and Supabase
 - Get `t` directly from `useLingui()` in the component that uses Lingui tagged templates. Do not pass `t` as a prop for macro calls in another component; pass translated strings or JSX when appropriate.
 - Keep client boundaries close to browser interactivity. Server-rendered content can be passed as `children` to a small client wrapper when only visibility or interaction requires client behavior.
 
+## Review guidelines
+
+Review the pull request in English in two passes. Compare with the base branch.
+Trace changes through callers, shared helpers and tests before commenting.
+
+1. Check for regressions. For each defect, give the triggering input or action,
+   observed consequence, smallest fix and a regression test.
+2. Always check for non-blocking improvements, including when pass one finds no bugs.
+   Leave a P3 inline comment for each distinct, actionable improvement on a changed line.
+   Explain the benefit and give a concrete edit or a GitHub suggestion block when safe.
+   Group repeated instances. Keep severity proportional and skip speculative findings.
+
+For the second pass, compare new logic with the nearest existing implementation.
+- When a change repeats validation rules, limits or type lists, cite the matching
+  file and suggest a shared constant or helper. Preserve server-side validation.
+- Check whether pending, error and accessible states cover every related operation.
+- Flag misleading names, redundant state, repeated work and missing boundary tests
+  when a specific change would improve clarity, reliability or performance.
+- Include small documentation, translation and consistency fixes with a clear benefit.
+
+Check relevant areas:
+- Correctness and TypeScript safety, including nulls, retries, concurrent updates and failure paths.
+- Supabase auth, vehicle ownership, RLS, storage policies and migration integrity.
+- Next.js 16 server/client boundaries, Server Action validation, cache invalidation and user data isolation.
+- React state, effects, unnecessary renders, repeated queries and bundle costs.
+- Keyboard access, responsive layouts, translations and loading or error states.
+- Architecture, duplicated logic and reuse of existing project patterns.
+- For CI changes, check event filters, permissions, secret handling and duplicate runs.
+
+Report supported findings from P0 through P3, highest priority first. Keep minor
+suggestions separate from defects. Never invent issues or inflate severity.
+
 ## Expected review patterns
 
 - Keep changes minimal and close to the relevant feature.
