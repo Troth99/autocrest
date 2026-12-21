@@ -55,10 +55,10 @@ jobs:
               [/\bconsole\.log\(/, 'Remove debug logging or use the project logger.'],
               [/\bdebugger\s*;?$/, 'Remove the debugger statement before merging.'],
               [/(?:\bas|:)\s+any\b/, 'Use a specific type or narrow unknown before reading values.'],
-              [/@ts-ignore\b/, 'Fix the type mismatch or explain a narrowly scoped @ts-expect-error.'],
+              [/^\s*\/\/\s*@ts-ignore\b/, 'Fix the type mismatch or explain a narrowly scoped @ts-expect-error.'],
               [/\bkey=\{(?:i|index)\}/, 'Use a stable item ID if this list can reorder.'],
               [/\btarget="_blank"/, 'Check that external links have the intended opener and referrer policy.'],
-              [/\bTODO\b/, 'Link the TODO to a tracked issue or describe when it can be removed.'],
+              [/^\s*(?:\/\/|\/\*|\*|#|--)\s*TODO\b/, 'Link the TODO to a tracked issue or describe when it can be removed.'],
               [/uses:\s+[\w.-]+\/[\w.-]+@v\d+\b/, 'Consider pinning the action to a full commit SHA for reproducible runs.'],
               [/[ \t]+$/, 'Remove trailing whitespace.']
             ];
@@ -128,7 +128,7 @@ jobs:
             const body = [
               marker, '## Detailed PR suggestions · ' + pr.head.sha.slice(0, 10),
               `GitHub Models reviewed ${reports.length} of ${chunks.length} diff sections. Binary files, lockfiles and unavailable patches are excluded.`,
-              reports.length < chunks.length ? '**Partial coverage.** See the Actions run for limits or errors.' : '',
+              reports.length > 0 && reports.length < chunks.length ? '**Partial coverage.** See the Actions run for limits or errors.' : '',
               failure,
               ...reports,
               '### Automated line checks',
