@@ -19,15 +19,16 @@ export default function MfaLoginForm({
   const { t, i18n } = useLingui();
   const router = useRouter();
   const inputId = useId();
-  const pending = useRef(false);
+  const ref = useRef(false);
   const [factorId, setFactorId] = useState(factors[0]?.id ?? "");
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
   async function run(action: () => Promise<void>) {
-    if (pending.current) return;
-    pending.current = true;
+
+    if (ref.current) return;
+    ref.current = true;
     setBusy(true);
     setError("");
     try {
@@ -43,7 +44,7 @@ export default function MfaLoginForm({
           : t`Could not complete verification. Please try again.`,
       );
     } finally {
-      pending.current = false;
+      ref.current = false;
       setBusy(false);
     }
   }
@@ -109,6 +110,7 @@ export default function MfaLoginForm({
                 setCode("");
                 setError("");
               }}
+
             >
               {factors.map((factor) => (
                 <option key={factor.id} value={factor.id}>
@@ -123,6 +125,7 @@ export default function MfaLoginForm({
             <Trans>Authenticator code</Trans>
           </label>
           <input
+            autoFocus
             data-slot="input"
             id={inputId}
             value={code}
