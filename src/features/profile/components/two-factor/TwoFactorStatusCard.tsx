@@ -31,16 +31,16 @@ export default function TwoFactorStatusCard({
   const { t } = useLingui();
   return (
     <div
-      className="relative flex flex-col rounded-2xl border border-line bg-input/45 p-4"
+      className="flex min-w-0 flex-col rounded-2xl border border-line bg-input/45 p-4"
       aria-busy={busy || status === "loading"}
     >
-      <div className="flex flex-1 items-center gap-3">
+      <div className="flex min-w-0 flex-1 items-center gap-3">
         <span
           className={`flex size-9 shrink-0 items-center justify-center rounded-xl ${status === "enabled" ? "bg-accent/10 text-accent-text" : "bg-info-soft text-info"}`}
         >
           <LockKeyhole className="size-4" />
         </span>
-        <div>
+        <div className="min-w-0 wrap-break-word">
           <p className="text-sm font-semibold text-text-primary">
             <Trans>Two-factor authentication</Trans>
           </p>
@@ -59,7 +59,7 @@ export default function TwoFactorStatusCard({
         <Button
           ref={triggerRef}
           type="button"
-          className="absolute bottom-5 left-1/2 -translate-x-1/2 cursor-pointer"
+          className="mt-4 h-auto min-h-8 max-w-full cursor-pointer self-center whitespace-normal py-1.5 text-center"
           disabled={busy}
           onClick={onEnable}
         >

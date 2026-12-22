@@ -612,3 +612,11 @@ msgstr "Изтриване..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Изтрий завинаги"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Въведете delete, за да потвърдите."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Всички данни в профила ви ще бъдат изтрити. Сигурни ли сте, че искате да изтриете акаунта си?"

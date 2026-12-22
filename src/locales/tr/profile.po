@@ -612,3 +612,11 @@ msgstr "Siliniyor..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Kalıcı olarak sil"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Onaylamak için delete yazın."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Profilinizdeki tüm veriler silinecek. Hesabınızı silmek istediğinizden emin misiniz?"

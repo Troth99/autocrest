@@ -612,3 +612,11 @@ msgstr "Sletter..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Slett permanent"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Skriv delete for å bekrefte."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Alle profildataene dine blir slettet. Er du sikker på at du vil slette kontoen din?"

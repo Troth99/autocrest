@@ -612,3 +612,11 @@ msgstr "Suppression..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Supprimer définitivement"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Saisissez delete pour confirmer."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Toutes les données de votre profil seront supprimées. Voulez-vous vraiment supprimer votre compte ?"

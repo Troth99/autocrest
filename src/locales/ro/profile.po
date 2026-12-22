@@ -612,3 +612,11 @@ msgstr "Se șterge..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Șterge definitiv"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Tastează delete pentru a confirma."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Toate datele profilului tău vor fi șterse. Sigur vrei să îți ștergi contul?"

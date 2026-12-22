@@ -612,3 +612,11 @@ msgstr "Raderar..."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Delete permanently"
 msgstr "Radera permanent"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Skriv delete för att bekräfta."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Alla dina profiluppgifter raderas. Är du säker på att du vill radera ditt konto?"

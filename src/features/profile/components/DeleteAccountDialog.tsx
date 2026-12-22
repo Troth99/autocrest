@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Dialog } from "@base-ui/react/dialog";
 import { Trans, useLingui } from "@lingui/react/macro";
@@ -8,24 +8,27 @@ import { Trash2 } from "lucide-react";
 import { deleteUserAccount } from "@/features/auth/actions/auth.actions";
 import Modal from "@/shared/components/Modal/Modal";
 import { Button } from "@/shared/components/ui/button";
+import DeleteAccountButton from "@/features/profile/components/DeleteAccountButton";
 
 export default function DeleteAccountDialog() {
   const { t } = useLingui();
   const router = useRouter();
+  const confirmationId = useId();
   const [open, setOpen] = useState(false);
+  const [confirmation, setConfirmation] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
   const [error, setError] = useState("");
   const isDeletingRef = useRef(false);
 
   function handleOpenChange(nextOpen: boolean) {
-
     if (isDeletingRef.current) return;
+    setConfirmation("");
     setError("");
     setOpen(nextOpen);
   }
 
   async function handleDelete() {
-    if (isDeletingRef.current) return;
+    if (isDeletingRef.current || confirmation !== "delete") return;
     isDeletingRef.current = true;
     setIsDeleting(true);
     setError("");
@@ -71,34 +74,46 @@ export default function DeleteAccountDialog() {
       </Dialog.Title>
       <Dialog.Description className="mt-3 text-sm text-muted">
         <Trans>
-          Your profile, vehicles, service history, expenses, and uploaded photos
-          will be permanently deleted. This action cannot be undone.
+          Your entire profile data will be gone. Are you sure you want to delete
+          your account?
         </Trans>
       </Dialog.Description>
 
-      {error && (
-        <p role="alert" className="mt-4 text-sm text-destructive">
-          {error}
-        </p>
-      )}
+      <form action={handleDelete}>
+        <div className="mt-5 grid gap-2">
+          <label htmlFor={confirmationId} className="field-label">
+            <Trans>Type delete to confirm.</Trans>
+          </label>
+          <input
+            id={confirmationId}
+            className="native-input h-10"
+            value={confirmation}
+            onChange={(event) => setConfirmation(event.target.value)}
+            disabled={isDeleting}
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            placeholder="delete"
+          />
+        </div>
 
-      <div className="mt-6 flex justify-end gap-3">
-        <Dialog.Close
-          render={<Button variant="outline" />}
-          disabled={isDeleting}
-          className="cursor-pointer"
-        >
-          <Trans>Cancel</Trans>
-        </Dialog.Close>
-        <Button
-          variant="destructive"
-          disabled={isDeleting}
-          onClick={handleDelete}
-          className="cursor-pointer"
-        >
-          {isDeleting ? t`Deleting...` : t`Delete permanently`}
-        </Button>
-      </div>
+        {error && (
+          <p role="alert" className="mt-4 text-sm text-destructive">
+            {error}
+          </p>
+        )}
+
+        <div className="mt-6 flex justify-end gap-3">
+          <Dialog.Close
+            render={<Button type="button" variant="outline" />}
+            disabled={isDeleting}
+            className="cursor-pointer"
+          >
+            <Trans>Cancel</Trans>
+          </Dialog.Close>
+          <DeleteAccountButton isConfirmed={confirmation === "delete"} />
+        </div>
+      </form>
     </Modal>
   );
 }
