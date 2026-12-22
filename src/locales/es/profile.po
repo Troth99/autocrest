@@ -588,3 +588,27 @@ msgstr "No se ha podido actualizar tu perfil. Actualiza la página e inténtalo 
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Tu perfil está completo."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "¿Eliminar tu cuenta?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Tu perfil, vehículos, historial de mantenimiento, gastos y fotos subidas se eliminarán permanentemente. Esta acción no se puede deshacer."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Elimina permanentemente tu cuenta y los datos asociados."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "No se pudo eliminar tu cuenta. Inténtalo de nuevo."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Eliminando..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Eliminar permanentemente"

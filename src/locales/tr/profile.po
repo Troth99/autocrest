@@ -588,3 +588,27 @@ msgstr "Profiliniz güncellenemedi. Sayfayı yenileyip tekrar deneyin."
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Profiliniz tamamlandı."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Hesabınız silinsin mi?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Profiliniz, araçlarınız, servis geçmişiniz, giderleriniz ve yüklediğiniz fotoğraflar kalıcı olarak silinecek. Bu işlem geri alınamaz."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Hesabınızı ve ilişkili verileri kalıcı olarak silin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Hesabınız silinemedi. Lütfen tekrar deneyin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Siliniyor..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Kalıcı olarak sil"

@@ -588,3 +588,27 @@ msgstr "Profilul tău nu a putut fi actualizat. Reîncarcă pagina și încearc�
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Profilul tău este complet."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Ștergi contul?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Profilul, vehiculele, istoricul de service, cheltuielile și fotografiile încărcate vor fi șterse definitiv. Această acțiune nu poate fi anulată."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Șterge definitiv contul și datele asociate."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Contul nu a putut fi șters. Încearcă din nou."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Se șterge..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Șterge definitiv"

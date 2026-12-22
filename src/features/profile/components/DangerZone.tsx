@@ -1,8 +1,8 @@
 import { initLingui } from "@/shared/lib/i18n/server";
 import { Trans } from "@lingui/react/macro";
 
-import { Button } from "@/shared/components/ui/button";
-import { CircleAlert, Trash2 } from "lucide-react";
+import { CircleAlert } from "lucide-react";
+import DeleteAccountDialog from "@/features/profile/components/DeleteAccountDialog";
 
 export default async function DangerZone() {
   await initLingui();
@@ -19,20 +19,12 @@ export default async function DangerZone() {
             </h2>
             <p className="mt-1 section-description">
               <Trans>
-                Account deletion will be available here in a future update.
+                Permanently delete your account and its associated data.
               </Trans>
             </p>
           </div>
         </div>
-        <Button
-          variant="destructive"
-          size="lg"
-          disabled
-          className="rounded-full px-4"
-        >
-          <Trash2 />
-          <Trans>Delete account</Trans>
-        </Button>
+        <DeleteAccountDialog />
       </div>
     </section>
   );

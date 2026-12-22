@@ -4,6 +4,8 @@ import { cookies } from "next/headers";
 import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+import requireUserWithMfa from "@/shared/services/auth-session.service";
 import { cookieOptions } from "@/lib/supabase/auth-cookie-options";
 import {
   REMEMBER_ME_COOKIE,
@@ -160,5 +162,87 @@ export async function logoutUser(): Promise<void> {
 }
 
 export async function deleteUserAccount() {
-  // initialize i18n and bind the translation function
+  // Use the verified session to identify the account being deleted.
+  const { supabase, user } = await requireUserWithMfa();
+  const i18n = await initLingui();
+  const t = i18n._.bind(i18n);
+  const admin = createAdminClient();
+
+  async function removeUserFiles(bucketName: string) {
+    const bucket = admin.storage.from(bucketName);
+    const paths: string[] = [];
+
+    async function collectFiles(folder: string, offset = 0): Promise<void> {
+      // List up to 100 entries at a time; offset skips previously fetched entries.
+      const limit = 100;
+
+      const { data: entries, error } = await bucket.list(folder, {
+        limit,
+        offset,
+        sortBy: { column: "name", order: "asc" },
+      });
+
+      if (error || !entries) {
+        throw new Error(
+          t(msg`Could not list your uploaded files. Please try again.`),
+        );
+      }
+
+      await Promise.all(
+        entries.map(async (entry) => {
+          const path = `${folder}/${entry.name}`;
+          // Files have an ID; folder entries need another call to read their contents.
+          if (entry.id) {
+            paths.push(path);
+          } else {
+            await collectFiles(path);
+          }
+        }),
+      );
+
+      if (entries.length === limit) {
+        // A full page may have more entries after it.
+        await collectFiles(folder, offset + limit);
+      }
+    }
+
+    // Collect every page before removal so deleting files cannot shift offsets.
+    await collectFiles(user.id);
+
+    async function removeFileBatch(offset = 0): Promise<void> {
+      // Stop when every collected file has been removed, or the folder was empty.
+      if (offset >= paths.length) return;
+
+      // Delete at most 100 files per request before moving to the next batch.
+      const { error } = await bucket.remove(paths.slice(offset, offset + 100));
+      if (error) {
+        throw new Error(
+          t(msg`Could not delete your account. Please try again.`),
+        );
+      }
+      await removeFileBatch(offset + 100);
+    }
+
+    await removeFileBatch();
+  }
+
+  // Storage files must be removed before deleting their owner in Supabase Auth.
+  await removeUserFiles("avatars");
+  await removeUserFiles("vehicle-photos");
+
+  // Database foreign keys cascade from auth.users to the user's related records.
+  const { error } = await admin.auth.admin.deleteUser(user.id);
+  if (error) {
+    throw new Error(
+      t(
+        msg`Your uploaded files were removed, but your account could not be deleted. Please try again.`,
+      ),
+    );
+  }
+
+  // Clear this browser's session and the app's sign-in preferences.
+  await supabase.auth.signOut({ scope: "local" });
+  const cookieStore = await cookies();
+  cookieStore.delete("autocrest-login-provider");
+  cookieStore.delete(REMEMBER_ME_COOKIE);
 }
