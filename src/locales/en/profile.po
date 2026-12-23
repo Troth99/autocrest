@@ -620,3 +620,12 @@ msgstr "Type delete to confirm."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
 msgstr "Your entire profile data will be gone. Are you sure you want to delete your account?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Account deletion could not be started. Please verify your session and try again."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."

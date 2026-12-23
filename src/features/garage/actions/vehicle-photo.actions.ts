@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import type { VehiclePhoto } from "@/features/garage/types/vehicle-photo";
 import requireUserWithMfa from "@/shared/services/auth-session.service";
+import { withAccountFileWrite } from "@/shared/services/account-file-write.service";
 
 const VEHICLE_PHOTO_BUCKET = "vehicle-photos";
 
@@ -62,47 +63,49 @@ export async function uploadVehiclePhoto(
       throw new Error("This vehicle is not available for photo upload.");
     }
 
-    // Both versions share an upload ID; actual widths are stored in the filenames.
-    const uploadId = crypto.randomUUID();
-    const ordered = [...versions].sort((a, b) => b.width - a.width);
-    const storage = supabase.storage.from(VEHICLE_PHOTO_BUCKET);
-    const uploadedPaths: string[] = [];
-    try {
-      for (const version of ordered) {
-        const path = [
-          user.id,
-          vehicleId,
-          uploadId + "-w" + version.width + ".webp",
-        ].join("/");
-        const { error } = await storage.upload(path, version.file, {
-          contentType: "image/webp",
-          upsert: false,
-        });
-        if (error) throw new Error("Photo upload failed. Please try again.");
-        uploadedPaths.push(path);
-      }
-      // Insert both records together only after all files have uploaded successfully.
-      const { error } = await supabase.from("vehicle_photos").insert(
-        uploadedPaths.map((path, index) => ({
-          vehicleId,
-          storagePath: path,
-          isPrimary: index === 0,
-          sortOrder: index,
-        })),
-      );
-      if (error) throw new Error("Could not attach the photo to the vehicle.");
-    } catch (error) {
-      // Clean up this attempt without touching previously saved photos.
-      if (uploadedPaths.length) {
-        const { error: cleanupError } = await storage.remove(uploadedPaths);
-        if (cleanupError) {
-          throw new Error(
-            "Photo upload failed and its uploaded files could not be cleaned up.",
-          );
+    await withAccountFileWrite(user.id, async () => {
+      // Both versions share an upload ID; actual widths are stored in the filenames.
+      const uploadId = crypto.randomUUID();
+      const ordered = [...versions].sort((a, b) => b.width - a.width);
+      const storage = supabase.storage.from(VEHICLE_PHOTO_BUCKET);
+      const uploadedPaths: string[] = [];
+      try {
+        for (const version of ordered) {
+          const path = [
+            user.id,
+            vehicleId,
+            uploadId + "-w" + version.width + ".webp",
+          ].join("/");
+          const { error } = await storage.upload(path, version.file, {
+            contentType: "image/webp",
+            upsert: false,
+          });
+          if (error) throw new Error("Photo upload failed. Please try again.");
+          uploadedPaths.push(path);
         }
+        // Insert both records together only after all files have uploaded successfully.
+        const { error } = await supabase.from("vehicle_photos").insert(
+          uploadedPaths.map((path, index) => ({
+            vehicleId,
+            storagePath: path,
+            isPrimary: index === 0,
+            sortOrder: index,
+          })),
+        );
+        if (error) throw new Error("Could not attach the photo to the vehicle.");
+      } catch (error) {
+        // Clean up this attempt without touching previously saved photos.
+        if (uploadedPaths.length) {
+          const { error: cleanupError } = await storage.remove(uploadedPaths);
+          if (cleanupError) {
+            throw new Error(
+              "Photo upload failed and its uploaded files could not be cleaned up.",
+            );
+          }
+        }
+        throw error;
       }
-      throw error;
-    }
+    });
     revalidatePath("/garrage");
     revalidatePath("/vehicles/" + vehicleId);
   });

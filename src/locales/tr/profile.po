@@ -620,3 +620,12 @@ msgstr "Onaylamak için delete yazın."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
 msgstr "Profilinizdeki tüm veriler silinecek. Hesabınızı silmek istediğinizden emin misiniz?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Hesap silme işlemi başlatılamadı. Lütfen oturumunuzu doğrulayıp tekrar deneyin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Hesap silme işlemi tamamlanmadı veya doğrulanamadı. Bazı dosyalar kalıcı olarak silinmiş olabilir. Lütfen tekrar deneyin."

@@ -620,3 +620,12 @@ msgstr "Digita delete per confermare."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
 msgstr "Tutti i dati del tuo profilo verranno eliminati. Vuoi davvero eliminare il tuo account?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Non è stato possibile avviare l’eliminazione dell’account. Verifica la sessione e riprova."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "L’eliminazione dell’account è incompleta o non è stato possibile confermarla. Alcuni file potrebbero essere già stati eliminati definitivamente. Riprova."

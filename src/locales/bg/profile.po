@@ -620,3 +620,12 @@ msgstr "Въведете delete, за да потвърдите."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
 msgstr "Всички данни в профила ви ще бъдат изтрити. Сигурни ли сте, че искате да изтриете акаунта си?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Изтриването на акаунта не можа да започне. Проверете сесията си и опитайте отново."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Изтриването на акаунта е непълно или не може да бъде потвърдено. Някои файлове може вече да са изтрити завинаги. Опитайте отново."

@@ -34,11 +34,22 @@ export default function DeleteAccountDialog() {
     setError("");
 
     try {
-      await deleteUserAccount();
+      const result = await deleteUserAccount(confirmation);
+      if (result.status !== "deleted") {
+        setError(
+          result.status === "cleanup_pending"
+            ? t`Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry.`
+            : t`Account deletion could not be started. Please verify your session and try again.`,
+        );
+        return;
+      }
       router.replace("/login");
       router.refresh();
     } catch {
-      setError(t`Could not delete your account. Please try again.`);
+      setError(
+        t`Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry.`,
+      );
+    } finally {
       isDeletingRef.current = false;
       setIsDeleting(false);
     }

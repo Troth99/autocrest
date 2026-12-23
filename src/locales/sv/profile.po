@@ -620,3 +620,12 @@ msgstr "Skriv delete för att bekräfta."
 #: src/features/profile/components/DeleteAccountDialog.tsx
 msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
 msgstr "Alla dina profiluppgifter raderas. Är du säker på att du vill radera ditt konto?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Kontoraderingen kunde inte startas. Kontrollera din session och försök igen."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Kontoraderingen är ofullständig eller kunde inte bekräftas. Vissa filer kan redan ha raderats permanent. Försök igen."
