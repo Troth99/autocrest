@@ -588,3 +588,44 @@ msgstr "Kunne ikke oppdatere profilen din. Last inn siden på nytt og prøv igje
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Profilen din er fullført."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Slette kontoen din?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Profilen din, kjøretøyene dine, servicehistorikken, utgiftene og opplastede bilder blir slettet permanent. Denne handlingen kan ikke angres."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Slett kontoen din og tilknyttede data permanent."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Kunne ikke slette kontoen din. Prøv igjen."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Sletter..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Slett permanent"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Skriv delete for å bekrefte."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Alle profildataene dine blir slettet. Er du sikker på at du vil slette kontoen din?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Slettingen av kontoen kunne ikke startes. Kontroller økten din og prøv igjen."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Slettingen av kontoen er ufullstendig eller kunne ikke bekreftes. Noen filer kan allerede ha blitt slettet permanent. Prøv igjen."

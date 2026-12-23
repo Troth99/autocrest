@@ -588,3 +588,44 @@ msgstr "Профилът ви не може да бъде обновен. Опр
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Профилът ви е попълнен."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Изтриване на акаунта?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Вашият профил, превозни средства, сервизна история, разходи и качени снимки ще бъдат изтрити завинаги. Това действие не може да бъде отменено."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Изтрийте завинаги акаунта си и свързаните с него данни."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Акаунтът ви не можа да бъде изтрит. Опитайте отново."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Изтриване..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Изтрий завинаги"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Въведете delete, за да потвърдите."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Всички данни в профила ви ще бъдат изтрити. Сигурни ли сте, че искате да изтриете акаунта си?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Изтриването на акаунта не можа да започне. Проверете сесията си и опитайте отново."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Изтриването на акаунта е непълно или не може да бъде потвърдено. Някои файлове може вече да са изтрити завинаги. Опитайте отново."

@@ -588,3 +588,44 @@ msgstr "Impossibile aggiornare il tuo profilo. Ricarica la pagina e riprova."
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Il tuo profilo è completo."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Eliminare il tuo account?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Il tuo profilo, i veicoli, la cronologia degli interventi, le spese e le foto caricate verranno eliminati definitivamente. Questa azione non può essere annullata."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Elimina definitivamente il tuo account e i dati associati."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Impossibile eliminare il tuo account. Riprova."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Eliminazione..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Elimina definitivamente"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Digita delete per confermare."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Tutti i dati del tuo profilo verranno eliminati. Vuoi davvero eliminare il tuo account?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Non è stato possibile avviare l’eliminazione dell’account. Verifica la sessione e riprova."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "L’eliminazione dell’account è incompleta o non è stato possibile confermarla. Alcuni file potrebbero essere già stati eliminati definitivamente. Riprova."

@@ -19,15 +19,17 @@ export default function MfaLoginForm({
   const { t, i18n } = useLingui();
   const router = useRouter();
   const inputId = useId();
-  const pending = useRef(false);
+  const isSubmittingRef = useRef(false);
   const [factorId, setFactorId] = useState(factors[0]?.id ?? "");
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
-  async function run(action: () => Promise<void>) {
-    if (pending.current) return;
-    pending.current = true;
+  async function executeAuthAction(action: () => Promise<void>) {
+    if (isSubmittingRef.current) return;
+    
+
+    isSubmittingRef.current = true;
     setBusy(true);
     setError("");
     try {
@@ -43,14 +45,14 @@ export default function MfaLoginForm({
           : t`Could not complete verification. Please try again.`,
       );
     } finally {
-      pending.current = false;
+      isSubmittingRef.current = false;
       setBusy(false);
     }
   }
 
-  async function verify(event: SubmitEvent<HTMLFormElement>) {
+  async function handleVerify(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
-    await run(async () => {
+    await executeAuthAction(async () => {
       if (!factors.some((factor) => factor.id === factorId)) {
         setError(t`Select an authenticator to continue.`);
         return;
@@ -58,6 +60,14 @@ export default function MfaLoginForm({
       await verifyMfaCode(factorId, code);
       setCode("");
       router.replace(nextPath);
+      router.refresh();
+    });
+  }
+
+  async function handleSignOut() {
+    await executeAuthAction(async () => {
+      await logoutUser();
+      router.replace("/login");
       router.refresh();
     });
   }
@@ -93,7 +103,7 @@ export default function MfaLoginForm({
           </Trans>
         </p>
       )}
-      <form className="mt-6 grid gap-4" onSubmit={verify}>
+      <form className="mt-6 grid gap-4" onSubmit={handleVerify}>
         {factors.length > 1 && (
           <div className="grid gap-2">
             <label className="field-label" htmlFor={`${inputId}-factor`}>
@@ -123,6 +133,7 @@ export default function MfaLoginForm({
             <Trans>Authenticator code</Trans>
           </label>
           <input
+            autoFocus
             data-slot="input"
             id={inputId}
             value={code}
@@ -159,13 +170,7 @@ export default function MfaLoginForm({
           variant="outline"
           disabled={busy}
           className="h-11 w-full cursor-pointer text-sm font-semibold md:text-base"
-          onClick={async () => {
-            await run(async () => {
-              await logoutUser();
-              router.replace("/login");
-              router.refresh();
-            });
-          }}
+          onClick={handleSignOut}
         >
           <Trans>Sign out and use another account</Trans>
         </Button>

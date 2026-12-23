@@ -1,6 +1,7 @@
 "use server";
 
 import requireUserWithMfa from "@/shared/services/auth-session.service";
+import { withAccountFileWrite } from "@/shared/services/account-file-write.service";
 
 export async function uploadAvatar(userId: string, file: File) {
   const { supabase, user } = await requireUserWithMfa();
@@ -25,13 +26,15 @@ export async function uploadAvatar(userId: string, file: File) {
     throw new Error("Choose a JPEG, PNG, or WebP image under 2 MB.");
   }
 
-  const path = `${userId}/${crypto.randomUUID()}.${extension}`;
+  return await withAccountFileWrite(user.id, async () => {
+    const path = `${userId}/${crypto.randomUUID()}.${extension}`;
 
-  const { error } = await supabase.storage.from("avatars").upload(path, file);
+    const { error } = await supabase.storage.from("avatars").upload(path, file);
 
-  if (error) throw error;
+    if (error) throw error;
 
-  const { data } = supabase.storage.from("avatars").getPublicUrl(path);
+    const { data } = supabase.storage.from("avatars").getPublicUrl(path);
 
-  return data.publicUrl;
+    return data.publicUrl;
+  });
 }

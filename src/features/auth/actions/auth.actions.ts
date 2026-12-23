@@ -4,6 +4,13 @@ import { cookies } from "next/headers";
 import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+import {
+  getOrCreateDeletionOperation,
+  resumeDeletion,
+  type DeleteResult,
+} from "@/features/auth/services/account-deletion.service";
+import requireUserWithMfa from "@/shared/services/auth-session.service";
 import { cookieOptions } from "@/lib/supabase/auth-cookie-options";
 import {
   REMEMBER_ME_COOKIE,
@@ -159,6 +166,35 @@ export async function logoutUser(): Promise<void> {
   cookieStore.delete("autocrest-login-provider");
 }
 
-export async function deleteUserAccount() {
-  // initialize i18n and bind the translation function
+export async function deleteUserAccount(confirmation: string): Promise<DeleteResult> {
+  if (confirmation !== "delete") return { status: "not_started" };
+
+  let session;
+  let admin;
+  try {
+    session = await requireUserWithMfa();
+    admin = createAdminClient();
+  } catch {
+    return { status: "not_started" };
+  }
+
+  let result: DeleteResult;
+  try {
+    const operation = await getOrCreateDeletionOperation(admin, session.user.id);
+    result = await resumeDeletion(admin, operation);
+  } catch {
+    // The operation may have committed even if its response was lost.
+    return { status: "cleanup_pending" };
+  }
+  if (result.status !== "deleted") return result;
+
+  try {
+    await session.supabase.auth.signOut({ scope: "local" });
+    const cookieStore = await cookies();
+    cookieStore.delete("autocrest-login-provider");
+    cookieStore.delete(REMEMBER_ME_COOKIE);
+  } catch {
+    // Browser session cleanup cannot undo confirmed account deletion.
+  }
+  return result;
 }

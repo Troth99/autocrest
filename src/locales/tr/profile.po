@@ -588,3 +588,44 @@ msgstr "Profiliniz güncellenemedi. Sayfayı yenileyip tekrar deneyin."
 #: src/features/profile/components/ProfileCompletion.tsx:92
 msgid "Your profile is complete."
 msgstr "Profiliniz tamamlandı."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete your account?"
+msgstr "Hesabınız silinsin mi?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your profile, vehicles, service history, expenses, and uploaded photos will be permanently deleted. This action cannot be undone."
+msgstr "Profiliniz, araçlarınız, servis geçmişiniz, giderleriniz ve yüklediğiniz fotoğraflar kalıcı olarak silinecek. Bu işlem geri alınamaz."
+
+#: src/features/profile/components/DangerZone.tsx
+msgid "Permanently delete your account and its associated data."
+msgstr "Hesabınızı ve ilişkili verileri kalıcı olarak silin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Could not delete your account. Please try again."
+msgstr "Hesabınız silinemedi. Lütfen tekrar deneyin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Deleting..."
+msgstr "Siliniyor..."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Delete permanently"
+msgstr "Kalıcı olarak sil"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Type delete to confirm."
+msgstr "Onaylamak için delete yazın."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx
+msgid "Your entire profile data will be gone. Are you sure you want to delete your account?"
+msgstr "Profilinizdeki tüm veriler silinecek. Hesabınızı silmek istediğinizden emin misiniz?"
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:42
+msgid "Account deletion could not be started. Please verify your session and try again."
+msgstr "Hesap silme işlemi başlatılamadı. Lütfen oturumunuzu doğrulayıp tekrar deneyin."
+
+#: src/features/profile/components/DeleteAccountDialog.tsx:41
+#: src/features/profile/components/DeleteAccountDialog.tsx:50
+msgid "Account deletion is incomplete or could not be confirmed. Some files may already have been permanently removed. Please retry."
+msgstr "Hesap silme işlemi tamamlanmadı veya doğrulanamadı. Bazı dosyalar kalıcı olarak silinmiş olabilir. Lütfen tekrar deneyin."
