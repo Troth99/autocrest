@@ -71,6 +71,7 @@ export async function resumeDeletion(
 
   const runnerId = crypto.randomUUID();
   let claimed = false;
+  let identityDeleted = false;
   try {
     const { data, error: claimError } = await admin.rpc("claim_account_deletion", {
       account_id: operation.user_id,
@@ -111,6 +112,7 @@ export async function resumeDeletion(
       const { error } = await admin.auth.admin.deleteUser(operation.user_id);
       if (error && error.code !== "user_not_found") throw error;
     }
+    identityDeleted = true;
 
     const { error } = await admin
       .from("account_deletion_operations")
@@ -122,11 +124,14 @@ export async function resumeDeletion(
     if (error) throw error;
     return { status: "deleted" };
   } catch (deletionError) {
-    console.error("Account deletion remains pending", {
-      userId: operation.user_id,
-      deletionError,
-    });
-    return { status: "cleanup_pending" };
+    console.error(
+      identityDeleted
+        ? "Account deleted; completion checkpoint remains pending"
+        : "Account deletion remains pending",
+      { userId: operation.user_id, deletionError },
+    );
+    // A checkpoint failure cannot restore the identity or its authenticated session.
+    return { status: identityDeleted ? "deleted" : "cleanup_pending" };
   } finally {
     if (claimed) {
       try {
@@ -148,4 +153,34 @@ export async function resumeDeletion(
       }
     }
   }
+}
+
+export async function reconcileDeletedAccounts(after?: string) {
+  const admin = createAdminClient();
+  const batchSize = 20;
+  let query = admin
+    .from("account_deletion_operations")
+    .select("user_id, avatars_removed, vehicle_photos_removed, completed_at")
+    .is("completed_at", null)
+    .is("runner_id", null)
+    .order("user_id")
+    .limit(batchSize);
+  if (after) query = query.gt("user_id", after);
+
+  const { data: operations, error } = await query.returns<DeletionOperation[]>();
+  if (error) throw error;
+
+  for (const operation of operations) {
+    const { error: lookupError } = await admin.auth.admin.getUserById(operation.user_id);
+    // This maintenance path only reconciles accounts whose identity is already gone.
+    if (!lookupError) continue;
+    if (lookupError.code !== "user_not_found") throw lookupError;
+    // Reuse admission checks, exclusive claims and verified storage cleanup.
+    await resumeDeletion(admin, operation);
+  }
+
+  return {
+    checked: operations.length,
+    nextAfter: operations.length === batchSize ? operations[operations.length - 1].user_id : null,
+  };
 }

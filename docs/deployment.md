@@ -23,6 +23,10 @@ Use GitHub Actions → CI and Vercel deploy → Run workflow to redeploy a branc
    Production and Preview:
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY` (currently required by the server helpers)
+   - `SUPABASE_SECRET_KEY`: server-only Supabase credential for account deletion
+     and file-write coordination. Never expose or commit its value.
+   - `ACCOUNT_DELETION_RECOVERY_SECRET`: a separate, strong server-only secret
+     used by trusted maintenance callers to reconcile deleted accounts.
    - `GEMINI_API_KEY` for document and odometer scanning (server-only)
    - Optional: `GEMINI_MODEL` and `GEMINI_FALLBACK_MODEL`.
    Prefer a separate Supabase project for Preview so previews do not modify
@@ -45,6 +49,26 @@ never published. Deployment URLs appear in the workflow job summary.
 Supabase migrations are not applied by this workflow. Apply and validate them
 separately against the intended database before deploying dependent features.
 Passing CI does not verify live auth, Storage, scanning, or database behavior.
+
+## Account deletion recovery
+
+When Auth deletion is confirmed, the client reports success even if recording the
+completion checkpoint fails. The durable operation remains available for recovery.
+
+A trusted scheduler or operator can send `POST /api/internal/account-deletions/reconcile`
+with `Authorization: Bearer <ACCOUNT_DELETION_RECOVERY_SECRET>`. This endpoint needs
+no user session. It checks up to 20 pending, unclaimed operations and resumes only
+those whose Auth identity is confirmed absent. It reuses the normal deletion claim
+and storage verification; it does not delete identities of still-active accounts.
+
+The response contains `checked` and `nextAfter`, not a promise that every checkpoint
+was saved. If `nextAfter` is non-null, call the endpoint again with `?after=<nextAfter>`.
+Start subsequent maintenance passes without a cursor to retry failures. Provision
+this scheduled caller separately; no automatic schedule is installed by the app.
+
+Retained runner claims and file-write registrations still require an operator to
+confirm the original process and external requests have stopped before releasing
+them. The recovery endpoint does not expire or steal those registrations.
 
 References: [Vercel GitHub Actions guide](https://vercel.com/kb/guide/how-can-i-use-github-actions-with-vercel)
 and [Vercel Git configuration](https://vercel.com/docs/project-configuration/git-configuration).
