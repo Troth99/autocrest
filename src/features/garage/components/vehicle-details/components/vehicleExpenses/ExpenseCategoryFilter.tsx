@@ -28,9 +28,13 @@ export default function ExpenseCategoryFilter({
 
   function changeCategory(value: string) {
     const params = new URLSearchParams(searchParams.toString());
+    
     if (value) params.set("category", value);
+
     else params.delete("category");
+
     if (action) params.set("vehicle", vehicleId);
+
     const query = params.toString();
     const pathname = action ?? `/vehicles/${vehicleId}/expenses`;
     startTransition(() => {
