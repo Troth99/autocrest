@@ -10,9 +10,10 @@ import { addVehicleExpense } from "@/features/garage/actions/vehicle-expenses.ac
 
 type Props = {
   vehicleId: string;
+  returnHref?: string;
 };
 
-export default function AddExpense({ vehicleId }: Props) {
+export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicleId}` }: Props) {
   const { t } = useLingui();
   const [errors, setErrors] = useState<AddExpenseFormState>({
     error: null,
@@ -28,7 +29,7 @@ export default function AddExpense({ vehicleId }: Props) {
         setErrors(result);
         return;
       }
-      router.replace(`/vehicles/${vehicleId}`);
+      router.replace(returnHref);
       router.refresh();
     } catch {
       setErrors({
@@ -193,7 +194,7 @@ export default function AddExpense({ vehicleId }: Props) {
 
       <footer className="flex flex-wrap items-center justify-end gap-3 border-t border-line pt-4">
         <Link
-          href={`/vehicles/${vehicleId}`}
+          href={returnHref}
           className="button-base button-secondary px-5 py-2.5"
         >
           <Trans>Cancel</Trans>

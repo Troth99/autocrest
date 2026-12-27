@@ -1,4 +1,4 @@
-import { CarFront, Pencil, Plus, ReceiptText, Trash2 } from "lucide-react";
+import { Pencil, Plus, ReceiptText, Trash2 } from "lucide-react";
 import Link from "next/link";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import { expenseCategoryLabels, expenseCategoryOptions } from "@/features/garage/constants/expense-category-labels";
@@ -7,25 +7,13 @@ import styles from "@/features/garage/components/vehicle-details/components/vehi
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import ExpenseVehicleSelect from "@/features/garage/components/AllExpenses/ExpenseVEhicleSelect";
 
-type Expense = VehicleExpense & { vehicleId: string };
-
-
-const sampleExpenses: Expense[] = [
-  { id: "1", vehicleId: "golf", title: "Full tank", category: "fuel", date: "2026-12-22", amount: 78.5 },
-  { id: "2", vehicleId: "golf", title: "Annual insurance", category: "insurance", date: "2026-12-18", amount: 245 },
-  { id: "3", vehicleId: "golf", title: "Car wash", category: "cleaning", date: "2026-12-15", amount: 15 },
-  { id: "4", vehicleId: "golf", title: "City parking", category: "parking-tolls", date: "2026-12-10", amount: 8 },
-  { id: "5", vehicleId: "bmw", title: "Diesel refill", category: "fuel", date: "2026-12-23", amount: 92 },
-  { id: "6", vehicleId: "bmw", title: "Winter floor mats", category: "accessories", date: "2026-12-17", amount: 65 },
-  { id: "7", vehicleId: "bmw", title: "Annual road tax", category: "tax-registration", date: "2026-12-05", amount: 120 },
-];
-
 type Props = {
   vehicles: Vehicle[];
   selectedVehicleId?: string;
+  expenses: VehicleExpense[];
 };
 
-export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId }: Props) {
+export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId, expenses: vehicleExpenses }: Props) {
 
   const vehicles = savedVehicles.map((vehicle) => ({
     id: vehicle.id,
@@ -33,16 +21,10 @@ export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId
     plate: vehicle.plate ?? "",
   }));
 
-  const expenses = sampleExpenses;
-
   const currency = new Intl.NumberFormat("en-GB", { style: "currency", currency: "EUR" });
 
   const selectedVehicle =
     vehicles.find((vehicle) => vehicle.id === selectedVehicleId) ?? vehicles[0];
-
-  const vehicleExpenses = expenses
-    .filter((expense) => expense.vehicleId === selectedVehicle?.id)
-    .sort((a, b) => b.date.localeCompare(a.date));
 
   const total = vehicleExpenses.reduce(
     (sum, expense) => sum + expense.amount,
@@ -57,22 +39,13 @@ export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId
           <p className="mt-2 text-sm text-text-secondary">Track and review your vehicle spending.</p>
         </div>
       </header>
-      <div className="flex flex-wrap items-center gap-4 rounded-xl border border-info-border bg-info-soft px-4 py-4 sm:px-5">
-        <span className="vehicle-photo-icon" aria-hidden="true">
-          <CarFront className="size-6" />
-        </span>
-        {selectedVehicle && (
-          <ExpenseVehicleSelect
-            vehicles={vehicles}
-            selectedVehicleId={selectedVehicle.id}
-          />
-        )}
-      </div>
-
       {!selectedVehicle ? (
         <div className="section-card text-sm text-muted">No vehicles to show yet.</div>
       ) : (
-        <>
+        <ExpenseVehicleSelect
+          vehicles={vehicles}
+          selectedVehicleId={selectedVehicle.id}
+        >
           <dl className="section-card grid grid-cols-2 divide-x divide-line">
             <div>
               <dt className="text-sm text-text-secondary">Total expenses</dt>
@@ -146,8 +119,7 @@ export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId
               </table>
             </div>
           </section>
-          <p className="text-xs text-muted">Static preview with sample data</p>
-        </>
+        </ExpenseVehicleSelect>
       )}
     </div>
   );
