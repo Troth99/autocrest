@@ -1,16 +1,14 @@
 import { CarFront, Pencil, Plus, ReceiptText, Trash2 } from "lucide-react";
+import Link from "next/link";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import { expenseCategoryLabels, expenseCategoryOptions } from "@/features/garage/constants/expense-category-labels";
 import { formatDate } from "@/shared/utils/formatDate";
 import styles from "@/features/garage/components/vehicle-details/components/vehicleExpenses/vehicle-expenses.module.css";
+import type { Vehicle } from "@/features/garage/types/vehicle";
+import ExpenseVehicleSelect from "@/features/garage/components/AllExpenses/ExpenseVEhicleSelect";
 
-type ExpenseVehicle = { id: string; name: string; plate: string };
 type Expense = VehicleExpense & { vehicleId: string };
 
-const sampleVehicles: ExpenseVehicle[] = [
-  { id: "golf", name: "Volkswagen Golf", plate: "CA 1234 AB" },
-  { id: "bmw", name: "BMW 320d", plate: "CB 5678 CD" },
-];
 
 const sampleExpenses: Expense[] = [
   { id: "1", vehicleId: "golf", title: "Full tank", category: "fuel", date: "2026-12-22", amount: 78.5 },
@@ -22,15 +20,34 @@ const sampleExpenses: Expense[] = [
   { id: "7", vehicleId: "bmw", title: "Annual road tax", category: "tax-registration", date: "2026-12-05", amount: 120 },
 ];
 
-export default function AllExpenses() {
-  const vehicles = sampleVehicles;
+type Props = {
+  vehicles: Vehicle[];
+  selectedVehicleId?: string;
+};
+
+export default function AllExpenses({ vehicles: savedVehicles, selectedVehicleId }: Props) {
+
+  const vehicles = savedVehicles.map((vehicle) => ({
+    id: vehicle.id,
+    name: `${vehicle.make} ${vehicle.model}`,
+    plate: vehicle.plate ?? "",
+  }));
+
   const expenses = sampleExpenses;
-  const selectedVehicle = vehicles[0];
+
+  const currency = new Intl.NumberFormat("en-GB", { style: "currency", currency: "EUR" });
+
+  const selectedVehicle =
+    vehicles.find((vehicle) => vehicle.id === selectedVehicleId) ?? vehicles[0];
+
   const vehicleExpenses = expenses
     .filter((expense) => expense.vehicleId === selectedVehicle?.id)
     .sort((a, b) => b.date.localeCompare(a.date));
-  const total = vehicleExpenses.reduce((sum, expense) => sum + expense.amount, 0);
-  const currency = new Intl.NumberFormat("en-GB", { style: "currency", currency: "EUR" });
+
+  const total = vehicleExpenses.reduce(
+    (sum, expense) => sum + expense.amount,
+    0,
+  );
 
   return (
     <div className="space-y-6">
@@ -44,15 +61,11 @@ export default function AllExpenses() {
         <span className="vehicle-photo-icon" aria-hidden="true">
           <CarFront className="size-6" />
         </span>
-        {vehicles.length > 1 && (
-          <div className="form-field min-w-0 flex-1 sm:max-w-sm">
-            <label htmlFor="preview-expense-vehicle" className="text-xs font-semibold uppercase tracking-wide text-info-strong">Expenses for</label>
-            <select id="preview-expense-vehicle" className="form-select h-11 border-info-border bg-panel font-medium text-text-primary shadow-sm disabled:cursor-not-allowed disabled:opacity-100" defaultValue={selectedVehicle.id} disabled>
-              {vehicles.map((vehicle) => (
-                <option key={vehicle.id} value={vehicle.id}>{vehicle.name} · {vehicle.plate}</option>
-              ))}
-            </select>
-          </div>
+        {selectedVehicle && (
+          <ExpenseVehicleSelect
+            vehicles={vehicles}
+            selectedVehicleId={selectedVehicle.id}
+          />
         )}
       </div>
 
@@ -78,19 +91,19 @@ export default function AllExpenses() {
                 <p className="mt-1 text-sm text-text-secondary">{vehicleExpenses.length} expenses · Most recent first</p>
               </div>
               <div className="flex w-full flex-wrap items-end gap-3 sm:w-auto">
-              <div className="form-field min-w-0 flex-1 sm:w-52 sm:flex-none">
-                <label htmlFor="preview-expense-category">Category</label>
-                <select id="preview-expense-category" className="form-select h-10 border-info-border bg-info-soft font-medium text-text-primary disabled:cursor-not-allowed disabled:opacity-100" defaultValue="" disabled>
-                  <option value="">All categories</option>
-                  {expenseCategoryOptions.map(({ value, label }) => (
-                    <option key={value} value={value}>{label}</option>
-                  ))}
-                </select>
-              </div>
-              <button type="button" disabled className="button-base h-10 w-auto shrink-0 gap-2 rounded-lg border border-info-border bg-info-soft px-4 text-sm font-semibold text-info-strong disabled:cursor-not-allowed disabled:opacity-100">
-                <Plus className="size-4" aria-hidden="true" />
-                Add expense
-              </button>
+                <div className="form-field min-w-0 flex-1 sm:w-52 sm:flex-none">
+                  <label htmlFor="preview-expense-category">Category</label>
+                  <select id="preview-expense-category" className="form-select h-10 border-info-border bg-info-soft font-medium text-text-primary disabled:cursor-not-allowed disabled:opacity-100" defaultValue="" disabled>
+                    <option value="">All categories</option>
+                    {expenseCategoryOptions.map(({ value, label }) => (
+                      <option key={value} value={value}>{label}</option>
+                    ))}
+                  </select>
+                </div>
+                <Link href={`/vehicles/${selectedVehicle.id}/expenses/add`} className="button-base h-10 w-auto shrink-0 gap-2 rounded-lg border border-info-border bg-info-soft px-4 text-sm font-semibold text-info-strong">
+                  <Plus className="size-4" aria-hidden="true" />
+                  Add expense
+                </Link>
               </div>
             </div>
             <div className={`${styles.transactions} [&_table]:border-collapse [&_table]:border-spacing-0 [&_tbody_tr>td]:rounded-none [&_tbody_tr>th]:rounded-none [&_thead]:bg-input/30`}>
