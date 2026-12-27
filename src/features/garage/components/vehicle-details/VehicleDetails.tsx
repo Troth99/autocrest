@@ -15,7 +15,6 @@ import VehicleServiceHistory from "./components/vehicleHistory/VehicleServiceHis
 import VehicleReminders from "./components/reminders/VehicleReminders";
 import VehicleQuickActions from "./components/actions/VehicleQuickActions";
 import VehicleDocuments from "./components/vehicleDocuments/VehicleDocuments";
-import VehicleExpenses from "./components/vehicleExpenses/VehicleExpenses";
 
 type Props = {
   vehicle: Vehicle;
@@ -72,7 +71,6 @@ export default async function VehicleDetails({
         />
         <VehicleQuickActions vehicleId={vehicle.id} />
       </div>
-      <VehicleExpenses vehicleId={vehicle.id} />
       <VehicleDocuments />
     </div>
   );
