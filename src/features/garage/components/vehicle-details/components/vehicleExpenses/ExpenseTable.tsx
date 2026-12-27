@@ -6,7 +6,7 @@ import { ReceiptText } from "lucide-react";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
 import { expenseCategoryLabels } from "@/features/garage/constants/expense-category-labels";
 import { formatDate } from "@/shared/utils/formatDate";
-import styles from "./vehicle-expenses.module.css";
+import styles from "@/features/garage/styles/vehicle-expenses.module.css";
 
 type Props = {
   expenses: VehicleExpense[];

@@ -2,7 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTransition, type ReactNode } from "react";
-import { useLingui } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { CarFront } from "lucide-react";
 import LoadingSpinner from "@/shared/components/Loader/Loader";
 
@@ -32,38 +32,38 @@ export default function ExpenseVehicleSelect({
         <span className="vehicle-photo-icon" aria-hidden="true">
           <CarFront className="size-6" />
         </span>
-    <div className="form-field min-w-0 flex-1 sm:max-w-sm">
-      <label
-        htmlFor="expense-vehicle"
-        className="text-xs font-semibold uppercase tracking-wide text-info-strong"
-      >
-        Expenses for
-      </label>
+        <div className="form-field min-w-0 flex-1 sm:max-w-sm">
+          <label
+            htmlFor="expense-vehicle"
+            className="text-xs font-semibold uppercase tracking-wide text-info-strong"
+          >
+            <Trans>Expenses for</Trans>
+          </label>
 
-      <select
-        id="expense-vehicle"
-        className="form-select h-11 border-info-border bg-panel font-medium text-text-primary shadow-sm"
-        value={selectedVehicleId}
-        disabled={isPending}
-        aria-busy={isPending}
-        onChange={(event) => {
-          const params = new URLSearchParams(searchParams.toString());
-          params.set("vehicle", event.target.value);
-          startTransition(() => {
-            router.replace(`/expenses?${params.toString()}`, {
-              scroll: false,
-            });
-          });
-        }}
-      >
-        {vehicles.map((vehicle) => (
-          <option key={vehicle.id} value={vehicle.id}>
-            {vehicle.name}
-            {vehicle.plate ? ` · ${vehicle.plate}` : ""}
-          </option>
-        ))}
-      </select>
-    </div>
+          <select
+            id="expense-vehicle"
+            className="form-select h-11 border-info-border bg-panel font-medium text-text-primary shadow-sm"
+            value={selectedVehicleId}
+            disabled={isPending}
+            aria-busy={isPending}
+            onChange={(event) => {
+              const params = new URLSearchParams(searchParams.toString());
+              params.set("vehicle", event.target.value);
+              startTransition(() => {
+                router.replace(`/expenses?${params.toString()}`, {
+                  scroll: false,
+                });
+              });
+            }}
+          >
+            {vehicles.map((vehicle) => (
+              <option key={vehicle.id} value={vehicle.id}>
+                {vehicle.name}
+                {vehicle.plate ? ` · ${vehicle.plate}` : ""}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
       {isPending ? (
         <LoadingSpinner message={t`Loading expenses...`} />

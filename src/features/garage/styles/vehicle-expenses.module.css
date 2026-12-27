@@ -100,3 +100,17 @@
   background: color-mix(in srgb, var(--category-color) 8%, transparent);
   color: var(--category-color);
 }
+
+.flatTransactions table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.flatTransactions tbody tr > th,
+.flatTransactions tbody tr > td {
+  border-radius: 0;
+}
+
+.flatTransactions thead {
+  background-color: color-mix(in srgb, var(--surface-input) 30%, transparent);
+}
