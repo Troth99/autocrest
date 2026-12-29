@@ -35,6 +35,7 @@ class must also work inside `@apply`; ordinary component rules can stay in
 ## File ownership
 
 - `src/app/globals.css`: ordered imports, Tailwind dark variant, base layer and final overrides. Keep the import order to preserve the cascade.
+- Auth, marketing and profile component styles load from their route layouts; change-password also imports the auth styles. OAuth styles load with `OAuthButtons`. Their Tailwind `@reference` directives reuse global tokens and utilities without emitting the global stylesheet again.
 - `tokens.css`: dark/light theme variables, theme overrides and Tailwind token mapping.
 - `base.css`: body background, text color and font.
 - `controls.css`: shared select cursor and input token rules.

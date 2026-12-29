@@ -1,3 +1,5 @@
+@reference "../../../app/globals.css";
+
 /* Auth component styles. Keep layout-specific utilities in JSX. */
 @layer components {
   .auth-page {

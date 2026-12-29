@@ -4,6 +4,7 @@ import { LoaderCircle } from "lucide-react";
 import { Trans } from "@lingui/react/macro";
 import { Button } from "@/shared/components/ui/button";
 import { FacebookIcon, GoogleIcon } from "./icons/AuthProviderIcons";
+import "@/features/auth/styles/oauth.css";
 
 type OAuthButtonsProps = {
   isSubmitting: boolean;
