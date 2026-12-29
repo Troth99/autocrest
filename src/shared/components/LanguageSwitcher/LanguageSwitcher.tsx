@@ -68,7 +68,7 @@ export default function LanguageSwitcher({
         <DropdownMenuTrigger
           disabled={isSaving}
           aria-busy={isSaving}
-          aria-label={t`Choose language. Selected: ${languageLabel}`}
+          aria-label={`${selectedLanguage.toUpperCase()}: ${t`Choose language. Selected: ${languageLabel}`}`}
           className="header-nav-link flex shrink-0 cursor-pointer items-center gap-2"
         >
           <Globe className="size-4" aria-hidden="true" />
