@@ -1,11 +1,9 @@
 "use client";
 
 import { useLingui } from "@lingui/react/macro";
-import { useFormStatus } from "react-dom";
 
-export default function AddExpenseButton() {
+export default function AddExpenseButton({ pending }: { pending: boolean }) {
   const { t } = useLingui();
-  const { pending } = useFormStatus();
 
   return (
     <button

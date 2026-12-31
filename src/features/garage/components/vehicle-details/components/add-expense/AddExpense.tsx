@@ -20,8 +20,11 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
     fieldErrors: {},
   });
   const router = useRouter();
+  const [isSaving, setIsSaving] = useState(false);
 
   async function addExpenseHandler(formData: FormData): Promise<void> {
+    if (isSaving) return;
+    setIsSaving(true);
     try {
       const result = await addVehicleExpense(vehicleId, formData);
 
@@ -36,12 +39,18 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
         error: t`Could not save the expense. Please try again.`,
         fieldErrors: {},
       });
+    } finally {
+      setIsSaving(false);
     }
   }
   return (
     <form
       className="vehicle-form grid min-w-0 gap-5"
-      action={addExpenseHandler}
+      onSubmit={async (event) => {
+        event.preventDefault();
+        await addExpenseHandler(new FormData(event.currentTarget));
+      }}
+      aria-busy={isSaving}
     >
       <p className="section-description">
         <Trans>
@@ -49,7 +58,7 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
         </Trans>
       </p>
 
-      <fieldset className="grid min-w-0 gap-4">
+      <fieldset disabled={isSaving} className="grid min-w-0 gap-4">
         <legend className="sr-only">
           <Trans>Expense details</Trans>
         </legend>
@@ -199,7 +208,7 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
         >
           <Trans>Cancel</Trans>
         </Link>
-        <AddExpenseButton />
+        <AddExpenseButton pending={isSaving} />
       </footer>
     </form>
   );
