@@ -41,6 +41,7 @@ export default function TwoFactorSetupDialog({
   const { t } = useLingui();
   return (
     <Modal
+      disableDismissal={busy}
       isOpen={open}
       onOpenChange={async (nextOpen, details) => {
         if (!nextOpen) {

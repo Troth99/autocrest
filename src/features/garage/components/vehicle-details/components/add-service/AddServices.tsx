@@ -3,7 +3,7 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 import { getServiceFormMessage } from "@/features/garage/utils/getServiceFormMessage";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import ServiceAdditionalDetails from "./components/additional-details/ServiceAdditionalDetails";
 import ServiceCost from "./components/ServiceCost";
@@ -17,8 +17,13 @@ import AddServiceButton from "./components/AddServiceButton";
 type Props = {
   vehicleId: string;
   inModal?: boolean;
+  onSavingChange?: (saving: boolean) => void;
 };
-export default function AddService({ vehicleId, inModal = false }: Props) {
+export default function AddService({
+  vehicleId,
+  inModal = false,
+  onSavingChange,
+}: Props) {
   const { i18n } = useLingui();
   const Container = inModal ? "div" : "main";
   const router = useRouter();
@@ -33,25 +38,46 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
     ]),
   );
 
-  async function addServiceHandler(formData: FormData): Promise<void> {
-    const values = Object.fromEntries(formData.entries());
+  const [isSaving, setIsSaving] = useState(false);
+  const mounted = useRef(false);
+  const saving = useRef(false);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
 
+  async function addServiceHandler(formData: FormData): Promise<void> {
+    if (saving.current) return;
+    saving.current = true;
+    setIsSaving(true);
+    onSavingChange?.(true);
+    let saved = false;
+    const values = Object.fromEntries(formData.entries());
     try {
       const result = await addVehicleService(vehicleId, values);
+      if (!mounted.current) return;
       if (result.error || Object.keys(result.fieldErrors).length > 0) {
         setErrors(result);
         return;
       }
+      saved = true;
+      router.replace(`/vehicles/${vehicleId}`);
+      router.refresh();
     } catch {
+      if (!mounted.current) return;
       setErrors({
         error: "Could not save the service. Please try again.",
         fieldErrors: {},
       });
-      return;
+    } finally {
+      if (mounted.current && !saved) {
+        saving.current = false;
+        setIsSaving(false);
+        onSavingChange?.(false);
+      }
     }
-
-    router.replace(`/vehicles/${vehicleId}`);
-    router.refresh();
   }
 
   return (
@@ -81,6 +107,7 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
         )}
         <form
           className="vehicle-form grid min-w-0 gap-4"
+          aria-busy={isSaving}
           noValidate
           action={addServiceHandler}
           onReset={(event) => event.preventDefault()}
@@ -107,13 +134,16 @@ export default function AddService({ vehicleId, inModal = false }: Props) {
           )}
 
           <footer className="flex justify-end gap-3 border-t border-line pt-4">
-            <Link
-              href={`/vehicles/${vehicleId}`}
-              className="button-base button-secondary cursor-pointer px-5 py-2.5"
-            >
-              <Trans>Cancel</Trans>
-            </Link>
-            <AddServiceButton />
+            {isSaving ? (
+              <button type="button" disabled className="button-base button-secondary px-5 py-2.5 disabled:cursor-not-allowed disabled:opacity-50">
+                <Trans>Cancel</Trans>
+              </button>
+            ) : (
+              <Link href={`/vehicles/${vehicleId}`} className="button-base button-secondary cursor-pointer px-5 py-2.5">
+                <Trans>Cancel</Trans>
+              </Link>
+            )}
+            <AddServiceButton isSaving={isSaving} />
           </footer>
         </form>
       </div>

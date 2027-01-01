@@ -2,7 +2,7 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import AddExpenseButton from "./components/AddExpenseButton";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { AddExpenseFormState } from "@/features/garage/types/add-expense.form";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { useRouter } from "next/navigation";
@@ -11,9 +11,14 @@ import { addVehicleExpense } from "@/features/garage/actions/vehicle-expenses.ac
 type Props = {
   vehicleId: string;
   returnHref?: string;
+  onSavingChange?: (saving: boolean) => void;
 };
 
-export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicleId}` }: Props) {
+export default function AddExpense({
+  vehicleId,
+  returnHref = `/vehicles/${vehicleId}`,
+  onSavingChange,
+}: Props) {
   const { t } = useLingui();
   const [errors, setErrors] = useState<AddExpenseFormState>({
     error: null,
@@ -22,25 +27,44 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
   const router = useRouter();
   const [isSaving, setIsSaving] = useState(false);
 
+  const mounted = useRef(false);
+  const saving = useRef(false);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
+
   async function addExpenseHandler(formData: FormData): Promise<void> {
-    if (isSaving) return;
+    if (saving.current) return;
+    saving.current = true;
     setIsSaving(true);
+    onSavingChange?.(true);
+    let saved = false;
     try {
       const result = await addVehicleExpense(vehicleId, formData);
 
+      if (!mounted.current) return;
       if (result.error || Object.keys(result.fieldErrors).length > 0) {
         setErrors(result);
         return;
       }
+      saved = true;
       router.replace(returnHref);
       router.refresh();
     } catch {
+      if (!mounted.current) return;
       setErrors({
         error: t`Could not save the expense. Please try again.`,
         fieldErrors: {},
       });
     } finally {
-      setIsSaving(false);
+      if (mounted.current && !saved) {
+        saving.current = false;
+        setIsSaving(false);
+        onSavingChange?.(false);
+      }
     }
   }
   return (
@@ -202,12 +226,15 @@ export default function AddExpense({ vehicleId, returnHref = `/vehicles/${vehicl
       )}
 
       <footer className="flex flex-wrap items-center justify-end gap-3 border-t border-line pt-4">
-        <Link
-          href={returnHref}
-          className="button-base button-secondary px-5 py-2.5"
-        >
-          <Trans>Cancel</Trans>
-        </Link>
+        {isSaving ? (
+          <button type="button" disabled className="button-base button-secondary px-5 py-2.5 disabled:cursor-not-allowed disabled:opacity-50">
+            <Trans>Cancel</Trans>
+          </button>
+        ) : (
+          <Link href={returnHref} className="button-base button-secondary px-5 py-2.5">
+            <Trans>Cancel</Trans>
+          </Link>
+        )}
         <AddExpenseButton pending={isSaving} />
       </footer>
     </form>
