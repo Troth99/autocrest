@@ -10,6 +10,7 @@ import {
   FileUp,
   LoaderCircle,
   Pencil,
+  ReceiptText,
 } from "lucide-react";
 import { getVehicleById } from "@/features/garage/actions/vehicles.actions";
 import { downloadVehicleReport } from "@/features/garage/components/vehicle-report/download-vehicle-report";
@@ -47,6 +48,18 @@ export default function VehicleQuickActions({
         <Trans>Quick actions</Trans>
       </h2>
       <div className="mt-3 divide-y divide-line">
+        <Link
+          href={`/vehicles/${vehicleId}/expenses/add`}
+          prefetch={true}
+          className="vehicle-quick-action"
+        >
+          <ReceiptText className="size-4 shrink-0" aria-hidden="true" />
+          <Trans>Add expense</Trans>
+          <ChevronRight
+            className="ml-auto size-4 shrink-0"
+            aria-hidden="true"
+          />
+        </Link>
         <button type="button" disabled className="vehicle-quick-action">
           <FileUp className="size-4 shrink-0" aria-hidden="true" />
           <Trans>Upload document</Trans>{" "}

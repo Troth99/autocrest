@@ -49,7 +49,7 @@ export default async function VehicleExpenses({
           {currencyFormatter.format(total)}
         </p>
       </div>
-      <ExpenseTable expenses={expenses.slice(0, 3)} compact />
+      <ExpenseTable expenses={expenses.slice(0, 3)} variant="compact" />
       <ExpensesLink vehicleId={vehicleId} />
     </section>
   );

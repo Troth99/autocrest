@@ -57,6 +57,7 @@ export default function DeleteAccountDialog() {
 
   return (
     <Modal
+      disableDismissal={isDeleting}
       isOpen={open}
       onOpenChange={handleOpenChange}
       disablePointerDismissal={isDeleting}

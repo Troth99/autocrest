@@ -1,9 +1,10 @@
 "use client";
 
-import Form from "next/form";
 import { Trans, useLingui } from "@lingui/react/macro";
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useTransition } from "react";
+import { LoaderCircle } from "lucide-react";
 import {
   expenseCategoryLabels,
   expenseCategoryOptions,
@@ -11,31 +12,49 @@ import {
 
 export default function ExpenseCategoryFilter({
   vehicleId,
+  action,
 }: {
   vehicleId: string;
+  action?: string;
 }) {
   const { i18n } = useLingui();
   const searchParams = useSearchParams();
+  const router = useRouter();
+  const [isPending, startTransition] = useTransition();
   const category = searchParams.get("category") ?? "";
   const selectedCategory = Object.hasOwn(expenseCategoryLabels, category)
     ? category
     : "";
 
+  function changeCategory(value: string) {
+    const params = new URLSearchParams(searchParams.toString());
+    
+    if (value) params.set("category", value);
+
+    else params.delete("category");
+
+    if (action) params.set("vehicle", vehicleId);
+
+    const query = params.toString();
+    const pathname = action ?? `/vehicles/${vehicleId}/expenses`;
+    startTransition(() => {
+      router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+    });
+  }
+
   return (
-    <Form
-      action={`/vehicles/${vehicleId}/expenses`}
-      scroll={false}
-      className="flex flex-wrap items-end gap-2"
-    >
+    <div className="flex flex-wrap items-end gap-2">
       <div className="form-field">
         <label htmlFor="expense-category-filter" className="form-field-label">
           <Trans>Category</Trans>
         </label>
         <select
-          key={selectedCategory}
           id="expense-category-filter"
           name="category"
-          defaultValue={selectedCategory}
+          disabled={isPending}
+          value={selectedCategory}
+          onChange={(event) => changeCategory(event.target.value)}
+          aria-busy={isPending}
           className="form-select form-input h-10 w-full py-2 shadow-sm sm:w-52"
         >
           <option value="">
@@ -49,11 +68,19 @@ export default function ExpenseCategoryFilter({
         </select>
       </div>
       <button
-        type="submit"
+        type="button"
+        disabled={isPending || !selectedCategory}
+        onClick={() => changeCategory("")}
         className="button-base button-secondary cursor-pointer px-4 py-2.5 text-sm"
       >
-        <Trans>Apply</Trans>
+        <Trans>Reset category</Trans>
       </button>
-    </Form>
+      {isPending && (
+        <span role="status" className="flex items-center gap-2">
+          <LoaderCircle className="size-4 motion-safe:animate-spin" aria-hidden="true" />
+          <Trans>Loading expenses...</Trans>
+        </span>
+      )}
+    </div>
   );
 }

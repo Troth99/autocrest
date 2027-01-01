@@ -2,45 +2,81 @@
 import { Trans, useLingui } from "@lingui/react/macro";
 import Link from "next/link";
 import AddExpenseButton from "./components/AddExpenseButton";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { AddExpenseFormState } from "@/features/garage/types/add-expense.form";
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { useRouter } from "next/navigation";
 import { addVehicleExpense } from "@/features/garage/actions/vehicle-expenses.actions";
+import { expenseCategoryOptions } from "@/features/garage/constants/expense-category-labels";
+import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 
 type Props = {
   vehicleId: string;
+  returnHref?: string;
+  onSavingChange?: (saving: boolean) => void;
 };
 
-export default function AddExpense({ vehicleId }: Props) {
-  const { t } = useLingui();
+export default function AddExpense({
+  vehicleId,
+  returnHref = `/vehicles/${vehicleId}`,
+  onSavingChange,
+}: Props) {
+  const { t, i18n } = useLingui();
   const [errors, setErrors] = useState<AddExpenseFormState>({
     error: null,
     fieldErrors: {},
   });
   const router = useRouter();
+  const [isSaving, setIsSaving] = useState(false);
+
+  const mounted = useRef(false);
+  const saving = useRef(false);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
 
   async function addExpenseHandler(formData: FormData): Promise<void> {
+    if (saving.current) return;
+    saving.current = true;
+    setIsSaving(true);
+    onSavingChange?.(true);
+    let saved = false;
     try {
       const result = await addVehicleExpense(vehicleId, formData);
 
+      if (!mounted.current) return;
       if (result.error || Object.keys(result.fieldErrors).length > 0) {
         setErrors(result);
         return;
       }
-      router.replace(`/vehicles/${vehicleId}`);
+      saved = true;
+      router.replace(returnHref);
       router.refresh();
     } catch {
+      if (!mounted.current) return;
       setErrors({
         error: t`Could not save the expense. Please try again.`,
         fieldErrors: {},
       });
+    } finally {
+      if (mounted.current && !saved) {
+        saving.current = false;
+        setIsSaving(false);
+        onSavingChange?.(false);
+      }
     }
   }
   return (
     <form
       className="vehicle-form grid min-w-0 gap-5"
-      action={addExpenseHandler}
+      onSubmit={async (event) => {
+        event.preventDefault();
+        await addExpenseHandler(new FormData(event.currentTarget));
+      }}
+      aria-busy={isSaving}
     >
       <p className="section-description">
         <Trans>
@@ -48,7 +84,7 @@ export default function AddExpense({ vehicleId }: Props) {
         </Trans>
       </p>
 
-      <fieldset className="grid min-w-0 gap-4">
+      <fieldset disabled={isSaving} className="grid min-w-0 gap-4">
         <legend className="sr-only">
           <Trans>Expense details</Trans>
         </legend>
@@ -89,30 +125,11 @@ export default function AddExpense({ vehicleId }: Props) {
             <option value="" disabled hidden>
               <Trans>Select a category</Trans>
             </option>
-            <option value="fuel">
-              <Trans>Fuel</Trans>
-            </option>
-            <option value="charging">
-              <Trans>Charging</Trans>
-            </option>
-            <option value="insurance">
-              <Trans>Insurance</Trans>
-            </option>
-            <option value="tax-registration">
-              <Trans>Tax &amp; registration</Trans>
-            </option>
-            <option value="parking-tolls">
-              <Trans>Parking &amp; tolls</Trans>
-            </option>
-            <option value="cleaning">
-              <Trans>Cleaning</Trans>
-            </option>
-            <option value="accessories">
-              <Trans>Accessories</Trans>
-            </option>
-            <option value="other">
-              <Trans>Other</Trans>
-            </option>
+            {expenseCategoryOptions.map(({ value, label }) => (
+              <option key={value} value={value}>
+                {getVehicleDetailsMessage(label, i18n)}
+              </option>
+            ))}
           </select>
           <FieldError message={errors.fieldErrors.category} />
         </div>
@@ -192,13 +209,16 @@ export default function AddExpense({ vehicleId }: Props) {
       )}
 
       <footer className="flex flex-wrap items-center justify-end gap-3 border-t border-line pt-4">
-        <Link
-          href={`/vehicles/${vehicleId}`}
-          className="button-base button-secondary px-5 py-2.5"
-        >
-          <Trans>Cancel</Trans>
-        </Link>
-        <AddExpenseButton />
+        {isSaving ? (
+          <button type="button" disabled className="button-base button-secondary px-5 py-2.5 disabled:cursor-not-allowed disabled:opacity-50">
+            <Trans>Cancel</Trans>
+          </button>
+        ) : (
+          <Link href={returnHref} className="button-base button-secondary px-5 py-2.5">
+            <Trans>Cancel</Trans>
+          </Link>
+        )}
+        <AddExpenseButton pending={isSaving} />
       </footer>
     </form>
   );

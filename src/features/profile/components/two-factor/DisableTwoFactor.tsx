@@ -96,6 +96,7 @@ export default function DisableTwoFactor({
 
   return (
     <Modal
+      disableDismissal={busy}
       isOpen={open}
       disablePointerDismissal
       onOpenChange={(nextOpen, details) => {

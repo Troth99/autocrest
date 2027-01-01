@@ -36,6 +36,18 @@
 }
 
 /* Garage component styles. Keep layout-specific utilities in JSX. */
+@utility expense-filter-input {
+  @apply form-input h-11 py-2 shadow-sm;
+}
+
+@utility expense-skeleton-block {
+  @apply bg-line dark:bg-info-soft;
+}
+
+@utility expense-summary-value {
+  @apply text-3xl font-semibold tracking-tight tabular-nums;
+}
+
 @utility service-detail-group {
   @apply rounded-xl border border-line p-4;
 }

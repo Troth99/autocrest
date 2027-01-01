@@ -1,3 +1,5 @@
+@reference "../../../app/globals.css";
+
 /* Marketing component styles. Keep layout-specific utilities in JSX. */
 @layer components {
   .marketing-page-title {

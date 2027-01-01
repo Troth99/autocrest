@@ -57,6 +57,7 @@ export default function DeleteVehicleDialog({
   }
   return (
     <Modal
+      disableDismissal={isDeleting}
       isOpen={open}
       onOpenChange={handleOpenChange}
       backdropClassName="fixed inset-0 z-50 bg-black/65"

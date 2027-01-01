@@ -15,6 +15,7 @@ type Props = {
   backdropClassName?: string;
   title?: string;
   children: ReactNode;
+  disableDismissal?: boolean;
 };
 
 export default function Modal({
@@ -26,6 +27,7 @@ export default function Modal({
   disablePointerDismissal,
   popupProps,
   backdropClassName,
+  disableDismissal = false,
 }: Props) {
   const { t } = useLingui();
   const router = useRouter();
@@ -39,8 +41,15 @@ export default function Modal({
   return (
     <Dialog.Root
       open={isOpen}
-      disablePointerDismissal={disablePointerDismissal}
-      onOpenChange={onOpenChange ?? handleOpenChange}
+      disablePointerDismissal={disableDismissal || disablePointerDismissal}
+      onOpenChange={(open, details) => {
+        if (!open && disableDismissal) {
+          details.cancel();
+          return;
+        }
+        if (onOpenChange) onOpenChange(open, details);
+        else handleOpenChange(open);
+      }}
     >
       {trigger}
       <Dialog.Portal>
@@ -57,9 +66,10 @@ export default function Modal({
                 {title}
               </Dialog.Title>
               <Dialog.Close
+                disabled={disableDismissal}
                 type="button"
                 aria-label={t`Close modal`}
-                className="cursor-pointer rounded-lg p-2 text-slate-400 hover:bg-white/5"
+                className="cursor-pointer rounded-lg p-2 text-slate-400 hover:bg-white/5 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <X className="size-5" aria-hidden="true" />
               </Dialog.Close>

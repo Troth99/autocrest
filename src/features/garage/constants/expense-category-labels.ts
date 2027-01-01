@@ -1,4 +1,17 @@
-export const expenseCategoryLabels: Record<string, string> = {
+export const expenseCategories = [
+  "fuel",
+  "charging",
+  "insurance",
+  "tax-registration",
+  "parking-tolls",
+  "cleaning",
+  "accessories",
+  "other",
+] as const;
+
+export type ExpenseCategory = (typeof expenseCategories)[number];
+
+export const expenseCategoryLabels: Readonly<Record<string, string>> = {
   fuel: "Fuel",
   charging: "Charging",
   insurance: "Insurance",
@@ -7,8 +20,8 @@ export const expenseCategoryLabels: Record<string, string> = {
   cleaning: "Cleaning",
   accessories: "Accessories",
   other: "Other",
-};
+} satisfies Record<ExpenseCategory, string>;
 
-export const expenseCategoryOptions = Object.entries(expenseCategoryLabels).map(
-  ([value, label]) => ({ value, label }),
+export const expenseCategoryOptions = expenseCategories.map(
+  (value) => ({ value, label: expenseCategoryLabels[value] }),
 );

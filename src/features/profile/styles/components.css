@@ -1,3 +1,5 @@
+@reference "../../../app/globals.css";
+
 /* Profile component styles. Keep layout-specific utilities in JSX. */
 @layer components {
   .profile-detail-row {

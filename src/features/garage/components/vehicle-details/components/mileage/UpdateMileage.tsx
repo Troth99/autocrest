@@ -28,6 +28,7 @@ export default function UpdateMileage({
 
   return (
     <Modal
+      disableDismissal={isSaving}
       isOpen={isOpen}
       onOpenChange={handleOpenChange}
       backdropClassName="fixed inset-0 z-50 bg-black/65"
