@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { expenseCategoryLabels } from "@/features/garage/constants/expense-category-labels";
+import { expenseCategories } from "@/features/garage/constants/expense-category-labels";
 
 const optionalAmount = z.preprocess(
   (value) => (value === "" ? undefined : value),
@@ -16,12 +16,7 @@ const optionalDate = z.preprocess(
 );
 
 const filterFields = z.object({
-  category: z
-    .string()
-    .refine(
-      (value) => value === "" || Object.hasOwn(expenseCategoryLabels, value),
-    )
-    .default(""),
+  category: z.union([z.literal(""), z.enum(expenseCategories)]).default(""),
   minAmount: optionalAmount,
   maxAmount: optionalAmount,
   dateFrom: optionalDate,

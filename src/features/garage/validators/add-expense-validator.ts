@@ -1,6 +1,7 @@
 import { z } from "zod";
 import type { I18n } from "@lingui/core";
 import { msg } from "@lingui/core/macro";
+import { expenseCategories } from "@/features/garage/constants/expense-category-labels";
 
 export function createAddExpenseSchema(i18n: I18n) {
   const t = i18n._.bind(i18n);
@@ -16,16 +17,7 @@ export function createAddExpenseSchema(i18n: I18n) {
       .min(1, t(msg`Select a category.`))
       .pipe(
         z.enum(
-          [
-            "fuel",
-            "charging",
-            "insurance",
-            "tax-registration",
-            "parking-tolls",
-            "cleaning",
-            "accessories",
-            "other",
-          ],
+          expenseCategories,
           { error: t(msg`Select a valid category.`) },
         ),
       ),

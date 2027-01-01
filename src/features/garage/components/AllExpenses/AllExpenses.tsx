@@ -1,17 +1,14 @@
 import { Trans } from "@lingui/react/macro";
 import { msg } from "@lingui/core/macro";
 import { initLingui } from "@/shared/lib/i18n/server";
-import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
-import { Pencil, Plus, ReceiptText, Trash2 } from "lucide-react";
+import { Plus } from "lucide-react";
 import Link from "next/link";
 import type { VehicleExpense } from "@/features/garage/types/vehicle-expense";
-import { expenseCategoryLabels } from "@/features/garage/constants/expense-category-labels";
 import ExpenseFilters from "@/features/garage/components/AllExpenses/ExpenseFilters";
 import type { ExpenseFiltersValues } from "@/features/garage/validators/expense-filters.validator";
-import { formatDate } from "@/shared/utils/formatDate";
-import styles from "@/features/garage/styles/vehicle-expenses.module.css";
+import ExpenseTable from "@/features/garage/components/vehicle-details/components/vehicleExpenses/ExpenseTable";
 import type { Vehicle } from "@/features/garage/types/vehicle";
-import ExpenseVehicleSelect from "@/features/garage/components/AllExpenses/ExpenseVEhicleSelect";
+import ExpenseVehicleSelect from "@/features/garage/components/AllExpenses/ExpenseVehicleSelect";
 import { getExpenseFilterParams } from "@/features/garage/utils/expense-filter-params";
 
 type Props = {
@@ -95,53 +92,15 @@ export default async function AllExpenses({
                   </Link>
                 </div>
               </div>
-              <div className={`${styles.transactions} ${styles.flatTransactions}`}>
-                <table className="w-full min-w-[48rem] text-left text-sm">
-                  <caption className="sr-only"><Trans>Expenses for {selectedVehicle.name}</Trans></caption>
-                  <thead className="border-b border-line text-text-secondary">
-                    <tr>
-                      <th scope="col" className="py-3 pr-4 font-medium"><Trans>Expense</Trans></th>
-                      <th scope="col" className="py-3 pr-4 font-medium"><Trans>Category</Trans></th>
-                      <th scope="col" className="py-3 pr-4 font-medium"><Trans>Date</Trans></th>
-                      <th scope="col" className="py-3 text-right font-medium"><Trans>Amount</Trans></th>
-                      <th scope="col" className="py-3 pl-4 text-right font-medium"><Trans>Actions</Trans></th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-line">
-                    {vehicleExpenses.map((expense) => (
-                      <tr key={expense.id} data-category={expense.category}>
-                        <th scope="row" className="py-4 pr-4 font-medium"><span className="flex items-center gap-3"><span className={styles.receiptIcon}><ReceiptText className="size-4" aria-hidden="true" /></span>{expense.title}</span></th>
-                        <td className="py-4 pr-4 text-text-secondary"><span className={styles.category}>{getVehicleDetailsMessage(expenseCategoryLabels[expense.category] ?? expense.category, i18n)}</span></td>
-                        <td className="whitespace-nowrap py-4 pr-4 text-text-secondary"><time dateTime={expense.date}>{formatDate(expense.date, i18n.locale)}</time></td>
-                        <td className="py-4 text-right font-semibold tabular-nums">{currency.format(expense.amount)}</td>
-                        <td className="py-4 pl-4">
-                          <div className="flex justify-end gap-2">
-                            <button
-                              type="button"
-                              disabled
-                              className="button-base gap-1.5 rounded-lg border border-info-border bg-info-soft px-3 py-2 text-xs font-semibold text-info-strong disabled:cursor-not-allowed disabled:opacity-100"
-                            >
-                              <Pencil className="size-3.5" aria-hidden="true" />
-                              <Trans>Edit</Trans>
-                            </button>
-                            <button
-                              type="button"
-                              disabled
-                              className="button-base gap-1.5 rounded-lg border border-red-300 bg-red-50 px-3 py-2 text-xs font-semibold text-red-700 disabled:cursor-not-allowed disabled:opacity-100 dark:border-red-800 dark:bg-red-950 dark:text-red-200"
-                            >
-                              <Trash2 className="size-3.5" aria-hidden="true" />
-                              <Trans>Delete</Trans>
-                            </button>
-                          </div>
-                        </td>
-                      </tr>
-                    ))}
-                    {vehicleExpenses.length === 0 && (
-                      <tr><td colSpan={5} className="py-8 text-center text-muted">{hasFilters ? <Trans>No expenses match these filters.</Trans> : <Trans>No expenses recorded yet.</Trans>}</td></tr>
-                    )}
-                  </tbody>
-                </table>
-              </div>
+              <ExpenseTable
+                expenses={vehicleExpenses}
+                variant="flat"
+                showActions
+                caption={t(msg`Expenses for ${selectedVehicle.name}`)}
+                emptyMessage={hasFilters
+                  ? t(msg`No expenses match these filters.`)
+                  : t(msg`No expenses recorded yet.`)}
+              />
             </section>
           </ExpenseFilters>
         </ExpenseVehicleSelect>

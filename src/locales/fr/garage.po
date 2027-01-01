@@ -1000,7 +1000,7 @@ msgstr "Le libellé ne doit pas dépasser 120 caractères."
 msgid "Expenses"
 msgstr "Dépenses"
 
-#: src/features/garage/components/AllExpenses/ExpenseVEhicleSelect.tsx:40
+#: src/features/garage/components/AllExpenses/ExpenseVehicleSelect.tsx:40
 msgid "Expenses for"
 msgstr "Dépenses pour"
 
@@ -1165,7 +1165,7 @@ msgid "Labor (€)"
 msgstr "Main-d’œuvre (€)"
 
 #: src/features/garage/components/AllExpenses/ExpensesSkeleton.tsx:6
-#: src/features/garage/components/AllExpenses/ExpenseVEhicleSelect.tsx:69
+#: src/features/garage/components/AllExpenses/ExpenseVehicleSelect.tsx:69
 msgid "Loading expenses..."
 msgstr "Chargement des dépenses..."
 

@@ -1000,7 +1000,7 @@ msgstr "Die Bezeichnung darf höchstens 120 Zeichen lang sein."
 msgid "Expenses"
 msgstr "Ausgaben"
 
-#: src/features/garage/components/AllExpenses/ExpenseVEhicleSelect.tsx:40
+#: src/features/garage/components/AllExpenses/ExpenseVehicleSelect.tsx:40
 msgid "Expenses for"
 msgstr "Ausgaben für"
 
@@ -1165,7 +1165,7 @@ msgid "Labor (€)"
 msgstr "Arbeitskosten (€)"
 
 #: src/features/garage/components/AllExpenses/ExpensesSkeleton.tsx:6
-#: src/features/garage/components/AllExpenses/ExpenseVEhicleSelect.tsx:69
+#: src/features/garage/components/AllExpenses/ExpenseVehicleSelect.tsx:69
 msgid "Loading expenses..."
 msgstr "Ausgaben werden geladen..."
 

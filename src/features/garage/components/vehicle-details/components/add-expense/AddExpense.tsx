@@ -7,6 +7,8 @@ import type { AddExpenseFormState } from "@/features/garage/types/add-expense.fo
 import { FieldError } from "@/shared/components/FieldError/FieldError";
 import { useRouter } from "next/navigation";
 import { addVehicleExpense } from "@/features/garage/actions/vehicle-expenses.actions";
+import { expenseCategoryOptions } from "@/features/garage/constants/expense-category-labels";
+import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 
 type Props = {
   vehicleId: string;
@@ -19,7 +21,7 @@ export default function AddExpense({
   returnHref = `/vehicles/${vehicleId}`,
   onSavingChange,
 }: Props) {
-  const { t } = useLingui();
+  const { t, i18n } = useLingui();
   const [errors, setErrors] = useState<AddExpenseFormState>({
     error: null,
     fieldErrors: {},
@@ -123,30 +125,11 @@ export default function AddExpense({
             <option value="" disabled hidden>
               <Trans>Select a category</Trans>
             </option>
-            <option value="fuel">
-              <Trans>Fuel</Trans>
-            </option>
-            <option value="charging">
-              <Trans>Charging</Trans>
-            </option>
-            <option value="insurance">
-              <Trans>Insurance</Trans>
-            </option>
-            <option value="tax-registration">
-              <Trans>Tax &amp; registration</Trans>
-            </option>
-            <option value="parking-tolls">
-              <Trans>Parking &amp; tolls</Trans>
-            </option>
-            <option value="cleaning">
-              <Trans>Cleaning</Trans>
-            </option>
-            <option value="accessories">
-              <Trans>Accessories</Trans>
-            </option>
-            <option value="other">
-              <Trans>Other</Trans>
-            </option>
+            {expenseCategoryOptions.map(({ value, label }) => (
+              <option key={value} value={value}>
+                {getVehicleDetailsMessage(label, i18n)}
+              </option>
+            ))}
           </select>
           <FieldError message={errors.fieldErrors.category} />
         </div>
