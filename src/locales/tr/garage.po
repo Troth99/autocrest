@@ -2434,3 +2434,11 @@ msgstr "Kaydedilen tüm giderler"
 #: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
 msgid "Matching expenses: {0}"
 msgstr "Eşleşen giderler: {0}"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Choose a vehicle for this expense."
+msgstr "Bu gider için bir araç seçin."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Add a vehicle before recording an expense."
+msgstr "Gider kaydetmeden önce bir araç ekleyin."

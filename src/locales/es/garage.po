@@ -2434,3 +2434,11 @@ msgstr "Todos los gastos registrados"
 #: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
 msgid "Matching expenses: {0}"
 msgstr "Gastos coincidentes: {0}"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Choose a vehicle for this expense."
+msgstr "Elige un vehículo para este gasto."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Add a vehicle before recording an expense."
+msgstr "Añade un vehículo antes de registrar un gasto."

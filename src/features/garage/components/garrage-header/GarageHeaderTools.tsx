@@ -61,19 +61,22 @@ export default function GarageHeaderTools() {
 
           {[
             { id: "fuel", label: t`Fuel entry`, icon: Fuel },
-            { id: "expense", label: t`Expense`, icon: ReceiptText },
+            { id: "expense", label: t`Expense`, icon: ReceiptText, href: "/expenses/add" },
             { id: "service", label: t`Service record`, icon: Wrench },
-          ].map(({ id, label, icon: Icon }) => (
+          ].map(({ id, label, icon: Icon, href }) => (
             <DropdownMenuItem
               key={id}
-              disabled
-              className="gap-3 rounded-xl px-3 py-3"
+              disabled={!href}
+              render={href ? <Link href={href} /> : undefined}
+              className={`${href ? "cursor-pointer " : ""}gap-3 rounded-xl px-3 py-3`}
             >
               <Icon className="size-5" />
               {label}
-              <span className="ml-auto text-[10px]">
-                <Trans>Coming soon</Trans>
-              </span>
+              {!href && (
+                <span className="ml-auto text-[10px]">
+                  <Trans>Coming soon</Trans>
+                </span>
+              )}
             </DropdownMenuItem>
           ))}
         </DropdownMenuContent>

@@ -255,3 +255,45 @@ test("shared expense table keeps compact/default layouts and optional disabled a
     assert.equal(cell.props.children, "No matches");
   }
 });
+
+test("header expense entry offers vehicle creation or selection and skips selection for one vehicle", async () => {
+  for (const vehicles of [[], [{ id: "first" }], [{ id: "first" }, { id: "second" }]]) {
+    const redirectSignal = new Error("redirect");
+    let destination;
+    const page = load("src/app/(site)/(dashboard)/expenses/add/page.tsx", {
+      "@/features/garage/actions/vehicles.actions": { getVehicles: async () => vehicles },
+      "@/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect": { default: "VehicleSelect" },
+      "next/navigation": { redirect(href) { destination = href; throw redirectSignal; } },
+    }).default;
+    if (vehicles.length === 1) {
+      await assert.rejects(page(), (error) => error === redirectSignal);
+      assert.equal(destination, "/vehicles/first/expenses/add?from=expenses");
+    } else {
+      const tree = await page();
+      assert.equal(tree.type, "VehicleSelect");
+      assert.equal(tree.props.vehicles, vehicles);
+      assert.equal(destination, undefined);
+    }
+  }
+});
+
+test("expense vehicle chooser shows an Add vehicle action for an empty garage", async () => {
+  const chooser = load(
+    "src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx",
+    {
+      "next/link": { default: "Link" },
+      "@/shared/lib/i18n/server": { initLingui: async () => ({}) },
+    },
+  ).default;
+  const empty = await chooser({ vehicles: [] });
+  assert.ok(find(empty, (node) => node.props?.href === "/vehicles/add-vehicle"));
+  assert.equal(find(empty, (node) => node.props?.href?.includes("/expenses/add")), undefined);
+
+  const tree = await chooser({ vehicles: [
+    { id: "first", make: "Toyota", model: "Corolla", plate: "AB1234" },
+    { id: "second", make: "Honda", model: "Civic", plate: null },
+  ] });
+  for (const id of ["first", "second"]) {
+    assert.ok(find(tree, (node) => node.props?.href === `/vehicles/${id}/expenses/add?from=expenses`));
+  }
+});

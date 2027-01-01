@@ -2434,3 +2434,11 @@ msgstr "Всички записани разходи"
 #: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
 msgid "Matching expenses: {0}"
 msgstr "Съответстващи разходи: {0}"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Choose a vehicle for this expense."
+msgstr "Изберете автомобил за този разход."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Add a vehicle before recording an expense."
+msgstr "Добавете автомобил, преди да запишете разход."

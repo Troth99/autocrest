@@ -2434,3 +2434,11 @@ msgstr "Alle registrerte utgifter"
 #: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
 msgid "Matching expenses: {0}"
 msgstr "Samsvarende utgifter: {0}"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Choose a vehicle for this expense."
+msgstr "Velg et kjøretøy for denne utgiften."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Add a vehicle before recording an expense."
+msgstr "Legg til et kjøretøy før du registrerer en utgift."

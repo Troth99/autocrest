@@ -2434,3 +2434,11 @@ msgstr "Toate cheltuielile înregistrate"
 #: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
 msgid "Matching expenses: {0}"
 msgstr "Cheltuieli corespunzătoare: {0}"
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Choose a vehicle for this expense."
+msgstr "Alege un vehicul pentru această cheltuială."
+
+#: src/features/garage/components/vehicle-details/components/add-expense/AddExpenseVehicleSelect.tsx
+msgid "Add a vehicle before recording an expense."
+msgstr "Adaugă un vehicul înainte de a înregistra o cheltuială."
