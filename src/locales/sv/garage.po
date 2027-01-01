@@ -2421,3 +2421,16 @@ msgstr "Inga utgifter matchar dessa filter."
 
 msgid "Apply filters"
 msgstr "Tillämpa filter"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Totalt för detta fordon"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Alla registrerade utgifter"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Matchande utgifter: {0}"

@@ -2421,3 +2421,16 @@ msgstr "Keine Ausgaben entsprechen diesen Filtern."
 
 msgid "Apply filters"
 msgstr "Filter anwenden"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Gesamtkosten für dieses Fahrzeug"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Alle erfassten Ausgaben"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Passende Ausgaben: {0}"

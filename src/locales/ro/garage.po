@@ -2421,3 +2421,16 @@ msgstr "Nicio cheltuială nu corespunde acestor filtre."
 
 msgid "Apply filters"
 msgstr "Aplică filtrele"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Total pentru acest vehicul"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Toate cheltuielile înregistrate"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Cheltuieli corespunzătoare: {0}"

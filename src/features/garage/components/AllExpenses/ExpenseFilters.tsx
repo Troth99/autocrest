@@ -8,6 +8,7 @@ import { expenseCategoryOptions } from "@/features/garage/constants/expense-cate
 import { getVehicleDetailsMessage } from "@/features/garage/utils/getVehicleDetailsMessage";
 import { expenseFiltersSchema, type ExpenseFiltersValues } from "@/features/garage/validators/expense-filters.validator";
 import LoadingSpinner from "@/shared/components/Loader/Loader";
+import { expenseFilterKeys as filterKeys, getExpenseFilterParams } from "@/features/garage/utils/expense-filter-params";
 
 type Props = {
   vehicleId: string;
@@ -15,7 +16,6 @@ type Props = {
   children: ReactNode;
 };
 
-const filterKeys = ["category", "minAmount", "maxAmount", "dateFrom", "dateTo"] as const;
 
 export default function ExpenseFilters({ vehicleId, filters, children }: Props) {
 
@@ -54,8 +54,9 @@ export default function ExpenseFilters({ vehicleId, filters, children }: Props) 
 
     for (const key of filterKeys) {
       params.delete(key);
-      const value = result.data[key];
-      if (value !== undefined && value !== "") params.set(key, String(value));
+    }
+    for (const [key, value] of getExpenseFilterParams(result.data)) {
+      params.set(key, value);
     }
     startTransition(() => {
       router.replace(`/expenses?${params}`, { scroll: false });

@@ -2421,3 +2421,16 @@ msgstr "Няма разходи, отговарящи на тези филтри
 
 msgid "Apply filters"
 msgstr "Прилагане на филтрите"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Обща сума за този автомобил"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Всички записани разходи"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Съответстващи разходи: {0}"

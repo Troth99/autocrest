@@ -2421,3 +2421,16 @@ msgstr "Aucune dépense ne correspond à ces filtres."
 
 msgid "Apply filters"
 msgstr "Appliquer les filtres"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Total pour ce véhicule"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Toutes les dépenses enregistrées"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Dépenses correspondantes : {0}"

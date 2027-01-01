@@ -12,6 +12,7 @@ import { formatDate } from "@/shared/utils/formatDate";
 import styles from "@/features/garage/styles/vehicle-expenses.module.css";
 import type { Vehicle } from "@/features/garage/types/vehicle";
 import ExpenseVehicleSelect from "@/features/garage/components/AllExpenses/ExpenseVEhicleSelect";
+import { getExpenseFilterParams } from "@/features/garage/utils/expense-filter-params";
 
 type Props = {
   vehicles: Vehicle[];
@@ -47,6 +48,9 @@ export default async function AllExpenses({
   const selectedVehicle =
     vehicles.find((vehicle) => vehicle.id === selectedVehicleId) ?? vehicles[0];
 
+  const addExpenseParams = getExpenseFilterParams(filters);
+  addExpenseParams.set("from", "expenses");
+
   return (
     <div className="space-y-6">
       <header className="flex flex-wrap items-center justify-between gap-4">
@@ -64,11 +68,11 @@ export default async function AllExpenses({
         >
           <dl className="section-card grid grid-cols-2 divide-x divide-line">
             <div>
-              <dt className="text-sm text-text-secondary"><Trans>Total expenses</Trans></dt>
+              <dt className="text-sm text-text-secondary"><Trans>Total for this vehicle</Trans></dt>
               <dd className="mt-1 expense-summary-value">{currency.format(summary.totalAmount)}</dd>
             </div>
             <div className="pl-5 sm:pl-10">
-              <dt className="text-sm text-text-secondary"><Trans>Recorded expenses</Trans></dt>
+              <dt className="text-sm text-text-secondary"><Trans>All recorded expenses</Trans></dt>
               <dd className="mt-1 expense-summary-value">{summary.expenseCount.toLocaleString(i18n.locale)}</dd>
             </div>
           </dl>
@@ -78,9 +82,14 @@ export default async function AllExpenses({
               <div className="flex flex-wrap items-start justify-between gap-4 border-b border-line pb-5">
                 <div>
                   <h2 className="text-base font-semibold"><Trans>Transactions</Trans></h2>
+                  <p className="field-description">
+                    <Trans>
+                      Matching expenses: {vehicleExpenses.length.toLocaleString(i18n.locale)}
+                    </Trans>
+                  </p>
                 </div>
                 <div className="flex w-full flex-wrap items-end gap-3 sm:w-auto">
-                  <Link href={`/vehicles/${selectedVehicle.id}/expenses/add`} className="button-base h-10 w-auto shrink-0 gap-2 rounded-lg border border-info-border bg-info-soft px-4 text-sm font-semibold text-info-strong">
+                  <Link href={`/vehicles/${selectedVehicle.id}/expenses/add?${addExpenseParams}`} className="button-base h-10 w-auto shrink-0 gap-2 rounded-lg border border-info-border bg-info-soft px-4 text-sm font-semibold text-info-strong">
                     <Plus className="size-4" aria-hidden="true" />
                     <Trans>Add expense</Trans>
                   </Link>

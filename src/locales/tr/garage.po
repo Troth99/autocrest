@@ -2421,3 +2421,16 @@ msgstr "Bu filtrelerle eşleşen masraf yok."
 
 msgid "Apply filters"
 msgstr "Filtreleri uygula"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:67
+msgid "Total for this vehicle"
+msgstr "Bu araç için toplam"
+
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:71
+msgid "All recorded expenses"
+msgstr "Kaydedilen tüm giderler"
+
+#. placeholder {0}: vehicleExpenses.length.toLocaleString(i18n.locale)
+#: src/features/garage/components/AllExpenses/AllExpenses.tsx:82
+msgid "Matching expenses: {0}"
+msgstr "Eşleşen giderler: {0}"
