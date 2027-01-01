@@ -18,19 +18,22 @@ type Props = {
   selectedVehicleId?: string;
   expenses: VehicleExpense[];
   filters: ExpenseFiltersValues;
+  summary: {
+    totalAmount: number;
+    expenseCount: number;
+  };
 };
 
-export default async function AllExpenses({ vehicles: savedVehicles, selectedVehicleId, expenses: vehicleExpenses, filters }: Props) {
+export default async function AllExpenses({
+  vehicles: savedVehicles,
+  selectedVehicleId,
+  expenses: vehicleExpenses,
+  filters,
+  summary,
+}: Props) {
 
   const i18n = await initLingui();
   const t = i18n._.bind(i18n);
-  const filteredExpenses = vehicleExpenses.filter((expense) =>
-    (!filters.category || expense.category === filters.category) &&
-    (filters.minAmount === undefined || expense.amount >= filters.minAmount) &&
-    (filters.maxAmount === undefined || expense.amount <= filters.maxAmount) &&
-    (!filters.dateFrom || expense.date >= filters.dateFrom) &&
-    (!filters.dateTo || expense.date <= filters.dateTo),
-  );
   const hasFilters = Object.values(filters).some((value) => value !== undefined && value !== "");
 
   const vehicles = savedVehicles.map((vehicle) => ({
@@ -43,11 +46,6 @@ export default async function AllExpenses({ vehicles: savedVehicles, selectedVeh
 
   const selectedVehicle =
     vehicles.find((vehicle) => vehicle.id === selectedVehicleId) ?? vehicles[0];
-
-  const total = vehicleExpenses.reduce(
-    (sum, expense) => sum + expense.amount,
-    0,
-  );
 
   return (
     <div className="space-y-6">
@@ -67,11 +65,11 @@ export default async function AllExpenses({ vehicles: savedVehicles, selectedVeh
           <dl className="section-card grid grid-cols-2 divide-x divide-line">
             <div>
               <dt className="text-sm text-text-secondary"><Trans>Total expenses</Trans></dt>
-              <dd className="mt-1 expense-summary-value">{currency.format(total)}</dd>
+              <dd className="mt-1 expense-summary-value">{currency.format(summary.totalAmount)}</dd>
             </div>
             <div className="pl-5 sm:pl-10">
               <dt className="text-sm text-text-secondary"><Trans>Recorded expenses</Trans></dt>
-              <dd className="mt-1 expense-summary-value">{vehicleExpenses.length.toLocaleString(i18n.locale)}</dd>
+              <dd className="mt-1 expense-summary-value">{summary.expenseCount.toLocaleString(i18n.locale)}</dd>
             </div>
           </dl>
 
@@ -101,7 +99,7 @@ export default async function AllExpenses({ vehicles: savedVehicles, selectedVeh
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-line">
-                    {filteredExpenses.map((expense) => (
+                    {vehicleExpenses.map((expense) => (
                       <tr key={expense.id} data-category={expense.category}>
                         <th scope="row" className="py-4 pr-4 font-medium"><span className="flex items-center gap-3"><span className={styles.receiptIcon}><ReceiptText className="size-4" aria-hidden="true" /></span>{expense.title}</span></th>
                         <td className="py-4 pr-4 text-text-secondary"><span className={styles.category}>{getVehicleDetailsMessage(expenseCategoryLabels[expense.category] ?? expense.category, i18n)}</span></td>
@@ -129,7 +127,7 @@ export default async function AllExpenses({ vehicles: savedVehicles, selectedVeh
                         </td>
                       </tr>
                     ))}
-                    {filteredExpenses.length === 0 && (
+                    {vehicleExpenses.length === 0 && (
                       <tr><td colSpan={5} className="py-8 text-center text-muted">{hasFilters ? <Trans>No expenses match these filters.</Trans> : <Trans>No expenses recorded yet.</Trans>}</td></tr>
                     )}
                   </tbody>

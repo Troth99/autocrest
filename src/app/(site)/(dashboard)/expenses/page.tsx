@@ -1,6 +1,9 @@
 import AllExpenses from "@/features/garage/components/AllExpenses/AllExpenses";
 import { getVehicles } from "@/features/garage/actions/vehicles.actions";
-import { getExpensesForOwnedVehicle } from "@/features/garage/services/vehicle-expenses.service";
+import {
+  getExpensesForOwnedVehicle,
+  getExpenseSummaryForOwnedVehicle,
+} from "@/features/garage/services/vehicle-expenses.service";
 import { normalizeExpenseFilterParams } from "@/features/garage/validators/expense-filters.validator";
 
 type Props = {
@@ -22,9 +25,12 @@ export default async function ExpensesPage({ searchParams }: Props) {
   const selectedVehicle =
     vehicles.find((item) => item.id === vehicle) ?? vehicles[0];
 
-  const expenses = selectedVehicle
-    ? await getExpensesForOwnedVehicle(selectedVehicle)
-    : [];
+  const [expenses, summary] = selectedVehicle
+    ? await Promise.all([
+        getExpensesForOwnedVehicle(selectedVehicle, filters),
+        getExpenseSummaryForOwnedVehicle(selectedVehicle),
+      ])
+    : [[], { totalAmount: 0, expenseCount: 0 }];
 
   return (
     <main className="page-shell">
@@ -32,6 +38,7 @@ export default async function ExpensesPage({ searchParams }: Props) {
         vehicles={vehicles}
         selectedVehicleId={selectedVehicle?.id}
         expenses={expenses}
+        summary={summary}
         filters={filters}
       />
     </main>
